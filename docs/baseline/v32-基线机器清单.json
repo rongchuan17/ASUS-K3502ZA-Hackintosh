@@ -1,0 +1,312 @@
+{
+  "release_id": "ASUS-K3502ZA-20261221-v31",
+  "created_at": "2026-12-21T10:00:00+08:00",
+  "previous_baseline_backup": "07-增量诊断/20261220-2212-20261220-v30正式封版基线",
+  "machine": {
+    "model": "ASUS VivoBook K3502ZA (BIOS 312)",
+    "cpu": "12th Gen Intel Core i5-12500H (BIOS HT Off: 4P + 8E = 12 cores / 12 threads)",
+    "memory_gb": 40,
+    "display": "OLED 2880x1620 @ 120Hz",
+    "os": "macOS Tahoe 26.7.1 (25G241, x86_64)",
+    "smbios": "MacBookPro16,2"
+  },
+  "efi": {
+    "internal_partition_uuid": "9C84351A-3C37-40DE-897C-8AA97861A58B",
+    "usb_partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+    "usb_synced": false,
+    "usb_sync_note": "外置应急 U 盘（UUID 44850DE5-5A93-43B2-AAC9-C455AF6047E4）仍停留在 v28（NootedGreenK3502ZAV27Perf1.kext，ShowPicker=True, Timeout=0），本次封版时未接入；下次接入 /Volumes/OC 后请同步 NootedGreenK3502ZAV30AuditFix.kext 与 v31 config.plist（保留 U 盘 ShowPicker=True 与回退配置）",
+    "config_plist_sha256": "a4b8b88a7e9bb892897f9c7638756f43a993eca0ace7d68418fbacb4c1dd707b",
+    "poll_apple_hotkeys": true,
+    "kernel_patch_count": 3,
+    "boot_args": "ctrsmt=full -allow3d -disablegfxfirmware alcid=28 -tgldmic -btleadv ps2kbdonly=1 -s0ixacnortc gfxrst=1 ngreenV130=1 -ngreenpm -disablegfxpreemption -ngreenasyncidle keepsyms=1 -ngreengva -ngreenasuspanel -btleadvnodupfilter -itlwmwpa3 -ngreenasusd13tc itlwm_lqmint=15 -ngreenasusuitrace",
+    "boot_args_note": "继承 v18–v30 21 项启动参数（286 字节）零改动；Kernel/Add[30] 启用 NootedGreenK3502ZAV30AuditFix.kext（完整保留 NootedGreenK3502ZAV29GvaFix.kext、V28OrphanCap、V27Perf1、CCS6/CCS5/CCS2/CCS1/v26Clean 内核及 config.before-v30auditfix-20261220.plist、config.before-gvafix-20261220.plist 等全部回退配置）",
+    "boot_args_count": 21,
+    "boot_args_bytes": 286,
+    "enabled_kext_count": 36,
+    "enabled_acpi_count": 13,
+    "enabled_driver_count": 4,
+    "efi_file_count": 333
+  },
+  "custom_kexts": [
+    {
+      "name": "NootedGreenK3502ZAV30AuditFix.kext",
+      "version": "1.0.0",
+      "uuid": "09333150-8145-3B09-9E08-B4FE75D192DE",
+      "sha256": "e7422ca644432c2f8350c0594b898a7b4edfbce7c808c05a05a01a4eddd9dfb7",
+      "notes": "v31 V30AuditFix 版（基于 v30 V29GvaFix）：完成三次独立审计（247/248/249）全部内核项 K1–K7 + GVA 哨兵修复（逐槽有效掩码恢复、L3/MOCS 强制 0xB060 非零及完整 pass 状态机、waitForStamp 严格 ACK/通道校验、共享域 HWS_PGA 统一准入、forceWakeConfirmed 分离 heldDom/confirmedDom + refDomExplicit、stopGraphicsEngine 局部变量与双采样确认、instdone 严格 0xfffffffe 与 CCS 超时计数、patchIgpuConfigRead32 透传 UINT32_MAX），并扩容 lastDiagVals[384]；实机 340 个 xe-* 属性完整发布无截断，连续 7h + 2 次 S0ix（最长 24,217s）0 GPU 重置、0 rec_801、0 stop-gdrst（记录 1 次瞬态 xe-ccs-idle-wait-timeouts）。"
+    },
+    {
+      "name": "AsusK35FanControl.kext",
+      "version": "1.2.0",
+      "uuid": "773B7B90-C4CA-35D7-ACBF-07BF749AEEE7",
+      "sha256": "a79b712db7f33590c9a176a670631e060d898ad7afe4818c5377f401936dd325",
+      "notes": "DSDT OEM validated + 255 PWM / 7380 RPM + factory 3-mode (quiet/standard/perf) + 6 SMC sp78 temp sensors (TB0T/TC0D/TC0P/TCXC/TM0P/Ts0P) + F8 HUD"
+    },
+    {
+      "name": "K3502ZABacklight.kext",
+      "version": "1.1.2",
+      "uuid": "98EA180D-260E-304A-8E05-29B62CE50A64",
+      "sha256": "9337289b5ab6864235e8cce467107248bf3cec5a5edcebac9f0d4bfecf7bfddb"
+    },
+    {
+      "name": "S0ixStandbyK3502ZAPowerButtonV4.kext",
+      "version": "0.5.10",
+      "uuid": "07DA1ABA-0CF9-3129-8708-D69DCD3EC75E",
+      "sha256": "f978d40ccf790380acffb78c9295e9d4c1b9deb273c5ddca81229dfaf19674b3",
+      "notes": "PNP0C0C guard (no takeStackshot) + EC _Q60 dark-wake power button -> requestUserActive FullWake promotion"
+    },
+    {
+      "name": "VoodooGPIOK3502ZAADLP.kext",
+      "version": "1.1",
+      "uuid": "D0C7965D-2ABC-30C0-ABBD-7662B6172F3F",
+      "sha256": "68b20de819477609ae393a4ac3618d1662104f8f48944112c40694f6aa0777ae"
+    },
+    {
+      "name": "K3502ZAPS2Guard.kext",
+      "version": "1.1.0",
+      "uuid": "274429FF-5A71-3533-826A-81B6192A6BCE",
+      "sha256": "1264425614487b859cb1876335f449db82a58c665551b4dd8c01759cce4c77bf",
+      "notes": "v1.1.0: retains stuck-key auto-release (900 ms / 600 ms after HW typematic repeat) and adds lock-free thread_call post-wake i8042 command byte check/repair ((cmd & 0x55) == 0x45) + FlushDataPort + 0xF4->0xFA ACK verification & up to 4 retries + debug.k3502za_ps2_reinit (disable: -k3502zaps2guardoff / sysctl debug.k3502za_ps2_enabled=0)"
+    },
+    {
+      "name": "SafariFullscreenFixup.kext",
+      "version": "1.0.0",
+      "uuid": "B969AF04-C2A8-3FAE-8010-8DED4B295DAA",
+      "sha256": "375c11bff4ec885bd87ea8072b0432a00ebb69fc752e950efcc6a717be9de241"
+    },
+    {
+      "name": "ForbiddenItlwm.kext",
+      "version": "0.7.0",
+      "uuid": "94250D58-F401-3B6B-BB7B-75A6F0F7540E",
+      "sha256": "a601ad2623046ffa40f2fd7533f5e69cb07d776d582a9d7b20f1dee771480039",
+      "notes": "Tahoe WCL getCARD_CAPABILITIES adds capabilities[9] |= 0x02 (matching AppleBCMWLANCore) so Apple80211Scan routes Instant Hotspot directed/multi-SSID scans via ioctl 10 -> WCLScanManager -> setWCL_SCAN_REQ"
+    },
+    {
+      "name": "BTLEAdvFixup.kext",
+      "version": "0.9.9",
+      "uuid": "5F6159B2-A0CE-3CFE-BE27-922379FB5F31",
+      "sha256": "8c2c509b0520ce93e2416ee3c2fbaf2bf5e46af4eb436aa894bad33dcc66af5e",
+      "notes": "0.9.9 + 25G241 bluetoothd 0xFCE9 IRK VSC bridge + kernel AES-128 ah(IRK,prand) RPA resolution & Filter Accept List (0x2011/0x2012) / direct connect (0x2043) rewrite; unlocks Intel BT BLE outgoing L2CAP & Instant Hotspot (soft-disable: -btleadvnoirkrpa)"
+    },
+    {
+      "name": "TGLDmicCoreAudio.kext",
+      "version": "0.5.1",
+      "uuid": "2956557D-FE9F-33B4-BCC5-ABC380B7EA1C",
+      "sha256": "8a5a684e97e79bc167b8d9ad070f9347a94ce5054cbff851a8687fe661259b07"
+    },
+    {
+      "name": "K3502ZALVPass.kext",
+      "version": "1.0.3",
+      "uuid": "E575B8D9-2FAA-3F0E-BE5A-174F8408C129",
+      "sha256": "f2a8ee0e2ef5712eb1739afd98ef6bc14e70b2ccf4b101007a9b4437282b8b98",
+      "notes": "当前图形组件配套 1.0.3，实机已加载"
+    },
+    {
+      "name": "UTBK3502ZAMap.kext",
+      "version": "1.0.0",
+      "uuid": "codeless-plist-only",
+      "sha256": "97a50aea84f630a07b822ebd6734dc17c7e938f81984cc27f14fb6c2c96ee8bb",
+      "notes": "8 口精确 PCH XHCI (8086:51ed) 端口映射（HS01/02/03/04/07/08/10/SS01），配合 USBToolBox 1.2.0 fixMapForTahoe；内建摄像头(HS02)/指纹(HS08)/蓝牙(HS10) 标注 UsbConnector=255，裁剪 5 个空 HS 口与 SS02/SS03/SS04，清零全部 0x4=USB externaldevice 内核电源断言（pmset -g assertions: No kernel assertions.）"
+    }
+  ],
+  "userspace_components": {
+    "vadriver_bundle_sha256": "b6d14d0b61631ca171d3d153abcc05df161f00157f1b418a5a6c00d6db5f5061",
+    "gldriver_bundle_sha256": "b0791039b77df44784b63ba36d37c266055092acbcc3b0c29ad1f9a5e8fb6008",
+    "gldriver_libigdmd_sha256": "0001b5ce2ebb30cf31f0ea31a1c3d67ba4d2a8b29d5fc7fd363b3ca21cca2a88",
+    "mtldriver_bundle_sha256": "a29cad33cbf1e0034090f58dfe270d940ac5e9e3804ca87f5048a613e2a748f0",
+    "mtldriver_bundle_digest": "d19f5fcbc3c202336ff20a9c66c1c24d8cc50856e470ee18e24ce007771fb1e8",
+    "xeopencl_plugin_path": "/Library/GPUBundles/XeOpenCL/libCLVMIGCPlugin.dylib",
+    "xeopencl_plugin_sha256": "f3fd6d1ac5654a526d8193a369abec0ba5bb1c15d9004021f93e8e81e6979a01",
+    "xeopencl_codesign_identifier": "com.k3502za.xeopencl.libCLVMIGCPlugin",
+    "native_opencl_1_2_verified": true,
+    "geekbench7_metal_score": 7809,
+    "geekbench7_metal_score_perf1": 7183,
+    "geekbench7_opencl_cli_score": 6781,
+    "geekbench7_opencl_gui_score": 5711,
+    "geekbench7_opencl_gui_score_perf1": 6000,
+    "geekbench7_cpu_single_core_perf1": 1919,
+    "geekbench7_cpu_multi_core_perf1": 7108,
+    "hwp_all_core_autonomous_verified": true,
+    "hwp_s0ix_wake_resync_verified": true,
+    "gpu_ccs0_adaptive_floor_verified": true,
+    "safari_gpu_saver_css_sha256": "84938cdf2e64e46099c7a9622b9b5f2b229820b5ffa0034777661c4cf5cfe1cf",
+    "safari_gpu_saver_css_active_path": "/Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/240-Safari-WebKitGPU降耗优化-20261218/safari-gpu-saver.css",
+    "safari_120hz_rendering_preserved": true,
+    "v9av1_autoload_version": "6.2",
+    "v9av1_autoload_uuid": "6FCB3F93-6739-3960-8E8C-2CDDFAAC672D",
+    "v9av1_autoload_v62_sha256": "36ea10c9961fb0bdec91b23444a22728313a0cdd4ea37c8007d57084cf63eee2",
+    "v9av1_autoload_v62_size": 36304,
+    "v9av1_autoload_v61_sha256": "50dbcbcb3da0663d48b0362d2ec054ff26ff156f158ad87ee0007a1a5c461713",
+    "v9av1_autoload_v6_sha256": "39cad4a567cfc7ba46b67d312bd809d057c232d238e8d118324764dd186bf165",
+    "v9vulkan_av1_vp9_avx2_sha256": "cc80f3eb802aff2b161ec24bf8dc936297628029cf7af57effb6674a4c3645c0",
+    "ixdec_10bit_sha256": "29116404d7dd6921c9cb6e5387517f299f9acd0e359e594be07874610f3f47cc",
+    "ixdec_10bit_uuid": "AE4CC4C9-034B-3E0C-AD26-EBF3D5E61C3D",
+    "v9h264enc_v3_sha256": "c48c7f6ab8337c6f16911eb830a36296289219d4eebfa68cababf4f8ea9f1e8a",
+    "v9h264enc_uuid": "E7F9E1DC-4EF8-3169-A775-70B3A7D36BEC",
+    "v9hevcenc_v4_sha256": "7463d2ccf1ced41a48c62e368a930fa37bf07f0bea9173522f407652d723a186",
+    "v9hevcenc_uuid": "1500977E-3E9C-31E4-AD84-2863BBF4A838",
+    "native_opengl_4_1_verified": true,
+    "av1_4k10bit_safari_verified": true,
+    "av1_safari_mediacapabilities_12_of_12_pass": true,
+    "vp9_8bit_10bit_4k_hw_decode_verified": true,
+    "vp9_avfoundation_zero_env_verified": true,
+    "vp9_soft_disable_switch": "/Library/GPUBundles/v9vp9-disable",
+    "hdr10_userspace_sync_verified": true,
+    "h264_vdenc_hw_encode_verified": true,
+    "h264_high_cabac_vui_verified": true,
+    "h264_vdenc_safari_webrtc_verified": true,
+    "h264_vdenc_obs_720p60_verified": true,
+    "hevc_vdenc_hw_encode_verified": true,
+    "hevc_10bit_main10_p010_verified": true,
+    "hevc_vdenc_zero_env_system_verified": true,
+    "hevc_vdenc_avassetwriter_mov_verified": true,
+    "hevc_vdenc_vui_color_passthrough_verified": true,
+    "hevc_vdenc_avx2_tiley_verified": true,
+    "hevc_vdenc_soft_disable_switch": "/Library/GPUBundles/v9hevcenc-disable",
+    "macos_update_permanently_disabled": true,
+    "macos_update_restore_entry": "07-增量诊断/20261206-1818-健康体检-OTA复原与系统更新管控/k3502za_macos_update_control.sh enable",
+    "maintenance_suite_dir": "07-增量诊断/20261206-1818-健康体检-OTA复原与系统更新管控",
+    "on_device_model_gpu_shield_verified": true,
+    "photobooth_rcc_flush_fix_verified": true,
+    "photobooth_rcc_soft_disable_switch": "/Library/GPUBundles/v9mtl-rccfix-disable",
+    "telegram_circle_video_glfinish_verified": true,
+    "telegram_gl_soft_disable_switch": "/tmp/v9tggl-sync-disable",
+    "edge158_full_hw_accel_verified": true,
+    "asus_gva_v3_enabled": true,
+    "ft9366_prelogin_service_sha256": "888fdca11c652c0735c2d9e4eb21d5db4480cc0815e6f3375e3123b9dc24201f",
+    "ft9366_hud_app_sha256": "7f0ca548c0900cc54b625c1661d9c15fcb0a2c04790bf5848e646d5167435f6f",
+    "backlight_app_v1_2_1_sha256": "9fa042518f931e620ff548d4a1b27901954c625afb6be499c59bdb2faaad50ba",
+    "prelogin_keychain_service": "org.local.asus.ft9366-prelogin.v5",
+    "prelogin_check": "accessibility=no uid=501 daemon=yes account=a123456 credential=yes protected_fingers=3 loginwindow=no readable=yes keychain_status=0",
+    "antigravity_gpu_guard_v4_2_sha256": "5c326192b8f0fb6fd135c8d70f5335c29b2f6f091505b1f94858bef643842d4e",
+    "antigravity_gpu_guard_plist_sha256": "7ec83210633f1059cf42e8fee6af7c2044b790e530501b1c959ef155a6df4d44",
+    "antigravity_gpu_guard_exclude_sha256": "fe0a0414e51bb00549696601170506bef1390d33615b1153d5de6b29cd19ecb6",
+    "antigravity_gpu_guard_excluded_bundle_ids": [
+      "com.microsoft.edgemac",
+      "com.openai.codex"
+    ],
+    "antigravity_gpu_guard_mode": "retired-in-v29 (LaunchAgent unloaded & backed up; all Electron/Chromium apps run unrestricted native SkiaGraphite/Zero-Copy)",
+    "antigravity_gpu_guard_switches": "--disable-skia-graphite --disable-gpu-rasterization --disable-zero-copy --disable-gpu-memory-buffer-compositor-resources --force-prefers-reduced-motion --force-gpu-mem-available-mb=256 --force-gpu-mem-discardable-limit-mb=64 --skia-resource-cache-limit-mb=64",
+    "bt_sleep_guard_v1_0_0_sha256": "0cc62395b29db512c994248d70ecf7cc674957893c75c41bf7d237a358896eda",
+    "bt_sleep_guard_plist_sha256": "1f5205a18f2dd2ae9f65e95a6647251b84a751c5446e1534a856aa3371286ab6",
+    "asusfan_cli_sha256": "87cb62655d9bf1611b59ea0b2a39918b96a9452366e5e51efa664e3a3c6d5e37",
+    "fan_daemon_sha256": "827942cc05222eb46e44365f9760aead350ba280afa1b1f645aeb2816567f274",
+    "fan_hud_app_sha256": "ec625a456cc214c85bc05c41574c704290c80bf33e67ee15bcdacb0d09f60131",
+    "v9mtlinitfix_version": "4.45",
+    "v9hdr10sync_version": "4.11",
+    "v9hdr10sync_uuid": "BAEDF19B-CD3E-3A29-B6D0-D99A27069265",
+    "v9mtlinitfix_sha256": "301bcfb2e00ce3f1d2578949786a5319872022dbbf7b94d77929f5b73155550a",
+    "v9hdr10sync_sha256": "ca08fdb5b04c53e2018d9362f4d8b34a782a1e3db9b1a7c1f4a39a6f0474d958",
+    "windowserver_hdr10sync_profile": "compositor-minimal-tex-event-commit",
+    "calayer_iosurface_sync_verified": true,
+    "calayer_soft_disable_switch": "/tmp/v9calayer-sync-disable",
+    "gpu_collector_sha256": "829ee258ca1dc451105a007e8779c51d35053c7efe3e0cc3909d5cc8b95db465",
+    "gpu_ota_restore": "01-当前已验证基线/工具/k3502za_ota_restore.sh",
+    "libxedrv_version": "v30-audit",
+    "libxedrv_uuid": "2E547C71-A7F5-331F-9DA6-84DC29B93137",
+    "libxedrv_sha256": "656e98674671554144d21dfa505babd92782d7d35d8cd93926e0331d577d79ac",
+    "k3502za_epp_daemon_version": "1.1.0",
+    "k3502za_epp_daemon_sha256": "84013c9f917e6b9c96cfbbaf24f823c1d17da221fa3c4fa9d73248556c92b5c4",
+    "k3502za_epp_daemon_policy": {
+      "eppAC": 48,
+      "eppACLowPower": 128,
+      "eppBattery": 128,
+      "eppBatteryLowPower": 176
+    },
+    "k3502za_refresh_agent_version": "1.1.0",
+    "k3502za_refresh_agent_sha256": "97765dbc07da0b569d732bde4ee5ef43bf422e20bd18880715e24a6f113e59b6",
+    "k3502za_refresh_agent_policy": {
+      "AC_normal_hz": 120,
+      "Battery_or_LPM_hz": 60
+    },
+    "ipmenubar_refresh_interval_seconds": 60,
+    "expired_wake_source_collector_disabled": true,
+    "ft9366_unlock_app_version": "1.1.7",
+    "ft9366_unlock_app_v1_1_7_sha256": "c463276ee4c10d121bd1c53e5afc4d7f6ac1f4c0804bb36dfd6b4c9c8936bd3d",
+    "edp_boot_capture_disabled": true,
+    "usb_kernel_assertions_eliminated": true,
+    "k3502za_epp_daemon_plist_sha256": "dbb6dc19513386af1dc9284418792608fc28a016d55642830878afbf89f90e1d",
+    "k3502za_refresh_agent_plist_sha256": "742c51849723f47afe2d64cd92839fdd98dcfa9b3c2ba6cfe996b5aa56a0068a",
+    "gpu_ota_restore_version": "5.0",
+    "v9mtlinitfix_uuid": "569A082E-BA61-3F0F-9A2B-A1BC9EFA618D",
+    "v9mtlinitfix_lazy_event_sync_verified": true,
+    "full_xproc_iosurface_sync_v49_verified": true,
+    "renderbox_lockscreen_sync_v410_verified": true,
+    "loginwindow_hdr10_only_autoload_v61_verified": true,
+    "gva_pci_read32_hw_decode_restored": true,
+    "v410_soft_disable_switches": [
+      "/tmp/v9calayer-sync-disable",
+      "/tmp/v9cgiosurf-sync-disable",
+      "/tmp/v9sched-sync-disable",
+      "/tmp/v9present-sync-disable",
+      "/tmp/v9renderbox-sync-disable",
+      "/tmp/v9hdr10-loginwindow-disable"
+    ],
+    "antigravity_gpu_guard_enabled": false,
+    "orphan_pool_cap_verified": true,
+    "audit_247_248_249_all_22_fixes_deployed": true,
+    "h4_callback_timeout_fix_verified": "0/64",
+    "opencl_a2_live_v2_verified": "8/8"
+  },
+  "baseline_id": "ASUS-K3502ZA-20261221-v31",
+  "scope": "v30 三次独立审计（247/248/249）全量 22 项有效问题 + 2 项验证期缺陷修复并经重启 + 7h 稳态 + 2 次 S0ix 睡醒验收正式封版 v31：完整继承 v30 全部成果，合入 250/251 全部 9 项组件（内核 NootedGreenK3502ZAV30AuditFix.kext K1–K7 + GVA 哨兵 + lastDiagVals[384]；用户态 libv9hdr10sync v4.11 H1–H4 回调解环 0/64 超时、libv9av1_autoload v6.2 可重试 VT 注册、libv9mtlinitfix v4.45 M1 fail-closed 切换、libxedrv v30-audit X1–X3、libCLVMIGCPlugin O1 代理登记表、libv9h264enc/hevcenc V1 锁快照、libixdec_10bit V2 溢出链表 + @loader_path rpath）；OTA 恢复套件升级至 v5.0（122/122 全绿）。勘误确认：autoload 实际体积为 36,304 B（v6.1 实际为 36,000 B，非 17,568 B），WindowServer 加载 hdr10sync 为 compositor-minimal-tex-event-commit 配置而非零钩子。重启后 7h + 2 次 S0ix（最长 24,217s）0 GPU 重置、0 rec_801、0 panic（记录 1 次瞬态 xe-ccs-idle-wait-timeouts）。",
+  "open_incidents": [],
+  "rollback_before_merge": "07-增量诊断/20261221-1000-v30合并前完整回退",
+  "baseline": "ASUS-K3502ZA-20261223-v32",
+  "updatedAt": "2026-12-23T12:25+08:00",
+  "v32Kernel": {
+    "bundlePath": "NootedGreenK3502ZAV32AuditFix.kext",
+    "moduleUUID": "0476EF63-14A2-392C-8A61-CB7290A45671",
+    "sha256": "fa2ad7e82a9495112f047b661749292c28cec47040b0079b160d79fbf91ed206",
+    "warningCount": 236,
+    "kpiGatePassed": true
+  },
+  "v32Userland": {
+    "libv9hdr10sync.dylib": {
+      "target": "/Library/GPUBundles/V9AV1/libv9hdr10sync.dylib",
+      "size": 98592,
+      "sha256": "fb84f9e5449e00aca99aa501b752a6de3c994f409eae7cd7e2fe2b9a1a6f2b75"
+    },
+    "libv9av1_autoload.dylib": {
+      "target": "/Library/GPUBundles/V9AV1/libv9av1_autoload.dylib",
+      "size": 36336,
+      "sha256": "357344a0b45c89de49e6aaa37ea4fd9d59c97b748b726b163b3d83dbbd91fa11"
+    },
+    "libv9mtlinitfix.dylib": {
+      "target": "/Library/GPUBundles/V9AV1/libv9mtlinitfix.dylib",
+      "size": 119808,
+      "sha256": "80b10c9d383538de632c3fd99b33b485e3d63323915f137bd019b6bbdc3f1619"
+    },
+    "libCLVMIGCPlugin.dylib": {
+      "target": "/Library/GPUBundles/XeOpenCL/libCLVMIGCPlugin.dylib",
+      "size": 43904,
+      "sha256": "e49970329e3266a189b20de21d61fe84673ababa6a1f47cd043d20fa63f912fa"
+    },
+    "libv9h264enc.dylib": {
+      "target": "/Library/GPUBundles/V9AV1/libv9h264enc.dylib",
+      "size": 133216,
+      "sha256": "d742c91053987fb263148c9436809e190ca8dbd550cd18b8bec563e41d5ec413"
+    },
+    "libv9hevcenc.dylib": {
+      "target": "/Library/GPUBundles/V9AV1/libv9hevcenc.dylib",
+      "size": 145600,
+      "sha256": "290e403119fbf7a00b9579e8211575bac2cf93b744fe9c5e40145788eb767d80"
+    },
+    "libixdec_10bit.dylib": {
+      "target": "/Library/GPUBundles/V9AV1/libixdec_10bit.dylib",
+      "size": 74448,
+      "sha256": "86b8116c5b32ce64f62d77d337c9dd7098dc0e23beaf352756aee69ccefc962a"
+    },
+    "libv9vulkan_av1.dylib": {
+      "target": "/Library/GPUBundles/V9AV1/libv9vulkan_av1.dylib",
+      "size": 164320,
+      "sha256": "e1ce5286574c3a54612189ea417b3675c6ed0f1cd0aff16f9c2227442a0e18c2"
+    },
+    "AppleIntelTGLGraphicsMTLDriver.bundle/Contents/MacOS/libxedrv.dylib": {
+      "target": "/Library/GPUBundles/AppleIntelTGLGraphicsMTLDriver.bundle/Contents/MacOS/libxedrv.dylib",
+      "size": 97712,
+      "sha256": "3a657ee6abd499dffdafecd40c583404da317560d2a3a6745c95fa1cddbac6f9"
+    }
+  },
+  "efiConfigSha256": "78aab9d21091bdee9920ce560af3950756433bba3b28298389ad490a04579944"
+}

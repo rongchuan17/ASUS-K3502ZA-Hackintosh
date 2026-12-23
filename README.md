@@ -9,14 +9,14 @@
 
 | 状态 | 基线 / 补丁标识 | 说明 |
 |---|---|---|
-| **已封版日用基线** | `ASUS-K3502ZA-20261221-v31` | 适用 macOS 26.7.1（25G241）；`EFI/` 与 `tools/ota-restore-v5/` 对齐此基线。包含 `NootedGreenK3502ZAV30AuditFix.kext`、用户态 8 项修复（`hdr10sync v4.11` / `autoload v6.2` / `mtlinitfix v4.45` / `libxedrv v30-audit` / `XeOpenCL` / `h264/hevcenc` / `ixdec_10bit`）、`UTBK3502ZAMap.kext`、自适应 EPP/刷新率双守护、ASUS 指纹解锁 1.1.7、S0ix 深睡支持与 OTA 恢复脚本 v5.0（122 项校验）。 |
-| **最新未封版后续补丁** | `252`–`255`（`V32AuditFix`） | 2026-12-21 ~ 12-22 完成的进一步深度审计与修复及重启验收记录（见 `docs/post-v31/` 与 `src/v32-255-audit-fixes/`）；待长稳与 S0ix 浸泡后晋升正式基线。 |
+| **已封版日用基线** | `ASUS-K3502ZA-20261223-v32` | 适用 macOS 26.7.1（25G241）；`EFI/` 与 `tools/ota-restore-v5/` 对齐此基线。包含 `NootedGreenK3502ZAV32AuditFix.kext`、用户态 8 项修复（`hdr10sync v4.11` / `autoload v6.2` / `mtlinitfix v4.45` / `libxedrv v30-audit` / `XeOpenCL` / `h264/hevcenc` / `ixdec_10bit`）、`UTBK3502ZAMap.kext`、自适应 EPP/刷新率双守护、ASUS 指纹解锁 1.1.7、S0ix 深睡支持与 OTA 恢复脚本 v5.0（122 项校验）。 |
+| **已封版历史基线** | `ASUS-K3502ZA-20261221-v31`（已晋升至 v32，源补丁见 `252`–`255`） | 2026-12-21 ~ 12-22 完成的进一步深度审计与修复及重启验收记录（见 `docs/post-v31/` 与 `src/v32-255-audit-fixes/`）；待长稳与 S0ix 浸泡后晋升正式基线。 |
 
 ## 目录结构
 
 ```text
 .
-├── EFI/                        # v31 精简启用版 OpenCore EFI（34 个顶层 kext bundle / 36 项启用条目，config.plist 已脱敏）
+├── EFI/                        # v32 精简启用版 OpenCore EFI（34 个顶层 kext bundle / 36 项启用条目，config.plist 已脱敏）
 │   └── OC/
 │       ├── ACPI/               # 13 张 ACPI 补丁表
 │       ├── Drivers/            # 4 个 UEFI 驱动
@@ -61,7 +61,7 @@
 
 ## 快速入口
 
-- **基线说明与恢复**：[docs/baseline/v31-基线说明.md](docs/baseline/v31-基线说明.md)
+- **基线说明与恢复**：[docs/baseline/v32-基线说明.md](docs/baseline/v32-基线说明.md)
 - **完整总入口**：[docs/baseline/00-从这里开始.md](docs/baseline/00-从这里开始.md)
 - **探索时间线**：[docs/timeline/完整时间线.md](docs/timeline/完整时间线.md)
 - **最新 V32AuditFix 验收**：[docs/post-v31/255-v31KpiFix三次审计全面修复与部署-20261222/重启后验收记录.md](docs/post-v31/255-v31KpiFix三次审计全面修复与部署-20261222/重启后验收记录.md)

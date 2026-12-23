@@ -1,0 +1,39 @@
+{
+  "baseline": "ASUS-K3502ZA-20261223-v32",
+  "capturedAt": "2026-12-23T12:25+08:00",
+  "bootSession": "9F57BE68-ED58-424A-9A28-9062E683F413",
+  "macOS": "26.7.1 (25G241)",
+  "nootedGreenUUID": "0476EF63-14A2-392C-8A61-CB7290A45671",
+  "xePropertyCount": 343,
+  "keyCounters": {
+    "xe-bcs-idle-wait-timeouts": "0",
+    "xe-ccs-idle-wait-timeouts": "0",
+    "xe-ctx1-slot-invalid": "0",
+    "xe-ctx1-slot-repairs": "2",
+    "xe-elsp-invalid-reads": "0",
+    "xe-fw-grace-unconfirmed-rechecks": "0",
+    "xe-fw-grace-unconfirmed-wakes": "0",
+    "xe-fw-hold-blitter-ms": "68099",
+    "xe-fw-hold-media-ms": "29",
+    "xe-fw-hold-render-ms": "126688",
+    "xe-fw-underflow": "0",
+    "xe-fw-underflowcaller": "0",
+    "xe-gpu-reset-diag-count": "0",
+    "xe-gt-busy-pct": "28",
+    "xe-rcs-idle-wait-timeouts": "0",
+    "xe-rec-801-seen": "0",
+    "xe-stop-gdrst-issued": "0",
+    "xe-stop-gdrst-timeouts": "0",
+    "xe-wake-timeout-count": "0"
+  },
+  "verifyFilesV51": "VERIFY_FILES_V5_1_OK",
+  "diagnosticCounts": {
+    "gpuRestartTotalInDir": 14,
+    "latestGpuRestarts": [
+      "Kernel_2026-12-21-124137_123456deMacBook-Pro.gpuRestart",
+      "Kernel_2026-12-22-130522_123456deMacBook-Pro.gpuRestart",
+      "Kernel_2026-12-22-130612_123456deMacBook-Pro.gpuRestart"
+    ],
+    "panicTotalInDir": 1
+  }
+}
