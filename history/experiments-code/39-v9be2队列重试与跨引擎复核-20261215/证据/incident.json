@@ -1,0 +1,31 @@
+{
+  "boot": "5DDAE99B",
+  "time": {
+    "hardware error on channel 31": "2026-12-15T12:54:18.050+08:00",
+    "GPURestartSignaled stampIdx=31": "2026-12-15T12:54:18.051+08:00",
+    "GPURestartEnqueued stampIdx=31": "2026-12-15T12:54:18.051+08:00",
+    "GPURestartDequeued stampIdx=31": "2026-12-15T12:54:18.051+08:00",
+    "GPURestartBegin stampIdx=31": "2026-12-15T12:54:21.354+08:00",
+    "GPURestartEnd stampIdx=31": "2026-12-15T12:54:21.543+08:00",
+    "command buffer was aborted": "2026-12-15T12:54:21.543+08:00",
+    "Clean slate for app[mediaanalysisd]": "2026-12-15T12:54:53.424+08:00"
+  },
+  "latency_ms": [
+    3304.0,
+    3493.0
+  ],
+  "reset_ms": 189.0,
+  "signature": 1000,
+  "channel": 31,
+  "submitted": 45813,
+  "returned": 45794,
+  "gap": 19,
+  "files_created": {
+    "repeat.cpp": "2026-12-15T12:54:21.615+08:00",
+    "repeat.csv": "2026-12-15T12:54:25.619+08:00"
+  },
+  "sha256": "2c51ae6e8142521d37f1b0a1e2b324470a99c3fe9a2524a8c28ade54a95996a4",
+  "cohort": 20,
+  "ccs_pending": 5,
+  "ccs_pending_803": 4
+}

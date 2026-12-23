@@ -1,0 +1,738 @@
+{
+  "file_count": 183,
+  "total_bytes": 63377523,
+  "files": {
+    "BOOT/.contentFlavour": {
+      "size": 8,
+      "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+    },
+    "BOOT/BOOTx64.efi": {
+      "size": 24576,
+      "sha256": "19fa90b921fef5d29f2ce1f2cb8fd38aded259d7f4a1fa1615c27f7e970f6474"
+    },
+    "OC/.contentFlavour": {
+      "size": 8,
+      "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+    },
+    "OC/ACPI/SSDT-ALS0.aml": {
+      "size": 132,
+      "sha256": "ed4a1ad31606251b7b3359b58ec6567aeb82aa8a23c105d731298e690c34b029"
+    },
+    "OC/ACPI/SSDT-DEEPIDLE.aml": {
+      "size": 161,
+      "sha256": "477c92c60a767cde3baef858932d652a91b962f5e01cd7baf6467c544c7a46f0"
+    },
+    "OC/ACPI/SSDT-EC.aml": {
+      "size": 125,
+      "sha256": "16384371f818a473b0bf961c2672aa758a8dc02e106fe1bd5b5dca9b18dbed4f"
+    },
+    "OC/ACPI/SSDT-GPI0.aml": {
+      "size": 124,
+      "sha256": "1e55d68cbaf2f9e81629bc0845f45880801ba865e0ef879ea06313130ee4939f"
+    },
+    "OC/ACPI/SSDT-LID-PRW.aml": {
+      "size": 76,
+      "sha256": "4bf7a9d5a2330dc3dcaba200234aa94e907d3a1da2b2b6a96dc17c8b778aa9a9"
+    },
+    "OC/ACPI/SSDT-MCHC.aml": {
+      "size": 105,
+      "sha256": "06e64ff305bfa0e7b575923dbb139ad47b9acecdf5aa20cb22e6158a4c01533d"
+    },
+    "OC/ACPI/SSDT-PLUG-ALT.aml": {
+      "size": 4120,
+      "sha256": "3370fec9a571492d70188034bb8c27de3516fa1b40b2cfff98bf9eef2b5ede94"
+    },
+    "OC/ACPI/SSDT-PNLF.aml": {
+      "size": 141,
+      "sha256": "5af53cd0a50c05e54b6adac2e0ddb3f95766494212369170ea080e9bb6796a8c"
+    },
+    "OC/ACPI/SSDT-RTCAWAC.aml": {
+      "size": 78,
+      "sha256": "a56aeb22ecebb218d5d467dd753b6d580c57e5cd526d275a7b680d743fefc0fe"
+    },
+    "OC/ACPI/SSDT-SBUS.aml": {
+      "size": 128,
+      "sha256": "62bf1bab54e822f5a5f565c00de4677df66db7838d204a2261048c69fbf9f0c1"
+    },
+    "OC/ACPI/SSDT-USB-Reset.aml": {
+      "size": 110,
+      "sha256": "724e382da26c16a8960654b89d6657dc6c86382019ac847a7d58891285d0d172"
+    },
+    "OC/ACPI/SSDT-USBX.aml": {
+      "size": 166,
+      "sha256": "50c16d11aa5907c91bf88f551cb195c8d18db6dd5599007176cd3f03e4d0baca"
+    },
+    "OC/ACPI/SSDT-XOSI-TPD0GPIO.aml": {
+      "size": 312,
+      "sha256": "059cf08b2cfe6d552626df19ebd0995a83e095d2686b2e773daacebe0e234073"
+    },
+    "OC/Drivers/HfsPlus.efi": {
+      "size": 37892,
+      "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f"
+    },
+    "OC/Drivers/OpenRuntime.efi": {
+      "size": 24576,
+      "sha256": "5a070a227edce0a51c3c6c61baeb2b6990af6c6ea23c50a7be17eb93e630e7e9"
+    },
+    "OC/Drivers/ResetNvramEntry.efi": {
+      "size": 45056,
+      "sha256": "21d85c60f9fbfb9778694fe54234b2ecbb2bbdd6f8c5d5cff9084494fd05b164"
+    },
+    "OC/Drivers/apfs_aligned.efi": {
+      "size": 718340,
+      "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408"
+    },
+    "OC/Kexts/ASUSK3502ZAI2C.kext/Contents/Info.plist": {
+      "size": 1450,
+      "sha256": "414f4e3c8010b6d26593a512b18a2a2c584608010a48b4cd0e0b0fb981ae4c64"
+    },
+    "OC/Kexts/AppleALC.kext/Contents/Info.plist": {
+      "size": 439447,
+      "sha256": "e8735de5d1ae4baeb7c275dfbbd554d6cdc04d962c99e8e1fc4247f9bcff7984"
+    },
+    "OC/Kexts/AppleALC.kext/Contents/MacOS/AppleALC": {
+      "size": 1905656,
+      "sha256": "21d5ffbf515aba5f9cacf48c0d4bd0b11189cb844133f696f027fd5d7998e9dd"
+    },
+    "OC/Kexts/AsusK35FanControl.kext/Contents/Info.plist": {
+      "size": 1857,
+      "sha256": "f0da753dd77a142cb1b07fd9e555eac01fa131846720a8f4a91e1a0082e2fa16"
+    },
+    "OC/Kexts/AsusK35FanControl.kext/Contents/MacOS/AsusK35FanControl": {
+      "size": 83696,
+      "sha256": "a79b712db7f33590c9a176a670631e060d898ad7afe4818c5377f401936dd325"
+    },
+    "OC/Kexts/AsusK35FanControl.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/BTLEAdvFixup.kext/Contents/Info.plist": {
+      "size": 1563,
+      "sha256": "7b422a8ae8844f7ec20c3e64a5ba81edae556247e0aebea9b1fd8fdda50b94d2"
+    },
+    "OC/Kexts/BTLEAdvFixup.kext/Contents/MacOS/BTLEAdvFixup": {
+      "size": 77456,
+      "sha256": "8c2c509b0520ce93e2416ee3c2fbaf2bf5e46af4eb436aa894bad33dcc66af5e"
+    },
+    "OC/Kexts/BlueToolFixup.kext/Contents/Info.plist": {
+      "size": 2226,
+      "sha256": "2a288565db22a8b46cfbf893a9bd2baa3ba8d32e184aa406f2ff52a487df2f85"
+    },
+    "OC/Kexts/BlueToolFixup.kext/Contents/MacOS/BlueToolFixup": {
+      "size": 41336,
+      "sha256": "e11fc0299c230e716fbbb9d2eb6df54c1494338a9201f903bab22c410ff57f0b"
+    },
+    "OC/Kexts/BrightnessKeys.kext/Contents/Info.plist": {
+      "size": 2248,
+      "sha256": "f055eb6f0caff1a8c4ccbdccf337a0a177b751050fb0ad4dda3d750d0b1f6d62"
+    },
+    "OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": {
+      "size": 37040,
+      "sha256": "f47210181030a6005ccb17c125dbe81b359c2c9fd74c12b99b860b8b5f44a72a"
+    },
+    "OC/Kexts/CpuTopologyRebuild.kext/Contents/Info.plist": {
+      "size": 2597,
+      "sha256": "36ee8b76c43df4a9390163b410d80acd05af4f815f2b71c3ec0e67f9fb76e2f4"
+    },
+    "OC/Kexts/CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild": {
+      "size": 32944,
+      "sha256": "0e36496ff627db53002ad04bd8e1e910909e083e587609fb9b472d5f2d7bde07"
+    },
+    "OC/Kexts/ForbiddenItlwm.kext/Contents/Info.plist": {
+      "size": 3472,
+      "sha256": "3f3aec5c34223103b8515a9035d9a785cf7aaafbb9b97b209ab35e01efba0f08"
+    },
+    "OC/Kexts/ForbiddenItlwm.kext/Contents/MacOS/ForbiddenItlwm": {
+      "size": 16282080,
+      "sha256": "a601ad2623046ffa40f2fd7533f5e69cb07d776d582a9d7b20f1dee771480039"
+    },
+    "OC/Kexts/ForgedInvariant.kext/Contents/Info.plist": {
+      "size": 2641,
+      "sha256": "dd7f755890aebd6ce938d65f8ba02c4e19bc9bd9f01032e8df22de91efaeb8d4"
+    },
+    "OC/Kexts/ForgedInvariant.kext/Contents/MacOS/ForgedInvariant": {
+      "size": 33896,
+      "sha256": "328beb1265f1fc0c91053fe0308e953f3890ea588183ef2ba7259032ed539f37"
+    },
+    "OC/Kexts/IntelBluetoothFirmware.kext/Contents/Info.plist": {
+      "size": 8343,
+      "sha256": "d75447d4d1d2d2f5db0026bd9795d0fc3393b228e9ab09c67cbbbc0946e9c613"
+    },
+    "OC/Kexts/IntelBluetoothFirmware.kext/Contents/MacOS/IntelBluetoothFirmware": {
+      "size": 11161792,
+      "sha256": "22df31639e39db36e6ef5ead6d6a5e1c00e0ea080e326366fdc32498bbb4ef25"
+    },
+    "OC/Kexts/K3502ZABacklight.kext/Contents/Info.plist": {
+      "size": 1798,
+      "sha256": "65cfcabf7769269ed47632ac42771fb1776b08fc3416f61ae5aef9cbcd67aca0"
+    },
+    "OC/Kexts/K3502ZABacklight.kext/Contents/MacOS/K3502ZABacklight": {
+      "size": 56320,
+      "sha256": "1d39d3a646672fbd014d9f13436f49d3d8f72f7b3b394a6e12608823b62951b1"
+    },
+    "OC/Kexts/K3502ZABacklight.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/K3502ZALVPass.kext/Contents/Info.plist": {
+      "size": 1674,
+      "sha256": "f3e391f81eb083bef4a490790de1c3a2d52e8afb2b5c99e9d5568f7ca59f0307"
+    },
+    "OC/Kexts/K3502ZALVPass.kext/Contents/MacOS/K3502ZALVPass": {
+      "size": 36120,
+      "sha256": "753d6429102d67f071dcd0e28f6fb65492f5387a2d3923579ee9473ae6508bec"
+    },
+    "OC/Kexts/Lilu.kext/Contents/Info.plist": {
+      "size": 2743,
+      "sha256": "c35d818b19efeb0c75cf8a38786e24224c73ea720b941d02896b9bbddb370d74"
+    },
+    "OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": {
+      "size": 543840,
+      "sha256": "e3f00df5aca98c70363489292514f088ae3b667417c9c5afdd33799ff09390bd"
+    },
+    "OC/Kexts/NMXGPU.kext/Contents/Info.plist": {
+      "size": 1532,
+      "sha256": "88aa8a910910255743bcf9e43ef4548dd22f9180c7be441a88c514ed126bd3b6"
+    },
+    "OC/Kexts/NMXGPU.kext/Contents/MacOS/NMXGPU": {
+      "size": 15362576,
+      "sha256": "a36b0967c26606950f9eb356b1d65e181fb117a4a98104572c4bdbdf00353c99"
+    },
+    "OC/Kexts/NVMeFix.kext/Contents/Info.plist": {
+      "size": 2370,
+      "sha256": "497be1345c277df6cd131715e39c12c834ad22237b94a82d50b2039e10549d67"
+    },
+    "OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": {
+      "size": 51312,
+      "sha256": "d32c743220011f162ac104cdf73b1bce71cca77459a54553e461b89b9837a4d6"
+    },
+    "OC/Kexts/NootedGreenK3502ZADualGuardV9j.kext/Contents/Info.plist": {
+      "size": 3700,
+      "sha256": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2"
+    },
+    "OC/Kexts/NootedGreenK3502ZADualGuardV9j.kext/Contents/MacOS/NootedGreen": {
+      "size": 779104,
+      "sha256": "f19fced59338f97199c195ac00baa0b4e39fb4b95762ef80d1c14a7060a877be"
+    },
+    "OC/Kexts/NootedGreenK3502ZADualGuardV9j.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/NootedGreenK3502ZASingleELV9k.kext/Contents/Info.plist": {
+      "size": 3700,
+      "sha256": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2"
+    },
+    "OC/Kexts/NootedGreenK3502ZASingleELV9k.kext/Contents/MacOS/NootedGreen": {
+      "size": 779664,
+      "sha256": "f87b98ef7eedd1fbbd5ca147b72b0b2a19b8f7e3508e50e802fa734350e356d9"
+    },
+    "OC/Kexts/NootedGreenK3502ZASingleELV9k.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/NootedGreenK3502ZASingleELV9p.kext/Contents/Info.plist": {
+      "size": 3700,
+      "sha256": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2"
+    },
+    "OC/Kexts/NootedGreenK3502ZASingleELV9p.kext/Contents/MacOS/NootedGreen": {
+      "size": 784704,
+      "sha256": "d18b8cac432b11f7e46d9cd49d3ddc417c6a048a9e7c1777dccab121bbb25f11"
+    },
+    "OC/Kexts/NootedGreenK3502ZASingleELV9p.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/RestrictEvents.kext/Contents/Info.plist": {
+      "size": 5823,
+      "sha256": "b54d03226e167056264f627e5fc58452ebfa1549f21356eec48e1516ed808484"
+    },
+    "OC/Kexts/RestrictEvents.kext/Contents/MacOS/RestrictEvents": {
+      "size": 52848,
+      "sha256": "8a244c696234c4ae1dec7c318664c57b685f9d2501e8bb6649ec805b21e9fa3a"
+    },
+    "OC/Kexts/S0ixStandbyK3502ZAPowerButtonV3.kext/Contents/Info.plist": {
+      "size": 5072,
+      "sha256": "9f794f07ecb027c921f4d742155a5f214b4e410da3ffa1b3322c90658b2412d3"
+    },
+    "OC/Kexts/S0ixStandbyK3502ZAPowerButtonV3.kext/Contents/MacOS/S0ixStandby": {
+      "size": 104576,
+      "sha256": "196ee088db60dfa94bffd5a6ba7b06654b858819d3483d3d720495a765ad25f7"
+    },
+    "OC/Kexts/S0ixStandbyK3502ZAPowerButtonV3.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/S0ixStandbyK3502ZAPowerButtonV4.kext/Contents/Info.plist": {
+      "size": 5074,
+      "sha256": "52f20c0dd799b05430ae7fea111ec5df652ef780d0effa77e5ee50f2d3ed431b"
+    },
+    "OC/Kexts/S0ixStandbyK3502ZAPowerButtonV4.kext/Contents/MacOS/S0ixStandby": {
+      "size": 104576,
+      "sha256": "f978d40ccf790380acffb78c9295e9d4c1b9deb273c5ddca81229dfaf19674b3"
+    },
+    "OC/Kexts/S0ixStandbyK3502ZAPowerButtonV4.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/SMCBatteryManager.kext/Contents/Info.plist": {
+      "size": 2925,
+      "sha256": "cb574efbba6ce898bc11bb98fa00f7df87aab4a257e289aad7483aeb4dfb743d"
+    },
+    "OC/Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager": {
+      "size": 209456,
+      "sha256": "791d81018a5374ddc63b8d97ba976e03bab6d241fec08ec3487e4c4e74fc24e4"
+    },
+    "OC/Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl": {
+      "size": 18419,
+      "sha256": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b"
+    },
+    "OC/Kexts/SMCLightSensor.kext/Contents/Info.plist": {
+      "size": 2467,
+      "sha256": "4bea4e7a033574af054511bc922cd1ddc3ae8f783e6ca12a67a7715dd3830cfb"
+    },
+    "OC/Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor": {
+      "size": 34432,
+      "sha256": "b3aca78cd5aca2fb4229bb7fb1258bb04f54af391605d29dac92438193346606"
+    },
+    "OC/Kexts/SMCProcessor.kext/Contents/Info.plist": {
+      "size": 2738,
+      "sha256": "8eac4b276b9bcbaf81a4508dbb57e3417e3a1d85f76cdde3aa6e84cf7ffa3e76"
+    },
+    "OC/Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor": {
+      "size": 45064,
+      "sha256": "dcf738671431721692f752e3df43acaaa02c93788ae7b21153504b07db01be32"
+    },
+    "OC/Kexts/SafariFullscreenFixup.kext/Contents/Info.plist": {
+      "size": 1715,
+      "sha256": "0744b9a20a0c7714eed782bc89595f812873ba5f040e21634d02a1db1e7d8319"
+    },
+    "OC/Kexts/SafariFullscreenFixup.kext/Contents/MacOS/SafariFullscreenFixup": {
+      "size": 49280,
+      "sha256": "375c11bff4ec885bd87ea8072b0432a00ebb69fc752e950efcc6a717be9de241"
+    },
+    "OC/Kexts/SafariFullscreenFixup.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/SimpleHDA.kext/Contents/Info.plist": {
+      "size": 2238,
+      "sha256": "b9916b1919a73858de2940c5bb8f39951e92e3c1fb64d84c8cac69dd36c10f92"
+    },
+    "OC/Kexts/SimpleHDA.kext/Contents/MacOS/SimpleHDA": {
+      "size": 4471600,
+      "sha256": "f74c9dbddf43266c97c5f72cd76498bce1d6b5bd3731a947be62f1378b4c7954"
+    },
+    "OC/Kexts/TGLDmicCoreAudio.kext/Contents/Info.plist": {
+      "size": 1635,
+      "sha256": "7d1e7a09aa987c94b0b836885591b99ee3b2d4355f36aef4ee7cd1b864f11dc1"
+    },
+    "OC/Kexts/TGLDmicCoreAudio.kext/Contents/MacOS/TGLDmic": {
+      "size": 632240,
+      "sha256": "8a5a684e97e79bc167b8d9ad070f9347a94ce5054cbff851a8687fe661259b07"
+    },
+    "OC/Kexts/TGLDmicCoreAudio.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/USBToolBox.kext/Contents/Info.plist": {
+      "size": 1804,
+      "sha256": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3"
+    },
+    "OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": {
+      "size": 39360,
+      "sha256": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7"
+    },
+    "OC/Kexts/UTBXHCIProbe.kext/Contents/Info.plist": {
+      "size": 1318,
+      "sha256": "3cec74480055dd68f048a5aeeadb8f5f5adc1b5d072d245e7ca2f14f393f12a1"
+    },
+    "OC/Kexts/VirtualSMC.kext/Contents/Info.plist": {
+      "size": 8652,
+      "sha256": "332234697a5353dcbc697ba9d90eef1ec381b1fd72e5134399880eedb00d9e58"
+    },
+    "OC/Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC": {
+      "size": 245820,
+      "sha256": "bf91e9542b86c20acaf210353a93742291c49328e2d14b03fa0fa4fc52b3b5ce"
+    },
+    "OC/Kexts/VoodooGPIOK3502ZAADLP.kext/Contents/Info.plist": {
+      "size": 4650,
+      "sha256": "1264999f802b49b7bf38e16ec4c55946b4cb1bc53454ffb1c0576905bf07ed47"
+    },
+    "OC/Kexts/VoodooGPIOK3502ZAADLP.kext/Contents/MacOS/VoodooGPIO": {
+      "size": 365072,
+      "sha256": "68b20de819477609ae393a4ac3618d1662104f8f48944112c40694f6aa0777ae"
+    },
+    "OC/Kexts/VoodooGPIOK3502ZAADLP.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/Info.plist": {
+      "size": 21286,
+      "sha256": "b1db3b57d6de6b517364efeef0fe86f871abf5bf35b625ffb5d8482e3cbae703"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/MacOS/VoodooI2C": {
+      "size": 165944,
+      "sha256": "dbb7865eec4eeb0ea4e303789407c8cbbbfa3a944780191bd9943279c64ebe9f"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist": {
+      "size": 4219,
+      "sha256": "d1c7ba4402b9200917d9c18290b6d04b90b5afc1a6f00b8a9be00916a0d27893"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO": {
+      "size": 303888,
+      "sha256": "c29472606eb6c86f24bf927cada8f1a78107b2659bad813671bd73eb01163643"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist": {
+      "size": 2392,
+      "sha256": "2cb3ea0411d3c49b6a868f5d4d76bdc238b62340bc3015c7dbab9364776bd2ff"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices": {
+      "size": 62784,
+      "sha256": "0dda79836a5ec2b1b60cacb27c2a7e022993b9983a3689f6b0826505c51c5e1e"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+      "size": 2174,
+      "sha256": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+      "size": 108352,
+      "sha256": "b20f06a6f344ef303dde4b7026a41fc6c1d220ebb5b7da3c3d9ac1d2bdadda9e"
+    },
+    "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/VoodooI2CHID.kext/Contents/Info.plist": {
+      "size": 11141,
+      "sha256": "a968984eaeb0caf782c388baf4a05445e8da9214792e72f32859a8b3468cccf4"
+    },
+    "OC/Kexts/VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID": {
+      "size": 235056,
+      "sha256": "1ba930b05d5c786b97353a63767fab090125d8d3e665443db4e07e46ab8b2e53"
+    },
+    "OC/Kexts/VoodooI2CHID.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/VoodooInput.kext/Contents/Info.plist": {
+      "size": 2174,
+      "sha256": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d"
+    },
+    "OC/Kexts/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+      "size": 108352,
+      "sha256": "b20f06a6f344ef303dde4b7026a41fc6c1d220ebb5b7da3c3d9ac1d2bdadda9e"
+    },
+    "OC/Kexts/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/Info.plist": {
+      "size": 4329,
+      "sha256": "efd52cefc719c8b02cd79586373f6ff9ddb5ba3c6d868badb7bdc5661a7eedae"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller": {
+      "size": 102560,
+      "sha256": "be6f3aa9dc88954462e422df78d8d7d129cb91b8fd03c4018ef04cc9f472e8f0"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+      "size": 2174,
+      "sha256": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+      "size": 108352,
+      "sha256": "960a2b41616ad1a62fa6157e6a99c3d4d20e896b20dd7271ce2c6839cf725e31"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist": {
+      "size": 20332,
+      "sha256": "a6be92bf43672c41ba33e5ccc88a1bea7500fc4a9b90f610373973c42457367b"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard": {
+      "size": 50344,
+      "sha256": "a1e4903278b2028da9fea8feeb911026fb029ed8164d947bd7481245ae86193b"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist": {
+      "size": 2990,
+      "sha256": "f38bc6fc7971523aa7c23e43536cc5b5ed8bc9a49c729673bab9b136634ef294"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse": {
+      "size": 35792,
+      "sha256": "075be10067839c38366da4f8864a87506e0c5d0305f98e540cd30e6da9adacab"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist": {
+      "size": 12338,
+      "sha256": "0085ac2f31668cc074a2eb984174b7e787029d044be3ac17003b0e4de8df36d7"
+    },
+    "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad": {
+      "size": 152808,
+      "sha256": "e42cd2f68ee472829051b1c1f2b503c6db33c006ee4035e5698d104fe3c20049"
+    },
+    "OC/Kexts/WhateverGreen.kext/Contents/Info.plist": {
+      "size": 3020,
+      "sha256": "095ab1f708f02b5af96702c8460066a46d9c3f73524b0acc6b6ff9cd8b5f069f"
+    },
+    "OC/Kexts/WhateverGreen.kext/Contents/MacOS/WhateverGreen": {
+      "size": 531800,
+      "sha256": "059967ba94fba6cbf3c2cdf40fb4277e00a2a42bc1aa250e632103acbc3efdd0"
+    },
+    "OC/Kexts/XHCI-unsupported.kext/Contents/Info.plist": {
+      "size": 4741,
+      "sha256": "00fe5c096dbc349544260b205464c068b2a81ecf7541be4412ea7a752dd2cfd0"
+    },
+    "OC/OpenCore.efi": {
+      "size": 630784,
+      "sha256": "aaffc69e9b06e897eb9c0d629b6a00cfde50fffd160896b539df1372e4f383ac"
+    },
+    "OC/Resources/Font/Font_1x.bin": {
+      "size": 1985,
+      "sha256": "5c25792248d6d2d6e538ab795d05cdc96cb871ca28fe38fa040ff98fec624e95"
+    },
+    "OC/Resources/Font/Font_1x.png": {
+      "size": 3426,
+      "sha256": "702a639bdef7cf93d6145d08af7a8092c4707c08cfba3769253f1c0bb19b1b94"
+    },
+    "OC/Resources/Font/Font_2x.bin": {
+      "size": 1988,
+      "sha256": "b36ad2b2dcdde146759452d2514b7f7800b9c6898fa284566965d69f611bb188"
+    },
+    "OC/Resources/Font/Font_2x.png": {
+      "size": 7424,
+      "sha256": "4fb45cd7c411a0fa2fca0ea4c1fc2a0130f8af0bcdc71274ec80fbb19f14ac4e"
+    },
+    "OC/Resources/Font/Terminus.hex": {
+      "size": 51528,
+      "sha256": "b735876e698c5bf1ee3445efafd87d834b5fb68e40788f477bcbd8bc7ce0086d"
+    },
+    "OC/Resources/Font/TerminusCore.hex": {
+      "size": 51528,
+      "sha256": "564b9c0dabfb1f70f557b510161b489a287f75c8e5787351329347b5448a484b"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/AppleRecv.icns": {
+      "size": 98171,
+      "sha256": "fc180d0432bad63b9107d7a76a23156ca4c14e9ac5c01f924ef6ba372a3073da"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/AppleTM.icns": {
+      "size": 66217,
+      "sha256": "64f31d67d65d2351309bc32f44c4972b48510b3b245f9265e3ce3b57ce7ebb0c"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Background.icns": {
+      "size": 2552118,
+      "sha256": "fc1b8ece1f52950bee1daa57590d1ad465f3aa27964999075b7a1351c745239d"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/BtnFocus.icns": {
+      "size": 2650,
+      "sha256": "212e108c036baeda95163239b3f7ba7850c8681f4d2e1a490f45123ba9bbccdf"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Cursor.icns": {
+      "size": 1262,
+      "sha256": "26ae7219502f3d5afabf8b419347bc82d0ba26a144ac2d07e01f7d291eff600d"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Dot.icns": {
+      "size": 293,
+      "sha256": "01a532a925dccee47ddddcff2e0cf5bb99d8511d223ea73bae98b398def50383"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Enter.icns": {
+      "size": 1651,
+      "sha256": "e9d470bf199b55f5b69d87cac644a6c2eab16972046b4785399a2781c9b960f4"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/ExtAppleRecv.icns": {
+      "size": 94546,
+      "sha256": "62374830c08e1c55a4bd38e10c8861664927d3322f7ad38e13f7ca1e5909011b"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/ExtAppleTM.icns": {
+      "size": 76078,
+      "sha256": "7c821d9f307e4dd0305c7e7271bf990f727a654541957905a76fd6004badc830"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/ExtHardDrive.icns": {
+      "size": 65723,
+      "sha256": "fb8a9d0a558deb0919d9634c509ccfada0957e288a99dd5245bf98e3c8307710"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/FirmwareSettings.icns": {
+      "size": 98171,
+      "sha256": "fc180d0432bad63b9107d7a76a23156ca4c14e9ac5c01f924ef6ba372a3073da"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/HardDrive.icns": {
+      "size": 83952,
+      "sha256": "31bc2517fcda7815df6735d6335f396991a73924cda0a4e0467de323f33f9b43"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Left.icns": {
+      "size": 3048,
+      "sha256": "e1164d66ee772488c0063d62944551dc822583a6fd821d933431c5b6506021b7"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Lock.icns": {
+      "size": 2622,
+      "sha256": "b5cc458e76b6084e3c9b7e9d487c1eb3fda6e4e75d4f2814bf77c03a07d0fd1c"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/NetworkBoot.icns": {
+      "size": 98171,
+      "sha256": "fc180d0432bad63b9107d7a76a23156ca4c14e9ac5c01f924ef6ba372a3073da"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/OpticalDrive.icns": {
+      "size": 85314,
+      "sha256": "680cadd001ecde81a229efa4010993fa24a1e750c69a7e8b89864aeafda4edea"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Password.icns": {
+      "size": 808,
+      "sha256": "41f06cfdda896309ce5e9b5090aeb9c27ec122e611b3ee6781800c30a9249554"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Restart.icns": {
+      "size": 5790,
+      "sha256": "e209f499b0b7146681c7e2e6bdfb704cad77a5a53c3e5d54f4e2619130b203c9"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Right.icns": {
+      "size": 3019,
+      "sha256": "e4fd0804750b2bdb200a5a330fdb7e6215d15078ad2636bd59f6a42a7fafe072"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Selected.icns": {
+      "size": 1348,
+      "sha256": "4ab8d03666fcffd97ae186ece59345a37026ec29fb92b3bf44e008756d164a46"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Selector.icns": {
+      "size": 3010,
+      "sha256": "4e04c037b144f4280a139650334f906d2a061e9c4e3219a3883c9c6cd3ac1fdb"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/SetDefault.icns": {
+      "size": 3415,
+      "sha256": "67d3fc19ee6dbec418707622a46e0e2a13d1655c9cd3c84086fc6c6f5f3dc43a"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Shell.icns": {
+      "size": 12072,
+      "sha256": "a0c5aec926f6e464b36c616f3db13f0c221f398ceb4837cb8da143e041417a09"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/ShutDown.icns": {
+      "size": 6168,
+      "sha256": "bb45a9e0150df64103c4983471e73525b7fb9e32563714ab14af67c1f806002d"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Tool.icns": {
+      "size": 15342,
+      "sha256": "5fbc68bf73fae6827666691df931285cb94fdece85460c9704b64870967c1985"
+    },
+    "OC/Resources/Image/Acidanthera/GoldenGate/Windows.icns": {
+      "size": 63399,
+      "sha256": "2243e220039646a582304ce66619e1cfa758394e6f3abb58b93ab9eb1164ab90"
+    },
+    "OC/Resources/Label/Apple.l2x": {
+      "size": 1733,
+      "sha256": "6aa42eb95f29e079d9c8cc3d0f7389e86bb2687a22d8b1f998e4cc887b0ff01d"
+    },
+    "OC/Resources/Label/Apple.lbl": {
+      "size": 437,
+      "sha256": "05ebabf70939c3192689dd8e10ed67ee126bef9b0011a11b8a5b1fb6cb07b159"
+    },
+    "OC/Resources/Label/AppleRecv.l2x": {
+      "size": 3917,
+      "sha256": "e392929ade151bd3a9aa1be5af3172cd8b62ea4d5a71d0f5d23284eeed4b068c"
+    },
+    "OC/Resources/Label/AppleRecv.lbl": {
+      "size": 977,
+      "sha256": "64d97c131c4898e9658dcaed6f41d18fdc99c2f3ce57b6c17fe51582ad6ab8dc"
+    },
+    "OC/Resources/Label/AppleTM.l2x": {
+      "size": 3149,
+      "sha256": "be554bcb496358e27afc22c104a8b7b53b278b7cd235048b032de0ac9bf715e7"
+    },
+    "OC/Resources/Label/AppleTM.lbl": {
+      "size": 785,
+      "sha256": "14740dfb9ae756da0bbe711849698e4ffadce1af579b4acf8782f4148a9a76d0"
+    },
+    "OC/Resources/Label/EFIBoot.l2x": {
+      "size": 1997,
+      "sha256": "b54ab5ad6efaa91faaad7548f5123c6e7a8259f967016b469e10e0093838219e"
+    },
+    "OC/Resources/Label/EFIBoot.lbl": {
+      "size": 497,
+      "sha256": "65ccb5c20f0d66a66651a710872e8a907d7d41b7049c647d620bcad2ca8e35b0"
+    },
+    "OC/Resources/Label/FirmwareSettings.l2x": {
+      "size": 3989,
+      "sha256": "b394d10906753ac6b4b2093a3faa910f47c63b66a75d158af7c9b4bc5bb44f7d"
+    },
+    "OC/Resources/Label/FirmwareSettings.lbl": {
+      "size": 1001,
+      "sha256": "684cf28697853dde9a7b0dd808abdf9f3a1addc92cd18bd7cfc967ef2cf2e1e0"
+    },
+    "OC/Resources/Label/NetworkBoot.l2x": {
+      "size": 2885,
+      "sha256": "97d240031c58bd57212e6ce6669d09d65227aab5925bbf774fdae52f750b2fc3"
+    },
+    "OC/Resources/Label/NetworkBoot.lbl": {
+      "size": 725,
+      "sha256": "4c43c69b135197fbaf8ab07f16e20caeb49f487300fd223215bcbc61a37927b2"
+    },
+    "OC/Resources/Label/Other.l2x": {
+      "size": 2165,
+      "sha256": "6d3a2a558fee3182b56d92112978d6df263fafc5088bfbcab4cc487e5a91bcf1"
+    },
+    "OC/Resources/Label/Other.lbl": {
+      "size": 545,
+      "sha256": "9aa2273bf7f99fbabc7ee9040c5ce8990945c092f8431611aa572616827f7fca"
+    },
+    "OC/Resources/Label/ResetNVRAM.l2x": {
+      "size": 3221,
+      "sha256": "85830a7a31ec8e232bb894d15a56f58211982c3f675a3eb6fe8190f403000643"
+    },
+    "OC/Resources/Label/ResetNVRAM.lbl": {
+      "size": 809,
+      "sha256": "c7f13025cc256d057a0262a080ec0ed933fff720218bbf47c8762f2fe4350098"
+    },
+    "OC/Resources/Label/SIPDisabled.l2x": {
+      "size": 4781,
+      "sha256": "49eeda24c9b7b6253186331f9c3eff8bbab7287dbba0caa1b8cd57df10af4318"
+    },
+    "OC/Resources/Label/SIPDisabled.lbl": {
+      "size": 1193,
+      "sha256": "4b15858879b7e012719cfd8b70928db011464d7482116b948f48c9b7b5b033a4"
+    },
+    "OC/Resources/Label/SIPEnabled.l2x": {
+      "size": 4661,
+      "sha256": "f22ce9288f8859aa0ce7609e4e20d36c3129fa580056a1c7a783aa65bb900430"
+    },
+    "OC/Resources/Label/SIPEnabled.lbl": {
+      "size": 1169,
+      "sha256": "5055101c0062c6111a5348ebefc167406050c86ca07c51880dd25879d531be57"
+    },
+    "OC/Resources/Label/Shell.l2x": {
+      "size": 2405,
+      "sha256": "88bfe376d4d3efcc1ae36875b7ae0dc1fdf27f7a3c2d859b0b8a5f87f63ad1bf"
+    },
+    "OC/Resources/Label/Shell.lbl": {
+      "size": 605,
+      "sha256": "ef2b6cd9fc4e11c3ed558555fcfbe9fb3377fd5d87212ceb5e1dc1fa945e0445"
+    },
+    "OC/Resources/Label/Tool.l2x": {
+      "size": 1037,
+      "sha256": "2fd447ae24b4c1b43a631f5a116a1b5a59c58f49959fce4c5fed7e774f07bf24"
+    },
+    "OC/Resources/Label/Tool.lbl": {
+      "size": 257,
+      "sha256": "8009b579c70b91f032912694dd25da86bde6c194df1765914d099d8d8e4e7b35"
+    },
+    "OC/Resources/Label/Windows.l2x": {
+      "size": 2117,
+      "sha256": "c64885a9f5b7717321a49927de98f14d19cbb7ae121a1d0f9f62d7d74daf43e0"
+    },
+    "OC/Resources/Label/Windows.lbl": {
+      "size": 533,
+      "sha256": "a19afffbcff69562165a6ec37125f07b140dc58f0f14d1522c326c5cab3c09b3"
+    },
+    "OC/Tools/OpenShell.efi": {
+      "size": 1187840,
+      "sha256": "d33e07dd75e6ccac7048fcc69930a093c23cfe2275d6d4dedbb5bb2fff279ec4"
+    },
+    "OC/config.plist": {
+      "size": 42845,
+      "sha256": "acead3b162e38e4d2c162fa18be19934fc302e1c30f13f4172fa08bde9d494d9"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# 外层通知与阶段传递补充
+
+本轮解析System KC的x86_64 chained fixups（format11、stride1），验证GOT确属链成员；IOLockLock/Unlock、OSIncrementAtomic/DecrementAtomic、kernel_debug五个精确符号得出同一cache0基址。共1231个分支桩获得精确内核符号匹配；离线脚本及JSON均保留。
+
+IOGraphicsAccelerator2::system_will_sleep非零分支，在0x14ba618e取得accelerator+0x88的IOLock，直到0x14ba627c才解锁；其中0x14ba61cf虚槽0x9D8可进入IntelAccelerator::systemWillSleep。0x158是忙计数，不能误当普通互斥锁。旧S4包装器等待排空时没有自己新拿锁，并不意味着调用者没有持框架锁。尚未证明worker必然依赖这把锁，也不据此宣称已找到死锁根因。
+
+当前UUID匹配的IOGraphicsFamily在IOFBController::checkPowerWork中独立发送WillPowerOff(7)及WillSleep(3)，再启动异步工作；IOAccelDisplayPipe::display_change_handler会转入system_will_sleep。由此不能仅凭TGL厂商“仅背光”绕过就声称全部加速器通知都被跳过。当前运行快照DisplayPipeSupported/TransactionsSupported均true，存在IOAccelDisplayPipeUserClient2；不套用旧注释说它们一定关闭。
+
+当前IOPower树有IGPU及三个Framebuffer节点，没有IntelAccelerator；这只是本次醒着时的拓扑快照，不能证明过去每个睡眠阶段的执行情况，也不能把二进制setPowerState函数当作当前必经PM入口。startGraphicsEngine另有IGAccelDisplayMachine::displayModeDidChange尾调用，因此旧S4的engineReady来源需要周期语义，不能只按函数名当成唤醒就绪。
+
+旧门控取消流程的主机见证仅证明API依赖外部通知；参考XNU的systemDidNotSleep明确描述内核通知后的取消限制。没有证明本机实际发生了“门控已关闭但不发配对恢复通知”的序列，不能将这一模型场景写成真实故障。
+
+13:26 UEFI原始000000000000001f与同轮13:31启动的PMStatusCode=0不一致；13:32:36 No sleep wake failure string属于该启动。对应原始提取见after-rtc-native-consumption-selected.json及此前case的ioreg-root.txt。系统boot.efi样本的wake-failure回退只读B0..B3，全零时NONE，不能用它解释B7已被清除。尚未证明该样本就是当轮实际执行的Preboot副本。
+
+已准备独立启动观察插件，记录AppleRTC原生rtcSafeRead返回的8字节；未安装、未授权测试。详见../rtc-start-observer-v1/候选说明与启动核验.md。没有改GPU/BCS或复用撤回S4。

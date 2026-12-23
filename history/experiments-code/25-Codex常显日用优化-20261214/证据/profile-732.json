@@ -1,0 +1,1107 @@
+{
+ "pid": 732,
+ "cpu_before": "11.1",
+ "duration": 5,
+ "interval_ms": 10,
+ "threads": [
+  "358 Thread_6116   DispatchQueue_1: com.apple.main-thread  (serial)",
+  "358 Thread_6196: PerfettoTrace",
+  "358 Thread_6197: HangWatcher",
+  "358 Thread_6200: GpuWatchdog",
+  "358 Thread_6222: ThreadPoolServiceThread",
+  "358 Thread_6223: ThreadPoolForegroundWorker",
+  "358 Thread_6224: ThreadPoolPresentationWorker",
+  "358 Thread_6225: ThreadPoolAudioWorker",
+  "358 Thread_6226: ThreadPoolBackgroundWorker",
+  "358 Thread_6227: Chrome_ChildIOThread",
+  "358 Thread_6228: ThreadPoolForegroundWorker",
+  "358 Thread_6229: VizCompositorThread",
+  "358 Thread_6236: ThreadPoolForegroundWorker",
+  "358 Thread_7389: ThreadPoolSingleThreadSharedForeground",
+  "358 Thread_7410: ThreadPoolForegroundWorker",
+  "358 Thread_7810: ThreadPoolForegroundWorker",
+  "358 Thread_9062: ThreadPoolForegroundWorker",
+  "358 Thread_9063: ThreadPoolForegroundWorker",
+  "358 Thread_9065: ThreadPoolForegroundWorker",
+  "358 Thread_9066: ThreadPoolForegroundWorker",
+  "358 Thread_9067: ThreadPoolForegroundWorker",
+  "358 Thread_44722: MemoryInfra",
+  "358 Thread_75418: CVDisplayLink",
+  "352 Thread_69241",
+  "349 Thread_60696",
+  "344 Thread_72121",
+  "89 Thread_75552: CVDisplayLink",
+  "73 Thread_75533: CVDisplayLink",
+  "26 Thread_75560: CVDisplayLink",
+  "22 Thread_75541: CVDisplayLink",
+  "19 Thread_75543: CVDisplayLink",
+  "17 Thread_75557: CVDisplayLink",
+  "15 Thread_<multiple>   DispatchQueue_74: com.Metal.CommandQueueDispatch  (serial)",
+  "13 Thread_<multiple>   DispatchQueue_75: com.Metal.CompletionQueueDispatch  (serial)",
+  "10 Thread_75549: CVDisplayLink",
+  "10 Thread_75558: CVDisplayLink",
+  "9 Thread_75551: CVDisplayLink",
+  "6 Thread_75550: CVDisplayLink",
+  "5 Thread_75545: CVDisplayLink",
+  "5 Thread_75559: CVDisplayLink",
+  "1 Thread_72121   DispatchQueue_2: com.apple.libdispatch-manager  (serial)"
+ ],
+ "lines": 1085,
+ "leaf": [
+  [
+   "mach_msg2_trap @ libsystem_kernel.dylib",
+   6736
+  ],
+  [
+   "kevent64 @ libsystem_kernel.dylib",
+   1065
+  ],
+  [
+   "__workq_kernreturn @ libsystem_kernel.dylib",
+   1024
+  ],
+  [
+   "__psynch_cvwait @ libsystem_kernel.dylib",
+   619
+  ],
+  [
+   "start_wqthread @ libsystem_pthread.dylib",
+   20
+  ],
+  [
+   "v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::int @ Codex Framework",
+   11
+  ],
+  [
+   "cppgc::internal::GlobalGCInfoTable::Initialize(v8::PageAllocator&) @ Codex Framework",
+   9
+  ],
+  [
+   "_tlv_get_addr @ libdyld.dylib",
+   4
+  ],
+  [
+   "v8::UnboundScript::GetScriptName() @ Codex Framework",
+   4
+  ],
+  [
+   "__psynch_mutexwait @ libsystem_kernel.dylib",
+   4
+  ],
+  [
+   "CVXTime::getCurrentTime(CVTimeStamp*) const @ CoreVideo",
+   4
+  ],
+  [
+   "v8::internal::compiler::CompilationDependencies::Commit(v8::internal::Handle<v8::internal::Code>) @ Codex Framework",
+   3
+  ],
+  [
+   "_kernelrpc_mach_vm_deallocate_trap @ libsystem_kernel.dylib",
+   3
+  ],
+  [
+   "__psynch_mutexdrop @ libsystem_kernel.dylib",
+   3
+  ],
+  [
+   "DYLD-STUB$$_platform_memmove @ libsystem_platform.dylib",
+   2
+  ],
+  [
+   "objc_msgSend @ libobjc.A.dylib",
+   2
+  ],
+  [
+   "content$rust$child_process_security_policy$cxxbridge1$205$lookup_origin_agent_cluster_state @ Codex Framework",
+   2
+  ],
+  [
+   "v8::HeapProfiler::ClearObjectIds() @ Codex Framework",
+   2
+  ],
+  [
+   "_platform_memmove$VARIANT$Haswell @ libsystem_platform.dylib",
+   2
+  ],
+  [
+   "kevent_id @ libsystem_kernel.dylib",
+   2
+  ],
+  [
+   "iokit_user_client_trap @ IOKit",
+   2
+  ],
+  [
+   "mach_absolute_time @ libsystem_kernel.dylib",
+   2
+  ],
+  [
+   "CFAbsoluteTimeGetCurrent @ CoreFoundation",
+   2
+  ],
+  [
+   "CFHash @ CoreFoundation",
+   2
+  ],
+  [
+   "v8::internal::ThreadIsolation::WriteProtectMemory(unsigned long, unsigned long, v8::PageAllocator::Permission) @ Codex Framework",
+   2
+  ],
+  [
+   "v8::String::CanMakeExternal(v8::String::Encoding) const @ Codex Framework",
+   2
+  ],
+  [
+   "_platform_bzero$VARIANT$Haswell @ libsystem_platform.dylib",
+   2
+  ],
+  [
+   "objc_autoreleasePoolPush @ libobjc.A.dylib",
+   2
+  ],
+  [
+   "MTLFailureTypeGetErrorModeType @ Metal",
+   2
+  ],
+  [
+   "MTLIOAccelResourcePoolCreatePooledResource @ Metal",
+   1
+  ],
+  [
+   "IGRenderClearEncoder::bindVertexBuffer() @ AppleIntelTGLGraphicsMTLDriver",
+   1
+  ],
+  [
+   "content$rust$child_process_security_policy$cxxbridge1$205$register_file_system_permission_policy @ Codex Framework",
+   1
+  ],
+  [
+   "v8::ValueDeserializer::ValueDeserializer(v8::Isolate*, unsigned char const*, unsigned long, v8::ValueDeserializer::Deleg @ Codex Framework",
+   1
+  ],
+  [
+   "media$cxxbridge1$205$init_symphonia_decoder @ Codex Framework",
+   1
+  ],
+  [
+   "content$rust$child_process_security_policy$cxxbridge1$205$add_isolated_origin_internal @ Codex Framework",
+   1
+  ],
+  [
+   "v8::Isolate::RemoveCallCompletedCallback(void (*)(v8::Isolate*)) @ Codex Framework",
+   1
+  ],
+  [
+   "v8::Value::ToString(v8::Local<v8::Context>) const @ Codex Framework",
+   1
+  ],
+  [
+   "node::CustomBufferJSListener::OnStreamAlloc(unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "node::PrincipalRealm::buffer_prototype_object() const @ Codex Framework",
+   1
+  ],
+  [
+   "v8_inspector::V8StackTraceId::V8StackTraceId() @ Codex Framework",
+   1
+  ],
+  [
+   "objc_opt_self @ libobjc.A.dylib",
+   1
+  ],
+  [
+   "-[_MTLDevice supportsFamily:withFamilyArray:count:] @ Metal",
+   1
+  ],
+  [
+   "v8::ExternalMemoryAccounter::Increase(v8::Isolate*, unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "v8::FunctionTemplate::New(v8::Isolate*, void (*)(v8::FunctionCallbackInfo<v8::Value> const&), v8::Local<v8::Data>, v8::L @ Codex Framework",
+   1
+  ],
+  [
+   "v8::internal::ThreadIsolation::JitPageReference::AllocationContaining(unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "_pthread_mutex_lock_init_slow @ libsystem_pthread.dylib",
+   1
+  ],
+  [
+   "__CFRunLoopDoObservers @ CoreFoundation",
+   1
+  ],
+  [
+   "CFBasicHashGetCountOfKey @ CoreFoundation",
+   1
+  ],
+  [
+   "_kernelrpc_mach_port_extract_member_trap @ libsystem_kernel.dylib",
+   1
+  ],
+  [
+   "_CFRunLoopRunCleanup @ CoreFoundation",
+   1
+  ],
+  [
+   "v8::Object::SetLazyDataProperty(v8::Local<v8::Context>, v8::Local<v8::Name>, void (*)(v8::Local<v8::Name>, v8::PropertyC @ Codex Framework",
+   1
+  ],
+  [
+   "voucher_mach_msg_revert @ libsystem_kernel.dylib",
+   1
+  ],
+  [
+   "__CFRunLoopServiceMachPort @ CoreFoundation",
+   1
+  ],
+  [
+   "v8::Isolate::SetMetricsRecorder(std::__Cr::shared_ptr<v8::metrics::Recorder> const&) @ Codex Framework",
+   1
+  ],
+  [
+   "cppgc::InitializeProcess(v8::PageAllocator*, unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "cppgc::internal::WriteBarrier::DijkstraMarkingBarrierRangeSlow(cppgc::HeapHandle&, void const*, unsigned long, unsigned  @ Codex Framework",
+   1
+  ],
+  [
+   "v8::Isolate::Enter() @ Codex Framework",
+   1
+  ],
+  [
+   "v8::CodeEvent::GetCodeType() @ Codex Framework",
+   1
+  ],
+  [
+   "node::FreeIsolateData(node::IsolateData*) @ Codex Framework",
+   1
+  ],
+  [
+   "pthread_mutexattr_init @ libsystem_pthread.dylib",
+   1
+  ],
+  [
+   "pthread_mutexattr_setprotocol @ libsystem_pthread.dylib",
+   1
+  ],
+  [
+   "v8::Isolate::GetDataFromSnapshotOnce(unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "_kernelrpc_mach_port_deallocate_trap @ libsystem_kernel.dylib",
+   1
+  ],
+  [
+   "v8::Function::Call(v8::Isolate*, v8::Local<v8::Context>, v8::Local<v8::Value>, int, v8::Local<v8::Value>*) @ Codex Framework",
+   1
+  ],
+  [
+   "__CFRunLoopModeEqual @ CoreFoundation",
+   1
+  ],
+  [
+   "CFRetain @ CoreFoundation",
+   1
+  ],
+  [
+   "_pthread_mutex_firstfit_lock_slow @ libsystem_pthread.dylib",
+   1
+  ],
+  [
+   "__CFRunLoopRun @ CoreFoundation",
+   1
+  ],
+  [
+   "pthread_mutex_unlock @ libsystem_pthread.dylib",
+   1
+  ],
+  [
+   "-[__NSArrayM objectAtIndex:] @ CoreFoundation",
+   1
+  ],
+  [
+   "___CFBasicHashFindBucket_Linear @ CoreFoundation",
+   1
+  ],
+  [
+   "-[NSRunLoop(NSRunLoop) runMode:beforeDate:] @ Foundation",
+   1
+  ],
+  [
+   "_pthread_cond_updateval @ libsystem_pthread.dylib",
+   1
+  ],
+  [
+   "CVDisplayLink::waitUntil(unsigned long long) @ CoreVideo",
+   1
+  ],
+  [
+   "CFRunLoopSourceSignal @ CoreFoundation",
+   1
+  ],
+  [
+   "uv_os_getpid @ Codex Framework",
+   1
+  ],
+  [
+   "WS::RealtimeDisplayDataMapping::shmem() @ SkyLight",
+   1
+  ],
+  [
+   "_dispatch_workloop_worker_thread @ libdispatch.dylib",
+   1
+  ],
+  [
+   "CVDisplayLink::runIOThread() @ CoreVideo",
+   1
+  ],
+  [
+   "cerror_nocancel @ libsystem_kernel.dylib",
+   1
+  ],
+  [
+   "CFRunLoopWakeUp @ CoreFoundation",
+   1
+  ],
+  [
+   "__46-[_MTLCommandQueue initWithDevice:descriptor:]_block_invoke @ Metal",
+   1
+  ],
+  [
+   "os_unfair_lock_lock @ libsystem_platform.dylib",
+   1
+  ],
+  [
+   "pthread_self @ libsystem_pthread.dylib",
+   1
+  ],
+  [
+   "IOAccelInitCommPage @ IOAccelerator",
+   1
+  ],
+  [
+   "objc_msgSendSuper2 @ libobjc.A.dylib",
+   1
+  ],
+  [
+   "_dispatch_kq_poll @ libdispatch.dylib",
+   1
+  ],
+  [
+   "dispatch_async @ libdispatch.dylib",
+   1
+  ],
+  [
+   "_voucher_create_with_mach_voucher @ libdispatch.dylib",
+   1
+  ]
+ ],
+ "interesting": [
+  [
+   358,
+   "v8::internal::OptimizingCompileTaskExecutor::WaitUntilCompilationJobsDoneForIsolate(v8::internal::Isolate*)",
+   "Codex Framework"
+  ],
+  [
+   341,
+   "CVDisplayLink::waitUntil(unsigned long long)",
+   "CoreVideo"
+  ],
+  [
+   14,
+   "IOConnectCallMethod",
+   "IOKit"
+  ],
+  [
+   14,
+   "-[_MTLCommandQueue _submitAvailableCommandBuffers]",
+   "Metal"
+  ],
+  [
+   14,
+   "-[MTLIOAccelCommandQueue submitCommandBuffers:count:]",
+   "Metal"
+  ],
+  [
+   10,
+   "-[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:]",
+   "Metal"
+  ],
+  [
+   7,
+   "-[MTLIOAccelCommandBuffer didCompleteWithStartTime:endTime:error:]",
+   "Metal"
+  ],
+  [
+   3,
+   "-[_MTLCommandBuffer didCompleteWithStartTime:endTime:error:]",
+   "Metal"
+  ],
+  [
+   3,
+   "MTLDispatchListApply",
+   "Metal"
+  ],
+  [
+   3,
+   "MTLIOAccelCommandBufferStorageDealloc",
+   "Metal"
+  ],
+  [
+   2,
+   "hook_renderEncDesc",
+   "libv9mtlinitfix.dylib"
+  ],
+  [
+   2,
+   "hook_renderEncDesc_common",
+   "libv9hdr10sync.dylib"
+  ],
+  [
+   2,
+   "-[MTLIGAccelCommandBuffer renderCommandEncoderWithDescriptor:]",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   2,
+   "-[MTLIGAccelRenderCommandEncoder initWithCommandBuffer:descriptor:stateDescriptor:]",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   2,
+   "CA::Transaction::commit()",
+   "QuartzCore"
+  ],
+  [
+   2,
+   "-[IOSurface dealloc]",
+   "IOSurface"
+  ],
+  [
+   2,
+   "IOSurfaceClientRelease",
+   "IOSurface"
+  ],
+  [
+   2,
+   "IOConnectTrap1",
+   "IOKit"
+  ],
+  [
+   2,
+   "-[MTLIOAccelDevice kickCleanupQueue]",
+   "Metal"
+  ],
+  [
+   2,
+   "MTLFailureTypeGetEnabled",
+   "Metal"
+  ],
+  [
+   2,
+   "MTLFailureTypeGetErrorModeType",
+   "Metal"
+  ],
+  [
+   1,
+   "IGAccelRenderCommandEncoder::initialize(MTLIGAccelDevice*, MTLRenderPassDescriptor*, MTLIOAccelCommandBuffer*)",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "IntelStateHeaps::initialize(MTLIGAccelDevice*)",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "IntelStateHeaps::allocateHeap(IntelStateHeaps::HeapInfo&, IntelStateHeaps::HeapType)",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "MTLIOAccelCommandBufferStorageAllocResourceAtIndex",
+   "Metal"
+  ],
+  [
+   1,
+   "MTLIOAccelResourcePoolCreatePooledResource",
+   "Metal"
+  ],
+  [
+   1,
+   "IGAccelRenderCommandEncoder::initializeRenderPassState(MTLRenderPassDescriptor*, MTLIGAccelDevice*)",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "IGAccelRenderCommandEncoder::processActions()",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "IGAccelRenderCommandEncoder::programClearPipeline(IGRenderClearEncoder&, sClearPass&)",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "IGRenderClearEncoder::bindVertexBuffer()",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "-[MTLRenderPassDescriptorInternal dealloc]",
+   "Metal"
+  ],
+  [
+   1,
+   "-[MTLRenderPassColorAttachmentDescriptorArrayInternal dealloc]",
+   "Metal"
+  ],
+  [
+   1,
+   "CA::Context::commit_transaction(CA::Transaction*, double, double*)",
+   "QuartzCore"
+  ],
+  [
+   1,
+   "CA::Layer::commit_if_needed(CA::Transaction*, void (CA::Layer*, unsigned int, unsigned int) block_pointer)",
+   "QuartzCore"
+  ],
+  [
+   1,
+   "invocation function for block in CA::Context::commit_transaction(CA::Transaction*, double, double*)",
+   "QuartzCore"
+  ],
+  [
+   1,
+   "-[CALayer(CALayerPrivate) _copyRenderLayer:layerFlags:commitFlags:]",
+   "QuartzCore"
+  ],
+  [
+   1,
+   "CA::Render::Encoder::send_message(unsigned int, unsigned int, unsigned int*, unsigned long)",
+   "QuartzCore"
+  ],
+  [
+   1,
+   "CA::Render::Message::send_message()",
+   "QuartzCore"
+  ],
+  [
+   1,
+   "IGRenderPass::initWithDescriptor(MTLRenderPassDescriptor*, CommandStreamRender&, MTLIGAccelDevice*)",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "-[MTLRenderPassDescriptorInternal validate:width:height:]",
+   "Metal"
+  ],
+  [
+   1,
+   "_MTLValidateRenderPassDescriptorCommon",
+   "Metal"
+  ],
+  [
+   1,
+   "MTLPixelFormatGetInfoForDevice",
+   "Metal"
+  ],
+  [
+   1,
+   "MTLPixelFormatGetInfoForFeatureSetQuery(MTLPixelFormatQuery&, MTLPixelFormat)",
+   "Metal"
+  ],
+  [
+   1,
+   "-[_MTLDevice supportsFamily:withFamilyArray:count:]",
+   "Metal"
+  ],
+  [
+   1,
+   "-[MTLIGAccelRenderCommandEncoder drawPrimitives:vertexStart:vertexCount:instanceCount:]",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "IGAccelRenderCommandEncoder::drawPrimitives(MTLPrimitiveType, unsigned int, unsigned int, unsigned int, unsigned int)",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "IGAccelRenderCommandEncoder::programPipeline(sPrimitiveData const&, MTLIGAccelBuffer*, MTLIGAccelBuffer*)",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "IGAccelRenderCommandEncoder::writePSState()",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "hook_cb_commit",
+   "libv9mtlinitfix.dylib"
+  ],
+  [
+   1,
+   "hook_cb_commit",
+   "libv9hdr10sync.dylib"
+  ],
+  [
+   1,
+   "hook_cb_commit.cold.2",
+   "libv9hdr10sync.dylib"
+  ],
+  [
+   1,
+   "call_native_commit_preserving_tls",
+   "libv9hdr10sync.dylib"
+  ],
+  [
+   1,
+   "-[MTLIGAccelCommandBuffer commit]",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "-[MTLIOAccelCommandBuffer commit]",
+   "Metal"
+  ],
+  [
+   1,
+   "-[_MTLCommandQueue commitCommandBuffer:wake:]",
+   "Metal"
+  ],
+  [
+   1,
+   "-[MTLIGAccelTexture dealloc]",
+   "AppleIntelTGLGraphicsMTLDriver"
+  ],
+  [
+   1,
+   "-[MTLIOAccelTexture dealloc]",
+   "Metal"
+  ],
+  [
+   1,
+   "-[MTLIOAccelResource dealloc]",
+   "Metal"
+  ],
+  [
+   1,
+   "__46-[_MTLCommandQueue initWithDevice:descriptor:]_block_invoke",
+   "Metal"
+  ],
+  [
+   1,
+   "__hook_cb_commit_block_invoke",
+   "libv9mtlinitfix.dylib"
+  ],
+  [
+   1,
+   "take_cb_snapshot",
+   "libv9mtlinitfix.dylib"
+  ],
+  [
+   1,
+   "MTLTraceEnabled",
+   "Metal"
+  ],
+  [
+   1,
+   "MTLIOAccelCommandBufferStorageReleaseAllResources",
+   "Metal"
+  ],
+  [
+   1,
+   "-[MTLResourceList releaseAllObjectsAndReset]",
+   "Metal"
+  ]
+ ],
+ "hot": [
+  [
+   358,
+   "start",
+   "dyld"
+  ],
+  [
+   358,
+   "main",
+   "Codex (Aperitif"
+  ],
+  [
+   358,
+   "ChromeMain",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::Exception::CaptureStackTrace(v8::Local<v8::Context>, v8::Local<v8::Object>)",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::int",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::Object::IsApiWrapper() const",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::internal::OptimizingCompileTaskExecutor::WaitUntilCompilationJobsDoneForIsolate(v8::internal::Isolate*)",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::TryCatch::HasCaught() const",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "-[NSRunLoop(NSRunLoop) runMode:beforeDate:]",
+   "Foundation"
+  ],
+  [
+   358,
+   "mach_msg",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   358,
+   "mach_msg_overwrite",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   358,
+   "mach_msg2_internal",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   358,
+   "mach_msg2_trap",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   358,
+   "v8::ObjectTemplate::New(v8::Isolate*, v8::Local<v8::FunctionTemplate>)",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::Function::Call(v8::Isolate*, v8::Local<v8::Context>, v8::Local<v8::Value>, int, v8::Local<v8::Value>*)",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "thread_start",
+   "libsystem_pthread.dylib"
+  ],
+  [
+   358,
+   "_pthread_start",
+   "libsystem_pthread.dylib"
+  ],
+  [
+   358,
+   "cppgc::internal::StrongPersistentPolicy::GetPersistentRegion(void const*)",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "cppgc::InitializeProcess(v8::PageAllocator*, unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "kevent64",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   358,
+   "node::inspector::protocol::BinaryValue::AppendSerialized(std::__Cr::vector<unsigned char, std::__Cr::allocator<unsigned ",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::internal::compiler::CompilationDependencies::DependOnOwnConstantDoubleProperty(v8::internal::compiler::JSObjectRef, ",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::internal::OptimizingCompileTaskExecutor::RunCompilationJob(v8::internal::OptimizingCompileTaskState&, v8::internal::",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::Message::Get() const",
+   "Codex Framework"
+  ],
+  [
+   358,
+   "v8::V8::EnableWebAssemblyTrapHandler(bool)",
+   "Codex Framework"
+  ],
+  [
+   357,
+   "_CFRunLoopRunSpecificWithOptions",
+   "CoreFoundation"
+  ],
+  [
+   343,
+   "start_wqthread",
+   "libsystem_pthread.dylib"
+  ],
+  [
+   343,
+   "_pthread_wqthread",
+   "libsystem_pthread.dylib"
+  ],
+  [
+   343,
+   "__workq_kernreturn",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   342,
+   "CVDisplayLink::runIOThread()",
+   "CoreVideo"
+  ],
+  [
+   341,
+   "CVDisplayLink::waitUntil(unsigned long long)",
+   "CoreVideo"
+  ],
+  [
+   340,
+   "_pthread_cond_wait",
+   "libsystem_pthread.dylib"
+  ],
+  [
+   340,
+   "__psynch_cvwait",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   312,
+   "__CFRunLoopRun",
+   "CoreFoundation"
+  ],
+  [
+   310,
+   "__CFRunLoopServiceMachPort",
+   "CoreFoundation"
+  ],
+  [
+   40,
+   "__CFRunLoopDoSources0",
+   "CoreFoundation"
+  ],
+  [
+   40,
+   "__CFRunLoopDoSource0",
+   "CoreFoundation"
+  ],
+  [
+   40,
+   "__CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__",
+   "CoreFoundation"
+  ],
+  [
+   40,
+   "cppgc::internal::GlobalGCInfoTable::Initialize(v8::PageAllocator&)",
+   "Codex Framework"
+  ],
+  [
+   36,
+   "v8::V8::SetCrashKeyCallbacks(void* (*)(char const*, v8::CrashKeySize), void (*)(void*, std::__Cr::basic_string_view<char",
+   "Codex Framework"
+  ],
+  [
+   34,
+   "v8::MicrotasksScope::~MicrotasksScope()",
+   "Codex Framework"
+  ],
+  [
+   15,
+   "_dispatch_workloop_worker_thread",
+   "libdispatch.dylib"
+  ],
+  [
+   15,
+   "_dispatch_root_queue_drain_deferred_wlh",
+   "libdispatch.dylib"
+  ],
+  [
+   15,
+   "_dispatch_lane_invoke",
+   "libdispatch.dylib"
+  ],
+  [
+   15,
+   "_dispatch_lane_serial_drain",
+   "libdispatch.dylib"
+  ],
+  [
+   15,
+   "_dispatch_source_invoke",
+   "libdispatch.dylib"
+  ],
+  [
+   15,
+   "_dispatch_continuation_pop",
+   "libdispatch.dylib"
+  ],
+  [
+   15,
+   "_dispatch_client_callout",
+   "libdispatch.dylib"
+  ],
+  [
+   14,
+   "IOConnectCallMethod",
+   "IOKit"
+  ],
+  [
+   14,
+   "io_connect_method",
+   "IOKit"
+  ],
+  [
+   14,
+   "-[_MTLCommandQueue _submitAvailableCommandBuffers]",
+   "Metal"
+  ],
+  [
+   14,
+   "-[MTLIOAccelCommandQueue submitCommandBuffers:count:]",
+   "Metal"
+  ],
+  [
+   14,
+   "IOAccelCommandQueueSubmitCommandBuffers",
+   "IOAccelerator"
+  ],
+  [
+   12,
+   "dispatch_mig_server",
+   "libdispatch.dylib"
+  ],
+  [
+   12,
+   "_IODispatchCalloutWithDispatch",
+   "IOKit"
+  ],
+  [
+   12,
+   "IODispatchCalloutFromCFMessage",
+   "IOKit"
+  ],
+  [
+   12,
+   "ioAccelCommandQueueBlockFenceCallback",
+   "IOAccelerator"
+  ],
+  [
+   11,
+   "v8::FunctionTemplate::New(v8::Isolate*, void (*)(v8::FunctionCallbackInfo<v8::Value> const&), v8::Local<v8::Data>, v8::L",
+   "Codex Framework"
+  ],
+  [
+   11,
+   "v8::internal::ThreadIsolation::LookupJitAllocation(unsigned long, unsigned long, v8::internal::ThreadIsolation::JitAlloc",
+   "Codex Framework"
+  ],
+  [
+   11,
+   "node::FreeIsolateData(node::IsolateData*)",
+   "Codex Framework"
+  ],
+  [
+   11,
+   "CVDisplayLink::performIO(CVTimeStamp*)",
+   "CoreVideo"
+  ],
+  [
+   10,
+   "v8::StackTrace::GetFrame(v8::Isolate*, unsigned int) const",
+   "Codex Framework"
+  ],
+  [
+   10,
+   "v8::internal::ThreadIsolation::LookupJitPage(unsigned long, unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   10,
+   "v8::Object::CreateDataProperty(v8::Local<v8::Context>, v8::Local<v8::Name>, v8::Local<v8::Value>)",
+   "Codex Framework"
+  ],
+  [
+   10,
+   "-[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:]",
+   "Metal"
+  ],
+  [
+   9,
+   "v8::Object::TryGetWithNoSideEffects(v8::Local<v8::Context>, v8::Local<v8::Name>)",
+   "Codex Framework"
+  ],
+  [
+   9,
+   "ares_htable_dict_keys",
+   "Codex Framework"
+  ],
+  [
+   8,
+   "media$cxxbridge1$205$init_symphonia_decoder",
+   "Codex Framework"
+  ],
+  [
+   8,
+   "v8::Function::GetBoundFunction() const",
+   "Codex Framework"
+  ],
+  [
+   7,
+   "-[MTLIOAccelCommandBuffer didCompleteWithStartTime:endTime:error:]",
+   "Metal"
+  ],
+  [
+   6,
+   "v8_inspector::String16::fromUTF8(char const*, unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   5,
+   "v8::Isolate::SetPriority(v8::Isolate::Priority)",
+   "Codex Framework"
+  ],
+  [
+   4,
+   "content$rust$child_process_security_policy$cxxbridge1$205$register_file_system_permission_policy",
+   "Codex Framework"
+  ],
+  [
+   4,
+   "content$rust$child_process_security_policy$cxxbridge1$205$lookup_origin_agent_cluster_state",
+   "Codex Framework"
+  ],
+  [
+   4,
+   "v8::Object::GetCreationContext(v8::Isolate*)",
+   "Codex Framework"
+  ]
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "software_on_disk": {
+    "libv9mtlinitfix.dylib": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88",
+    "libxedrv.dylib": "67d85c2e2dff3d7c47cb12f18fc64534ba6197bc3a61196479be28da751a1f30",
+    "libv9hdr10sync.dylib": "3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83"
+  },
+  "candidate_sha": "215789518f4f3fafa0da99ffc0be07b9250c2be7fb29c9687be6256a31531fb5",
+  "discarded_sha": "468b92b4b6e522b09e401b899874ddbdcceab1d0283d5550da986ab620301a00",
+  "installed": false,
+  "source": {
+    "v9clearfix.m": "a91170a712403bfd54e462585ee1fe494a77cb08e343a311cac8ba09a0a42e7c",
+    "queue-candidate.m": "062aa82d32a0d2b5981f83aa3b67fd69409eab221c5c3ba7cbdae85d06201b9e",
+    "v9depthfix.m": "7ef22fd8adc3a2e707773c65e11122a388c06b9c7dc35c091fa2f17ea18001d0"
+  },
+  "candidate_exports": 19,
+  "previous_exports": 19,
+  "symbols_added": [],
+  "symbols_removed": [],
+  "host_samples": 5898240,
+  "install_name": "/Library/GPUBundles/V9AV1/libv9mtlinitfix.dylib",
+  "passed": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/07-\u589e\u91cf\u8bca\u65ad/20261213-v9at-\u72ec\u7acb\u9a8c\u6536\u6df1\u5316\u4fee\u590d\u5019\u9009/kernel-v9at/candidate-build/NootedGreenK3502ZAV9atFullFix.kext",
+  "module_uuid": "113C78E0-A317-3678-92A1-D605AA6233E3",
+  "sha256": "c0ba26901f5b0ed6b7056234f38a18a5b4175476bfff3794a467f52c10127d1c",
+  "codesign_strict": true,
+  "v24_shutdown_fix_preserved": true,
+  "required_strings_verified": [
+    "v9at-v24-audit-full-fix",
+    "xe-fwack-req-max-wait-us",
+    "xe-fwack-req-timeouts",
+    "xe-fwack-unconfirmed-targets",
+    "xe-rec-pend-readfail-skips",
+    "asus-bcs-recent-v1",
+    "asus-bcs-recent-batch-v1",
+    "asus-console-output-black",
+    "armed-v2-csc-hold"
+  ],
+  "host_test_suites_passed": [
+    "v24_shutdown_v2",
+    "reset_and_boot_ack_19",
+    "scheduling_and_idle",
+    "csb_wait_identity",
+    "csb_trace_freeze",
+    "multi_domain_fw_request_budget",
+    "bcs_rolling_ring_and_busy_freeze"
+  ]
+}

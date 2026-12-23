@@ -1,0 +1,73 @@
+{
+  "flags": "0x4d",
+  "did": "0x2d",
+  "exDid": "0x100",
+  "own_extra_call": true,
+  "sibling_extra_call": false,
+  "same_nonzero_slot_at_active_before_after": true,
+  "begin": 4451171274084,
+  "end": 4451171507457,
+  "duration_us": 233.373,
+  "stages": {
+    "own_before": {
+      "bank": 0,
+      "csb_head": 4,
+      "flag": 1,
+      "occupied": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "progress": 181149
+    },
+    "sib_before": {
+      "bank": 1,
+      "csb_head": 5,
+      "flag": 1,
+      "occupied": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "progress": 1317624
+    },
+    "own_after_orig": {
+      "bank": 1,
+      "csb_head": 7,
+      "flag": 0,
+      "occupied": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "progress": 181149
+    },
+    "sib_after_orig": {
+      "bank": 1,
+      "csb_head": 5,
+      "flag": 1,
+      "occupied": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "progress": 1317624
+    },
+    "sib_after_replay": {
+      "bank": 1,
+      "csb_head": 7,
+      "flag": 1,
+      "occupied": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "progress": 1317624
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "all_passed": true,
+  "tests": {
+    "v9ba_to_v9bb_apply_and_snapshot_perms": {
+      "status": "PASS",
+      "kext_install_mode": "STAGED_FRESH_OR_INACTIVE",
+      "lkg_reason": "consistent v9ba"
+    },
+    "v9bb_repeat_noop": {
+      "status": "PASS"
+    },
+    "rollback_prev_to_v9ba": {
+      "status": "PASS"
+    },
+    "rollback_v9ba": {
+      "status": "PASS"
+    },
+    "rollback_v9az": {
+      "status": "PASS"
+    },
+    "rollback_v9ay": {
+      "status": "PASS"
+    },
+    "rollback_v9ax": {
+      "status": "PASS"
+    },
+    "rollback_v24_parity": {
+      "status": "PASS"
+    },
+    "v24_to_v9bb_apply": {
+      "status": "PASS",
+      "kext_install_mode": "SKIP_IDENTICAL_ON_DISK"
+    },
+    "fresh_v24_to_v9bb_apply": {
+      "status": "PASS",
+      "kext_install_mode": "STAGED_FRESH_OR_INACTIVE"
+    },
+    "same_name_content_changed_bridge": {
+      "status": "PASS",
+      "kext_install_mode": "BRIDGED_SAME_NAME_SWAP"
+    },
+    "fault_config_update_fail": {
+      "status": "PASS"
+    },
+    "fault_userland_write_fail_2nd": {
+      "status": "PASS"
+    },
+    "fault_verify_fail": {
+      "status": "PASS"
+    },
+    "recovery_pending_guard_and_resume": {
+      "status": "PASS"
+    },
+    "spoofed_kext_rejected": {
+      "status": "PASS",
+      "reason": "kext (NootedGreenK3502ZAV9bbFullFix.kext, f27c9265d39b) does not match userland release family ['v9bb']"
+    },
+    "verify_post_reboot_sandbox": {
+      "status": "PASS"
+    },
+    "post_deploy_manifest_untouched": {
+      "status": "PASS",
+      "preserved": true
+    }
+  }
+}

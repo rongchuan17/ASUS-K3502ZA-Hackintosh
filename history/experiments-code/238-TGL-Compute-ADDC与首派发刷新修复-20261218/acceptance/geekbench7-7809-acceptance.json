@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-18T13:49:00+08:00",
+  "status": "LIVE_ACCEPTED",
+  "geekbench_url": "https://browser.geekbench.com/v7/gpu/518096",
+  "geekbench_pdf": "/Users/a123456/Documents/7809.pdf",
+  "reported_total": 7809,
+  "computed_geomean_11": 7808.78,
+  "previous_baseline_1240_pdf": {
+    "total": 1240,
+    "face_tracking_score": 0,
+    "super_resolution_score": 0
+  },
+  "subscores": {
+    "Background Blur": {"score": 11969, "rate": "30.9 images/sec"},
+    "Face Tracking": {"score": 11597, "rate": "14.4 images/sec"},
+    "Super Resolution": {"score": 19813, "rate": "36.6 Kimages/sec"},
+    "Horizon Detection": {"score": 8636, "rate": "332.9 Mpixels/sec"},
+    "Photo Filter": {"score": 8473, "rate": "139.0 pixels/sec"},
+    "Video Filter": {"score": 6827, "rate": "1.85 Gpixels/sec"},
+    "RAW": {"score": 7970, "rate": "322.2 Mpixels/sec"},
+    "Feature Matching": {"score": 4929, "rate": "9.30 Mpixels/sec"},
+    "Path Tracer": {"score": 6116, "rate": "11.0 Mpixels/sec"},
+    "Particle Physics": {"score": 5491, "rate": "984.5 FPS"},
+    "Fluid Simulation": {"score": 3632, "rate": "53.5 FPS"}
+  },
+  "live_gpu_telemetry_post_run": {
+    "xe-rec-resets": 1,
+    "xe-rec-resets-delta": 0,
+    "xe-wake-timeout-count": 1,
+    "xe-wake-timeout-count-delta": 0,
+    "xe-gpu-reset-diag-count": 1,
+    "xe-gpu-reset-diag-count-delta": 0,
+    "xe-ccs-sib-tail-fixes": 1,
+    "xe-rec-l3mocs-restores": 2,
+    "xe-rec-l3mocs-mismatch": 0,
+    "device_utilization_pct": 0,
+    "agc_busy_count": 0
+  },
+  "installed_libxedrv_sha256": "62d0d28fbdb870504ab310998f3dfda65e852b542f1f6cf6f4e4e47de096bd3b",
+  "installed_bundle_digest": "9173a6dae0220d803152eba7f9e81e048069f25415219bfadf358038c5ac85e3",
+  "rollback_backup_dir": "/Library/Application Support/K3502ZA-XE-V29-20261218"
+}

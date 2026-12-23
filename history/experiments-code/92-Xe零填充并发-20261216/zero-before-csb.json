@@ -1,0 +1,21 @@
+{
+  "csb-pointer-last-mode": 18446744073709551615,
+  "csb-sem-fix-stagnant-abort": 0,
+  "csb-sem-fix-bcs": 1,
+  "csb-source-flag": 1,
+  "csb-pointer-signature-observed": 18446744073709551615,
+  "csb-sem-fix-n": 1,
+  "csb-pointer-fw-balance": 1,
+  "csb-head-settled": 0,
+  "csb-sem-fix-abort": 0,
+  "csb-sem-fix-invalid": 2,
+  "csb-pointer-last-flags": 0,
+  "csb-stale-hws": 1,
+  "csb-pointer-signature-mismatch": 18446744073709551615,
+  "csb-pointer-signature-expected": 18446744073709551615,
+  "csb-pointer-install-state": 6,
+  "csb-pointer-mmio-releases": 0,
+  "csb-pointer-hws-skips": 0,
+  "csb-invalid-bank-guards": 0,
+  "csb-sem-fix-on": 1
+}

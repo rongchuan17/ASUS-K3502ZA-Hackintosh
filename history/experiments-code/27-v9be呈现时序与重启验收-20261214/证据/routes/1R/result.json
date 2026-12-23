@@ -1,0 +1,31 @@
+{
+  "tag": "1R",
+  "draw": true,
+  "ticks": 2400,
+  "shown": 1182,
+  "submitted": 1184,
+  "hits": 863,
+  "he": 71.98,
+  "hv": 73.07,
+  "nonpos": 0,
+  "late": 75,
+  "lag50": 20.713,
+  "lag99": 54.082,
+  "lead50": 19.284,
+  "lead99": 20.771,
+  "drawable99": 0.396,
+  "target_to_shown99": 42.019,
+  "aftertarget": 3,
+  "skips": 16,
+  "chat": 20,
+  "other": 0,
+  "w": [
+    697
+  ],
+  "batches": 11212,
+  "rcs": 282.62,
+  "ccs": 429.78,
+  "bcs": 223.89,
+  "pkg": 17.53,
+  "peak": 94
+}

@@ -1,0 +1,13 @@
+{
+  "old_bundle_digest": "21df62624a68659de8cbf8b2c2f052c63d7c5aabbb443cb1d16053c932c05e0e",
+  "new_bundle_digest": "c5ee8f25b274fe178a3e8ace07f6b0a5a0e4f656650a93cf3485df62351841ab",
+  "changed_files": {
+    "Contents/MacOS/AppleIntelTGLGraphicsMTLDriver": "50d05ee2686c1aa499ba157bee951598c059568b020225d615cceb410bfddad4",
+    "Contents/MacOS/libxedrv.dylib": "b581c3d5c05b0dfe4d336092360993d1ed6ab44eb7418b151f3a3919bda7b9f1",
+    "Contents/_CodeSignature/CodeResources": "ccebe3d21e95f5844a1d26edcbc9277530b276c876853f52997bd788db1c06c7"
+  },
+  "text_section_lines": 40020,
+  "text_section_identical": true,
+  "codesign_strict_deep": true,
+  "file_count": 63
+}

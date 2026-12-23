@@ -1,0 +1,18 @@
+{
+  "mode": "candidate",
+  "module_uuid": "E0DF6511-C4C6-3D4F-A66E-8DC0BF37ABCF",
+  "sha256": "0abb7e37f721816097f9073d124fcf2912dd70d5044b590f545a2737f0f3dd79",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/123-CSB\u56de\u9000\u4e0e\u957f\u7b49\u5f85\u590d\u6838-20261216/\u5019\u9009/q4/candidate-build/NootedGreenK3502ZAV9bf2Bcs5Ctx2Q4Slot3.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/123-CSB\u56de\u9000\u4e0e\u957f\u7b49\u5f85\u590d\u6838-20261216/\u5019\u9009/q4/source",
+  "source_files": 72,
+  "warning_count": 284,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "2edc5fddba9b8866b9eb192e1251cbf2c5976a54edda1a2c0399f5c64cb62789",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

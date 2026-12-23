@@ -1,0 +1,75 @@
+{
+  "encoding": {
+    "sessions": 87,
+    "frames": 16050,
+    "decoded": 14400,
+    "decoder_property_status": [
+      "-12900"
+    ]
+  },
+  "mipcheck": {
+    "0": {
+      "levels": 1482,
+      "failed_levels": 0,
+      "textures": 369,
+      "failed_textures": 0
+    },
+    "1": {
+      "levels": 1482,
+      "failed_levels": 198,
+      "textures": 369,
+      "failed_textures": 114
+    }
+  },
+  "managed": {
+    "0": {
+      "levels": 2076,
+      "failed_levels": 0,
+      "textures": 435,
+      "failed_textures": 0
+    },
+    "1": {
+      "levels": 2076,
+      "failed_levels": 366,
+      "textures": 435,
+      "failed_textures": 138
+    }
+  },
+  "mip": {
+    "rows": 315,
+    "pixels": 1401144,
+    "bad_pixels": 3
+  },
+  "resolve": {
+    "rows": 96,
+    "pixels": 3490680,
+    "bad_pixels": 0
+  },
+  "dispatch": {
+    "cases": 240,
+    "threads": 6768000
+  },
+  "video_import": {
+    "frames": 225,
+    "planes": 450
+  },
+  "stability": {
+    "times": [
+      "2026-12-13T18:29:42.730785+08:00",
+      "2026-12-13T18:30:50.074532+08:00",
+      "2026-12-13T18:32:27.720408+08:00",
+      "2026-12-13T18:33:31.491897+08:00",
+      "2026-12-13T18:34:35.361435+08:00",
+      "2026-12-13T18:35:28.966996+08:00",
+      "2026-12-13T18:36:23.413034+08:00",
+      "2026-12-13T18:37:53.365899+08:00",
+      "2026-12-13T18:38:26.953784+08:00"
+    ],
+    "changed": [
+      "xe-async-ccs-defers",
+      "xe-fwack-pending",
+      "xe-fwack-reused",
+      "xe-rcs-single-el-blocks"
+    ]
+  }
+}

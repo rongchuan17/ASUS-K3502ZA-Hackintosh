@@ -1,0 +1,95 @@
+{
+  "verdict": "PARTIAL",
+  "zero_keys": [
+    "xe-rec-resets",
+    "xe-gpu-reset-diag-count",
+    "xe-fwack-timeouts",
+    "xe-fwack-req-timeouts",
+    "xe-boot-fw-ack-timeouts",
+    "xe-wake-timeout-count",
+    "xe-wake-nonbcs-timeout-count",
+    "xe-csb-invalid-bank-guards"
+  ],
+  "samples_local_time_and_mtime_matches": {
+    "before": [
+      "2026-12-13T23:09:05.012701+08:00",
+      0
+    ],
+    "after-enc": [
+      "2026-12-13T23:14:15.589624+08:00",
+      0
+    ],
+    "after-base": [
+      "2026-12-13T23:15:42.320342+08:00",
+      0
+    ],
+    "after-multi": [
+      "2026-12-13T23:16:52.955326+08:00",
+      0
+    ],
+    "during-ab": [
+      "2026-12-13T23:17:48.894857+08:00",
+      0
+    ],
+    "after-ab": [
+      "2026-12-13T23:19:20.270914+08:00",
+      0
+    ],
+    "after-pair": [
+      "2026-12-13T23:19:56.436435+08:00",
+      0
+    ],
+    "after-res": [
+      "2026-12-13T23:20:15.656860+08:00",
+      0
+    ],
+    "after-d1": [
+      "2026-12-13T23:24:42.487695+08:00",
+      3
+    ],
+    "end": [
+      "2026-12-13T23:25:54.350237+08:00",
+      3
+    ]
+  },
+  "old_report_events_local": [
+    "2026-12-13 16:33:56",
+    "2026-12-13 16:37:49",
+    "2026-12-13 20:30:37"
+  ],
+  "raw_final_status": "RUNTIME_ALERT",
+  "new_restart_confirmed": false,
+  "efi_checked": false,
+  "wake_cycles": 0,
+  "shutdown_tested": false,
+  "long_ms": {
+    "off": 86.42099999999999,
+    "on": 62.09400000000001,
+    "change_pct": -28.14941,
+    "pass_medians": true,
+    "pair_pass": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "fixed_ms": {
+    "off": 3131.3050000000003,
+    "on": 3288.4,
+    "change_pct": 5.01692,
+    "pass_medians": false,
+    "pair_pass": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "shared_pair_pass": 1,
+  "cadence_runs": 8
+}

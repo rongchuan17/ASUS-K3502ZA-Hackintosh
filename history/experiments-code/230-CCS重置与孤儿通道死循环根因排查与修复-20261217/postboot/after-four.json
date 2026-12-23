@@ -1,0 +1,13 @@
+{
+  "perf-rb-submits-bcs": 70690,
+  "stranded-null-timeouts": 0,
+  "ccs-timeout-seen-mask": 0,
+  "rec-resets": 0,
+  "gpu-reset-diag-count": 0,
+  "stranded-work-count": 0,
+  "perf-rb-submits-rcs": 65855,
+  "ccs-timeout-repeated-mask": 0,
+  "perf-rb-submits-ccs": 308,
+  "wake-timeout-count": 0,
+  "time": "2026-12-17T22:33:36.331682"
+}

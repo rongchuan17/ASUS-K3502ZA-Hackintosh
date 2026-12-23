@@ -1,0 +1,804 @@
+{
+  "summary_median": {
+    "1": {
+      "v4.17": {
+        "wall_ns_med": 385.66,
+        "cpu_ns_med": 383.66,
+        "p50_ns_med": 351.0,
+        "p99_ns_med": 376.5
+      },
+      "v4.26": {
+        "wall_ns_med": 290.52,
+        "cpu_ns_med": 289.05,
+        "p50_ns_med": 254.0,
+        "p99_ns_med": 278.5
+      },
+      "v4.28": {
+        "wall_ns_med": 274.26,
+        "cpu_ns_med": 272.89,
+        "p50_ns_med": 240.0,
+        "p99_ns_med": 265.0
+      },
+      "v4.29": {
+        "wall_ns_med": 262.74,
+        "cpu_ns_med": 261.26,
+        "p50_ns_med": 228.0,
+        "p99_ns_med": 259.0
+      }
+    },
+    "2": {
+      "v4.17": {
+        "wall_ns_med": 925.26,
+        "cpu_ns_med": 1420.87,
+        "p50_ns_med": 414.0,
+        "p99_ns_med": 31154.0
+      },
+      "v4.26": {
+        "wall_ns_med": 1017.89,
+        "cpu_ns_med": 1562.8,
+        "p50_ns_med": 1143.0,
+        "p99_ns_med": 4827.0
+      },
+      "v4.28": {
+        "wall_ns_med": 1088.92,
+        "cpu_ns_med": 1315.94,
+        "p50_ns_med": 1523.5,
+        "p99_ns_med": 1862.5
+      },
+      "v4.29": {
+        "wall_ns_med": 1400.26,
+        "cpu_ns_med": 2351.88,
+        "p50_ns_med": 1463.0,
+        "p99_ns_med": 16994.5
+      }
+    },
+    "4": {
+      "v4.17": {
+        "wall_ns_med": 2852.69,
+        "cpu_ns_med": 7960.09,
+        "p50_ns_med": 2755.0,
+        "p99_ns_med": 83133.0
+      },
+      "v4.26": {
+        "wall_ns_med": 1957.99,
+        "cpu_ns_med": 6171.74,
+        "p50_ns_med": 1919.0,
+        "p99_ns_med": 48543.5
+      },
+      "v4.28": {
+        "wall_ns_med": 2086.35,
+        "cpu_ns_med": 6597.98,
+        "p50_ns_med": 2836.5,
+        "p99_ns_med": 46030.0
+      },
+      "v4.29": {
+        "wall_ns_med": 1939.44,
+        "cpu_ns_med": 5708.33,
+        "p50_ns_med": 1721.0,
+        "p99_ns_med": 50475.5
+      }
+    }
+  },
+  "rows": [
+    {
+      "version": "v4.26",
+      "threads": 1,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 279.04016,
+      "cpu_ns": 276.56,
+      "p50_ns": 237,
+      "p99_ns": 261
+    },
+    {
+      "version": "v4.28",
+      "threads": 1,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 274.0686,
+      "cpu_ns": 272.71674,
+      "p50_ns": 241,
+      "p99_ns": 266
+    },
+    {
+      "version": "v4.29",
+      "threads": 1,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 261.20306,
+      "cpu_ns": 260.00684,
+      "p50_ns": 228,
+      "p99_ns": 274
+    },
+    {
+      "version": "v4.17",
+      "threads": 1,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 385.86328,
+      "cpu_ns": 383.65448,
+      "p50_ns": 351,
+      "p99_ns": 377
+    },
+    {
+      "version": "v4.26",
+      "threads": 2,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 954.77972,
+      "cpu_ns": 1818.74194,
+      "p50_ns": 326,
+      "p99_ns": 7755
+    },
+    {
+      "version": "v4.28",
+      "threads": 2,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 1087.49231,
+      "cpu_ns": 1315.52881,
+      "p50_ns": 1525,
+      "p99_ns": 1765
+    },
+    {
+      "version": "v4.29",
+      "threads": 2,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 2157.32587,
+      "cpu_ns": 3584.07361,
+      "p50_ns": 1464,
+      "p99_ns": 37004
+    },
+    {
+      "version": "v4.17",
+      "threads": 2,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 720.89923,
+      "cpu_ns": 1170.99243,
+      "p50_ns": 439,
+      "p99_ns": 32256
+    },
+    {
+      "version": "v4.26",
+      "threads": 4,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 1941.77118,
+      "cpu_ns": 6101.52502,
+      "p50_ns": 1530,
+      "p99_ns": 49059
+    },
+    {
+      "version": "v4.28",
+      "threads": 4,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 4171.19031,
+      "cpu_ns": 10770.43896,
+      "p50_ns": 1854,
+      "p99_ns": 64571
+    },
+    {
+      "version": "v4.29",
+      "threads": 4,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 2387.42114,
+      "cpu_ns": 6426.8642,
+      "p50_ns": 1489,
+      "p99_ns": 55940
+    },
+    {
+      "version": "v4.17",
+      "threads": 4,
+      "rep": 0,
+      "count": 16384,
+      "wall_ns": 2938.56628,
+      "cpu_ns": 7883.91235,
+      "p50_ns": 2009,
+      "p99_ns": 100706
+    },
+    {
+      "version": "v4.26",
+      "threads": 1,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 270.22961,
+      "cpu_ns": 268.73077,
+      "p50_ns": 237,
+      "p99_ns": 258
+    },
+    {
+      "version": "v4.28",
+      "threads": 1,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 274.04266,
+      "cpu_ns": 271.82141,
+      "p50_ns": 240,
+      "p99_ns": 264
+    },
+    {
+      "version": "v4.17",
+      "threads": 1,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 387.06714,
+      "cpu_ns": 385.76782,
+      "p50_ns": 351,
+      "p99_ns": 376
+    },
+    {
+      "version": "v4.29",
+      "threads": 1,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 262.84686,
+      "cpu_ns": 260.69196,
+      "p50_ns": 228,
+      "p99_ns": 253
+    },
+    {
+      "version": "v4.26",
+      "threads": 2,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 1080.99243,
+      "cpu_ns": 1306.85724,
+      "p50_ns": 1518,
+      "p99_ns": 1738
+    },
+    {
+      "version": "v4.28",
+      "threads": 2,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 1103.54175,
+      "cpu_ns": 1338.52631,
+      "p50_ns": 1531,
+      "p99_ns": 1797
+    },
+    {
+      "version": "v4.17",
+      "threads": 2,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 1640.96936,
+      "cpu_ns": 2076.44305,
+      "p50_ns": 2242,
+      "p99_ns": 30052
+    },
+    {
+      "version": "v4.29",
+      "threads": 2,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 1596.75092,
+      "cpu_ns": 2405.07117,
+      "p50_ns": 1462,
+      "p99_ns": 32558
+    },
+    {
+      "version": "v4.26",
+      "threads": 4,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 1974.21472,
+      "cpu_ns": 6241.95703,
+      "p50_ns": 2845,
+      "p99_ns": 48028
+    },
+    {
+      "version": "v4.28",
+      "threads": 4,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 2575.2951,
+      "cpu_ns": 7916.90375,
+      "p50_ns": 3929,
+      "p99_ns": 50202
+    },
+    {
+      "version": "v4.17",
+      "threads": 4,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 2449.66663,
+      "cpu_ns": 7511.30872,
+      "p50_ns": 3202,
+      "p99_ns": 66927
+    },
+    {
+      "version": "v4.29",
+      "threads": 4,
+      "rep": 1,
+      "count": 16384,
+      "wall_ns": 1354.75635,
+      "cpu_ns": 4348.47113,
+      "p50_ns": 1953,
+      "p99_ns": 39010
+    },
+    {
+      "version": "v4.26",
+      "threads": 1,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 289.74634,
+      "cpu_ns": 289.03198,
+      "p50_ns": 254,
+      "p99_ns": 278
+    },
+    {
+      "version": "v4.29",
+      "threads": 1,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 278.45233,
+      "cpu_ns": 277.77209,
+      "p50_ns": 244,
+      "p99_ns": 274
+    },
+    {
+      "version": "v4.28",
+      "threads": 1,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 274.45355,
+      "cpu_ns": 273.05371,
+      "p50_ns": 240,
+      "p99_ns": 264
+    },
+    {
+      "version": "v4.17",
+      "threads": 1,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 385.02661,
+      "cpu_ns": 382.3371,
+      "p50_ns": 351,
+      "p99_ns": 370
+    },
+    {
+      "version": "v4.26",
+      "threads": 2,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 932.9425,
+      "cpu_ns": 1148.76923,
+      "p50_ns": 358,
+      "p99_ns": 1877
+    },
+    {
+      "version": "v4.29",
+      "threads": 2,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 818.96002,
+      "cpu_ns": 1155.6452,
+      "p50_ns": 252,
+      "p99_ns": 19057
+    },
+    {
+      "version": "v4.28",
+      "threads": 2,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 559.52649,
+      "cpu_ns": 990.37219,
+      "p50_ns": 246,
+      "p99_ns": 7261
+    },
+    {
+      "version": "v4.17",
+      "threads": 2,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 844.97955,
+      "cpu_ns": 1241.87646,
+      "p50_ns": 359,
+      "p99_ns": 33576
+    },
+    {
+      "version": "v4.26",
+      "threads": 4,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 1741.67822,
+      "cpu_ns": 4590.42706,
+      "p50_ns": 1464,
+      "p99_ns": 52796
+    },
+    {
+      "version": "v4.29",
+      "threads": 4,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 2204.33777,
+      "cpu_ns": 5518.95746,
+      "p50_ns": 1461,
+      "p99_ns": 49732
+    },
+    {
+      "version": "v4.28",
+      "threads": 4,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 2878.9823,
+      "cpu_ns": 7824.185,
+      "p50_ns": 1545,
+      "p99_ns": 61261
+    },
+    {
+      "version": "v4.17",
+      "threads": 4,
+      "rep": 2,
+      "count": 16384,
+      "wall_ns": 2861.35303,
+      "cpu_ns": 7834.76837,
+      "p50_ns": 1665,
+      "p99_ns": 101612
+    },
+    {
+      "version": "v4.26",
+      "threads": 1,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 1620.40155,
+      "cpu_ns": 1618.01581,
+      "p50_ns": 1528,
+      "p99_ns": 1670
+    },
+    {
+      "version": "v4.29",
+      "threads": 1,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 261.68182,
+      "cpu_ns": 261.32745,
+      "p50_ns": 228,
+      "p99_ns": 256
+    },
+    {
+      "version": "v4.17",
+      "threads": 1,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 385.02191,
+      "cpu_ns": 383.67419,
+      "p50_ns": 351,
+      "p99_ns": 356
+    },
+    {
+      "version": "v4.28",
+      "threads": 1,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 273.28918,
+      "cpu_ns": 271.93872,
+      "p50_ns": 240,
+      "p99_ns": 265
+    },
+    {
+      "version": "v4.26",
+      "threads": 2,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 745.88715,
+      "cpu_ns": 973.71191,
+      "p50_ns": 768,
+      "p99_ns": 1899
+    },
+    {
+      "version": "v4.29",
+      "threads": 2,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 1203.75958,
+      "cpu_ns": 2298.69226,
+      "p50_ns": 1423,
+      "p99_ns": 14932
+    },
+    {
+      "version": "v4.17",
+      "threads": 2,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 1560.36865,
+      "cpu_ns": 2160.57355,
+      "p50_ns": 1550,
+      "p99_ns": 14432
+    },
+    {
+      "version": "v4.28",
+      "threads": 2,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 1090.35602,
+      "cpu_ns": 1316.34729,
+      "p50_ns": 1522,
+      "p99_ns": 1745
+    },
+    {
+      "version": "v4.26",
+      "threads": 4,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 1222.38806,
+      "cpu_ns": 4302.82983,
+      "p50_ns": 2186,
+      "p99_ns": 40137
+    },
+    {
+      "version": "v4.29",
+      "threads": 4,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 1794.57983,
+      "cpu_ns": 5897.6936,
+      "p50_ns": 1464,
+      "p99_ns": 51219
+    },
+    {
+      "version": "v4.17",
+      "threads": 4,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 2844.03217,
+      "cpu_ns": 8645.17065,
+      "p50_ns": 3214,
+      "p99_ns": 80587
+    },
+    {
+      "version": "v4.28",
+      "threads": 4,
+      "rep": 3,
+      "count": 16384,
+      "wall_ns": 1546.6109,
+      "cpu_ns": 5243.95538,
+      "p50_ns": 3557,
+      "p99_ns": 41579
+    },
+    {
+      "version": "v4.26",
+      "threads": 1,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 291.30029,
+      "cpu_ns": 289.05963,
+      "p50_ns": 254,
+      "p99_ns": 279
+    },
+    {
+      "version": "v4.17",
+      "threads": 1,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 385.45282,
+      "cpu_ns": 383.16479,
+      "p50_ns": 351,
+      "p99_ns": 377
+    },
+    {
+      "version": "v4.28",
+      "threads": 1,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 274.51337,
+      "cpu_ns": 273.36066,
+      "p50_ns": 240,
+      "p99_ns": 265
+    },
+    {
+      "version": "v4.29",
+      "threads": 1,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 268.34991,
+      "cpu_ns": 268.16211,
+      "p50_ns": 235,
+      "p99_ns": 262
+    },
+    {
+      "version": "v4.26",
+      "threads": 2,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 1921.55865,
+      "cpu_ns": 3342.50073,
+      "p50_ns": 2541,
+      "p99_ns": 10095
+    },
+    {
+      "version": "v4.17",
+      "threads": 2,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 1005.54602,
+      "cpu_ns": 1549.05652,
+      "p50_ns": 389,
+      "p99_ns": 35127
+    },
+    {
+      "version": "v4.28",
+      "threads": 2,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 756.55304,
+      "cpu_ns": 990.14905,
+      "p50_ns": 772,
+      "p99_ns": 1928
+    },
+    {
+      "version": "v4.29",
+      "threads": 2,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 1639.797,
+      "cpu_ns": 3242.55902,
+      "p50_ns": 2640,
+      "p99_ns": 10263
+    },
+    {
+      "version": "v4.26",
+      "threads": 4,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 2409.88715,
+      "cpu_ns": 7688.13257,
+      "p50_ns": 5004,
+      "p99_ns": 46158
+    },
+    {
+      "version": "v4.17",
+      "threads": 4,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 2901.35046,
+      "cpu_ns": 8769.00116,
+      "p50_ns": 2308,
+      "p99_ns": 85679
+    },
+    {
+      "version": "v4.28",
+      "threads": 4,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 1464.01886,
+      "cpu_ns": 4840.78455,
+      "p50_ns": 2487,
+      "p99_ns": 40203
+    },
+    {
+      "version": "v4.29",
+      "threads": 4,
+      "rep": 4,
+      "count": 16384,
+      "wall_ns": 2084.30121,
+      "cpu_ns": 6882.06451,
+      "p50_ns": 2297,
+      "p99_ns": 54855
+    },
+    {
+      "version": "v4.26",
+      "threads": 1,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 1733.98792,
+      "cpu_ns": 1728.94531,
+      "p50_ns": 1525,
+      "p99_ns": 1666
+    },
+    {
+      "version": "v4.17",
+      "threads": 1,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 778.90308,
+      "cpu_ns": 763.09387,
+      "p50_ns": 351,
+      "p99_ns": 2367
+    },
+    {
+      "version": "v4.29",
+      "threads": 1,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 262.63348,
+      "cpu_ns": 261.20123,
+      "p50_ns": 228,
+      "p99_ns": 256
+    },
+    {
+      "version": "v4.28",
+      "threads": 1,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 276.10583,
+      "cpu_ns": 274.22858,
+      "p50_ns": 241,
+      "p99_ns": 273
+    },
+    {
+      "version": "v4.26",
+      "threads": 2,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 1579.92792,
+      "cpu_ns": 2737.78149,
+      "p50_ns": 2145,
+      "p99_ns": 8333
+    },
+    {
+      "version": "v4.17",
+      "threads": 2,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 819.32318,
+      "cpu_ns": 1292.67432,
+      "p50_ns": 378,
+      "p99_ns": 24597
+    },
+    {
+      "version": "v4.29",
+      "threads": 2,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 1056.95392,
+      "cpu_ns": 1267.36694,
+      "p50_ns": 1499,
+      "p99_ns": 1699
+    },
+    {
+      "version": "v4.28",
+      "threads": 2,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 1690.26233,
+      "cpu_ns": 3338.17865,
+      "p50_ns": 3230,
+      "p99_ns": 7985
+    },
+    {
+      "version": "v4.26",
+      "threads": 4,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 2793.41846,
+      "cpu_ns": 7562.18835,
+      "p50_ns": 1652,
+      "p99_ns": 49099
+    },
+    {
+      "version": "v4.17",
+      "threads": 4,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 2600.39252,
+      "cpu_ns": 8036.27643,
+      "p50_ns": 3258,
+      "p99_ns": 73808
+    },
+    {
+      "version": "v4.29",
+      "threads": 4,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 1379.05048,
+      "cpu_ns": 4851.07983,
+      "p50_ns": 2261,
+      "p99_ns": 44660
+    },
+    {
+      "version": "v4.28",
+      "threads": 4,
+      "rep": 5,
+      "count": 16384,
+      "wall_ns": 1597.40302,
+      "cpu_ns": 5371.77142,
+      "p50_ns": 3186,
+      "p99_ns": 41858
+    }
+  ]
+}

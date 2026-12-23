@@ -1,0 +1,70 @@
+{
+  "seconds": 30.006,
+  "first": 1797258809.696671,
+  "last": 1797258839.702695,
+  "pkg": 9.32,
+  "ia": 6.31,
+  "gt": 2.32,
+  "rcs": 141.27,
+  "bcs": 141.01,
+  "ccs": 0.0,
+  "temp": [
+    57,
+    62,
+    87
+  ],
+  "meter_pct": 0.489,
+  "idle_min": 476.36,
+  "codex": 30,
+  "ws": 30,
+  "window": [
+    {
+      "width": 697,
+      "name": "ChatGPT",
+      "height": 702
+    },
+    {
+      "width": 697,
+      "name": "ChatGPT",
+      "height": 702
+    },
+    {
+      "width": 697,
+      "name": "ChatGPT",
+      "height": 702
+    },
+    {
+      "width": 697,
+      "name": "ChatGPT",
+      "height": 702
+    },
+    {
+      "width": 697,
+      "name": "ChatGPT",
+      "height": 702
+    },
+    {
+      "width": 697,
+      "name": "ChatGPT",
+      "height": 702
+    },
+    {
+      "width": 697,
+      "name": "ChatGPT",
+      "height": 702
+    }
+  ],
+  "health": true,
+  "sched": {
+    "wait_pri_wins": 0,
+    "async_hw_waits": 0,
+    "async_defers": 4564,
+    "rcs_el1_seen": 0,
+    "rcs-single-el-blocks": 4107,
+    "bcs_idlw": 0,
+    "ccs_idlw": 0
+  },
+  "front": {
+    "chat": 32
+  }
+}

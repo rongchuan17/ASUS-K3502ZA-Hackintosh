@@ -1,0 +1,55 @@
+{
+  "p203_sync_recovery": {
+    "rc": 0,
+    "ok": true,
+    "metrics": {
+      "baseline_normal_ok": 36.0,
+      "baseline_normal_avg_us": 78.0,
+      "p1_bypass": 0.0,
+      "p1_bypass_ns": 0.0,
+      "cooldown_noncrit_throt": 400.0,
+      "cooldown_crit_bypass": 40.0,
+      "cooldown_crit_bypass_avg_us": 20.0,
+      "p2_normal_delta": 0.0,
+      "p2_normal_ns_delta": 0.0,
+      "recovery_normal_ok": 48.0,
+      "recovery_normal_avg_us": 32.0,
+      "recovery_bypass_avg_us": 0.0,
+      "recovery_noncrit_throt": 0.0,
+      "sync_failed": 0.0,
+      "px_err": 0.0,
+      "cb_err": 0.0
+    },
+    "stdout": "P203_RECOVERY_V2 baseline_normal_ok=36 baseline_normal_avg_us=78 p1_bypass=0 p1_bypass_ns=0 cooldown_noncrit_throt=400 cooldown_crit_bypass=40 cooldown_crit_bypass_avg_us=20 p2_normal_delta=0 p2_normal_ns_delta=0 recovery_normal_ok=48 recovery_normal_avg_us=32 recovery_bypass_avg_us=0 recovery_noncrit_throt=0 sync_failed=0 px_err=0 cb_err=0"
+  },
+  "p104_gen_workload_v3": {
+    "rc": 0,
+    "ok": true,
+    "boot_session": "792E2A14-4673-4E33-9FDD-3FC031B2540A",
+    "metrics": {
+      "boot": 792.0,
+      "boot_matched": 1.0,
+      "counters_valid": 1.0,
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 1200.77,
+      "fg_frames": 381.0,
+      "cb_checked": 3261.0,
+      "cb_expected": 3261.0,
+      "cb_exact": 1.0,
+      "p50_ms": 2.839,
+      "p95_ms": 5.734,
+      "p99_ms": 11.083,
+      "max_ms": 28.045,
+      "reset_delta": 0.0,
+      "rec801_delta": 0.0,
+      "diag_delta": 0.0,
+      "wake_to_delta": 0.0,
+      "kernel_clean": 1.0,
+      "errors": 0.0
+    },
+    "stdout": "P104_GEN_V3 boot=792E2A14-4673-4E33-9FDD-3FC031B2540A boot_matched=1 counters_valid=1 bg_queues=4 depth=4 bg_draws=2880 elapsed_ms=1200.77 fg_frames=381 cb_checked=3261 cb_expected=3261 cb_exact=1 p50_ms=2.839 p95_ms=5.734 p99_ms=11.083 max_ms=28.045 reset_delta=0 rec801_delta=0 diag_delta=0 wake_to_delta=0 kernel_clean=1 errors=0"
+  },
+  "all_passed": true
+}

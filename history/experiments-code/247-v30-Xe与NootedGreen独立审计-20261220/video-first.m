@@ -1,0 +1,54 @@
+#import <Foundation/Foundation.h>
+#import <AVFoundation/AVFoundation.h>
+#import <VideoToolbox/VideoToolbox.h>
+#import <Metal/Metal.h>
+typedef struct { int n,errors; uint32_t format; } Counts;
+static void out(void *ref,void *source,OSStatus status,VTDecodeInfoFlags info,CVImageBufferRef img,CMTime pts,CMTime duration){
+    Counts *s=ref;
+    if(status || !img){fprintf(stderr,"callback status=%d null=%d flags=%u\n",(int)status,!img,info);__atomic_fetch_add(&s->errors,1,__ATOMIC_RELAXED);}
+    else {__atomic_store_n(&s->format,CVPixelBufferGetPixelFormatType(img),__ATOMIC_RELAXED);__atomic_fetch_add(&s->n,1,__ATOMIC_RELAXED);}
+}
+static int test(NSString *file){
+    printf("File %s\n",file.lastPathComponent.UTF8String);
+    AVURLAsset *asset=[AVURLAsset URLAssetWithURL:[NSURL fileURLWithPath:file] options:nil];
+    AVAssetTrack *track=[asset tracksWithMediaType:AVMediaTypeVideo].firstObject;
+    if(!track){puts("no track");return 1;}
+    NSError *err=nil;
+    AVAssetReader *r=[[AVAssetReader alloc] initWithAsset:asset error:&err];
+    AVAssetReaderTrackOutput *o=[[AVAssetReaderTrackOutput alloc] initWithTrack:track outputSettings:nil];
+    [r addOutput:o];
+    if(![r startReading]){printf("reader failed %ld\n",(long)r.error.code);return 1;}
+    CMSampleBufferRef sample=[o copyNextSampleBuffer];if(!sample){puts("no sample");return 1;}
+    CMVideoFormatDescriptionRef f=CMSampleBufferGetFormatDescription(sample);
+    CMVideoDimensions dims=CMVideoFormatDescriptionGetDimensions(f);
+    Counts c={0};VTDecompressionOutputCallbackRecord cb={out,&c};
+    VTDecompressionSessionRef session=NULL;
+    NSDictionary *spec=@{(__bridge NSString*)kVTVideoDecoderSpecification_RequireHardwareAcceleratedVideoDecoder:@YES};
+    OSStatus st=VTDecompressionSessionCreate(NULL,f,(__bridge CFDictionaryRef)spec,NULL,&cb,&session);
+    printf("codec=%08x %dx%d nominal=%.2f create=%d\n",CMFormatDescriptionGetMediaSubType(f),dims.width,dims.height,track.nominalFrameRate,(int)st);
+    if(st){CFRelease(sample);return 1;}
+    int i=0;
+    for(;sample && i<30;i++){
+        VTDecodeInfoFlags flags=0;
+        st=VTDecompressionSessionDecodeFrame(session,sample,0,NULL,&flags);
+        CFRelease(sample);sample=NULL;
+        if(st){printf("decode error=%d index=%d flags=%u\n",(int)st,i,flags);break;}
+        if(i<29)sample=[o copyNextSampleBuffer];
+    }
+    OSStatus end=VTDecompressionSessionFinishDelayedFrames(session);
+    OSStatus wait=VTDecompressionSessionWaitForAsynchronousFrames(session);
+    CFTypeRef hw=NULL;
+    OSStatus prop=VTSessionCopyProperty(session,kVTDecompressionPropertyKey_UsingHardwareAcceleratedVideoDecoder,NULL,&hw);
+    int yes=!prop && hw && CFEqual(hw,kCFBooleanTrue);
+    if(hw)CFRelease(hw);
+    printf("usingHW=%d submitted=%d images=%d errors=%d format=%08x finish=%d wait=%d\n",yes,i,c.n,c.errors,c.format,(int)end,(int)wait);
+    VTDecompressionSessionInvalidate(session);CFRelease(session);[r cancelReading];
+    return !yes||i!=30||c.n!=30||c.errors||st||end||wait;
+}
+int main(){@autoreleasepool{
+    id<MTLDevice> dev=MTLCreateSystemDefaultDevice();
+    printf("metal=%s\n",dev?dev.name.UTF8String:"none");
+    int x=test(@"/System/Library/Desktop Pictures/.wallpapers/Tahoe Day/Tahoe Day.mov");
+    int y=test([@"~/Library/Application Support/com.apple.wallpaper/aerials/videos/C7AD3D0A-7EDF-412C-A237-B3C9D27381A1.mov" stringByExpandingTildeInPath]);
+    return x+2*y;
+}}

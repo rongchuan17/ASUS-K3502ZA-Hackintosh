@@ -1,0 +1,193 @@
+{
+  "mode": 12.0,
+  "buffers": 3.0,
+  "max_inflight": 1.0,
+  "dl_latency": 1.0,
+  "slack_periods": 2.0,
+  "sec": 30.0,
+  "wall": 1797253912.089543,
+  "media_to_wall": 1797253339.585078,
+  "max_fps": 120.0,
+  "period_ms": 8.3332,
+  "ticks_120hz": 3600.0,
+  "expected_60hz": 1800.0,
+  "submitted": 1773,
+  "coalesced_60hz_slots": 0.0,
+  "shown": 1771,
+  "valid_intervals": 1770.0,
+  "non_pos_intervals": 0.0,
+  "hit_2x": 1307,
+  "hit_valid_pct": 73.84,
+  "hit_expected_pct": 72.65,
+  "alt_3_1_pairs": 137,
+  "unsubmitted_or_dropped": 29.0,
+  "cb_errs": 0.0,
+  "dt_p50_ms": 16.666,
+  "dt_p95_ms": 25.019,
+  "dt_p99_ms": 33.353,
+  "dt_max_ms": 50.009,
+  "host_lag_p50_ms": 28.968,
+  "host_lag_p95_ms": 45.754,
+  "host_lag_p99_ms": 61.564,
+  "submit_lag_p50_ms": 28.644,
+  "submit_lag_p95_ms": 45.434,
+  "submit_lag_p99_ms": 56.357,
+  "drwait_p50_ms": 0.068,
+  "drwait_p95_ms": 0.161,
+  "pregpu_p50_ms": 4.042,
+  "pregpu_p95_ms": 10.354,
+  "pregpu_p99_ms": 18.225,
+  "pregpu_max_ms": 25.981,
+  "gpu_p95_ms": 0.007,
+  "positive_intervals": 1770,
+  "gt33_count": 51,
+  "max_missing_run": 2,
+  "draw_p95_ms": 0.162,
+  "draw_p99_ms": 5.26,
+  "gpu_p99_ms": 0.007,
+  "pf_even_p50_ms": 7.3,
+  "pf_odd_p50_ms": 7.33,
+  "worker_gpu_p50_ms": 2.219,
+  "worker_gpu_p99_ms": 2.542,
+  "worker_status_ok": true,
+  "worker_rows_match": true,
+  "tag": "heavy-1",
+  "load": "heavy",
+  "mode_arg": 12,
+  "seconds_arg": 30,
+  "probe_wall_start": 1797253911.481764,
+  "probe_wall_end": 1797253942.645003,
+  "kernel_health_deltas": {
+    "xe-rec-resets": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-rec-801-seen": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-gpu-reset-diag-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-nonbcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-bcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    }
+  },
+  "kernel_health_clean": true,
+  "engine_deltas": {
+    "xe-perf-rb-submits-rcs": 10565,
+    "xe-perf-rb-submits-ccs": 14806,
+    "xe-perf-rb-submits-bcs": 8915,
+    "xe-perf-rb-submits-vcs0": 0,
+    "xe-rcs-single-el-blocks": 10352,
+    "xe-fw-grace-hits": 25895,
+    "xe-fw-grace-misses": 535,
+    "xe-fw-grace-releases": 432,
+    "xe-fw-hold-render-ms": 40470,
+    "xe-fw-hold-media-ms": 0,
+    "xe-fw-hold-blitter-ms": 15450,
+    "xe-fw-expired-arm-clamps": 0,
+    "xe-fw-stale-wake-drops": 0,
+    "xe-fw-timer-armed": 0,
+    "xe-fw-active-submitters": 0,
+    "xe-fw-oldest-held-ms": -56
+  },
+  "csv": "heavy-1.csv",
+  "csv_sha256": "3f795e4cb65ebe4b316d34da4db8f4c1f326e459127c8912c38b66d15ad10e7e",
+  "sensors_before": {
+    "temps": {
+      "TC0P": 84.0,
+      "TC0D": 92.0,
+      "TCXC": 92.0
+    },
+    "rpm": 4152.0,
+    "cpu_ticks": [
+      106453,
+      55459,
+      520873,
+      0
+    ]
+  },
+  "sensors_after": {
+    "temps": {
+      "TC0P": 91.0,
+      "TC0D": 85.0,
+      "TCXC": 85.0
+    },
+    "rpm": 4144.0,
+    "cpu_ticks": [
+      108986,
+      57272,
+      565343,
+      0
+    ]
+  },
+  "ws_cpu_before_after": [
+    23.8,
+    13.0
+  ],
+  "ws_cpu_during_median": 23.85,
+  "tcxc_during_min_max": [
+    86.0,
+    93.0
+  ],
+  "top_procs_after": [
+    [
+      22.4,
+      "Codex (Aperitif)"
+    ],
+    [
+      13.0,
+      "WindowServer"
+    ],
+    [
+      6.8,
+      "Codex (Aperitif Renderer)"
+    ],
+    [
+      5.4,
+      "Python"
+    ],
+    [
+      0.5,
+      "taskgated"
+    ],
+    [
+      0.4,
+      "notifyd"
+    ],
+    [
+      0.4,
+      "fseventsd"
+    ],
+    [
+      0.4,
+      "logd"
+    ]
+  ],
+  "extra_bg_stdout": null,
+  "worker_batches": 14806,
+  "worker_ms_per_batch": 2.729,
+  "worker_errors": 0,
+  "worker_full_coverage": true,
+  "worker_csv": "heavy-1.worker.csv",
+  "worker_csv_sha256": "93c75e6a9a46ed3c9b6cc1a8d8f4ca054a869ba1b0ea2a43e0a1dcdc51dd0e2e",
+  "native_no_dyld": true,
+  "worker_actual_sec": 40.408
+}

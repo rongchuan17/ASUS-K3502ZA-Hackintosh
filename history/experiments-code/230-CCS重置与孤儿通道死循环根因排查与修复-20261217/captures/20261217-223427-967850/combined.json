@@ -1,0 +1,79 @@
+{
+  "samples": 139,
+  "errors": [
+    {
+      "at": "2026-12-17T22:38:19.269",
+      "ms": "2026-12-17T22:38:25.189",
+      "xe": {
+        "error": "TimeoutExpired"
+      }
+    }
+  ],
+  "first": "2026-12-17T22:35:03.741",
+  "end": "2026-12-17T22:42:15.442",
+  "peak": {
+    "rec-resets": 1,
+    "wake-timeout-count": 1,
+    "stranded-null-timeouts": 0,
+    "stranded-work-count": 0,
+    "ccs-resume-notifies": 0,
+    "ccs-duplicate-null": 0,
+    "ccs-timeout-repeated-mask": 0,
+    "ccs-synthetic-retire-blocked": 1,
+    "rec-sibrestores": 1,
+    "rec-sibreplays": 1,
+    "rec-pend-bankflip-skips": 1,
+    "gpu-reset-diag-count": 1
+  },
+  "endCCS": 20190,
+  "lastChange": "2026-12-17T22:41:44.656",
+  "snapshots": {
+    "gpu-reset-v1": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "ui-timeout-v1": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "timeout-stranded-diag-v1": [
+      0,
+      0,
+      0
+    ]
+  },
+  "logs": {
+    "GPURestartSkipped": 0,
+    "GPURestartBegin": 1,
+    "GPURestartEnd": 1,
+    "no channel associated": 0,
+    "synchronize timed out": 17,
+    "Signaling hardware error": 1,
+    "initial wait for 1 second expired": 43
+  },
+  "waits_after": {
+    "count": 42,
+    "first": [
+      [
+        "2026-12-17 22:38:27.886",
+        82905,
+        82904
+      ]
+    ],
+    "last": [
+      [
+        "2026-12-17 22:41:03.233",
+        88755,
+        88754
+      ]
+    ],
+    "unique": 42,
+    "all_gap_1": true
+  },
+  "sync_after": 14
+}

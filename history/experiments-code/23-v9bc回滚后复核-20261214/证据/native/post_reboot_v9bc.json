@@ -1,0 +1,2084 @@
+{
+  "schema": "v9bc-post-reboot-verification-v1",
+  "verified_at": "2026-12-14T21:09:48.642846",
+  "pre_reboot_boot_session": "66C6AC5B-E41B-4D08-8DD4-7074001E58D0",
+  "boot_session": "2319BD58-50D4-4388-A2A5-0D1AE8EB27C0",
+  "ambient_precheck": {
+    "power_source": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7798883)\t100%; charged; 0:00 remaining present: true",
+    "duration_s": 3.0,
+    "ws_cpu_samples": [
+      15.7,
+      11.0
+    ],
+    "ws_cpu_max": 15.7,
+    "rcs_per_s": 385.0,
+    "bcs_per_s": 355.67,
+    "ccs_per_s": 0.0,
+    "temps": {
+      "TC0P": 91.0,
+      "TC0D": 82.0,
+      "TCXC": 82.0
+    },
+    "rpm": 4144.0,
+    "top_procs_end": [
+      [
+        13.2,
+        "Codex (Aperitif)"
+      ],
+      [
+        11.0,
+        "WindowServer"
+      ],
+      [
+        8.2,
+        "Codex (Aperitif Renderer)"
+      ],
+      [
+        4.8,
+        "replicatord"
+      ],
+      [
+        3.0,
+        "runningboardd"
+      ],
+      [
+        2.6,
+        "logd"
+      ],
+      [
+        1.4,
+        "IPMenuBar"
+      ],
+      [
+        1.0,
+        "bluetoothd"
+      ]
+    ],
+    "health_before": {
+      "xe-rec-resets": 0,
+      "xe-rec-801-seen": 0,
+      "xe-wake-timeout-count": 0,
+      "xe-gpu-reset-diag-count": 0,
+      "xe-wake-nonbcs-timeout-count": 0,
+      "xe-wake-bcs-timeout-count": 0
+    },
+    "clean": false
+  },
+  "before_verify": {
+    "install_status": "PASS",
+    "install_details": {
+      "libv9mtlinitfix.dylib": {
+        "status": "MATCH",
+        "actual": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88",
+        "expected": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88"
+      },
+      "libxedrv.dylib": {
+        "status": "MATCH",
+        "actual": "67d85c2e2dff3d7c47cb12f18fc64534ba6197bc3a61196479be28da751a1f30",
+        "expected": "67d85c2e2dff3d7c47cb12f18fc64534ba6197bc3a61196479be28da751a1f30"
+      },
+      "libv9hdr10sync.dylib": {
+        "status": "MATCH",
+        "actual": "3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83",
+        "expected": "3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83"
+      },
+      "libv9av1_autoload.dylib": {
+        "status": "MATCH",
+        "actual": "39cad4a567cfc7ba46b67d312bd809d057c232d238e8d118324764dd186bf165",
+        "expected": "39cad4a567cfc7ba46b67d312bd809d057c232d238e8d118324764dd186bf165"
+      },
+      "libv9h264enc.dylib": {
+        "status": "MATCH",
+        "actual": "babfc91bea7612c913273498aca7f662d13303f76dbec06bec46120e985aa59f",
+        "expected": "babfc91bea7612c913273498aca7f662d13303f76dbec06bec46120e985aa59f"
+      },
+      "libv9hevcenc.dylib": {
+        "status": "MATCH",
+        "actual": "9536591fcff485b48feb3bfc5c073973b0e51ab7f7fb5725d7aed954c121e07a",
+        "expected": "9536591fcff485b48feb3bfc5c073973b0e51ab7f7fb5725d7aed954c121e07a"
+      }
+    },
+    "efi_status": {
+      "status": "UNVERIFIED_EFI_NOT_CHECKED",
+      "reason": "No --efi-oc supplied"
+    },
+    "runtime_status": "PASS",
+    "graphics_status": "RUNTIME_CLEAN_FUNC_UNVERIFIED",
+    "sleep_status": "UNVERIFIED_NO_SLEEP_IN_BOOT",
+    "shutdown_status": "UNVERIFIED_REQUIRES_REBOOT_CYCLE",
+    "runtime_details": {
+      "boot_sec": 1797253340,
+      "boot_session": "2319BD58-50D4-4388-A2A5-0D1AE8EB27C0",
+      "kmutil_line": "74    0 0xffffff8006573000 0x1a3000   0x1a3000   com.StezzaPilot.NootedGreen (1.0.0) BE82D66A-1FD6-3D10-8731-E5B1FBA61479 <56 19 9 7 6 3 2 1>",
+      "loaded_uuid": "BE82D66A-1FD6-3D10-8731-E5B1FBA61479",
+      "build_tag": "v9bc-vdboxwa-postcb-ambdiag",
+      "expected_build_tag": "v9bc-vdboxwa-postcb-ambdiag",
+      "console_output_black": "armed-v2-csc-hold",
+      "console_shutdown_marker": "armed",
+      "zero_counters": {
+        "xe-rec-resets": 0,
+        "xe-rec-801-seen": 0,
+        "xe-wake-nonbcs-timeout-count": 0,
+        "xe-wake-bcs-timeout-count": 0,
+        "xe-wake-timeout-count": 0,
+        "xe-gpu-reset-diag-count": 0,
+        "xe-fwack-timeouts": 0,
+        "xe-fwack-req-timeouts": 0,
+        "xe-boot-fw-ack-timeouts": 0,
+        "xe-csb-invalid-bank-guards": 0
+      },
+      "missing_critical_keys": [],
+      "nonzero_critical_keys": {},
+      "wake_epoch": 0,
+      "wake_5000_count": 1,
+      "wake_5001_count": 1,
+      "reports": {
+        "current_boot": [],
+        "dedup_current_boot": [],
+        "merged_companions": [],
+        "historical": [
+          {
+            "file": "Kernel_2026-12-07-115314_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-07-115314_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796697569.0072224,
+            "event_epoch": 1796615594.0,
+            "event_time_str": "Mon Dec  7 11:53:14 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-07-115450_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-07-115450_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796697569.7969828,
+            "event_epoch": 1796615690.0,
+            "event_time_str": "Mon Dec  7 11:54:50 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-07-145109_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-07-145109_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796697598.0715833,
+            "event_epoch": 1796626269.0,
+            "event_time_str": "Mon Dec  7 14:51:09 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-08-130345_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-08-130345_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796783096.4208932,
+            "event_epoch": 1796706225.0,
+            "event_time_str": "Tue Dec  8 13:03:45 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-09-104132_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-09-104132_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796829791.9291532,
+            "event_epoch": 1796784092.0,
+            "event_time_str": "Wed Dec  9 10:41:32 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-115025_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-115025_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916224.6130066,
+            "event_epoch": 1796874625.0,
+            "event_time_str": "Thu Dec 10 11:50:25 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-115156_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-115156_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916192.3024058,
+            "event_epoch": 1796874716.0,
+            "event_time_str": "Thu Dec 10 11:51:56 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-115313_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-115313_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916224.6114676,
+            "event_epoch": 1796874793.0,
+            "event_time_str": "Thu Dec 10 11:53:13 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-115849_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-115849_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916209.9775553,
+            "event_epoch": 1796875129.0,
+            "event_time_str": "Thu Dec 10 11:58:49 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-145807_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-145807_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916192.2974954,
+            "event_epoch": 1796885887.0,
+            "event_time_str": "Thu Dec 10 14:58:07 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "803",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-11-112019_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-11-112019_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797005203.2673233,
+            "event_epoch": 1796959219.0,
+            "event_time_str": "Fri Dec 11 11:20:19 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "803",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-11-160456_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-11-160456_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797005217.3992524,
+            "event_epoch": 1796976296.0,
+            "event_time_str": "Fri Dec 11 16:04:56 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-11-172603_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-11-172603_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797005203.2140431,
+            "event_epoch": 1796981163.0,
+            "event_time_str": "Fri Dec 11 17:26:03 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-13-163356_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-13-163356_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797175427.2587197,
+            "event_epoch": 1797150836.0,
+            "event_time_str": "Sun Dec 13 16:33:56 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-13-163749_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-13-163749_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797175427.2575088,
+            "event_epoch": 1797151069.0,
+            "event_time_str": "Sun Dec 13 16:37:49 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-13-203037_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-13-203037_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797175418.4223735,
+            "event_epoch": 1797165037.0,
+            "event_time_str": "Sun Dec 13 20:30:37 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-14-000218_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-14-000218_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797177738.3590539,
+            "event_epoch": 1797177738.0,
+            "event_time_str": "Mon Dec 14 00:02:18 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-14-013021_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-14-013021_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797183021.864179,
+            "event_epoch": 1797183021.0,
+            "event_time_str": "Mon Dec 14 01:30:21 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-14-141837_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-14-141837_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797229117.96952,
+            "event_epoch": 1797229117.0,
+            "event_time_str": "Mon Dec 14 14:18:37 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-14-181832_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-14-181832_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797243512.7945845,
+            "event_epoch": 1797243512.0,
+            "event_time_str": "Mon Dec 14 18:18:32 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-07-115605_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-07-115605_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796697568.8023496,
+            "event_epoch": 1796615753.956,
+            "event_time_str": "2026-12-07 11:55:53.956 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-07-185105_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-07-185105_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796697569.9467716,
+            "event_epoch": 1796640646.504,
+            "event_time_str": "2026-12-07 18:50:46.504 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-07-185139_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-07-185139_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796697597.9688332,
+            "event_epoch": 1796640686.504,
+            "event_time_str": "2026-12-07 18:51:26.504 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-09-205817_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-09-205817_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796829791.9201913,
+            "event_epoch": 1796821081.353,
+            "event_time_str": "2026-12-09 20:58:01.353 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-10-150054_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-10-150054_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796916197.5798368,
+            "event_epoch": 1796886039.347,
+            "event_time_str": "2026-12-10 15:00:39.347 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-10-150131_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-10-150131_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796916192.302971,
+            "event_epoch": 1796886079.349,
+            "event_time_str": "2026-12-10 15:01:19.349 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-10-200350_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-10-200350_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796916197.5274155,
+            "event_epoch": 1796904215.546,
+            "event_time_str": "2026-12-10 20:03:35.546 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-10-200426_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-10-200426_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796916205.484667,
+            "event_epoch": 1796904255.547,
+            "event_time_str": "2026-12-10 20:04:15.547 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-11-123148_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-11-123148_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1797005209.1537726,
+            "event_epoch": 1796963494.599,
+            "event_time_str": "2026-12-11 12:31:34.599 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          }
+        ],
+        "rewritten_historical": [],
+        "unverified": []
+      },
+      "runtime_status": "PASS",
+      "sleep_status": "UNVERIFIED_NO_SLEEP_IN_BOOT",
+      "shutdown_status": "UNVERIFIED_REQUIRES_REBOOT_CYCLE"
+    }
+  },
+  "ioreg_v9bc_before": {
+    "xe-rec-resets": 0,
+    "xe-rec-801-seen": 0,
+    "xe-wake-nonbcs-timeout-count": 0,
+    "xe-wake-bcs-timeout-count": 0,
+    "xe-wake-timeout-count": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fwack-req-timeouts": 0,
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-csb-invalid-bank-guards": 0,
+    "xe-wa-boot-applicable": 7680,
+    "xe-wa-boot-satisfied": 3072,
+    "xe-wa-boot-attempted": 4608,
+    "xe-wa-boot-verified": 0,
+    "xe-wa-boot-unverifiable": 4608,
+    "xe-wa-boot-cg-banks": 51,
+    "xe-wa-boot-reasons": 1134869,
+    "xe-wa-boot-9424-pre": -2,
+    "xe-wa-boot-9424-post": -2,
+    "xe-wa-boot-cg0-post": 4194304,
+    "xe-wa-boot-cg1-post": 4194304,
+    "xe-wa-boot-cg2-post": 0,
+    "xe-wa-boot-vdbox-fuse": 917754,
+    "xe-wa-boot-fw-ack-mask": 15,
+    "xe-wa-rec-applicable": 0,
+    "xe-wa-rec-satisfied": 0,
+    "xe-wa-rec-attempted": 0,
+    "xe-wa-rec-verified": 0,
+    "xe-wa-rec-unverifiable": 0,
+    "xe-wa-rec-reasons": 0,
+    "xe-rec-801-post-resubmit-ok": 0,
+    "xe-rec-rcs-post-cb-ok": 0,
+    "xe-rec-801-post-cb-ok": 0,
+    "xe-rec-801-post-cb-pending": 0,
+    "xe-rec-801-post-cb-latency-us": 0,
+    "xe-rec-801-post-work-ok": 0,
+    "xe-wake-epoch": 0,
+    "xe-wake-5000-count": 1,
+    "xe-wake-5001-count": 1,
+    "xe-perf-rb-submits-rcs": 42469,
+    "xe-perf-rb-submits-ccs": 1011,
+    "xe-perf-rb-submits-bcs": 39496,
+    "xe-perf-rb-submits-vcs0": 22,
+    "xe-rcs-single-el-blocks": 38634,
+    "xe-fw-grace-hits": 63815,
+    "xe-fw-grace-misses": 4717,
+    "xe-fw-grace-releases": 3928,
+    "xe-fw-hold-render-ms": 103627,
+    "xe-fw-hold-media-ms": 144,
+    "xe-fw-hold-blitter-ms": 63589,
+    "xe-fw-expired-arm-clamps": 0,
+    "xe-fw-stale-wake-drops": 0,
+    "xe-fw-timer-armed": 1,
+    "xe-fw-active-submitters": 0,
+    "xe-fw-oldest-held-ms": 28
+  },
+  "part_a_native_regression": {
+    "total": 19,
+    "passed": 19,
+    "failures": [],
+    "results": [
+      {
+        "name": "res_r15_5rounds_105w",
+        "rc": 0,
+        "ok": true,
+        "note": "windows=105 bad_lt16=0 px_bad=0"
+      },
+      {
+        "name": "test_p202_resource_sync",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_v410_sync_edges",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_v411_resources_extended",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_v411_clear_extended",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_v24_mipmap_full",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "guard49",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "edges",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "managed",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_hdr10_xq_syphon_v46",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "depth:D32-65",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "depth:D32S8-65",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "depth:D32-load",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "depth:D32S8-split",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "stencil:d32s8",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "stencil:split",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "stencil:post",
+        "rc": 0,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "video:av1-1080p-8bit",
+        "rc": 0,
+        "ok": true,
+        "note": "frames=60/60 hw=True ref_match=True"
+      },
+      {
+        "name": "video:av1-4k-10bit",
+        "rc": 0,
+        "ok": true,
+        "note": "frames=15/15 hw=True ref_match=True"
+      }
+    ]
+  },
+  "part_a_extra_v9bc": {
+    "p203_sync_recovery": {
+      "rc": 0,
+      "ok": true,
+      "metrics": {
+        "baseline_normal_ok": 36.0,
+        "baseline_normal_avg_us": 33.0,
+        "p1_bypass": 0.0,
+        "p1_bypass_ns": 0.0,
+        "cooldown_noncrit_throt": 400.0,
+        "cooldown_crit_bypass": 40.0,
+        "cooldown_crit_bypass_avg_us": 29.0,
+        "p2_normal_delta": 0.0,
+        "p2_normal_ns_delta": 0.0,
+        "recovery_normal_ok": 48.0,
+        "recovery_normal_avg_us": 35.0,
+        "recovery_bypass_avg_us": 0.0,
+        "recovery_noncrit_throt": 0.0,
+        "sync_failed": 0.0,
+        "px_err": 0.0,
+        "cb_err": 0.0
+      },
+      "stdout": "P203_RECOVERY_V2 baseline_normal_ok=36 baseline_normal_avg_us=33 p1_bypass=0 p1_bypass_ns=0 cooldown_noncrit_throt=400 cooldown_crit_bypass=40 cooldown_crit_bypass_avg_us=29 p2_normal_delta=0 p2_normal_ns_delta=0 recovery_normal_ok=48 recovery_normal_avg_us=35 recovery_bypass_avg_us=0 recovery_noncrit_throt=0 sync_failed=0 px_err=0 cb_err=0"
+    },
+    "p104_gen_workload_v3": {
+      "rc": 0,
+      "ok": true,
+      "boot_session": "2319BD58-50D4-4388-A2A5-0D1AE8EB27C0",
+      "metrics": {
+        "boot": 2319.0,
+        "boot_matched": 1.0,
+        "counters_valid": 1.0,
+        "bg_queues": 4.0,
+        "depth": 4.0,
+        "bg_draws": 2880.0,
+        "elapsed_ms": 1431.62,
+        "fg_frames": 380.0,
+        "cb_checked": 3260.0,
+        "cb_expected": 3260.0,
+        "cb_exact": 1.0,
+        "p50_ms": 3.314,
+        "p95_ms": 4.575,
+        "p99_ms": 21.981,
+        "max_ms": 28.214,
+        "reset_delta": 0.0,
+        "rec801_delta": 0.0,
+        "diag_delta": 0.0,
+        "wake_to_delta": 0.0,
+        "kernel_clean": 1.0,
+        "errors": 0.0
+      },
+      "stdout": "P104_GEN_V3 boot=2319BD58-50D4-4388-A2A5-0D1AE8EB27C0 boot_matched=1 counters_valid=1 bg_queues=4 depth=4 bg_draws=2880 elapsed_ms=1431.62 fg_frames=380 cb_checked=3260 cb_expected=3260 cb_exact=1 p50_ms=3.314 p95_ms=4.575 p99_ms=21.981 max_ms=28.214 reset_delta=0 rec801_delta=0 diag_delta=0 wake_to_delta=0 kernel_clean=1 errors=0"
+    },
+    "all_passed": true
+  },
+  "part_b_native_cadence": {
+    "rounds": [
+      {
+        "mode": 12.0,
+        "buffers": 3.0,
+        "max_inflight": 1.0,
+        "dl_latency": 1.0,
+        "slack_periods": 2.0,
+        "sec": 30.0,
+        "wall": 1797253631.387357,
+        "media_to_wall": 1797253339.585062,
+        "max_fps": 120.0,
+        "period_ms": 8.3332,
+        "ticks_120hz": 3600.0,
+        "expected_60hz": 1800.0,
+        "submitted": 1800,
+        "coalesced_60hz_slots": 0.0,
+        "shown": 1798,
+        "valid_intervals": 1797.0,
+        "non_pos_intervals": 0.0,
+        "hit_2x": 1577,
+        "hit_valid_pct": 87.76,
+        "hit_expected_pct": 87.66,
+        "alt_3_1_pairs": 85,
+        "unsubmitted_or_dropped": 2.0,
+        "cb_errs": 0.0,
+        "dt_p50_ms": 16.666,
+        "dt_p95_ms": 24.969,
+        "dt_p99_ms": 25.056,
+        "dt_max_ms": 33.424,
+        "host_lag_p50_ms": 28.892,
+        "host_lag_p95_ms": 36.517,
+        "host_lag_p99_ms": 37.403,
+        "submit_lag_p50_ms": 28.452,
+        "submit_lag_p95_ms": 36.015,
+        "submit_lag_p99_ms": 37.119,
+        "drwait_p50_ms": 0.082,
+        "drwait_p95_ms": 0.175,
+        "pregpu_p50_ms": 0.271,
+        "pregpu_p95_ms": 2.522,
+        "pregpu_p99_ms": 3.943,
+        "pregpu_max_ms": 6.884,
+        "gpu_p95_ms": 0.0042,
+        "positive_intervals": 1797,
+        "gt33_count": 4,
+        "max_missing_run": 2,
+        "draw_p95_ms": 0.176,
+        "draw_p99_ms": 0.228,
+        "gpu_p99_ms": 0.028,
+        "pf_even_p50_ms": 3.69,
+        "pf_odd_p50_ms": 3.62,
+        "tag": "native-quiet-r1",
+        "load": "quiet",
+        "mode_arg": 12,
+        "seconds_arg": 30.0,
+        "probe_wall_start": 1797253630.6469178,
+        "probe_wall_end": 1797253661.9283662,
+        "kernel_health_deltas": {
+          "xe-rec-resets": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-rec-801-seen": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-gpu-reset-diag-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-nonbcs-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-bcs-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "kernel_health_clean": true,
+        "engine_deltas": {
+          "xe-perf-rb-submits-rcs": 9320,
+          "xe-perf-rb-submits-ccs": 0,
+          "xe-perf-rb-submits-bcs": 5749,
+          "xe-perf-rb-submits-vcs0": 0,
+          "xe-rcs-single-el-blocks": 8906,
+          "xe-fw-grace-hits": 12707,
+          "xe-fw-grace-misses": 372,
+          "xe-fw-grace-releases": 365,
+          "xe-fw-hold-render-ms": 32412,
+          "xe-fw-hold-media-ms": 0,
+          "xe-fw-hold-blitter-ms": 9052,
+          "xe-fw-expired-arm-clamps": 0,
+          "xe-fw-stale-wake-drops": 0,
+          "xe-fw-timer-armed": 0,
+          "xe-fw-active-submitters": 0,
+          "xe-fw-oldest-held-ms": -878
+        },
+        "csv": "native-quiet-r1.csv",
+        "csv_sha256": "0fd76e00c6049d6b0ac111cce8a66a9e5a63ab4577cb19edf43429960be6ab07",
+        "sensors_before": {
+          "temps": {
+            "TC0P": 92.0,
+            "TC0D": 90.0,
+            "TCXC": 90.0
+          },
+          "rpm": 4152.0,
+          "cpu_ticks": [
+            76758,
+            39288,
+            231699,
+            0
+          ]
+        },
+        "sensors_after": {
+          "temps": {
+            "TC0P": 79.0,
+            "TC0D": 84.0,
+            "TCXC": 84.0
+          },
+          "rpm": 4152.0,
+          "cpu_ticks": [
+            78611,
+            40465,
+            266303,
+            0
+          ]
+        },
+        "ws_cpu_before_after": [
+          25.4,
+          15.7
+        ],
+        "ws_cpu_during_median": 29.8,
+        "tcxc_during_min_max": [
+          82.0,
+          92.0
+        ],
+        "top_procs_after": [
+          [
+            27.3,
+            "ChatGPT"
+          ],
+          [
+            23.4,
+            "Codex (Aperitif Renderer)"
+          ],
+          [
+            22.0,
+            "Spotlight"
+          ],
+          [
+            15.7,
+            "WindowServer"
+          ],
+          [
+            13.7,
+            "codex"
+          ],
+          [
+            12.8,
+            "BiomeAgent"
+          ],
+          [
+            11.4,
+            "Python"
+          ],
+          [
+            7.5,
+            "com.apple.weather.menu"
+          ]
+        ],
+        "extra_bg_stdout": null,
+        "native_no_dyld": true
+      },
+      {
+        "mode": 12.0,
+        "buffers": 3.0,
+        "max_inflight": 1.0,
+        "dl_latency": 1.0,
+        "slack_periods": 2.0,
+        "sec": 30.0,
+        "wall": 1797253663.862903,
+        "media_to_wall": 1797253339.585073,
+        "max_fps": 120.0,
+        "period_ms": 8.3332,
+        "ticks_120hz": 3600.0,
+        "expected_60hz": 1800.0,
+        "submitted": 1771,
+        "coalesced_60hz_slots": 0.0,
+        "shown": 1770,
+        "valid_intervals": 1769.0,
+        "non_pos_intervals": 0.0,
+        "hit_2x": 1407,
+        "hit_valid_pct": 79.54,
+        "hit_expected_pct": 78.21,
+        "alt_3_1_pairs": 100,
+        "unsubmitted_or_dropped": 30.0,
+        "cb_errs": 0.0,
+        "dt_p50_ms": 16.666,
+        "dt_p95_ms": 25.012,
+        "dt_p99_ms": 33.355,
+        "dt_max_ms": 50.019,
+        "host_lag_p50_ms": 28.964,
+        "host_lag_p95_ms": 45.607,
+        "host_lag_p99_ms": 61.409,
+        "submit_lag_p50_ms": 28.649,
+        "submit_lag_p95_ms": 45.233,
+        "submit_lag_p99_ms": 53.992,
+        "drwait_p50_ms": 0.072,
+        "drwait_p95_ms": 0.144,
+        "pregpu_p50_ms": 3.215,
+        "pregpu_p95_ms": 10.39,
+        "pregpu_p99_ms": 18.284,
+        "pregpu_max_ms": 29.737,
+        "gpu_p95_ms": 0.0068,
+        "positive_intervals": 1769,
+        "gt33_count": 42,
+        "max_missing_run": 1,
+        "draw_p95_ms": 0.144,
+        "draw_p99_ms": 4.898,
+        "gpu_p99_ms": 0.007,
+        "pf_even_p50_ms": 7.39,
+        "pf_odd_p50_ms": 7.38,
+        "worker_gpu_p50_ms": 2.179,
+        "worker_gpu_p99_ms": 2.39,
+        "worker_status_ok": true,
+        "worker_rows_match": true,
+        "tag": "native-heavy-r1",
+        "load": "heavy",
+        "mode_arg": 12,
+        "seconds_arg": 30.0,
+        "probe_wall_start": 1797253662.938455,
+        "probe_wall_end": 1797253694.4056,
+        "kernel_health_deltas": {
+          "xe-rec-resets": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-rec-801-seen": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-gpu-reset-diag-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-nonbcs-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-bcs-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "kernel_health_clean": true,
+        "engine_deltas": {
+          "xe-perf-rb-submits-rcs": 8868,
+          "xe-perf-rb-submits-ccs": 15709,
+          "xe-perf-rb-submits-bcs": 6857,
+          "xe-perf-rb-submits-vcs0": 0,
+          "xe-rcs-single-el-blocks": 8759,
+          "xe-fw-grace-hits": 23121,
+          "xe-fw-grace-misses": 274,
+          "xe-fw-grace-releases": 232,
+          "xe-fw-hold-render-ms": 37473,
+          "xe-fw-hold-media-ms": 0,
+          "xe-fw-hold-blitter-ms": 11660,
+          "xe-fw-expired-arm-clamps": 0,
+          "xe-fw-stale-wake-drops": 0,
+          "xe-fw-timer-armed": 0,
+          "xe-fw-active-submitters": 0,
+          "xe-fw-oldest-held-ms": 2009
+        },
+        "csv": "native-heavy-r1.csv",
+        "csv_sha256": "be8cb7bed645f0408796c9e18246a030c4e75d82429b0adcaf994e8532f5526c",
+        "sensors_before": {
+          "temps": {
+            "TC0P": 79.0,
+            "TC0D": 77.0,
+            "TCXC": 77.0
+          },
+          "rpm": 4152.0,
+          "cpu_ticks": [
+            78692,
+            40502,
+            266554,
+            0
+          ]
+        },
+        "sensors_after": {
+          "temps": {
+            "TC0P": 91.0,
+            "TC0D": 79.0,
+            "TCXC": 79.0
+          },
+          "rpm": 4152.0,
+          "cpu_ticks": [
+            81369,
+            42353,
+            310708,
+            0
+          ]
+        },
+        "ws_cpu_before_after": [
+          13.9,
+          24.6
+        ],
+        "ws_cpu_during_median": 24.4,
+        "tcxc_during_min_max": [
+          69.0,
+          93.0
+        ],
+        "top_procs_after": [
+          [
+            115.9,
+            "duetexpertd"
+          ],
+          [
+            47.3,
+            "Codex (Aperitif)"
+          ],
+          [
+            24.6,
+            "WindowServer"
+          ],
+          [
+            10.3,
+            "Codex (Aperitif Renderer)"
+          ],
+          [
+            2.5,
+            "logd"
+          ],
+          [
+            0.8,
+            "fseventsd"
+          ],
+          [
+            0.8,
+            "kbl_helper"
+          ],
+          [
+            0.4,
+            "locationd"
+          ]
+        ],
+        "extra_bg_stdout": null,
+        "worker_batches": 15888,
+        "worker_ms_per_batch": 2.543,
+        "worker_errors": 0,
+        "worker_full_coverage": true,
+        "worker_csv": "native-heavy-r1.worker.csv",
+        "worker_csv_sha256": "ea5a3fe049c998f3a0e5ba0e40f1bba4cfe89948e547c76b3458ef5f3644fb8c",
+        "native_no_dyld": true,
+        "worker_actual_sec": 40.409
+      },
+      {
+        "mode": 12.0,
+        "buffers": 3.0,
+        "max_inflight": 1.0,
+        "dl_latency": 1.0,
+        "slack_periods": 2.0,
+        "sec": 30.0,
+        "wall": 1797253704.632867,
+        "media_to_wall": 1797253339.585078,
+        "max_fps": 120.0,
+        "period_ms": 8.3332,
+        "ticks_120hz": 3600.0,
+        "expected_60hz": 1800.0,
+        "submitted": 1796,
+        "coalesced_60hz_slots": 0.0,
+        "shown": 1794,
+        "valid_intervals": 1793.0,
+        "non_pos_intervals": 0.0,
+        "hit_2x": 1253,
+        "hit_valid_pct": 69.88,
+        "hit_expected_pct": 69.65,
+        "alt_3_1_pairs": 189,
+        "unsubmitted_or_dropped": 6.0,
+        "cb_errs": 0.0,
+        "dt_p50_ms": 16.666,
+        "dt_p95_ms": 25.017,
+        "dt_p99_ms": 33.332,
+        "dt_max_ms": 49.97,
+        "host_lag_p50_ms": 20.531,
+        "host_lag_p95_ms": 37.226,
+        "host_lag_p99_ms": 53.693,
+        "submit_lag_p50_ms": 20.212,
+        "submit_lag_p95_ms": 36.868,
+        "submit_lag_p99_ms": 52.822,
+        "drwait_p50_ms": 0.07,
+        "drwait_p95_ms": 0.153,
+        "pregpu_p50_ms": 4.342,
+        "pregpu_p95_ms": 9.784,
+        "pregpu_p99_ms": 12.804,
+        "pregpu_max_ms": 19.949,
+        "gpu_p95_ms": 0.0069,
+        "positive_intervals": 1793,
+        "gt33_count": 24,
+        "max_missing_run": 2,
+        "draw_p95_ms": 0.153,
+        "draw_p99_ms": 0.301,
+        "gpu_p99_ms": 0.008,
+        "pf_even_p50_ms": 8.66,
+        "pf_odd_p50_ms": 8.79,
+        "worker_gpu_p50_ms": 2.18,
+        "worker_gpu_p99_ms": 2.353,
+        "worker_status_ok": true,
+        "worker_rows_match": true,
+        "tag": "native-heavy-r2",
+        "load": "heavy",
+        "mode_arg": 12,
+        "seconds_arg": 30.0,
+        "probe_wall_start": 1797253704.0411332,
+        "probe_wall_end": 1797253735.1907468,
+        "kernel_health_deltas": {
+          "xe-rec-resets": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-rec-801-seen": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-gpu-reset-diag-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-nonbcs-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-bcs-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "kernel_health_clean": true,
+        "engine_deltas": {
+          "xe-perf-rb-submits-rcs": 8687,
+          "xe-perf-rb-submits-ccs": 15826,
+          "xe-perf-rb-submits-bcs": 6775,
+          "xe-perf-rb-submits-vcs0": 0,
+          "xe-rcs-single-el-blocks": 8655,
+          "xe-fw-grace-hits": 22838,
+          "xe-fw-grace-misses": 293,
+          "xe-fw-grace-releases": 249,
+          "xe-fw-hold-render-ms": 38241,
+          "xe-fw-hold-media-ms": 0,
+          "xe-fw-hold-blitter-ms": 11644,
+          "xe-fw-expired-arm-clamps": 0,
+          "xe-fw-stale-wake-drops": 0,
+          "xe-fw-timer-armed": 1,
+          "xe-fw-active-submitters": 0,
+          "xe-fw-oldest-held-ms": 1203
+        },
+        "csv": "native-heavy-r2.csv",
+        "csv_sha256": "81d8c3853bbbebb8ee91f4bedafb697d20b1468f8ee191b0258beada3eda416f",
+        "sensors_before": {
+          "temps": {
+            "TC0P": 91.0,
+            "TC0D": 93.0,
+            "TCXC": 93.0
+          },
+          "rpm": 4152.0,
+          "cpu_ticks": [
+            81449,
+            42376,
+            311088,
+            0
+          ]
+        },
+        "sensors_after": {
+          "temps": {
+            "TC0P": 92.0,
+            "TC0D": 85.0,
+            "TCXC": 85.0
+          },
+          "rpm": 4144.0,
+          "cpu_ticks": [
+            85442,
+            44267,
+            353861,
+            0
+          ]
+        },
+        "ws_cpu_before_after": [
+          4.4,
+          17.9
+        ],
+        "ws_cpu_during_median": 20.25,
+        "tcxc_during_min_max": [
+          90.0,
+          93.0
+        ],
+        "top_procs_after": [
+          [
+            27.2,
+            "NotificationCenter"
+          ],
+          [
+            17.9,
+            "WindowServer"
+          ],
+          [
+            10.3,
+            "logd"
+          ],
+          [
+            7.7,
+            "Codex (Aperitif)"
+          ],
+          [
+            6.1,
+            "chronod"
+          ],
+          [
+            5.7,
+            "BatteriesAvocadoWidgetExtension"
+          ],
+          [
+            4.4,
+            "Codex (Aperitif Renderer)"
+          ],
+          [
+            4.1,
+            "extensionkitservice"
+          ]
+        ],
+        "extra_bg_stdout": null,
+        "worker_batches": 16134,
+        "worker_ms_per_batch": 2.504,
+        "worker_errors": 0,
+        "worker_full_coverage": true,
+        "worker_csv": "native-heavy-r2.worker.csv",
+        "worker_csv_sha256": "03636c5587126a2b3d18518ac4887dff14528e86a4e7ea25c500d46906da9cea",
+        "native_no_dyld": true,
+        "worker_actual_sec": 40.407
+      },
+      {
+        "mode": 12.0,
+        "buffers": 3.0,
+        "max_inflight": 1.0,
+        "dl_latency": 1.0,
+        "slack_periods": 2.0,
+        "sec": 30.0,
+        "wall": 1797253746.105899,
+        "media_to_wall": 1797253339.585078,
+        "max_fps": 120.0,
+        "period_ms": 8.3332,
+        "ticks_120hz": 3599.0,
+        "expected_60hz": 1800.0,
+        "submitted": 1768,
+        "coalesced_60hz_slots": 0.0,
+        "shown": 1767,
+        "valid_intervals": 1766.0,
+        "non_pos_intervals": 0.0,
+        "hit_2x": 1432,
+        "hit_valid_pct": 81.09,
+        "hit_expected_pct": 79.6,
+        "alt_3_1_pairs": 90,
+        "unsubmitted_or_dropped": 33.0,
+        "cb_errs": 0.0,
+        "dt_p50_ms": 16.667,
+        "dt_p95_ms": 25.009,
+        "dt_p99_ms": 33.345,
+        "dt_max_ms": 50.003,
+        "host_lag_p50_ms": 29.099,
+        "host_lag_p95_ms": 45.529,
+        "host_lag_p99_ms": 53.937,
+        "submit_lag_p50_ms": 28.796,
+        "submit_lag_p95_ms": 45.08,
+        "submit_lag_p99_ms": 53.485,
+        "drwait_p50_ms": 0.073,
+        "drwait_p95_ms": 0.136,
+        "pregpu_p50_ms": 3.061,
+        "pregpu_p95_ms": 9.779,
+        "pregpu_p99_ms": 19.761,
+        "pregpu_max_ms": 28.244,
+        "gpu_p95_ms": 0.0067,
+        "positive_intervals": 1766,
+        "gt33_count": 39,
+        "max_missing_run": 1,
+        "draw_p95_ms": 0.136,
+        "draw_p99_ms": 0.237,
+        "gpu_p99_ms": 0.007,
+        "pf_even_p50_ms": 7.37,
+        "pf_odd_p50_ms": 7.38,
+        "worker_gpu_p50_ms": 2.179,
+        "worker_gpu_p99_ms": 2.348,
+        "worker_status_ok": true,
+        "worker_rows_match": true,
+        "tag": "native-heavy-r3",
+        "load": "heavy",
+        "mode_arg": 12,
+        "seconds_arg": 30.0,
+        "probe_wall_start": 1797253745.473875,
+        "probe_wall_end": 1797253776.651032,
+        "kernel_health_deltas": {
+          "xe-rec-resets": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-rec-801-seen": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-gpu-reset-diag-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-nonbcs-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "xe-wake-bcs-timeout-count": {
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "kernel_health_clean": true,
+        "engine_deltas": {
+          "xe-perf-rb-submits-rcs": 9124,
+          "xe-perf-rb-submits-ccs": 16345,
+          "xe-perf-rb-submits-bcs": 7203,
+          "xe-perf-rb-submits-vcs0": 0,
+          "xe-rcs-single-el-blocks": 9051,
+          "xe-fw-grace-hits": 23999,
+          "xe-fw-grace-misses": 319,
+          "xe-fw-grace-releases": 279,
+          "xe-fw-hold-render-ms": 40776,
+          "xe-fw-hold-media-ms": 0,
+          "xe-fw-hold-blitter-ms": 12209,
+          "xe-fw-expired-arm-clamps": 0,
+          "xe-fw-stale-wake-drops": 0,
+          "xe-fw-timer-armed": 0,
+          "xe-fw-active-submitters": 0,
+          "xe-fw-oldest-held-ms": 0
+        },
+        "csv": "native-heavy-r3.csv",
+        "csv_sha256": "91728ada25419ba0ec2e9b16f58f3a500a05d07bc359c066b0e2545a3ce5cb31",
+        "sensors_before": {
+          "temps": {
+            "TC0P": 87.0,
+            "TC0D": 93.0,
+            "TCXC": 93.0
+          },
+          "rpm": 4144.0,
+          "cpu_ticks": [
+            85549,
+            44325,
+            354454,
+            0
+          ]
+        },
+        "sensors_after": {
+          "temps": {
+            "TC0P": 90.0,
+            "TC0D": 75.0,
+            "TCXC": 75.0
+          },
+          "rpm": 4144.0,
+          "cpu_ticks": [
+            87860,
+            45998,
+            399278,
+            0
+          ]
+        },
+        "ws_cpu_before_after": [
+          50.1,
+          0.1
+        ],
+        "ws_cpu_during_median": 28.55,
+        "tcxc_during_min_max": [
+          92.0,
+          94.0
+        ],
+        "top_procs_after": [
+          [
+            0.4,
+            "ASUS指纹解锁"
+          ],
+          [
+            0.3,
+            "fseventsd"
+          ]
+        ],
+        "extra_bg_stdout": null,
+        "worker_batches": 16345,
+        "worker_ms_per_batch": 2.472,
+        "worker_errors": 0,
+        "worker_full_coverage": true,
+        "worker_csv": "native-heavy-r3.worker.csv",
+        "worker_csv_sha256": "bbf9f801a848737b8e99c115547029a89a2bd4034a00b801c25f46763315f678",
+        "native_no_dyld": true,
+        "worker_actual_sec": 40.407
+      }
+    ],
+    "heavy_rcs_submits": [
+      8868,
+      8687,
+      9124
+    ],
+    "heavy_hit_valid_pcts": [
+      79.54,
+      69.88,
+      81.09
+    ]
+  },
+  "after_verify": {
+    "install_status": "PASS",
+    "install_details": {
+      "libv9mtlinitfix.dylib": {
+        "status": "MATCH",
+        "actual": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88",
+        "expected": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88"
+      },
+      "libxedrv.dylib": {
+        "status": "MATCH",
+        "actual": "67d85c2e2dff3d7c47cb12f18fc64534ba6197bc3a61196479be28da751a1f30",
+        "expected": "67d85c2e2dff3d7c47cb12f18fc64534ba6197bc3a61196479be28da751a1f30"
+      },
+      "libv9hdr10sync.dylib": {
+        "status": "MATCH",
+        "actual": "3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83",
+        "expected": "3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83"
+      },
+      "libv9av1_autoload.dylib": {
+        "status": "MATCH",
+        "actual": "39cad4a567cfc7ba46b67d312bd809d057c232d238e8d118324764dd186bf165",
+        "expected": "39cad4a567cfc7ba46b67d312bd809d057c232d238e8d118324764dd186bf165"
+      },
+      "libv9h264enc.dylib": {
+        "status": "MATCH",
+        "actual": "babfc91bea7612c913273498aca7f662d13303f76dbec06bec46120e985aa59f",
+        "expected": "babfc91bea7612c913273498aca7f662d13303f76dbec06bec46120e985aa59f"
+      },
+      "libv9hevcenc.dylib": {
+        "status": "MATCH",
+        "actual": "9536591fcff485b48feb3bfc5c073973b0e51ab7f7fb5725d7aed954c121e07a",
+        "expected": "9536591fcff485b48feb3bfc5c073973b0e51ab7f7fb5725d7aed954c121e07a"
+      }
+    },
+    "efi_status": {
+      "status": "UNVERIFIED_EFI_NOT_CHECKED",
+      "reason": "No --efi-oc supplied"
+    },
+    "runtime_status": "PASS",
+    "graphics_status": "RUNTIME_CLEAN_FUNC_UNVERIFIED",
+    "sleep_status": "UNVERIFIED_NO_SLEEP_IN_BOOT",
+    "shutdown_status": "UNVERIFIED_REQUIRES_REBOOT_CYCLE",
+    "runtime_details": {
+      "boot_sec": 1797253340,
+      "boot_session": "2319BD58-50D4-4388-A2A5-0D1AE8EB27C0",
+      "kmutil_line": "74    0 0xffffff8006573000 0x1a3000   0x1a3000   com.StezzaPilot.NootedGreen (1.0.0) BE82D66A-1FD6-3D10-8731-E5B1FBA61479 <56 19 9 7 6 3 2 1>",
+      "loaded_uuid": "BE82D66A-1FD6-3D10-8731-E5B1FBA61479",
+      "build_tag": "v9bc-vdboxwa-postcb-ambdiag",
+      "expected_build_tag": "v9bc-vdboxwa-postcb-ambdiag",
+      "console_output_black": "armed-v2-csc-hold",
+      "console_shutdown_marker": "armed",
+      "zero_counters": {
+        "xe-rec-resets": 0,
+        "xe-rec-801-seen": 0,
+        "xe-wake-nonbcs-timeout-count": 0,
+        "xe-wake-bcs-timeout-count": 0,
+        "xe-wake-timeout-count": 0,
+        "xe-gpu-reset-diag-count": 0,
+        "xe-fwack-timeouts": 0,
+        "xe-fwack-req-timeouts": 0,
+        "xe-boot-fw-ack-timeouts": 0,
+        "xe-csb-invalid-bank-guards": 0
+      },
+      "missing_critical_keys": [],
+      "nonzero_critical_keys": {},
+      "wake_epoch": 0,
+      "wake_5000_count": 1,
+      "wake_5001_count": 1,
+      "reports": {
+        "current_boot": [],
+        "dedup_current_boot": [],
+        "merged_companions": [],
+        "historical": [
+          {
+            "file": "Kernel_2026-12-07-115314_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-07-115314_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796697569.0072224,
+            "event_epoch": 1796615594.0,
+            "event_time_str": "Mon Dec  7 11:53:14 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-07-115450_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-07-115450_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796697569.7969828,
+            "event_epoch": 1796615690.0,
+            "event_time_str": "Mon Dec  7 11:54:50 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-07-145109_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-07-145109_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796697598.0715833,
+            "event_epoch": 1796626269.0,
+            "event_time_str": "Mon Dec  7 14:51:09 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-08-130345_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-08-130345_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796783096.4208932,
+            "event_epoch": 1796706225.0,
+            "event_time_str": "Tue Dec  8 13:03:45 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-09-104132_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-09-104132_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796829791.9291532,
+            "event_epoch": 1796784092.0,
+            "event_time_str": "Wed Dec  9 10:41:32 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-115025_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-115025_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916224.6130066,
+            "event_epoch": 1796874625.0,
+            "event_time_str": "Thu Dec 10 11:50:25 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-115156_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-115156_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916192.3024058,
+            "event_epoch": 1796874716.0,
+            "event_time_str": "Thu Dec 10 11:51:56 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-115313_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-115313_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916224.6114676,
+            "event_epoch": 1796874793.0,
+            "event_time_str": "Thu Dec 10 11:53:13 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-115849_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-115849_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916209.9775553,
+            "event_epoch": 1796875129.0,
+            "event_time_str": "Thu Dec 10 11:58:49 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-10-145807_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-10-145807_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1796916192.2974954,
+            "event_epoch": 1796885887.0,
+            "event_time_str": "Thu Dec 10 14:58:07 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "803",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-11-112019_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-11-112019_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797005203.2673233,
+            "event_epoch": 1796959219.0,
+            "event_time_str": "Fri Dec 11 11:20:19 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "803",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-11-160456_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-11-160456_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797005217.3992524,
+            "event_epoch": 1796976296.0,
+            "event_time_str": "Fri Dec 11 16:04:56 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-11-172603_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-11-172603_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797005203.2140431,
+            "event_epoch": 1796981163.0,
+            "event_time_str": "Fri Dec 11 17:26:03 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-13-163356_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-13-163356_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797175427.2587197,
+            "event_epoch": 1797150836.0,
+            "event_time_str": "Sun Dec 13 16:33:56 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "2800",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-13-163749_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-13-163749_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797175427.2575088,
+            "event_epoch": 1797151069.0,
+            "event_time_str": "Sun Dec 13 16:37:49 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-13-203037_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-13-203037_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797175418.4223735,
+            "event_epoch": 1797165037.0,
+            "event_time_str": "Sun Dec 13 20:30:37 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "813",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-14-000218_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-14-000218_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797177738.3590539,
+            "event_epoch": 1797177738.0,
+            "event_time_str": "Mon Dec 14 00:02:18 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-14-013021_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-14-013021_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797183021.864179,
+            "event_epoch": 1797183021.0,
+            "event_time_str": "Mon Dec 14 01:30:21 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-14-141837_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-14-141837_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797229117.96952,
+            "event_epoch": 1797229117.0,
+            "event_time_str": "Mon Dec 14 14:18:37 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "Kernel_2026-12-14-181832_123456deMacBook-Pro.gpuRestart",
+            "path": "/Library/Logs/DiagnosticReports/Kernel_2026-12-14-181832_123456deMacBook-Pro.gpuRestart",
+            "mtime": 1797243512.7945845,
+            "event_epoch": 1797243512.0,
+            "event_time_str": "Mon Dec 14 18:18:32 2026",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "GPU Reset",
+            "signature": "801",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-07-115605_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-07-115605_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796697568.8023496,
+            "event_epoch": 1796615753.956,
+            "event_time_str": "2026-12-07 11:55:53.956 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-07-185105_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-07-185105_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796697569.9467716,
+            "event_epoch": 1796640646.504,
+            "event_time_str": "2026-12-07 18:50:46.504 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-07-185139_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-07-185139_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796697597.9688332,
+            "event_epoch": 1796640686.504,
+            "event_time_str": "2026-12-07 18:51:26.504 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-09-205817_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-09-205817_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796829791.9201913,
+            "event_epoch": 1796821081.353,
+            "event_time_str": "2026-12-09 20:58:01.353 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-10-150054_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-10-150054_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796916197.5798368,
+            "event_epoch": 1796886039.347,
+            "event_time_str": "2026-12-10 15:00:39.347 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-10-150131_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-10-150131_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796916192.302971,
+            "event_epoch": 1796886079.349,
+            "event_time_str": "2026-12-10 15:01:19.349 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-10-200350_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-10-200350_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796916197.5274155,
+            "event_epoch": 1796904215.546,
+            "event_time_str": "2026-12-10 20:03:35.546 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-10-200426_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-10-200426_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1796916205.484667,
+            "event_epoch": 1796904255.547,
+            "event_time_str": "2026-12-10 20:04:15.547 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          },
+          {
+            "file": "WindowServer_2026-12-11-123148_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "path": "/Library/Logs/DiagnosticReports/WindowServer_2026-12-11-123148_123456deMacBook-Pro.userspace_watchdog_timeout.spin",
+            "mtime": 1797005209.1537726,
+            "event_epoch": 1796963494.599,
+            "event_time_str": "2026-12-11 12:31:34.599 +0800",
+            "boot_session_uuid": null,
+            "incident_id": null,
+            "bug_type": null,
+            "event": "service process watchdog",
+            "signature": "service process watchdog",
+            "read_error": null,
+            "classification": "HISTORICAL"
+          }
+        ],
+        "rewritten_historical": [],
+        "unverified": []
+      },
+      "runtime_status": "PASS",
+      "sleep_status": "UNVERIFIED_NO_SLEEP_IN_BOOT",
+      "shutdown_status": "UNVERIFIED_REQUIRES_REBOOT_CYCLE"
+    }
+  },
+  "ioreg_v9bc_after": {
+    "xe-rec-resets": 0,
+    "xe-rec-801-seen": 0,
+    "xe-wake-nonbcs-timeout-count": 0,
+    "xe-wake-bcs-timeout-count": 0,
+    "xe-wake-timeout-count": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fwack-req-timeouts": 0,
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-csb-invalid-bank-guards": 0,
+    "xe-wa-boot-applicable": 7680,
+    "xe-wa-boot-satisfied": 3072,
+    "xe-wa-boot-attempted": 4608,
+    "xe-wa-boot-verified": 0,
+    "xe-wa-boot-unverifiable": 4608,
+    "xe-wa-boot-cg-banks": 51,
+    "xe-wa-boot-reasons": 1134869,
+    "xe-wa-boot-9424-pre": -2,
+    "xe-wa-boot-9424-post": -2,
+    "xe-wa-boot-cg0-post": 4194304,
+    "xe-wa-boot-cg1-post": 4194304,
+    "xe-wa-boot-cg2-post": 0,
+    "xe-wa-boot-vdbox-fuse": 917754,
+    "xe-wa-boot-fw-ack-mask": 15,
+    "xe-wa-rec-applicable": 0,
+    "xe-wa-rec-satisfied": 0,
+    "xe-wa-rec-attempted": 0,
+    "xe-wa-rec-verified": 0,
+    "xe-wa-rec-unverifiable": 0,
+    "xe-wa-rec-reasons": 0,
+    "xe-rec-801-post-resubmit-ok": 0,
+    "xe-rec-rcs-post-cb-ok": 0,
+    "xe-rec-801-post-cb-ok": 0,
+    "xe-rec-801-post-cb-pending": 0,
+    "xe-rec-801-post-cb-latency-us": 0,
+    "xe-rec-801-post-work-ok": 0,
+    "xe-wake-epoch": 0,
+    "xe-wake-5000-count": 1,
+    "xe-wake-5001-count": 1,
+    "xe-perf-rb-submits-rcs": 161592,
+    "xe-perf-rb-submits-ccs": 51946,
+    "xe-perf-rb-submits-bcs": 215910,
+    "xe-perf-rb-submits-vcs0": 322,
+    "xe-rcs-single-el-blocks": 155152,
+    "xe-fw-grace-hits": 338150,
+    "xe-fw-grace-misses": 8392,
+    "xe-fw-grace-releases": 6729,
+    "xe-fw-hold-render-ms": 310332,
+    "xe-fw-hold-media-ms": 1272,
+    "xe-fw-hold-blitter-ms": 159165,
+    "xe-fw-expired-arm-clamps": 0,
+    "xe-fw-stale-wake-drops": 0,
+    "xe-fw-timer-armed": 0,
+    "xe-fw-active-submitters": 0,
+    "xe-fw-oldest-held-ms": 0
+  }
+}

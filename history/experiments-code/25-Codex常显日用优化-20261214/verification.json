@@ -1,0 +1,888 @@
+{
+  "start": "2026-12-14T21:45:16.643633+08:00",
+  "end": "2026-12-14T22:07:14.006237+08:00",
+  "boot_session": "2319BD58-50D4-4388-A2A5-0D1AE8EB27C0",
+  "current_lib": {
+    "status": "MATCH",
+    "actual": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88",
+    "expected": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88"
+  },
+  "runtime_zero": {
+    "xe-rec-resets": 0,
+    "xe-rec-801-seen": 0,
+    "xe-wake-nonbcs-timeout-count": 0,
+    "xe-wake-bcs-timeout-count": 0,
+    "xe-wake-timeout-count": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fwack-req-timeouts": 0,
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-csb-invalid-bank-guards": 0
+  },
+  "cadence": [
+    {
+      "name": "chat-batch",
+      "rounds": [
+        {
+          "group": "chat-batch",
+          "tag": "native-quiet-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1506,
+          "shown": 1798,
+          "hv": 83.81,
+          "he": 83.71,
+          "lag50": 28.941,
+          "lag99": 37.422,
+          "pre99": 4.587,
+          "resid99": 15.915,
+          "alt": 110,
+          "gt33": 4,
+          "batches": null,
+          "max_gap": null,
+          "gpu50": null,
+          "rcs": 295.01,
+          "pkg": 17.64,
+          "gt": 6.27,
+          "peak": 93,
+          "codex": 30,
+          "intervals": 30,
+          "ws": 30,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.391,
+          "front": {
+            "chat": 31
+          },
+          "focus_continuous": true,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 9933,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 8846,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "chat-batch",
+          "tag": "native-heavy-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1310,
+          "shown": 1765,
+          "hv": 74.26,
+          "he": 72.82,
+          "lag50": 29.096,
+          "lag99": 70.269,
+          "pre99": 15.113,
+          "resid99": 46.69,
+          "alt": 89,
+          "gt33": 56,
+          "batches": 16420,
+          "max_gap": 59.969,
+          "gpu50": 2.033,
+          "rcs": 265.83,
+          "pkg": 16.41,
+          "gt": 8.99,
+          "peak": 94,
+          "codex": 31,
+          "intervals": 31,
+          "ws": 31,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.451,
+          "front": {
+            "chat": 31
+          },
+          "focus_continuous": true,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 11237,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 8235,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "chat-batch",
+          "tag": "native-heavy-r2",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1218,
+          "shown": 1731,
+          "hv": 70.4,
+          "he": 67.7,
+          "lag50": 29.132,
+          "lag99": 78.864,
+          "pre99": 20.055,
+          "resid99": 62.483,
+          "alt": 100,
+          "gt33": 62,
+          "batches": 16350,
+          "max_gap": 12.164,
+          "gpu50": 2.034,
+          "rcs": 265.08,
+          "pkg": 16.26,
+          "gt": 8.95,
+          "peak": 94,
+          "codex": 31,
+          "intervals": 31,
+          "ws": 31,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.506,
+          "front": {
+            "chat": 31
+          },
+          "focus_continuous": true,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 11605,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 8055,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "chat-batch",
+          "tag": "native-heavy-r3",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1236,
+          "shown": 1751,
+          "hv": 70.63,
+          "he": 68.7,
+          "lag50": 29.128,
+          "lag99": 70.754,
+          "pre99": 18.733,
+          "resid99": 54.169,
+          "alt": 123,
+          "gt33": 53,
+          "batches": 16240,
+          "max_gap": 12.622,
+          "gpu50": 2.036,
+          "rcs": 268.41,
+          "pkg": 16.14,
+          "gt": 8.85,
+          "peak": 94,
+          "codex": 31,
+          "intervals": 31,
+          "ws": 31,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.471,
+          "front": {
+            "chat": 32
+          },
+          "focus_continuous": true,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 11364,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 8152,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        }
+      ],
+      "full": true,
+      "all_rounds_pass": false
+    },
+    {
+      "name": "credits32",
+      "rounds": [
+        {
+          "group": "credits32",
+          "tag": "native-quiet-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1584,
+          "shown": 1798,
+          "hv": 88.15,
+          "he": 88.05,
+          "lag50": 20.761,
+          "lag99": 36.791,
+          "pre99": 2.7,
+          "resid99": 16.005,
+          "alt": 100,
+          "gt33": 7,
+          "batches": null,
+          "max_gap": null,
+          "gpu50": null,
+          "rcs": 287.17,
+          "pkg": 22.64,
+          "gt": 6.76,
+          "peak": 86,
+          "codex": 30,
+          "intervals": 30,
+          "ws": 30,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.298,
+          "front": {
+            "chat": 31
+          },
+          "focus_continuous": true,
+          "credits": [
+            32
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 10071,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 8601,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "credits32",
+          "tag": "native-heavy-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1093,
+          "shown": 1606,
+          "hv": 68.1,
+          "he": 60.76,
+          "lag50": 29.087,
+          "lag99": 78.596,
+          "pre99": 37.574,
+          "resid99": 57.219,
+          "alt": 97,
+          "gt33": 140,
+          "batches": 15249,
+          "max_gap": 154.364,
+          "gpu50": 2.341,
+          "rcs": 253.07,
+          "pkg": 22.58,
+          "gt": 7.84,
+          "peak": 93,
+          "codex": 30,
+          "intervals": 30,
+          "ws": 30,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.364,
+          "front": {
+            "chat": 31
+          },
+          "focus_continuous": true,
+          "credits": [
+            32
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 11346,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 6958,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        }
+      ],
+      "full": false,
+      "all_rounds_pass": false
+    },
+    {
+      "name": "opaque-narrow",
+      "rounds": [
+        {
+          "group": "opaque-narrow",
+          "tag": "native-quiet-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1452,
+          "shown": 1797,
+          "hv": 80.85,
+          "he": 80.71,
+          "lag50": 28.954,
+          "lag99": 45.735,
+          "pre99": 4.911,
+          "resid99": 23.98,
+          "alt": 116,
+          "gt33": 14,
+          "batches": null,
+          "max_gap": null,
+          "gpu50": null,
+          "rcs": 337.13,
+          "pkg": 19.24,
+          "gt": 6.96,
+          "peak": 92,
+          "codex": 30,
+          "intervals": 30,
+          "ws": 30,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.396,
+          "front": null,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 11757,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 10111,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "opaque-narrow",
+          "tag": "native-heavy-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1307,
+          "shown": 1764,
+          "hv": 74.13,
+          "he": 72.65,
+          "lag50": 29.135,
+          "lag99": 69.836,
+          "pre99": 18.624,
+          "resid99": 48.856,
+          "alt": 113,
+          "gt33": 56,
+          "batches": 16164,
+          "max_gap": 164.981,
+          "gpu50": 2.179,
+          "rcs": 248.74,
+          "pkg": 15.88,
+          "gt": 8.54,
+          "peak": 93,
+          "codex": 31,
+          "intervals": 31,
+          "ws": 31,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.437,
+          "front": null,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 10290,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 7698,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "opaque-narrow",
+          "tag": "native-heavy-r2",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1077,
+          "shown": 1760,
+          "hv": 61.23,
+          "he": 59.87,
+          "lag50": 20.65,
+          "lag99": 69.855,
+          "pre99": 21.811,
+          "resid99": 45.821,
+          "alt": 207,
+          "gt33": 73,
+          "batches": 16269,
+          "max_gap": 29.265,
+          "gpu50": 2.177,
+          "rcs": 238.53,
+          "pkg": 17.0,
+          "gt": 8.62,
+          "peak": 93,
+          "codex": 31,
+          "intervals": 31,
+          "ws": 31,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.461,
+          "front": null,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 9807,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 7305,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "opaque-narrow",
+          "tag": "native-heavy-r3",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1057,
+          "shown": 1767,
+          "hv": 59.85,
+          "he": 58.75,
+          "lag50": 20.716,
+          "lag99": 70.392,
+          "pre99": 15.522,
+          "resid99": 57.654,
+          "alt": 201,
+          "gt33": 67,
+          "batches": 16073,
+          "max_gap": 23.074,
+          "gpu50": 2.175,
+          "rcs": 262.61,
+          "pkg": 16.25,
+          "gt": 8.63,
+          "peak": 93,
+          "codex": 31,
+          "intervals": 31,
+          "ws": 31,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.484,
+          "front": null,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 10941,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 8010,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        }
+      ],
+      "full": true,
+      "all_rounds_pass": false
+    },
+    {
+      "name": "opaque-wide",
+      "rounds": [
+        {
+          "group": "opaque-wide",
+          "tag": "native-quiet-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 904,
+          "shown": 1798,
+          "hv": 50.31,
+          "he": 50.25,
+          "lag50": 19.738,
+          "lag99": 29.098,
+          "pre99": 5.122,
+          "resid99": 16.048,
+          "alt": 695,
+          "gt33": 5,
+          "batches": null,
+          "max_gap": null,
+          "gpu50": null,
+          "rcs": 412.57,
+          "pkg": 21.71,
+          "gt": 7.43,
+          "peak": 91,
+          "codex": 30,
+          "intervals": 30,
+          "ws": 30,
+          "width": 1440,
+          "height": 702,
+          "meter_cpu": 0.421,
+          "front": null,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 14956,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 12198,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "opaque-wide",
+          "tag": "native-heavy-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 713,
+          "shown": 1737,
+          "hv": 41.07,
+          "he": 39.63,
+          "lag50": 29.086,
+          "lag99": 69.78,
+          "pre99": 20.733,
+          "resid99": 51.963,
+          "alt": 485,
+          "gt33": 59,
+          "batches": 14719,
+          "max_gap": 94.989,
+          "gpu50": 2.072,
+          "rcs": 396.28,
+          "pkg": 16.63,
+          "gt": 8.04,
+          "peak": 94,
+          "codex": 31,
+          "intervals": 31,
+          "ws": 31,
+          "width": 1440,
+          "height": 702,
+          "meter_cpu": 0.448,
+          "front": null,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 19154,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 12183,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        }
+      ],
+      "full": false,
+      "all_rounds_pass": false
+    },
+    {
+      "name": "sidepilot",
+      "rounds": [
+        {
+          "group": "sidepilot",
+          "tag": "native-quiet-r1",
+          "passed": false,
+          "nonpositive": 0,
+          "hits": 1471,
+          "shown": 1798,
+          "hv": 81.86,
+          "he": 81.77,
+          "lag50": 28.878,
+          "lag99": 45.691,
+          "pre99": 4.995,
+          "resid99": 17.435,
+          "alt": 111,
+          "gt33": 12,
+          "batches": null,
+          "max_gap": null,
+          "gpu50": null,
+          "rcs": 300.71,
+          "pkg": 18.37,
+          "gt": 6.5,
+          "peak": 83,
+          "codex": 30,
+          "intervals": 30,
+          "ws": 30,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.404,
+          "front": {
+            "reference": 31
+          },
+          "focus_continuous": true,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 10298,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 9018,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        },
+        {
+          "group": "sidepilot",
+          "tag": "native-heavy-r1",
+          "passed": false,
+          "nonpositive": 1,
+          "hits": 1122,
+          "shown": 1772,
+          "hv": 63.39,
+          "he": 62.37,
+          "lag50": 20.537,
+          "lag99": 70.418,
+          "pre99": 15.238,
+          "resid99": 54.129,
+          "alt": 167,
+          "gt33": 52,
+          "batches": 17049,
+          "max_gap": 213.485,
+          "gpu50": 2.099,
+          "rcs": 227.38,
+          "pkg": 16.52,
+          "gt": 8.8,
+          "peak": 93,
+          "codex": 31,
+          "intervals": 31,
+          "ws": 31,
+          "width": 587,
+          "height": 702,
+          "meter_cpu": 0.462,
+          "front": {
+            "reference": 32
+          },
+          "focus_continuous": true,
+          "credits": [
+            16
+          ],
+          "scheduled_conflict": {
+            "wait_pri_wins": 0,
+            "async_hw_waits": 0,
+            "async_defers": 9787,
+            "rcs_el1_seen": 0,
+            "rcs-single-el-blocks": 6886,
+            "bcs_idlw": 0,
+            "ccs_idlw": 0
+          }
+        }
+      ],
+      "full": false,
+      "all_rounds_pass": false
+    }
+  ],
+  "desktop": [
+    {
+      "label": "initial",
+      "source": "desktop-214516",
+      "seconds": "30.74",
+      "pkg": "24.048",
+      "ia": "13.969",
+      "gt": "8.994",
+      "tcxc": "92.0",
+      "rpm": "4120.0",
+      "rcs": "330.75",
+      "bcs": "177.55",
+      "held": "944.59",
+      "busy": "13.67",
+      "idle_min": "42.6",
+      "windowserver": "684.757",
+      "codex": "43.207"
+    },
+    {
+      "label": "opaque-wide",
+      "source": "desktop-214732",
+      "seconds": "30.53",
+      "pkg": "19.259",
+      "ia": "11.92",
+      "gt": "6.455",
+      "tcxc": "82.0",
+      "rpm": "4120.0",
+      "rcs": "298.26",
+      "bcs": "208.11",
+      "held": "932.97",
+      "busy": "10.7",
+      "idle_min": "15.1",
+      "windowserver": "159.44",
+      "codex": "37.691"
+    },
+    {
+      "label": "opaque-narrow",
+      "source": "desktop-215023",
+      "seconds": "30.54",
+      "pkg": "14.129",
+      "ia": "8.59",
+      "gt": "4.733",
+      "tcxc": "78.0",
+      "rpm": "4120.0",
+      "rcs": "287.74",
+      "bcs": "379.72",
+      "held": "635.86",
+      "busy": "8.8",
+      "idle_min": "10.6",
+      "windowserver": "129.909",
+      "codex": "69.364"
+    }
+  ],
+  "focus_samples": {
+    "sidepilot-post": {
+      "seconds": 12.005,
+      "first": 1797256550.676567,
+      "last": 1797256562.68158,
+      "pkg": 6.56,
+      "ia": 3.72,
+      "gt": 2.19,
+      "rcs": 137.11,
+      "bcs": 178.76,
+      "ccs": 0.0,
+      "temp": [
+        60,
+        67,
+        78
+      ],
+      "meter_pct": 0.378,
+      "idle_min": 164.46,
+      "codex": 12,
+      "ws": 12,
+      "window": [
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        }
+      ],
+      "health": true,
+      "sched": {
+        "wait_pri_wins": 0,
+        "async_hw_waits": 0,
+        "async_defers": 1678,
+        "rcs_el1_seen": 0,
+        "rcs-single-el-blocks": 1644,
+        "bcs_idlw": 0,
+        "ccs_idlw": 0
+      }
+    },
+    "sidepilot-pre": {
+      "seconds": 12.004,
+      "first": 1797256441.598351,
+      "last": 1797256453.602316,
+      "pkg": 13.7,
+      "ia": 8.22,
+      "gt": 4.67,
+      "rcs": 258.66,
+      "bcs": 169.19,
+      "ccs": 0.0,
+      "temp": [
+        67,
+        77,
+        87
+      ],
+      "meter_pct": 0.391,
+      "idle_min": 55.39,
+      "codex": 12,
+      "ws": 12,
+      "window": [
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        }
+      ],
+      "health": true,
+      "sched": {
+        "wait_pri_wins": 0,
+        "async_hw_waits": 0,
+        "async_defers": 3596,
+        "rcs_el1_seen": 0,
+        "rcs-single-el-blocks": 2907,
+        "bcs_idlw": 0,
+        "ccs_idlw": 0
+      }
+    },
+    "sidepilot-side": {
+      "seconds": 12.002,
+      "first": 1797256456.687469,
+      "last": 1797256468.689812,
+      "pkg": 7.51,
+      "ia": 4.66,
+      "gt": 2.22,
+      "rcs": 149.72,
+      "bcs": 199.88,
+      "ccs": 0.0,
+      "temp": [
+        60,
+        62,
+        76
+      ],
+      "meter_pct": 0.401,
+      "idle_min": 70.48,
+      "codex": 12,
+      "ws": 12,
+      "window": [
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        },
+        {
+          "width": 587,
+          "name": "ChatGPT",
+          "height": 702
+        }
+      ],
+      "health": true,
+      "sched": {
+        "wait_pri_wins": 0,
+        "async_hw_waits": 0,
+        "async_defers": 1872,
+        "rcs_el1_seen": 0,
+        "rcs-single-el-blocks": 1795,
+        "bcs_idlw": 0,
+        "ccs_idlw": 0
+      }
+    }
+  },
+  "unchanged_default_tuning": true,
+  "unverified": [
+    "shutdown since rollback",
+    "sleep since rollback"
+  ],
+  "passing_full_groups": []
+}

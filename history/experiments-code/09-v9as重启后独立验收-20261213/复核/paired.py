@@ -1,0 +1,30 @@
+"""Local process pacing A/B. No change to system preferences or libraries."""
+import subprocess as sp, os,time,sys,json,re,statistics as st
+from pathlib import Path
+z=Path(sys.argv[1])
+ev=Path(__file__).resolve().parent.parent/'证据'
+rows=[]
+for i,pace in enumerate([0,1,1,0,0,1]):
+    env=dict(os.environ,V9MTL_MQ_PACE=str(pace))
+    start=time.monotonic()
+    worker=sp.Popen([z/'suite','--worker','6'],env=env,text=True,stdout=sp.PIPE,stderr=sp.STDOUT)
+    try:
+        main=sp.run([z/'pace'],env=env,text=True,stdout=sp.PIPE,stderr=sp.STDOUT,timeout=22)
+        w=worker.communicate(timeout=18)[0]
+    finally:
+        if worker.poll() is None:worker.terminate();worker.wait()
+    elapsed=time.monotonic()-start
+    (ev/f'pair{i}.csv').write_text(main.stdout+w)
+    assert main.returncode==worker.returncode==0
+    lines=main.stdout.splitlines()
+    vals={k:float(v) for line in lines if line.startswith(('PART2','V49')) for k,v in re.findall(r'(\w+)=([.0-9]+)',line)}
+    vals.update(pace=pace,worker=int(re.search('frames=(\\d+)',w)[1]),duration=round(elapsed,3))
+    vals['over_pct']=round(100*vals['over16ms']/vals['fg_frames'],3)
+    vals['sum']=vals['total_submits']+vals['worker']
+    vals['wait_p99']=round(sorted(float(l.split(',')[5])-float(l.split(',')[4]) for l in lines if l.startswith('F,'))[int(.99*vals['fg_frames'])],3)
+    print(i,vals,flush=True)
+    rows.append(vals)
+    time.sleep(1)
+med={v:{k:st.median(r[k] for r in rows if r['pace']==v) for k in rows[0]} for v in (0,1)}
+print(json.dumps(med,indent=2))
+(ev/'paired.json').write_text(json.dumps(dict(rows=rows,medians=med),indent=2))

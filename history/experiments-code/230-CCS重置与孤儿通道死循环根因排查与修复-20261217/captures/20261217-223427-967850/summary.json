@@ -1,0 +1,82 @@
+{
+  "start": "2026-12-17T22:35:03.741",
+  "last": "2026-12-17T22:40:01.575",
+  "rows": 94,
+  "errors": 1,
+  "before": {
+    "perf-rb-submits-bcs": 85742,
+    "stranded-null-timeouts": 0,
+    "rec-resets": 0,
+    "rcs-idle-wait-timeouts": 0,
+    "perf-rb-submits-rcs": 77885,
+    "ccs-timeout-repeated-mask": 0,
+    "perf-rb-submits-ccs": 308,
+    "wake-timeout-count": 0
+  },
+  "delta": {
+    "perf-rb-submits-bcs": 45172,
+    "stranded-null-timeouts": 0,
+    "rec-resets": 1,
+    "rcs-idle-wait-timeouts": 0,
+    "perf-rb-submits-rcs": 37066,
+    "ccs-timeout-repeated-mask": 0,
+    "perf-rb-submits-ccs": 15772,
+    "wake-timeout-count": 1
+  },
+  "events": {
+    "rec-resets": [
+      "2026-12-17T22:38:28.196",
+      1
+    ],
+    "gpu-reset-diag-count": [
+      "2026-12-17T22:38:28.196",
+      1
+    ],
+    "wake-timeout-count": [
+      "2026-12-17T22:38:28.196",
+      1
+    ],
+    "stranded-null-timeouts": 0,
+    "stranded-work-count": 0,
+    "stranded-wakes": 0,
+    "rcs-idle-wait-timeouts": 0,
+    "ccs-switch-wait-timeouts": 0,
+    "ccs-timeout-seen-mask": 0,
+    "ccs-timeout-empty-mask": 0,
+    "ccs-timeout-repeated-mask": 0,
+    "ccs-resume-notifies": 0,
+    "ccs-duplicate-null": 0,
+    "ccs-synthetic-retire-blocked": [
+      "2026-12-17T22:38:28.196",
+      1
+    ],
+    "rec-sibrestores": [
+      "2026-12-17T22:38:28.196",
+      1
+    ],
+    "rec-sibreplays": [
+      "2026-12-17T22:38:28.196",
+      1
+    ],
+    "rec-pend-bankflip-skips": [
+      "2026-12-17T22:38:28.196",
+      1
+    ]
+  },
+  "lastCCSChange": "2026-12-17T22:39:55.360",
+  "endCCS": 16080,
+  "snapshots": {
+    "gpu-reset-v1": [
+      0,
+      1
+    ],
+    "timeout-stranded-diag-v1": [
+      0
+    ],
+    "ui-timeout-v1": [
+      0,
+      1,
+      1
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+#include <Headers/kern_api.hpp>
+#include <Headers/plugin_start.hpp>
+#include <libkern/libkern.h>
+
+#include "FramebufferLayout.hpp"
+#include "../../../src/NootedGreen-pm-repair/ASUSFbtDividePlan.hpp"
+
+namespace {
+constexpr size_t WatermarkOffset = 0x7326b;
+constexpr size_t CleanupOffset = 0x732c5;
+constexpr size_t ClockOffset = 0x6d0fc;
+constexpr uint64_t PanelClockHz = 586800000;
+constexpr uint64_t MinimumWatermarkClockHz = 1000000;
+
+const char *paths[] = {
+    "/Library/Extensions/AppleIntelTGLGraphicsFramebuffer.kext/Contents/MacOS/AppleIntelTGLGraphicsFramebuffer",
+};
+KernelPatcher::KextInfo framebuffer {
+    "com.xxxxx.driver.AppleIntelTGLGraphicsFramebuffer", paths, 1,
+    {false, false, false, true}, {}, KernelPatcher::KextInfo::Unloaded
+};
+
+const char *clockSymbol =
+    "__ZN24AppleIntelBaseController29adjustPixelClockForWatermarksEP21AppleIntelFramebufferP21AppleIntelDisplayPathbP10CRTCParams";
+using ClockFunction = uint64_t (*)(void *, void *, void *, bool, void *);
+ClockFunction originalClock {};
+
+template <typename T>
+T field(const void *object, size_t offset) {
+    T result;
+    memcpy(&result, static_cast<const uint8_t *>(object) + offset, sizeof(T));
+    return result;
+}
+
+uint64_t adjustClock(void *controller, void *fb, void *path, bool forWatermarks, void *params) {
+    const uint64_t adjusted = originalClock(controller, fb, path, forWatermarks, params);
+    if (!forWatermarks || adjusted >= MinimumWatermarkClockHz || !fb || !path)
+        return adjusted;
+
+    // Both native 2880x1620 EDID modes (60 and 120 Hz) use this pixel clock.
+    // Do not substitute it for external, scaled, or doubled-clock modes.
+    if (field<uint32_t>(fb, 0x1dc) != 0 || field<uint8_t>(fb, 0x425c) != 0 ||
+        field<uint32_t>(path, 0xf8) != 2880 || field<uint32_t>(path, 0xfc) != 1620)
+        return adjusted;
+
+    SYSLOG("panelwm", "FB0 native watermark clock restored to %llu Hz",
+           static_cast<unsigned long long>(PanelClockHz));
+    return PanelClockHz;
+}
+
+void patchFramebuffer(void *, KernelPatcher &patcher, size_t index,
+                      mach_vm_address_t address, size_t size) {
+    if (index != framebuffer.loadIndex)
+        return;
+
+    using namespace FramebufferLayout;
+    static_assert(sizeof(Original) == sizeof(Guard), "in-place patch");
+    auto *image = reinterpret_cast<uint8_t *>(address);
+    if (size < CleanupOffset + sizeof(Cleanup) ||
+        memcmp(image + UuidOffset, UuidCommand, sizeof(UuidCommand)) ||
+        memcmp(image + WatermarkOffset, Original, sizeof(Original)) ||
+        memcmp(image + CleanupOffset, Cleanup, sizeof(Cleanup))) {
+        SYSLOG("panelwm", "framebuffer layout mismatch");
+        return;
+    }
+
+    if (MachInfo::setKernelWriting(true, KernelPatcher::kernelWriteLock) != KERN_SUCCESS) {
+        SYSLOG("panelwm", "could not open framebuffer write window");
+        return;
+    }
+    memcpy(image + WatermarkOffset, Guard, sizeof(Guard));
+    // Guard the separate timing-read division while preserving the native zero-output and unlock path.
+    const bool timingInstalled = ASUSFbtDivide::commit(image, size);
+    auto restored = MachInfo::setKernelWriting(false, KernelPatcher::kernelWriteLock);
+    PANIC_COND(restored != KERN_SUCCESS, "panelwm", "could not restore kernel write protection");
+
+    const auto clock = patcher.solveSymbol(index, clockSymbol, address, size);
+    bool clockInstalled = false;
+    if (clock == address + ClockOffset &&
+        !memcmp(image + ClockOffset, ClockPrologue, sizeof(ClockPrologue))) {
+        KernelPatcher::RouteRequest routes[] {
+            {clockSymbol, adjustClock, originalClock}
+        };
+        clockInstalled = patcher.routeMultiple(index, routes, address, size);
+    }
+    if (auto *root = IORegistryEntry::getRegistryRoot()) {
+        root->setProperty("K3502ZA-WatermarkFix", clockInstalled ? "guard-and-panel-clock" : "guard-only");
+        root->setProperty("K3502ZA-TimingDivide", timingInstalled ? "applied" : "signature-mismatch");
+    }
+    SYSLOG("panelwm", "timing-read divide guard %s", timingInstalled ? "installed" : "unavailable");
+    SYSLOG("panelwm", "watermark guard installed, native clock fallback %s",
+           clockInstalled ? "installed" : "unavailable");
+}
+
+const char *disable = "-k3502wmoff";
+}
+
+PluginConfiguration ADDPR(config) {
+    xStringify(PRODUCT_NAME),
+    parseModuleVersion(xStringify(MODULE_VERSION)),
+    LiluAPI::AllowNormal,
+    &disable, 1,
+    nullptr, 0,
+    nullptr, 0,
+    KernelVersion::Tahoe, KernelVersion::Tahoe,
+    [] {
+        auto error = lilu.onKextLoad(&framebuffer, 1, patchFramebuffer);
+        if (error != LiluAPI::Error::NoError)
+            SYSLOG("panelwm", "could not register framebuffer callback: %d", static_cast<int>(error));
+    }
+};

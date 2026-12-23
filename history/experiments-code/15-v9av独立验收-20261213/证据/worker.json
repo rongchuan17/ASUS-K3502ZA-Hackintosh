@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "07-\u589e\u91cf\u8bca\u65ad/20261213-v9au-\u56db\u8f6e\u5ba1\u8ba1\u7cfb\u7edf\u6027\u4fee\u590d\u5019\u9009/tests/suite",
+    "--worker",
+    "4",
+    "--duration",
+    "33"
+  ],
+  "elapsed": 4.55625721,
+  "rc": 0,
+  "out": "WORKER_DONE frames=2200\n",
+  "err": ""
+}

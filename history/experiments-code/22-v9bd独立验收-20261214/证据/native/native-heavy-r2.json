@@ -1,0 +1,191 @@
+{
+  "mode": 12.0,
+  "buffers": 3.0,
+  "max_inflight": 1.0,
+  "dl_latency": 1.0,
+  "slack_periods": 2.0,
+  "sec": 30.0,
+  "wall": 1797252778.603291,
+  "media_to_wall": 1797251646.562669,
+  "max_fps": 120.0,
+  "period_ms": 8.3332,
+  "ticks_120hz": 3599.0,
+  "expected_60hz": 1800.0,
+  "submitted": 1789,
+  "coalesced_60hz_slots": 0.0,
+  "shown": 1787,
+  "valid_intervals": 1786.0,
+  "non_pos_intervals": 0.0,
+  "hit_2x": 1425,
+  "hit_valid_pct": 79.79,
+  "hit_expected_pct": 79.21,
+  "alt_3_1_pairs": 110,
+  "unsubmitted_or_dropped": 13.0,
+  "cb_errs": 0.0,
+  "dt_p50_ms": 16.667,
+  "dt_p95_ms": 25.004,
+  "dt_p99_ms": 33.318,
+  "dt_max_ms": 41.697,
+  "host_lag_p50_ms": 28.889,
+  "host_lag_p95_ms": 37.475,
+  "host_lag_p99_ms": 45.492,
+  "submit_lag_p50_ms": 28.575,
+  "submit_lag_p95_ms": 37.224,
+  "submit_lag_p99_ms": 45.161,
+  "drwait_p50_ms": 0.07,
+  "drwait_p95_ms": 0.142,
+  "pregpu_p50_ms": 3.357,
+  "pregpu_p95_ms": 9.255,
+  "pregpu_p99_ms": 12.314,
+  "pregpu_max_ms": 25.59,
+  "gpu_p95_ms": 0.0064,
+  "positive_intervals": 1786,
+  "gt33_count": 21,
+  "max_missing_run": 2,
+  "draw_p95_ms": 0.143,
+  "draw_p99_ms": 0.221,
+  "gpu_p99_ms": 0.007,
+  "pf_even_p50_ms": 7.41,
+  "pf_odd_p50_ms": 7.4,
+  "worker_gpu_p50_ms": 2.035,
+  "worker_gpu_p99_ms": 2.251,
+  "worker_status_ok": true,
+  "worker_rows_match": true,
+  "tag": "native-heavy-r2",
+  "load": "heavy",
+  "mode_arg": 12,
+  "seconds_arg": 30.0,
+  "probe_wall_start": 1797252777.963395,
+  "probe_wall_end": 1797252809.1374478,
+  "kernel_health_deltas": {
+    "xe-rec-resets": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-rec-801-seen": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-gpu-reset-diag-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-nonbcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-bcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    }
+  },
+  "kernel_health_clean": true,
+  "engine_deltas": {
+    "xe-perf-rb-submits-rcs": 10082,
+    "xe-perf-rb-submits-ccs": 16829,
+    "xe-perf-rb-submits-bcs": 8251,
+    "xe-perf-rb-submits-vcs0": 0,
+    "xe-rcs-single-el-blocks": 9916,
+    "xe-fw-grace-hits": 26278,
+    "xe-fw-grace-misses": 284,
+    "xe-fw-grace-releases": 268,
+    "xe-fw-hold-render-ms": 37299,
+    "xe-fw-hold-media-ms": 0,
+    "xe-fw-hold-blitter-ms": 14063,
+    "xe-fw-expired-arm-clamps": 0,
+    "xe-fw-stale-wake-drops": 0,
+    "xe-fw-timer-armed": 1,
+    "xe-fw-active-submitters": 0,
+    "xe-fw-oldest-held-ms": 2513
+  },
+  "csv": "native-heavy-r2.csv",
+  "csv_sha256": "5e5320fc4280b4560bd4e21245d0c045ab7f0a283b769ea3b18615e736d20895",
+  "sensors_before": {
+    "temps": {
+      "TC0P": 92.0,
+      "TC0D": 77.0,
+      "TCXC": 77.0
+    },
+    "rpm": 4152.0,
+    "cpu_ticks": [
+      120975,
+      64042,
+      1167663,
+      0
+    ]
+  },
+  "sensors_after": {
+    "temps": {
+      "TC0P": 91.0,
+      "TC0D": 75.0,
+      "TCXC": 75.0
+    },
+    "rpm": 4152.0,
+    "cpu_ticks": [
+      123754,
+      65848,
+      1211623,
+      0
+    ]
+  },
+  "ws_cpu_before_after": [
+    0.5,
+    23.9
+  ],
+  "ws_cpu_during_median": 28.65,
+  "tcxc_during_min_max": [
+    83.0,
+    93.0
+  ],
+  "top_procs_after": [
+    [
+      35.4,
+      "Codex (Aperitif)"
+    ],
+    [
+      23.9,
+      "WindowServer"
+    ],
+    [
+      17.7,
+      "Codex (Aperitif Renderer)"
+    ],
+    [
+      1.1,
+      "codex"
+    ],
+    [
+      0.3,
+      "language_server"
+    ],
+    [
+      0.3,
+      "replicatord"
+    ],
+    [
+      0.2,
+      "logd"
+    ],
+    [
+      0.2,
+      "SkyComputerUseService"
+    ]
+  ],
+  "extra_bg_stdout": null,
+  "worker_batches": 16982,
+  "worker_ms_per_batch": 2.379,
+  "worker_errors": 0,
+  "worker_full_coverage": true,
+  "worker_csv": "native-heavy-r2.worker.csv",
+  "worker_csv_sha256": "7485adb52ed8307222c808a975c4b834d5a517eca58691c307cf955a7fadc977"
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "group": "chat-batch",
+    "round": "native-heavy-r1",
+    "gaps": 2,
+    "max_ms": 59.969,
+    "intervals_in_or_near_gaps": 13,
+    "misses_in_or_near_gaps": 2,
+    "outside_count": 1751,
+    "outside_misses": 452,
+    "outside_hit_pct": 74.19
+  },
+  {
+    "group": "chat-batch",
+    "round": "native-heavy-r2",
+    "gaps": 0,
+    "max_ms": 0,
+    "intervals_in_or_near_gaps": 0,
+    "misses_in_or_near_gaps": 0,
+    "outside_count": 1730,
+    "outside_misses": 512,
+    "outside_hit_pct": 70.4
+  },
+  {
+    "group": "chat-batch",
+    "round": "native-heavy-r3",
+    "gaps": 0,
+    "max_ms": 0,
+    "intervals_in_or_near_gaps": 0,
+    "misses_in_or_near_gaps": 0,
+    "outside_count": 1750,
+    "outside_misses": 514,
+    "outside_hit_pct": 70.63
+  },
+  {
+    "group": "credits32",
+    "round": "native-heavy-r1",
+    "gaps": 3,
+    "max_ms": 154.364,
+    "intervals_in_or_near_gaps": 28,
+    "misses_in_or_near_gaps": 17,
+    "outside_count": 1577,
+    "outside_misses": 495,
+    "outside_hit_pct": 68.61
+  },
+  {
+    "group": "opaque-narrow",
+    "round": "native-heavy-r1",
+    "gaps": 2,
+    "max_ms": 164.982,
+    "intervals_in_or_near_gaps": 19,
+    "misses_in_or_near_gaps": 11,
+    "outside_count": 1744,
+    "outside_misses": 445,
+    "outside_hit_pct": 74.48
+  },
+  {
+    "group": "opaque-narrow",
+    "round": "native-heavy-r2",
+    "gaps": 1,
+    "max_ms": 29.266,
+    "intervals_in_or_near_gaps": 6,
+    "misses_in_or_near_gaps": 4,
+    "outside_count": 1753,
+    "outside_misses": 678,
+    "outside_hit_pct": 61.32
+  },
+  {
+    "group": "opaque-narrow",
+    "round": "native-heavy-r3",
+    "gaps": 2,
+    "max_ms": 23.074,
+    "intervals_in_or_near_gaps": 16,
+    "misses_in_or_near_gaps": 7,
+    "outside_count": 1750,
+    "outside_misses": 702,
+    "outside_hit_pct": 59.89
+  },
+  {
+    "group": "opaque-wide",
+    "round": "native-heavy-r1",
+    "gaps": 3,
+    "max_ms": 94.99,
+    "intervals_in_or_near_gaps": 22,
+    "misses_in_or_near_gaps": 10,
+    "outside_count": 1714,
+    "outside_misses": 1013,
+    "outside_hit_pct": 40.9
+  },
+  {
+    "group": "sidepilot",
+    "round": "native-heavy-r1",
+    "gaps": 3,
+    "max_ms": 213.485,
+    "intervals_in_or_near_gaps": 26,
+    "misses_in_or_near_gaps": 14,
+    "outside_count": 1745,
+    "outside_misses": 635,
+    "outside_hit_pct": 63.61
+  }
+]

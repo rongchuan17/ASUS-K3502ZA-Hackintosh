@@ -1,0 +1,182 @@
+{
+  "mode": 12.0,
+  "buffers": 3.0,
+  "max_inflight": 1.0,
+  "dl_latency": 1.0,
+  "slack_periods": 2.0,
+  "sec": 30.0,
+  "wall": 1797256897.241974,
+  "media_to_wall": 1797253339.658897,
+  "max_fps": 120.0,
+  "period_ms": 8.3332,
+  "ticks_120hz": 3600.0,
+  "expected_60hz": 1800.0,
+  "submitted": 1799,
+  "coalesced_60hz_slots": 0.0,
+  "shown": 1798,
+  "valid_intervals": 1797.0,
+  "non_pos_intervals": 0.0,
+  "hit_2x": 1506,
+  "hit_valid_pct": 83.81,
+  "hit_expected_pct": 83.71,
+  "alt_3_1_pairs": 110,
+  "unsubmitted_or_dropped": 2.0,
+  "cb_errs": 0.0,
+  "dt_p50_ms": 16.666,
+  "dt_p95_ms": 25.0,
+  "dt_p99_ms": 25.077,
+  "dt_max_ms": 33.44,
+  "host_lag_p50_ms": 28.941,
+  "host_lag_p95_ms": 37.22,
+  "host_lag_p99_ms": 37.422,
+  "submit_lag_p50_ms": 28.563,
+  "submit_lag_p95_ms": 36.806,
+  "submit_lag_p99_ms": 37.128,
+  "drwait_p50_ms": 0.078,
+  "drwait_p95_ms": 0.144,
+  "pregpu_p50_ms": 0.261,
+  "pregpu_p95_ms": 2.818,
+  "pregpu_p99_ms": 4.587,
+  "pregpu_max_ms": 6.083,
+  "gpu_p95_ms": 0.0043,
+  "positive_intervals": 1797,
+  "gt33_count": 4,
+  "max_missing_run": 1,
+  "draw_p95_ms": 0.145,
+  "draw_p99_ms": 0.241,
+  "gpu_p99_ms": 0.006,
+  "pf_even_p50_ms": 7.38,
+  "pf_odd_p50_ms": 7.37,
+  "tag": "native-quiet-r1",
+  "load": "quiet",
+  "mode_arg": 12,
+  "seconds_arg": 30,
+  "probe_wall_start": 1797256896.5325289,
+  "probe_wall_end": 1797256927.783734,
+  "kernel_health_deltas": {
+    "xe-rec-resets": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-rec-801-seen": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-gpu-reset-diag-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-nonbcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-bcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    }
+  },
+  "kernel_health_clean": true,
+  "engine_deltas": {
+    "xe-perf-rb-submits-rcs": 9264,
+    "xe-perf-rb-submits-ccs": 0,
+    "xe-perf-rb-submits-bcs": 6888,
+    "xe-perf-rb-submits-vcs0": 0,
+    "xe-rcs-single-el-blocks": 9260,
+    "xe-fw-grace-hits": 13813,
+    "xe-fw-grace-misses": 304,
+    "xe-fw-grace-releases": 303,
+    "xe-fw-hold-render-ms": 2481,
+    "xe-fw-hold-media-ms": 0,
+    "xe-fw-hold-blitter-ms": 10835,
+    "xe-fw-expired-arm-clamps": 0,
+    "xe-fw-stale-wake-drops": 0,
+    "xe-fw-timer-armed": 0,
+    "xe-fw-active-submitters": 0,
+    "xe-fw-oldest-held-ms": 28363
+  },
+  "csv": "native-quiet-r1.csv",
+  "csv_sha256": "644cd573ce80658bab76940fde19747192e0566b1fe956847042fc8b5c8c1a9e",
+  "sensors_before": {
+    "temps": {
+      "TC0P": 75.0,
+      "TC0D": 72.0,
+      "TCXC": 72.0
+    },
+    "rpm": 4104.0,
+    "cpu_ticks": [
+      363894,
+      187610,
+      3701356,
+      0
+    ]
+  },
+  "sensors_after": {
+    "temps": {
+      "TC0P": 78.0,
+      "TC0D": 82.0,
+      "TCXC": 82.0
+    },
+    "rpm": 4104.0,
+    "cpu_ticks": [
+      366714,
+      189019,
+      3734623,
+      0
+    ]
+  },
+  "ws_cpu_before_after": [
+    25.5,
+    33.8
+  ],
+  "ws_cpu_during_median": 33.2,
+  "tcxc_during_min_max": [
+    65.0,
+    76.0
+  ],
+  "top_procs_after": [
+    [
+      38.0,
+      "NotificationCenter"
+    ],
+    [
+      33.8,
+      "WindowServer"
+    ],
+    [
+      31.4,
+      "ChatGPT"
+    ],
+    [
+      20.0,
+      "Spotlight"
+    ],
+    [
+      9.8,
+      "BiomeAgent"
+    ],
+    [
+      5.6,
+      "runningboardd"
+    ],
+    [
+      3.4,
+      "trustd"
+    ],
+    [
+      3.2,
+      "ContextStoreAgent"
+    ]
+  ],
+  "extra_bg_stdout": null,
+  "native_no_dyld": true
+}

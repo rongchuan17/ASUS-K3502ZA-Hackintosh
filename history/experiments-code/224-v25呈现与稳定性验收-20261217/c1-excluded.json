@@ -1,0 +1,199 @@
+{
+  "excluded": "post thermal stop",
+  "data": {
+    "interval": {
+      "n": 419,
+      "median": 8.3338,
+      "p95": 8.43,
+      "p99": 16.695,
+      "maximum": 24.9677
+    },
+    "fps": 115.323,
+    "threshold": 12.0,
+    "longCount": 16,
+    "longPct": 3.819,
+    "over1_5": 16,
+    "over25": 0,
+    "over33": 0,
+    "gpu": {
+      "n": 420,
+      "median": 0.0039,
+      "p95": 0.0044,
+      "p99": 0.0056,
+      "maximum": 0.0268
+    },
+    "acquire": {
+      "n": 420,
+      "median": 4.5006,
+      "p95": 5.8938,
+      "p99": 13.5191,
+      "maximum": 13.8345
+    },
+    "tickToStart": {
+      "n": 420,
+      "median": 0.0697,
+      "p95": 3.394,
+      "p99": 5.7723,
+      "maximum": 12.8189
+    },
+    "commitToComplete": {
+      "n": 420,
+      "median": 0.3569,
+      "p95": 1.5623,
+      "p99": 2.6662,
+      "maximum": 2.9738
+    },
+    "completionToShow": {
+      "n": 420,
+      "median": 31.338,
+      "p95": 31.7983,
+      "p99": 39.2916,
+      "maximum": 39.9662
+    },
+    "tickToShow": {
+      "n": 420,
+      "median": 36.9982,
+      "p95": 37.3113,
+      "p99": 45.5534,
+      "maximum": 52.8687
+    },
+    "long": [
+      {
+        "frame": 74,
+        "ms": 16.7292,
+        "tickGap": 8.4712,
+        "acquire": 4.5802,
+        "completeBeforePrevious": 14.9795
+      },
+      {
+        "frame": 161,
+        "ms": 16.6823,
+        "tickGap": 8.4147,
+        "acquire": 1.709,
+        "completeBeforePrevious": 14.6959
+      },
+      {
+        "frame": 163,
+        "ms": 16.704,
+        "tickGap": 8.1878,
+        "acquire": 3.054,
+        "completeBeforePrevious": 22.4077
+      },
+      {
+        "frame": 169,
+        "ms": 16.6785,
+        "tickGap": 8.428,
+        "acquire": 4.5815,
+        "completeBeforePrevious": 14.9356
+      },
+      {
+        "frame": 173,
+        "ms": 16.6479,
+        "tickGap": 17.4172,
+        "acquire": 2.2848,
+        "completeBeforePrevious": 14.9185
+      },
+      {
+        "frame": 175,
+        "ms": 16.6057,
+        "tickGap": 8.3181,
+        "acquire": 4.9786,
+        "completeBeforePrevious": 22.686
+      },
+      {
+        "frame": 240,
+        "ms": 16.6693,
+        "tickGap": 7.7991,
+        "acquire": 5.0131,
+        "completeBeforePrevious": 15.0027
+      },
+      {
+        "frame": 255,
+        "ms": 16.6643,
+        "tickGap": 8.2039,
+        "acquire": 13.6557,
+        "completeBeforePrevious": 14.3601
+      },
+      {
+        "frame": 262,
+        "ms": 16.695,
+        "tickGap": 8.3452,
+        "acquire": 13.8052,
+        "completeBeforePrevious": 14.2716
+      },
+      {
+        "frame": 269,
+        "ms": 24.9677,
+        "tickGap": 9.2515,
+        "acquire": 11.2757,
+        "completeBeforePrevious": 14.3842
+      },
+      {
+        "frame": 347,
+        "ms": 16.6399,
+        "tickGap": 9.2271,
+        "acquire": 10.6101,
+        "completeBeforePrevious": 14.2996
+      },
+      {
+        "frame": 354,
+        "ms": 16.7017,
+        "tickGap": 8.1959,
+        "acquire": 5.1742,
+        "completeBeforePrevious": 14.9896
+      },
+      {
+        "frame": 357,
+        "ms": 16.672,
+        "tickGap": 8.8758,
+        "acquire": 12.7903,
+        "completeBeforePrevious": 14.2254
+      },
+      {
+        "frame": 400,
+        "ms": 16.6406,
+        "tickGap": 8.359,
+        "acquire": 5.2185,
+        "completeBeforePrevious": 14.6876
+      },
+      {
+        "frame": 422,
+        "ms": 16.6575,
+        "tickGap": 8.62,
+        "acquire": 1.1634,
+        "completeBeforePrevious": 14.5493
+      },
+      {
+        "frame": 458,
+        "ms": 16.6545,
+        "tickGap": 7.8419,
+        "acquire": 13.4001,
+        "completeBeforePrevious": 14.91
+      }
+    ],
+    "power": {
+      "temp": {
+        "n": 67,
+        "median": 71,
+        "p95": 74,
+        "p99": 74,
+        "maximum": 74
+      },
+      "seconds": 3.577,
+      "package_ia_gt_W": [
+        20.84,
+        13.62,
+        6.29
+      ],
+      "floorSamples": {
+        "1500": 67
+      }
+    },
+    "zero": [
+      0,
+      1,
+      2
+    ],
+    "postMax": 90
+  }
+}

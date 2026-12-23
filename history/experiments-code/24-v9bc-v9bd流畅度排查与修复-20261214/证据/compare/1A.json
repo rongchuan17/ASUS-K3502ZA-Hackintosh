@@ -1,0 +1,226 @@
+{
+  "mode": 12.0,
+  "buffers": 3.0,
+  "max_inflight": 1.0,
+  "dl_latency": 1.0,
+  "slack_periods": 2.0,
+  "sec": 30.0,
+  "wall": 1797255409.197047,
+  "media_to_wall": 1797253339.585073,
+  "max_fps": 120.0,
+  "period_ms": 8.3332,
+  "ticks_120hz": 3600.0,
+  "expected_60hz": 1800.0,
+  "submitted": 1732,
+  "coalesced_60hz_slots": 0.0,
+  "shown": 1731,
+  "valid_intervals": 1730.0,
+  "non_pos_intervals": 0.0,
+  "hit_2x": 888,
+  "hit_valid_pct": 51.33,
+  "hit_expected_pct": 49.36,
+  "alt_3_1_pairs": 263,
+  "unsubmitted_or_dropped": 69.0,
+  "cb_errs": 0.0,
+  "dt_p50_ms": 16.669,
+  "dt_p95_ms": 25.089,
+  "dt_p99_ms": 33.355,
+  "dt_max_ms": 50.05,
+  "host_lag_p50_ms": 36.507,
+  "host_lag_p95_ms": 62.227,
+  "host_lag_p99_ms": 78.503,
+  "submit_lag_p50_ms": 36.08,
+  "submit_lag_p95_ms": 57.175,
+  "submit_lag_p99_ms": 70.323,
+  "drwait_p50_ms": 0.084,
+  "drwait_p95_ms": 5.279,
+  "pregpu_p50_ms": 6.488,
+  "pregpu_p95_ms": 12.833,
+  "pregpu_p99_ms": 22.918,
+  "pregpu_max_ms": 28.295,
+  "gpu_p95_ms": 0.0073,
+  "positive_intervals": 1730,
+  "gt33_count": 76,
+  "max_missing_run": 1,
+  "draw_p95_ms": 5.295,
+  "draw_p99_ms": 13.537,
+  "gpu_p99_ms": 0.008,
+  "pf_even_p50_ms": 15.64,
+  "pf_odd_p50_ms": 15.54,
+  "worker_gpu_p50_ms": 2.18,
+  "worker_gpu_p99_ms": 2.758,
+  "worker_status_ok": true,
+  "worker_rows_match": true,
+  "tag": "1A",
+  "load": "heavy",
+  "mode_arg": 12,
+  "seconds_arg": 30,
+  "probe_wall_start": 1797255408.450919,
+  "probe_wall_end": 1797255439.74372,
+  "kernel_health_deltas": {
+    "xe-rec-resets": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-rec-801-seen": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-gpu-reset-diag-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-nonbcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-bcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    }
+  },
+  "kernel_health_clean": true,
+  "engine_deltas": {
+    "xe-perf-rb-submits-rcs": 15462,
+    "xe-perf-rb-submits-ccs": 11919,
+    "xe-perf-rb-submits-bcs": 13886,
+    "xe-perf-rb-submits-vcs0": 0,
+    "xe-rcs-single-el-blocks": 14855,
+    "xe-fw-grace-hits": 33708,
+    "xe-fw-grace-misses": 1084,
+    "xe-fw-grace-releases": 999,
+    "xe-fw-hold-render-ms": 40229,
+    "xe-fw-hold-media-ms": 0,
+    "xe-fw-hold-blitter-ms": 31780,
+    "xe-fw-expired-arm-clamps": 0,
+    "xe-fw-stale-wake-drops": 0,
+    "xe-fw-timer-armed": 0,
+    "xe-fw-active-submitters": 0,
+    "xe-fw-oldest-held-ms": -471
+  },
+  "csv": "1A.csv",
+  "csv_sha256": "86fc34385ea2653579d679e5d5c128b5917052654c44482086e8e56f3751e174",
+  "sensors_before": {
+    "temps": {
+      "TC0P": 93.0,
+      "TC0D": 86.0,
+      "TCXC": 86.0
+    },
+    "rpm": 4136.0,
+    "cpu_ticks": [
+      247391,
+      125329,
+      2100276,
+      0
+    ]
+  },
+  "sensors_after": {
+    "temps": {
+      "TC0P": 92.0,
+      "TC0D": 92.0,
+      "TCXC": 92.0
+    },
+    "rpm": 4136.0,
+    "cpu_ticks": [
+      252038,
+      127690,
+      2142027,
+      0
+    ]
+  },
+  "ws_cpu_before_after": [
+    42.5,
+    26.1
+  ],
+  "ws_cpu_during_median": 37.2,
+  "tcxc_during_min_max": [
+    80.0,
+    96.0
+  ],
+  "top_procs_after": [
+    [
+      43.6,
+      "Codex (Aperitif)"
+    ],
+    [
+      26.1,
+      "WindowServer"
+    ],
+    [
+      21.0,
+      "Codex (Aperitif Renderer)"
+    ],
+    [
+      1.5,
+      "logd"
+    ],
+    [
+      1.0,
+      "codex"
+    ],
+    [
+      0.5,
+      "bluetoothd"
+    ],
+    [
+      0.5,
+      "Codex (Aperitif)"
+    ],
+    [
+      0.4,
+      "fseventsd"
+    ]
+  ],
+  "extra_bg_stdout": null,
+  "worker_batches": 12022,
+  "worker_ms_per_batch": 3.362,
+  "worker_errors": 0,
+  "worker_full_coverage": true,
+  "worker_csv": "1A.worker.csv",
+  "worker_csv_sha256": "5b7d873a72d3579eac2cfd41b6ffa5811e9bf2b25fab71d8da0b6df53729b6c0",
+  "loaded_power": {
+    "pkg": 17.46,
+    "ia": 9.16,
+    "gt": 7.37
+  },
+  "energy_samples": [
+    {
+      "t": 19.454596641,
+      "temp": 94,
+      "tj": 100,
+      "bits": 14,
+      "pkg": 619625747,
+      "ia": 390852399,
+      "gt": 198687099
+    },
+    {
+      "t": 60.562599429,
+      "temp": 86,
+      "tj": 100,
+      "bits": 14,
+      "pkg": 631383761,
+      "ia": 397019808,
+      "gt": 203648065
+    }
+  ],
+  "versions": [
+    [
+      "v4.17",
+      "cadence_probe_v7"
+    ],
+    [
+      "v4.17",
+      "bg_load_worker_v2"
+    ]
+  ]
+}

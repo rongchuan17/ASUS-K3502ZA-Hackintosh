@@ -1,0 +1,245 @@
+{
+  "before": {
+    "t": "2026-12-14T21:47:32.237046+08:00",
+    "power": "power=AC lowPowerMode=0 disabled=0 target_hz=120 current=1440x810@120.00Hz",
+    "fan": {
+      "Build": "k35fan-v1.2.0-smc-sensors-modes",
+      "CPUFanRPM": 6087,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 88,
+      "F0TS": 354,
+      "FactoryMaximumTargetRPM": 7380,
+      "FactoryMinimumRunningRPM": 2198,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 1913128279551,
+      "Stopping": false
+    },
+    "config": {
+      "epp": 48,
+      "high_pri_credits": 16,
+      "pri_boost": 1,
+      "rcs_single_el": 1,
+      "single_el": 1,
+      "fw_grace_ms": 15,
+      "submit_diag": 0,
+      "async_idle": 1,
+      "async_ccs": 1
+    }
+  },
+  "after": {
+    "t": "2026-12-14T21:48:03.003884+08:00",
+    "power": "power=AC lowPowerMode=0 disabled=0 target_hz=120 current=1440x810@120.00Hz",
+    "fan": {
+      "Build": "k35fan-v1.2.0-smc-sensors-modes",
+      "CPUFanRPM": 6087,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 88,
+      "F0TS": 354,
+      "FactoryMaximumTargetRPM": 7380,
+      "FactoryMinimumRunningRPM": 2198,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 1913128279551,
+      "Stopping": false
+    },
+    "config": {
+      "epp": 48,
+      "high_pri_credits": 16,
+      "pri_boost": 1,
+      "rcs_single_el": 1,
+      "single_el": 1,
+      "fw_grace_ms": 15,
+      "submit_diag": 0,
+      "async_idle": 1,
+      "async_ccs": 1
+    }
+  },
+  "samples": [
+    {
+      "sec": 10.0,
+      "busy": 10.2,
+      "idle_min": 15.1,
+      "rcs": 248.83,
+      "bcs": 71.52,
+      "ccs": 0.0,
+      "render": 957.84,
+      "blitter": 106.88,
+      "active": 9.99,
+      "tcxc": [
+        78.0,
+        81.0,
+        84.0
+      ],
+      "fan": 4112.0,
+      "qtime_per_s_1e6": {
+        "pid 216, WindowServer": 151.877,
+        "pid 732, Codex (Aperitif)": 26.578
+      },
+      "changes": {
+        "pid 216, WindowServer": 11,
+        "pid 732, Codex (Aperitif)": 10
+      },
+      "ps_mean": {
+        "WindowServer": 35.9,
+        "Codex (Aperitif)": 31.5,
+        "Codex (Aperitif Renderer)": 19.8,
+        "Python": 2.9,
+        "codex": 2.2,
+        "trustd": 0.8,
+        "airportd": 0.7
+      },
+      "power": {
+        "pkg": 18.95,
+        "ia": 11.75,
+        "gt": 6.33
+      },
+      "start": {
+        "t": 0.155656868,
+        "temp": 76,
+        "tj": 100,
+        "bits": 14,
+        "pkg": 790668773,
+        "ia": 490872195,
+        "gt": 260337753
+      },
+      "end": {
+        "t": 10.328444655,
+        "temp": 82,
+        "tj": 100,
+        "bits": 14,
+        "pkg": 793827721,
+        "ia": 492830593,
+        "gt": 261392625
+      }
+    },
+    {
+      "sec": 10.0,
+      "busy": 11.1,
+      "idle_min": 25.3,
+      "rcs": 347.48,
+      "bcs": 359.26,
+      "ccs": 0.0,
+      "render": 923.49,
+      "blitter": 535.39,
+      "active": 9.98,
+      "tcxc": [
+        79.0,
+        82.0,
+        84.0
+      ],
+      "fan": 4120.0,
+      "qtime_per_s_1e6": {
+        "pid 216, WindowServer": 149.906,
+        "pid 732, Codex (Aperitif)": 47.249
+      },
+      "changes": {
+        "pid 216, WindowServer": 11,
+        "pid 732, Codex (Aperitif)": 10
+      },
+      "ps_mean": {
+        "Codex (Aperitif)": 36.4,
+        "WindowServer": 34.3,
+        "Codex (Aperitif Renderer)": 14.2,
+        "Python": 3.0,
+        "codex": 2.3,
+        "launchd": 1.4,
+        "trustd": 1.0
+      },
+      "power": {
+        "pkg": 19.76,
+        "ia": 12.38,
+        "gt": 6.48
+      },
+      "start": {
+        "t": 10.339427449,
+        "temp": 85,
+        "tj": 100,
+        "bits": 14,
+        "pkg": 793832322,
+        "ia": 492833654,
+        "gt": 261393973
+      },
+      "end": {
+        "t": 20.507225746,
+        "temp": 84,
+        "tj": 100,
+        "bits": 14,
+        "pkg": 797123594,
+        "ia": 494896395,
+        "gt": 262473551
+      }
+    },
+    {
+      "sec": 10.0,
+      "busy": 10.8,
+      "idle_min": 35.4,
+      "rcs": 298.47,
+      "bcs": 193.56,
+      "ccs": 0.0,
+      "render": 917.57,
+      "blitter": 283.8,
+      "active": 9.98,
+      "tcxc": [
+        78.0,
+        83.0,
+        88.0
+      ],
+      "fan": 4120.0,
+      "qtime_per_s_1e6": {
+        "pid 216, WindowServer": 176.538,
+        "pid 732, Codex (Aperitif)": 39.246
+      },
+      "changes": {
+        "pid 216, WindowServer": 12,
+        "pid 732, Codex (Aperitif)": 10
+      },
+      "ps_mean": {
+        "WindowServer": 38.8,
+        "Codex (Aperitif)": 36.3,
+        "Codex (Aperitif Renderer)": 16.1,
+        "Python": 5.1,
+        "codex": 1.1,
+        "locationd": 0.4,
+        "ChatGPT": 0.4
+      },
+      "power": {
+        "pkg": 19.07,
+        "ia": 11.63,
+        "gt": 6.55
+      },
+      "start": {
+        "t": 20.513099527,
+        "temp": 84,
+        "tj": 100,
+        "bits": 14,
+        "pkg": 797127298,
+        "ia": 494899330,
+        "gt": 262474218
+      },
+      "end": {
+        "t": 30.706933907,
+        "temp": 82,
+        "tj": 100,
+        "bits": 14,
+        "pkg": 800312138,
+        "ia": 496841272,
+        "gt": 263568924
+      }
+    }
+  ]
+}

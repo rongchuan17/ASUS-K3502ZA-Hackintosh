@@ -1,0 +1,96 @@
+{
+  "prior": {
+    "epoch": 1,
+    "count": 1,
+    "early_cursor": 1,
+    "early_raw": "0x3ff8018",
+    "early_type": "0x18",
+    "early_ns": 4442268732175,
+    "timeout": 4447679058191,
+    "early_gap_us": 5410326.016,
+    "first_index": 31,
+    "pending_bcs": [
+      4294967295,
+      0,
+      0,
+      0,
+      0
+    ],
+    "latest_idx": 31,
+    "late_type": "0x18",
+    "late_ns": 4442268732175,
+    "late_gap_us": 5410326.016,
+    "late_bcs_mask": 0
+  },
+  "repeats": [
+    {
+      "epoch": 3,
+      "count": 87,
+      "early_cursor": 5,
+      "early_raw": "0x3ff801c",
+      "early_type": "0x888",
+      "early_ns": 4751976182813,
+      "timeout": 4751987193000,
+      "early_gap_us": 11010.187,
+      "first_index": 28,
+      "pending_bcs": [
+        32,
+        1,
+        1142929,
+        1142928,
+        1142928
+      ],
+      "latest_idx": 28,
+      "late_type": "0x18",
+      "late_ns": 5198861506585,
+      "late_gap_us": 26059.704,
+      "late_bcs_mask": 0
+    },
+    {
+      "epoch": 3,
+      "count": 106,
+      "early_cursor": 5,
+      "early_raw": "0x3ff801c",
+      "early_type": "0x888",
+      "early_ns": 4751976182813,
+      "timeout": 4751987193000,
+      "early_gap_us": 11010.187,
+      "first_index": 28,
+      "pending_bcs": [
+        32,
+        1,
+        1142929,
+        1142928,
+        1142928
+      ],
+      "latest_idx": 28,
+      "late_type": "0x18",
+      "late_ns": 5297957923421,
+      "late_gap_us": 25377.409,
+      "late_bcs_mask": 0
+    },
+    {
+      "epoch": 3,
+      "count": 116,
+      "early_cursor": 5,
+      "early_raw": "0x3ff801c",
+      "early_type": "0x888",
+      "early_ns": 4751976182813,
+      "timeout": 4751987193000,
+      "early_gap_us": 11010.187,
+      "first_index": 28,
+      "pending_bcs": [
+        32,
+        1,
+        1142929,
+        1142928,
+        1142928
+      ],
+      "latest_idx": 28,
+      "late_type": "0x18",
+      "late_ns": 5350008691426,
+      "late_gap_us": 21317.167,
+      "late_bcs_mask": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "read": 159,
+    "BCS": 98,
+    "used": 86,
+    "cut": 3,
+    "missing_manifest": 1,
+    "duplicates": 9,
+    "gaps": 2,
+    "overlap": 26
+  },
+  "sessions": 19,
+  "open": {
+    "n": 893,
+    "median": 1590.862,
+    "p99": 23588.729,
+    "maximum": 27304.374,
+    "at_least_11010": 51
+  },
+  "frozen": {
+    "n": 98,
+    "median": 793.5445,
+    "p99": 19989.269,
+    "maximum": 19989.269,
+    "at_least_11010": 5
+  }
+}

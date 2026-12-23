@@ -1,0 +1,352 @@
+{
+  "depth": {
+    "failed": 15,
+    "control_depth_matches": 0,
+    "control_color_matches": 98304,
+    "stencil": {
+      "D32S8-65": [
+        "00",
+        "5a"
+      ],
+      "D32S8-load": [
+        "00",
+        "a5"
+      ],
+      "D32S8-split": [
+        "ff",
+        "5a"
+      ]
+    }
+  },
+  "edges": {
+    "edges": {
+      "cases": 198,
+      "bad_by_storage": [
+        21,
+        21
+      ],
+      "bad_pixels": 80,
+      "total": 1515448,
+      "previous_color": null
+    },
+    "reverse": {
+      "cases": 198,
+      "bad_by_storage": [
+        21,
+        21
+      ],
+      "bad_pixels": 80,
+      "total": 1515448,
+      "previous_color": null
+    },
+    "draw": {
+      "cases": 198,
+      "bad_by_storage": [
+        0,
+        0
+      ],
+      "bad_pixels": 0,
+      "total": 1515448,
+      "previous_color": null
+    },
+    "prefill": {
+      "cases": 198,
+      "bad_by_storage": [
+        21,
+        21
+      ],
+      "bad_pixels": 80,
+      "total": 1515448,
+      "previous_color": 0
+    },
+    "red": {
+      "cases": 198,
+      "bad_by_storage": [
+        21,
+        21
+      ],
+      "bad_pixels": 80,
+      "total": 1515448,
+      "previous_color": 0
+    },
+    "black": {
+      "cases": 198,
+      "bad_by_storage": [
+        0,
+        1
+      ],
+      "bad_pixels": 1,
+      "total": 1515448,
+      "previous_color": 0
+    }
+  },
+  "bad_dimensions_private": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      12,
+      9
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      17,
+      9
+    ],
+    [
+      33,
+      33
+    ],
+    [
+      65,
+      65
+    ],
+    [
+      129,
+      129
+    ],
+    [
+      129,
+      9
+    ],
+    [
+      257,
+      257
+    ],
+    [
+      513,
+      513
+    ],
+    [
+      513,
+      9
+    ],
+    [
+      1921,
+      17
+    ],
+    [
+      1921,
+      9
+    ]
+  ],
+  "video": {
+    "samples": 6,
+    "warm": 225,
+    "cold": 60
+  },
+  "av1": {
+    "cold_false": 3,
+    "immediate_true": 3
+  },
+  "tracking": [
+    {
+      "fmt": "BGRA",
+      "w": "64",
+      "op": "render",
+      "before": "0",
+      "write": "1",
+      "read": "1",
+      "good": "4096",
+      "total": "4096"
+    },
+    {
+      "fmt": "BGRA",
+      "w": "64",
+      "op": "blit",
+      "before": "0",
+      "write": "1",
+      "read": "1",
+      "good": "4096",
+      "total": "4096"
+    },
+    {
+      "fmt": "BGRA",
+      "w": "64",
+      "op": "compute",
+      "before": "0",
+      "write": "1",
+      "read": "1",
+      "good": "4096",
+      "total": "4096"
+    },
+    {
+      "fmt": "l10r",
+      "w": "64",
+      "op": "render",
+      "before": "0",
+      "write": "0",
+      "read": "0",
+      "good": "4096",
+      "total": "4096"
+    },
+    {
+      "fmt": "l10r",
+      "w": "64",
+      "op": "blit",
+      "before": "0",
+      "write": "0",
+      "read": "0",
+      "good": "4096",
+      "total": "4096"
+    },
+    {
+      "fmt": "l10r",
+      "w": "64",
+      "op": "compute",
+      "before": "0",
+      "write": "1",
+      "read": "0",
+      "good": "4096",
+      "total": "4096"
+    },
+    {
+      "fmt": "BGRA",
+      "w": "4",
+      "op": "render",
+      "before": "0",
+      "write": "0",
+      "read": "0",
+      "good": "16",
+      "total": "16"
+    },
+    {
+      "fmt": "BGRA",
+      "w": "4",
+      "op": "blit",
+      "before": "0",
+      "write": "0",
+      "read": "0",
+      "good": "16",
+      "total": "16"
+    },
+    {
+      "fmt": "BGRA",
+      "w": "4",
+      "op": "compute",
+      "before": "0",
+      "write": "0",
+      "read": "0",
+      "good": "16",
+      "total": "16"
+    },
+    {
+      "fmt": "BGRA",
+      "w": "5",
+      "op": "render",
+      "before": "0",
+      "write": "1",
+      "read": "1",
+      "good": "24",
+      "total": "25"
+    },
+    {
+      "fmt": "BGRA",
+      "w": "5",
+      "op": "blit",
+      "before": "0",
+      "write": "1",
+      "read": "1",
+      "good": "25",
+      "total": "25"
+    },
+    {
+      "fmt": "BGRA",
+      "w": "5",
+      "op": "compute",
+      "before": "0",
+      "write": "1",
+      "read": "1",
+      "good": "25",
+      "total": "25"
+    }
+  ],
+  "wake": {
+    "batch_to_handler_ms": 5002.002822,
+    "handler_ms": 0.938056
+  },
+  "counter_samples": [
+    "2026-12-13T18:15:03.905132+08:00",
+    "2026-12-13T18:15:06.077335+08:00",
+    "2026-12-13T18:15:32.832834+08:00",
+    "2026-12-13T18:16:46.143414+08:00",
+    "2026-12-13T18:17:40.324005+08:00",
+    "2026-12-13T18:21:40.701203+08:00",
+    "2026-12-13T18:23:15.613726+08:00",
+    "2026-12-13T18:24:02.628332+08:00",
+    "2026-12-13T18:24:41.533208+08:00"
+  ],
+  "previous_before_end": {
+    "xe-fwack-req-max-wait-us": [
+      792,
+      26870,
+      26870
+    ],
+    "xe-fwack-fallbacks": [
+      0,
+      1,
+      1
+    ],
+    "xe-plane-timeout-deferred": [
+      0,
+      1,
+      1
+    ],
+    "xe-bcs-synthetic-retire-blocked": [
+      0,
+      1,
+      1
+    ],
+    "xe-csb-pointer-hws-skips": [
+      0,
+      1,
+      1
+    ],
+    "xe-gpu-reset-diag-count": [
+      0,
+      0,
+      0
+    ],
+    "xe-fwack-timeouts": [
+      0,
+      0,
+      0
+    ]
+  }
+}

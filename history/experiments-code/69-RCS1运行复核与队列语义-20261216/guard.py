@@ -1,0 +1,51 @@
+"""Read-only graphics preflight. No driver, boot or workload actions."""
+import re,sys,json,hashlib,subprocess as sp,datetime as dt
+from pathlib import Path
+root=Path(__file__).resolve().parent.parent
+keys='gpu-reset-diag-count rec-resets wake-timeout-count wake-bcs-timeout-count wake-nonbcs-timeout-count wake-last-timeout-seq stranded-null-timeouts fw-underflow fw-leakdrops'.split()
+builds={'rcs1':'56-*/候选/rcs','bcs5':'65-*/候选/bcs','bcs5-control':'66-*/候选/Control','bcs5-rotate':'66-*/候选/Rotate'}
+def numbers(s):
+ d={}
+ for k,v in re.findall(r'"xe-([^"]+)" = (\d+)',s):
+  if k in d and d[k]!=int(v):raise ValueError('inconsistent '+k)
+  d[k]=int(v)
+ return d
+def health(d,variant):
+ required=keys.copy()
+ if variant.startswith('bcs5'):required+=['bcs5-'+x for x in 'count stable expired moved pointer active confirmed'.split()]
+ if variant.endswith(('rotate','control')):required+=['rcs-placed-'+str(i) for i in range(4)]
+ issues=['missing '+k for k in required if k not in d]
+ issues += [k+'='+str(d[k]) for k in keys if d.get(k,0)]
+ if variant.startswith('bcs5') and not issues:
+  b=lambda k:d['bcs5-'+k]
+  if b('count')!=b('stable') or b('stable')!=b('confirmed') or any(b(k) for k in ['expired','moved','pointer','active']):
+   issues.append('unresolved BCS observation, inspect trace and resample')
+ return issues
+def read(*args):return sp.check_output(args,text=True,errors='replace',timeout=30)
+def reporttime(name):
+ m=re.search(r'_(\d{4}-\d\d-\d\d-\d{6})_',name)
+ if not m:raise ValueError('unrecognized GPU report timestamp')
+ return dt.datetime.strptime(m[1],'%Y-%m-%d-%H%M%S').timestamp()
+def main(v):
+ ref=next(root.glob(builds[v]))/'candidate-build'
+ meta=json.loads((ref/'result.json').read_text())
+ sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+ if sha(next(ref.glob('*.kext/Contents/MacOS/*')))!=meta['sha256']:raise ValueError('reference changed')
+ session=read('/usr/sbin/sysctl','-n','kern.bootsessionuuid').strip()
+ boot=int(re.search(r'sec = (\d+)',read('/usr/sbin/sysctl','-n','kern.boottime'))[1])
+ loaded=[x for x in read('/usr/bin/kmutil','showloaded','--list-only').splitlines() if 'NootedGreen' in x]
+ issues=[]
+ if len(loaded)!=1 or meta['module_uuid'] not in loaded[0]:issues.append('module UUID mismatch')
+ for line in next(root.glob('56-*/证据/installed.sha')).read_text().splitlines():
+  digest,path=line.split(None,1)
+  if sha(Path(path))!=digest:issues.append('changed '+Path(path).name)
+ s=read('/usr/sbin/ioreg','-lw0')
+ tags=re.findall(r'"asus-bcs-wake-source-build" = "([^"]+)"',s)
+ if tags!=['v9bf2-'+v]:issues.append('unexpected build tag')
+ d=numbers(s)
+ issues+=health(d,v)
+ reports=[p for p in Path('/Library/Logs/DiagnosticReports').iterdir() if p.name.endswith('.gpuRestart') and reporttime(p.name)>=boot]
+ if reports:issues.append('current boot GPU reports='+str(len(reports)))
+ print(json.dumps(dict(time=dt.datetime.now().isoformat(),session=session,variant=v,tag=tags,expectedUUID=meta['module_uuid'],issues=issues,counters={k:x for k,x in d.items() if k in keys or k.startswith(('rcs-q-','bg-service-','perf-rb-submits-','bcs5-','rcs-placed-'))}),indent=2))
+ return 2 if issues else 0
+if __name__=='__main__':sys.exit(main(sys.argv[1]))

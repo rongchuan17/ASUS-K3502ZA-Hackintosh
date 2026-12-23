@@ -1,0 +1,42 @@
+{
+  "tag": "quiet1",
+  "depth": 1,
+  "ticks": 2400,
+  "nonpositive": 2,
+  "tick99": 9.41,
+  "tick_gap": 0,
+  "target_gap": 0,
+  "dispatch99": 0.144,
+  "drawable99": 0.308,
+  "submit99": 0.684,
+  "queue99": 5.07,
+  "completion99": 0.399,
+  "display99": 20.87,
+  "callback99": 0.6,
+  "skipped": 0,
+  "still_outstanding": 0,
+  "no_drawable": 0,
+  "submitted": 1200,
+  "shown": 1198,
+  "hits": 952,
+  "he": 79.4,
+  "hv": 79.67,
+  "lag50": 12.383,
+  "lag99": 36.582,
+  "late": 1,
+  "early_gpu": 1,
+  "early_complete": 1,
+  "worker": 0,
+  "chat": 20,
+  "other": 0,
+  "size": [
+    [
+      697,
+      702
+    ]
+  ],
+  "rcs": 293.74,
+  "ccs": 0.0,
+  "pkg": 19.71,
+  "peak": 91
+}

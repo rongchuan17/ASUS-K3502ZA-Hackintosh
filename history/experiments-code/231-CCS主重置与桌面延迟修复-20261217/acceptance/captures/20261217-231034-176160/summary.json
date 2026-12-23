@@ -1,0 +1,382 @@
+{
+  "root": {
+    "start": "2026-12-17T23:10:34.184+08:00",
+    "end": "2026-12-17T23:20:34.189+08:00",
+    "rows": 601,
+    "bad": 0,
+    "max_query_s": 0.047,
+    "max_gap_s": 1.089,
+    "timeout-stranded-diag-v1": [
+      [
+        "1797520234185393000-timeout-stranded-diag-v1.bin",
+        0,
+        0,
+        []
+      ]
+    ],
+    "ui-timeout-v1": [
+      [
+        "1797520234224836000-ui-timeout-v1.bin",
+        0,
+        0,
+        []
+      ]
+    ],
+    "gpu-reset-v1": [
+      [
+        "1797520234227829000-gpu-reset-v1.bin",
+        0,
+        0,
+        []
+      ]
+    ]
+  },
+  "counters": {
+    "start": "2026-12-17T23:10:34.655+08:00",
+    "end": "2026-12-17T23:20:34.515+08:00",
+    "rows": 301,
+    "bad": 0,
+    "max_query_s": 0.012,
+    "max_gap_s": 2.018,
+    "changes": {},
+    "perf-rb-submits-rcs": {
+      "first": 74463,
+      "last": 162547,
+      "delta": 88084,
+      "changed": [
+        "2026-12-17T23:10:36.664+08:00",
+        "2026-12-17T23:20:34.515+08:00"
+      ],
+      "decreases": 0
+    },
+    "perf-rb-submits-ccs": {
+      "first": 3240,
+      "last": 23453,
+      "delta": 20213,
+      "changed": [
+        "2026-12-17T23:11:04.661+08:00",
+        "2026-12-17T23:16:56.667+08:00"
+      ],
+      "decreases": 0
+    },
+    "perf-rb-submits-bcs": {
+      "first": 66133,
+      "last": 162932,
+      "delta": 96799,
+      "changed": [
+        "2026-12-17T23:10:36.664+08:00",
+        "2026-12-17T23:20:34.515+08:00"
+      ],
+      "decreases": 0
+    },
+    "initial": {
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0,
+      "wake-timeout-count": 0,
+      "wake-last-timeout-idx": 18446744073709551615,
+      "wake-last-timeout-submitted": 0,
+      "wake-last-timeout-returned": 0,
+      "wake-last-timeout-cached": 0,
+      "ccs2-order": 0,
+      "ccs2-rcs-pending": 0,
+      "ccs2-rcs-complete": 0,
+      "ccs2-rcs-us": 0,
+      "ccs-duplicate-null": 0,
+      "ccs-resume-notifies": 0,
+      "ccs-synthetic-retire-blocked": 0,
+      "ccs-timeout-empty-mask": 0,
+      "ccs-timeout-repeated-mask": 0,
+      "ccs-timeout-invalid-mask": 0,
+      "stranded-null-timeouts": 0,
+      "stranded-work-count": 0,
+      "stranded-wait-count": 0,
+      "stranded-wakes": 0,
+      "stranded-busy-skip": 0,
+      "stranded-changed-skip": 0,
+      "stranded-notify-missing": 0,
+      "rec-last-actions": 0,
+      "rec-sibreplays": 0,
+      "rec-sibrestores": 0,
+      "rec-exfix": 0,
+      "rec-pend-bankflip-skips": 0,
+      "rec-ccs-hws-result": 0,
+      "rec-rcs-reset-ok": 0,
+      "rec-rcs-reset-fail": 0,
+      "rec-wa-reapplies": 0,
+      "rec-on": 1,
+      "rec-ex-on": 1,
+      "rec-wa-reapply-on": 1,
+      "rec-sigmask": 63,
+      "wake-epoch": 0,
+      "rcs-idle-wait-timeouts": 0,
+      "rcs-switch-wait-timeouts": 0,
+      "ccs-switch-wait-timeouts": 0,
+      "bcs-switch-wait-timeouts": 0,
+      "perf-rb-submits-rcs": 74463,
+      "perf-rb-submits-ccs": 3240,
+      "perf-rb-submits-bcs": 66133,
+      "gt-busy-pct": 0,
+      "gt-cur-floor-mhz": 1050
+    },
+    "last": {
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0,
+      "wake-timeout-count": 0,
+      "wake-last-timeout-idx": 18446744073709551615,
+      "wake-last-timeout-submitted": 0,
+      "wake-last-timeout-returned": 0,
+      "wake-last-timeout-cached": 0,
+      "ccs2-order": 0,
+      "ccs2-rcs-pending": 0,
+      "ccs2-rcs-complete": 0,
+      "ccs2-rcs-us": 0,
+      "ccs-duplicate-null": 0,
+      "ccs-resume-notifies": 0,
+      "ccs-synthetic-retire-blocked": 0,
+      "ccs-timeout-empty-mask": 0,
+      "ccs-timeout-repeated-mask": 0,
+      "ccs-timeout-invalid-mask": 0,
+      "stranded-null-timeouts": 0,
+      "stranded-work-count": 0,
+      "stranded-wait-count": 0,
+      "stranded-wakes": 0,
+      "stranded-busy-skip": 0,
+      "stranded-changed-skip": 0,
+      "stranded-notify-missing": 0,
+      "rec-last-actions": 0,
+      "rec-sibreplays": 0,
+      "rec-sibrestores": 0,
+      "rec-exfix": 0,
+      "rec-pend-bankflip-skips": 0,
+      "rec-ccs-hws-result": 0,
+      "rec-rcs-reset-ok": 0,
+      "rec-rcs-reset-fail": 0,
+      "rec-wa-reapplies": 0,
+      "rec-on": 1,
+      "rec-ex-on": 1,
+      "rec-wa-reapply-on": 1,
+      "rec-sigmask": 63,
+      "wake-epoch": 0,
+      "rcs-idle-wait-timeouts": 0,
+      "rcs-switch-wait-timeouts": 0,
+      "ccs-switch-wait-timeouts": 0,
+      "bcs-switch-wait-timeouts": 0,
+      "perf-rb-submits-rcs": 162547,
+      "perf-rb-submits-ccs": 23453,
+      "perf-rb-submits-bcs": 162932,
+      "gt-busy-pct": 46,
+      "gt-cur-floor-mhz": 1500
+    }
+  },
+  "log": {
+    "GPURestartBegin": 0,
+    "GPURestartEnd": 0,
+    "GPURestartSkipped": 0,
+    "no channel associated": 0,
+    "initial wait for 1 second": 40,
+    "synchronize timed out": 0,
+    "Signaling hardware error": 0
+  },
+  "waits": [
+    [
+      "2026-12-17 23:14:36.530",
+      74595,
+      74594
+    ],
+    [
+      "2026-12-17 23:14:37.706",
+      74615,
+      74614
+    ],
+    [
+      "2026-12-17 23:14:39.067",
+      74625,
+      74624
+    ],
+    [
+      "2026-12-17 23:14:40.451",
+      74635,
+      74634
+    ],
+    [
+      "2026-12-17 23:14:41.691",
+      74641,
+      74640
+    ],
+    [
+      "2026-12-17 23:14:42.990",
+      74647,
+      74646
+    ],
+    [
+      "2026-12-17 23:14:44.206",
+      74657,
+      74656
+    ],
+    [
+      "2026-12-17 23:14:45.658",
+      74665,
+      74664
+    ],
+    [
+      "2026-12-17 23:14:46.933",
+      74669,
+      74668
+    ],
+    [
+      "2026-12-17 23:14:48.285",
+      74671,
+      74670
+    ],
+    [
+      "2026-12-17 23:14:49.846",
+      74685,
+      74684
+    ],
+    [
+      "2026-12-17 23:14:51.121",
+      74703,
+      74702
+    ],
+    [
+      "2026-12-17 23:14:52.493",
+      74715,
+      74714
+    ],
+    [
+      "2026-12-17 23:14:53.848",
+      74727,
+      74726
+    ],
+    [
+      "2026-12-17 23:14:55.214",
+      74735,
+      74734
+    ],
+    [
+      "2026-12-17 23:14:56.450",
+      74743,
+      74742
+    ],
+    [
+      "2026-12-17 23:14:57.623",
+      74749,
+      74748
+    ],
+    [
+      "2026-12-17 23:14:58.842",
+      74751,
+      74750
+    ],
+    [
+      "2026-12-17 23:15:00.283",
+      74755,
+      74754
+    ],
+    [
+      "2026-12-17 23:15:32.501",
+      76239,
+      76238
+    ],
+    [
+      "2026-12-17 23:16:15.542",
+      79955,
+      79954
+    ],
+    [
+      "2026-12-17 23:16:17.196",
+      79985,
+      79984
+    ],
+    [
+      "2026-12-17 23:16:19.296",
+      80017,
+      80016
+    ],
+    [
+      "2026-12-17 23:16:21.455",
+      80045,
+      80044
+    ],
+    [
+      "2026-12-17 23:16:23.403",
+      80059,
+      80058
+    ],
+    [
+      "2026-12-17 23:16:25.464",
+      80089,
+      80088
+    ],
+    [
+      "2026-12-17 23:16:27.642",
+      80143,
+      80142
+    ],
+    [
+      "2026-12-17 23:16:30.532",
+      80173,
+      80172
+    ],
+    [
+      "2026-12-17 23:16:32.533",
+      80185,
+      80184
+    ],
+    [
+      "2026-12-17 23:16:33.743",
+      80209,
+      80208
+    ],
+    [
+      "2026-12-17 23:16:35.677",
+      80219,
+      80218
+    ],
+    [
+      "2026-12-17 23:16:37.938",
+      80247,
+      80246
+    ],
+    [
+      "2026-12-17 23:16:39.777",
+      80267,
+      80266
+    ],
+    [
+      "2026-12-17 23:16:41.946",
+      80297,
+      80296
+    ],
+    [
+      "2026-12-17 23:16:44.046",
+      80317,
+      80316
+    ],
+    [
+      "2026-12-17 23:16:46.351",
+      80331,
+      80330
+    ],
+    [
+      "2026-12-17 23:16:48.614",
+      80363,
+      80362
+    ],
+    [
+      "2026-12-17 23:16:50.685",
+      80383,
+      80382
+    ],
+    [
+      "2026-12-17 23:16:52.818",
+      80397,
+      80396
+    ],
+    [
+      "2026-12-17 23:16:55.003",
+      80405,
+      80404
+    ]
+  ]
+}

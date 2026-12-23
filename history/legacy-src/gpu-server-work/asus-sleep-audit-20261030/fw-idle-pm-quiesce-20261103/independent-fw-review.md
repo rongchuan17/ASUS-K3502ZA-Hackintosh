@@ -1,0 +1,15 @@
+# Optional FW watchdog PM quiesce 独立审查
+
+早期身份绑定修复后，在合法native hook线程/锁前提内未见剩余源码级阻塞。该审查不构成部署或完整睡眠资格。对应hash见independent-fw-review.json。
+
+已修复：初稿quiesce在ownerLock外读取身份，并在owner尚未发布时忽略通知，可能允许New任务在睡眠/stop之后迟到启动。当前bind置于现有TGL start wrapper首行；quiesce在ownerLock内比较身份，未绑定通知也保守封闭。start不会在quiesced后重开。
+
+ownerLock→gate/timer的方向没有来自tick的反向依赖。tick先取得硬件lease，随后native FW锁→gFwLock；仅cancelled原子检查在自旋锁内调用。引用计数归零与ctx1 clear在gFwLock内同序，ACK轮询位于gFwLock外，lease析构位于两个自旋锁外。新ACK helper不会重复ctx1 clear，以免清除后续native get的持有；也不会获取fallback15请求者。
+
+此候选只一次性关闭可选idle watchdog，直到重启；不猜测wake成功并重开。核心ForceWake、V71、直接LRCA等原路径仍保留。sleep取消也不会恢复这个watchdog。
+
+部署前仍需满足：原生hook实际处于合法可等待上下文，调用者不持tick所需锁；beginPause/drain/finishPause三个失败分支在合法路径不可达，或提供正式失败/ack处理。当前失败时仅记error并继续original，不能称任意排空失败都已阻止降电。
+
+覆盖范围是outer system_will_sleep(full=true)和service stop，并未单独覆盖缺少outer通知的setPowerState0。固定BAR有效期、当前单个accelerator身份及硬件电源所有权仍属集成契约。长度和映射存在不证明设备有电。
+
+没有运行目标机、修改EFI或执行电源动作。

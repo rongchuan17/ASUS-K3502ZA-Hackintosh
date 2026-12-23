@@ -1,0 +1,53 @@
+{
+  "manifest_31": 279,
+  "manifest_32": 106,
+  "manifest_33": 39,
+  "manifest_34": 32,
+  "manifest_35": 207,
+  "manifest_36": 101,
+  "same_session_as_34": true,
+  "verified_425": "15fb595d04d270ba4a88b02ac86951e75d1e58b983292f17df58fb176cf7f325",
+  "verified_426": "de65c80d254432366c01c4d84769e95c7415bd8d3815bc2cb81a56b7e7163c16",
+  "synthetic_followup_ns_417": [
+    255379225,
+    258161799,
+    259122801
+  ],
+  "synthetic_followup_ns_424": [
+    255819572,
+    256475643,
+    259859249
+  ],
+  "synthetic_followup_ns_425": [
+    179,
+    246,
+    2236
+  ],
+  "synthetic_followup_ns_426": [
+    173,
+    272,
+    2189
+  ],
+  "max_expected_wakeup_ms": 0.359676,
+  "benchmark_calls": 11796480,
+  "archived_log_hits": {
+    "fault-events": {
+      "lines": 100,
+      "matched": 0
+    },
+    "reboot-events": {
+      "lines": 134,
+      "matched": 0
+    },
+    "second": {
+      "lines": 304,
+      "matched": 0
+    },
+    "watchdog": {
+      "lines": 322,
+      "matched": 0
+    }
+  },
+  "archived_slow": 4237,
+  "verified_local_time": "2026-12-15T12:34:50.976042+08:00"
+}

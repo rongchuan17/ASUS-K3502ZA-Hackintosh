@@ -1,0 +1,31 @@
+{
+  "tag": "2D",
+  "draw": false,
+  "ticks": 2399,
+  "shown": 1197,
+  "submitted": 1199,
+  "hits": 968,
+  "he": 80.73,
+  "hv": 80.94,
+  "nonpos": 0,
+  "late": 30,
+  "lag50": 20.353,
+  "lag99": 45.767,
+  "lead50": 16.197,
+  "lead99": 20.044,
+  "drawable99": 0.3,
+  "target_to_shown99": 30.566,
+  "aftertarget": 2,
+  "skips": 0,
+  "chat": 20,
+  "other": 0,
+  "w": [
+    697
+  ],
+  "batches": 11612,
+  "rcs": 167.69,
+  "ccs": 446.64,
+  "bcs": 143.18,
+  "pkg": 16.54,
+  "peak": 93
+}

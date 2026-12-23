@@ -1,0 +1,52 @@
+{
+  "transition-fast": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-transition-fast.log",
+    "tail": "PASS"
+  },
+  "transition-checked": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-transition-checked.log",
+    "tail": "PASS"
+  },
+  "lifecycle-fast": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-lifecycle-fast.log",
+    "tail": "PASS"
+  },
+  "lifecycle-checked": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-lifecycle-checked.log",
+    "tail": "PASS"
+  },
+  "late-fast": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-late-fast.log",
+    "tail": "deadline_ns=253018871 timeout=1 old_preserved=1 native_calls=1"
+  },
+  "late-checked": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-late-checked.log",
+    "tail": "deadline_ns=254431953 timeout=1 old_preserved=1 native_calls=1"
+  },
+  "race-fast": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-race-fast.log",
+    "tail": "early_callback=24 late_callback=48 older_blocks=24 later_preserved=72 waits=72 timeouts=0 PASS"
+  },
+  "race-checked": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-race-checked.log",
+    "tail": "early_callback=24 late_callback=48 older_blocks=24 later_preserved=72 waits=72 timeouts=0 PASS"
+  },
+  "m1_m2_m3-fast": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-m1_m2_m3-fast.log",
+    "tail": "M1/M2/M3 targeted checks PASS"
+  },
+  "m1_m2_m3-checked": {
+    "passed": true,
+    "log": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/47-v431\u516b\u961f\u5217\u5b9a\u4f4d\u4e0ev432\u4f18\u5316-20261215/\u8bc1\u636e/v432-m1_m2_m3-checked.log",
+    "tail": "M1/M2/M3 targeted checks PASS"
+  }
+}

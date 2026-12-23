@@ -1,0 +1,190 @@
+{
+  "paired": 40,
+  "owners": {
+    "0x91c": 8,
+    "0x11e1a": 4,
+    "0x11e1b": 2,
+    "0x11e29": 2,
+    "0x11f0a": 4,
+    "0x121c8": 1,
+    "0x6f": 19
+  },
+  "counters": {
+    "resets": 1,
+    "wa22011802037-applied": 1,
+    "wa22011802037-idle-ok": 0,
+    "sibreplays": 1,
+    "pend-resubmits": 2,
+    "rcs-post-cb-ok": 1,
+    "rcs-reset-ok": 1,
+    "801-seen": 0,
+    "last": 1073773840,
+    "rcu": 1
+  },
+  "legacy_collisions": [
+    [
+      "0x40004000",
+      "0x3d"
+    ],
+    [
+      "0x40005000",
+      "0x2d"
+    ],
+    [
+      "0x40005000",
+      "0x3d"
+    ],
+    [
+      "0x40006000",
+      "0x1d"
+    ],
+    [
+      "0x40006000",
+      "0x3d"
+    ],
+    [
+      "0x40007000",
+      "0xd"
+    ],
+    [
+      "0x40007000",
+      "0x1d"
+    ],
+    [
+      "0x40007000",
+      "0x2d"
+    ],
+    [
+      "0x40007000",
+      "0x3d"
+    ]
+  ],
+  "reports_available": 18,
+  "reports": [
+    {
+      "date": "2026-12-10-145807",
+      "sha256": "9df5c9c31ce525c0b805866b033dcc03aad360c5f3fec2b284bd8817c06f7bbf",
+      "signature": "803",
+      "head": 17232,
+      "tail": 17496,
+      "delta": 264,
+      "ipehr": "0x61040001",
+      "acthd": "0x0a000140",
+      "ccs": [
+        [
+          28,
+          15
+        ]
+      ],
+      "adjacent": "0x3800000",
+      "has_ipehr_in_dump": false,
+      "dump_words": 110
+    },
+    {
+      "date": "2026-12-11-112019",
+      "sha256": "ae0f786b752605cab2943bb0a098ca479da7130eaf7d9182ee48607bb74ed7d8",
+      "signature": "803",
+      "head": 30024,
+      "tail": 30288,
+      "delta": 264,
+      "ipehr": "0x61040001",
+      "acthd": "0x0a000140",
+      "ccs": [
+        [
+          24,
+          1
+        ]
+      ],
+      "adjacent": "0x3800000",
+      "has_ipehr_in_dump": false,
+      "dump_words": 110
+    },
+    {
+      "date": "2026-12-11-172603",
+      "sha256": "a45ec52deda635a853f66d8df69f1222442e0c680e1af6c346ff959ea1c2e4bb",
+      "signature": "801",
+      "head": 11640,
+      "tail": 11640,
+      "delta": 0,
+      "ipehr": "0x03800000",
+      "acthd": "0x00000000",
+      "ccs": []
+    },
+    {
+      "date": "2026-12-13-163749",
+      "sha256": "7a0eb229121cdfbafabb274c75334fcedae3c3b8015d621fe133a90e1d09fd42",
+      "signature": "801",
+      "head": 264,
+      "tail": 264,
+      "delta": 0,
+      "ipehr": "0x03800000",
+      "acthd": null,
+      "ccs": []
+    },
+    {
+      "date": "2026-12-14-000218",
+      "sha256": "469948effb5aef15d81256302083ca447e0d34feebca1c39400bc32b5aa4fad5",
+      "signature": "801",
+      "head": 2904,
+      "tail": 2904,
+      "delta": 0,
+      "ipehr": "0x03800000",
+      "acthd": "0x00000000",
+      "ccs": []
+    },
+    {
+      "date": "2026-12-14-013021",
+      "sha256": "b89ef4e3c43cb96004007f1b2b2bbad779cfb37b9af5577840f61109747d8fcb",
+      "signature": "801",
+      "head": 1008,
+      "tail": 1008,
+      "delta": 0,
+      "ipehr": "0x03800000",
+      "acthd": null,
+      "ccs": []
+    },
+    {
+      "date": "2026-12-14-141837",
+      "sha256": "7c2bf3ed175066731a2b5a5a69a5e9e4359c935c43b8572100979daa40ec1416",
+      "signature": "801",
+      "head": 264,
+      "tail": 264,
+      "delta": 0,
+      "ipehr": "0x03800000",
+      "acthd": "0x00000000",
+      "ccs": []
+    },
+    {
+      "date": "2026-12-14-181832",
+      "sha256": "7df21549ecf12cd85ff646526aca21c6fd86433fdade363b4241802b737d677c",
+      "signature": "801",
+      "head": 6480,
+      "tail": 6480,
+      "delta": 0,
+      "ipehr": "0x03800000",
+      "acthd": "0x00000000",
+      "ccs": []
+    },
+    {
+      "date": "2026-12-15-080221",
+      "sha256": "f323ec83cda3830f6f5a003a963cb8ac2c9f7b6b45a29248996e4887f64366e6",
+      "signature": "803",
+      "head": 25392,
+      "tail": 25656,
+      "delta": 264,
+      "ipehr": "0x61040001",
+      "acthd": "0x0a000140",
+      "ccs": [
+        [
+          28,
+          8
+        ]
+      ],
+      "adjacent": "0x3800000",
+      "has_ipehr_in_dump": false,
+      "dump_words": 110
+    }
+  ],
+  "common_words": 110,
+  "same_words": 62
+}

@@ -1,0 +1,19 @@
+{
+  "events": 4096,
+  "interval_ms": 349.964896,
+  "counts": {
+    "0-0x1": 126,
+    "2-0x1": 101,
+    "0-0x18": 126,
+    "2-0x18": 69,
+    "2-0x888": 32
+  },
+  "waits": 32,
+  "with_intervening_render": 31,
+  "max_completion_us": 3165.592,
+  "median_completion_us": 240.289,
+  "batch_matches": 54,
+  "median_capture_ns": 675.0,
+  "last": 160929,
+  "crosscheck": 60
+}

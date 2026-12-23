@@ -1,0 +1,508 @@
+{
+ "pid": 811,
+ "cpu_before": "4.6",
+ "duration": 5,
+ "interval_ms": 10,
+ "threads": [
+  "444 Thread_7083   DispatchQueue_1: com.apple.main-thread  (serial)",
+  "444 Thread_7307: PerfettoTrace",
+  "444 Thread_7310: HangWatcher",
+  "444 Thread_7312: ThreadPoolServiceThread",
+  "444 Thread_7313: ThreadPoolForegroundWorker",
+  "444 Thread_7314: ThreadPoolForegroundWorker",
+  "444 Thread_7315: ThreadPoolPresentationWorker",
+  "444 Thread_7316: ThreadPoolAudioWorker",
+  "444 Thread_7317: ThreadPoolBackgroundWorker",
+  "444 Thread_7318: Chrome_ChildIOThread",
+  "444 Thread_7319: ThreadPoolForegroundWorker",
+  "444 Thread_7336: Compositor",
+  "444 Thread_7340: ThreadPoolSingleThreadSharedForegroundBlocking",
+  "444 Thread_7768: ThreadPoolSingleThreadSharedForeground",
+  "444 Thread_7771: Realtime AudioWorklet thread",
+  "444 Thread_44727: MemoryInfra",
+  "444 Thread_47699: ThreadPoolForegroundWorker"
+ ],
+ "lines": 551,
+ "leaf": [
+  [
+   "mach_msg2_trap @ libsystem_kernel.dylib",
+   5764
+  ],
+  [
+   "kevent64 @ libsystem_kernel.dylib",
+   1758
+  ],
+  [
+   "v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::int @ Codex Framework",
+   4
+  ],
+  [
+   "_platform_memmove$VARIANT$Haswell @ libsystem_platform.dylib",
+   2
+  ],
+  [
+   "cppgc::internal::WriteBarrier::DijkstraMarkingBarrierRangeSlow(cppgc::HeapHandle&, void const*, unsigned long, unsigned  @ Codex Framework",
+   1
+  ],
+  [
+   "v8::Object::CreateDataProperty(v8::Local<v8::Context>, v8::Local<v8::Name>, v8::Local<v8::Value>) @ Codex Framework",
+   1
+  ],
+  [
+   "rust_png$cxxbridge1$205$Reader$next_interlaced_row @ Codex Framework",
+   1
+  ],
+  [
+   "v8::Array::New(v8::Isolate*, v8::Local<v8::Value>*, unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "v8::String::CanMakeExternal(v8::String::Encoding) const @ Codex Framework",
+   1
+  ],
+  [
+   "v8::ExternalMemoryAccounter::Increase(v8::Isolate*, unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "v8::ScriptCompiler::ConsumeCodeCacheTask::ConsumeCodeCacheTask(std::__Cr::unique_ptr<v8::internal::BackgroundDeserialize @ Codex Framework",
+   1
+  ],
+  [
+   "v8::UnboundScript::GetScriptName() @ Codex Framework",
+   1
+  ],
+  [
+   "node::inspector::protocol::BinaryValue::AppendSerialized(std::__Cr::vector<unsigned char, std::__Cr::allocator<unsigned  @ Codex Framework",
+   1
+  ],
+  [
+   "v8::internal::ThreadIsolation::JitPageReference::AllocationContaining(unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "uv_loop_set_data @ Codex Framework",
+   1
+  ],
+  [
+   "cppgc::internal::GlobalGCInfoTable::Initialize(v8::PageAllocator&) @ Codex Framework",
+   1
+  ],
+  [
+   "v8::ArrayBufferBase::GetBackingStore() @ Codex Framework",
+   1
+  ],
+  [
+   "node::v8_utils::GCProfiler::writer() @ Codex Framework",
+   1
+  ],
+  [
+   "icu4x_LocaleCanonicalizer_create_extended_mv1 @ Codex Framework",
+   1
+  ],
+  [
+   "v8::internal::ThreadIsolation::RegisterInstructionStreamAllocation(unsigned long, unsigned long, bool) @ Codex Framework",
+   1
+  ],
+  [
+   "v8::internal::ThreadIsolation::LookupJitPage(unsigned long, unsigned long) @ Codex Framework",
+   1
+  ],
+  [
+   "v8::HeapProfiler::ClearObjectIds() @ Codex Framework",
+   1
+  ],
+  [
+   "media$cxxbridge1$205$init_symphonia_decoder @ Codex Framework",
+   1
+  ],
+  [
+   "v8::CodeEvent::GetCodeType() @ Codex Framework",
+   1
+  ]
+ ],
+ "interesting": [
+  [
+   444,
+   "v8::internal::OptimizingCompileTaskExecutor::WaitUntilCompilationJobsDoneForIsolate(v8::internal::Isolate*)",
+   "Codex Framework"
+  ]
+ ],
+ "hot": [
+  [
+   444,
+   "start",
+   "dyld"
+  ],
+  [
+   444,
+   "main",
+   "Codex (Aperitif Renderer"
+  ],
+  [
+   444,
+   "ChromeMain",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "v8::Exception::CaptureStackTrace(v8::Local<v8::Context>, v8::Local<v8::Object>)",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::int",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "cxxbridge1$box$xml_ffi$XmlReadState$drop",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "v8::internal::OptimizingCompileTaskExecutor::WaitUntilCompilationJobsDoneForIsolate(v8::internal::Isolate*)",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "v8::internal::compiler::CompilationDependencies::DependOnOwnConstantDoubleProperty(v8::internal::compiler::JSObjectRef, ",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "v8::ObjectTemplate::New(v8::Isolate*, v8::Local<v8::FunctionTemplate>)",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "mach_msg",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   444,
+   "mach_msg_overwrite",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   444,
+   "mach_msg2_internal",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   444,
+   "mach_msg2_trap",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   444,
+   "v8::Function::Call(v8::Isolate*, v8::Local<v8::Context>, v8::Local<v8::Value>, int, v8::Local<v8::Value>*)",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "node::inspector::protocol::BinaryValue::AppendSerialized(std::__Cr::vector<unsigned char, std::__Cr::allocator<unsigned ",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "v8::V8::EnableWebAssemblyTrapHandler(bool)",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "thread_start",
+   "libsystem_pthread.dylib"
+  ],
+  [
+   444,
+   "_pthread_start",
+   "libsystem_pthread.dylib"
+  ],
+  [
+   444,
+   "cppgc::internal::StrongPersistentPolicy::GetPersistentRegion(void const*)",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "cppgc::InitializeProcess(v8::PageAllocator*, unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "kevent64",
+   "libsystem_kernel.dylib"
+  ],
+  [
+   444,
+   "v8::internal::OptimizingCompileTaskExecutor::RunCompilationJob(v8::internal::OptimizingCompileTaskState&, v8::internal::",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "v8::Message::Get() const",
+   "Codex Framework"
+  ],
+  [
+   444,
+   "v8_inspector::String16::fromUTF8(char const*, unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   9,
+   "v8::internal::ThreadIsolation::LookupJitPage(unsigned long, unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   7,
+   "node::PerIsolatePlatformData::PostNonNestableTaskImpl(std::__Cr::unique_ptr<v8::Task, std::__Cr::default_delete<v8::Task",
+   "Codex Framework"
+  ],
+  [
+   6,
+   "v8::Object::GetCreationContext(v8::Isolate*)",
+   "Codex Framework"
+  ],
+  [
+   6,
+   "base$internal$cxxbridge1$205$base64_simd_encode",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "rust_png$cxxbridge1$205$StreamWriter$write",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::Array::New(v8::Isolate*, v8::Local<v8::Value>*, unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::Integer::New(v8::Isolate*, int)",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::Function::SetName(v8::Local<v8::String>)",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::FunctionTemplate::Inherit(v8::Local<v8::FunctionTemplate>)",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "xml_ffi$cxxbridge1$205$attributes_next",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::Object::SetLazyDataProperty(v8::Local<v8::Context>, v8::Local<v8::Name>, void (*)(v8::Local<v8::Name>, v8::PropertyC",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "rust_png$cxxbridge1$205$Reader$next_interlaced_row",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::internal::compiler::CompilationDependencies::DependOnNoUndetectableObjectsProtector()",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::UnboundScript::GetScriptName()",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "media$cxxbridge1$205$init_symphonia_decoder",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "uv_rwlock_rdlock",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8impl::Finalizer::ResetEnv()",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "node::PrincipalRealm::http2session_on_stream_close_function() const",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::HeapProfiler::GetSnapshotCount()",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "content$rust$child_process_security_policy$cxxbridge1$205$lookup_are_v8_optimizations_disabled",
+   "Codex Framework"
+  ],
+  [
+   3,
+   "v8::Function::GetBoundFunction() const",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "v8::StackFrame::GetScriptName() const",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "v8::Isolate::InstallConditionalFeatures(v8::Local<v8::Context>)",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "v8::Promise::Resolver::Reject(v8::Local<v8::Context>, v8::Local<v8::Value>)",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "uv_udp_get_send_queue_count",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "v8::ExternalMemoryAccounter::Increase(v8::Isolate*, unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "icu4x_LocaleCanonicalizer_create_extended_mv1",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "v8::BackingStore::MaxByteLength() const",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "xml_ffi$cxxbridge1$205$read_next_event",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "v8::Object::GetCreationContext()",
+   "Codex Framework"
+  ],
+  [
+   2,
+   "v8::Isolate::RemoveBeforeCallEnteredCallback(void (*)(v8::Isolate*))",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::TryCatch::Reset()",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::Value::Uint32Value(v8::Local<v8::Context>) const",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::ValueSerializer::ReleaseSharedImmutableBackingStores()",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::internal::Internals::GetCurrentIsolate()",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "xml_ffi$cxxbridge1$205$namespaces_next",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::internal::compiler::CompilationDependencies::DependOnElementsKind(v8::internal::compiler::AllocationSiteRef)",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::Object::Get(v8::Local<v8::Context>, v8::Local<v8::Value>)",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::String::NewExternalTwoByte(v8::Isolate*, v8::String::ExternalStringResource*)",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::CodeEvent::GetCodeType()",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::String::IsInStringTable(v8::Isolate*) const",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::Extension::Extension(char const*, char const*, int, char const**, int)",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "node::CustomBufferJSListener::OnStreamAlloc(unsigned long)",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "cppgc::internal::WriteBarrier::DijkstraMarkingBarrierRangeSlow(cppgc::HeapHandle&, void const*, unsigned long, unsigned ",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::Object::CreateDataProperty(v8::Local<v8::Context>, v8::Local<v8::Name>, v8::Local<v8::Value>)",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::Isolate::Initialize(v8::Isolate*, v8::Isolate::CreateParams const&)",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "content$rust$child_process_security_policy$cxxbridge1$205$can_commit_scheme_in_any_process",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::StackTrace::GetFrame(v8::Isolate*, unsigned int) const",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::Isolate::GetCurrentContext()",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "ares_llist_node_next",
+   "Codex Framework"
+  ],
+  [
+   1,
+   "v8::FunctionTemplate::New(v8::Isolate*, void (*)(v8::FunctionCallbackInfo<v8::Value> const&), v8::Local<v8::Data>, v8::L",
+   "Codex Framework"
+  ]
+ ]
+}

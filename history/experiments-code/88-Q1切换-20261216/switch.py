@@ -1,0 +1,159 @@
+from pathlib import Path
+import os,sys,ctypes,subprocess as sp,hashlib,json,plistlib,tempfile,shutil
+W=Path(__file__).resolve().parent
+def find(pattern):
+ p,=W.parent.glob(pattern)
+ return p
+def need(x,msg):
+ if not x:raise RuntimeError(msg)
+def sha(b):return hashlib.sha256(b).hexdigest()
+def read(p,h):
+ b=p.read_bytes();need(sha(b)==h,str(p));return b
+def tree(p):
+ need(p.is_dir() and not p.is_symlink(),str(p))
+ r={}
+ for f in p.rglob('*'):
+  need(not f.is_symlink(),str(f))
+  if f.is_file():r[str(f.relative_to(p))]=sha(f.read_bytes())
+ return r
+def digest(p):return sha(json.dumps(tree(p),sort_keys=True).encode())
+def verify(p):sp.run(['/usr/bin/codesign','--verify','--strict','--deep',p],check=True)
+def log(*args):print(*args,flush=True)
+G=Path('/Library/GPUBundles')
+L=G/'AppleIntelTGLGraphicsMTLDriver.bundle'
+M=G/'V9AV1/libv9mtlinitfix.dylib'
+xn='21df62624a68659de8cbf8b2c2f052c63d7c5aabbb443cb1d16053c932c05e0e'
+mn='302ef075308cc63baf90ccba32956bf587fef29905b35f7a39decdd99e97560c'
+K=find('65-*/候选/bcs/candidate-build/*.kext')
+baseline=find('56-*/回滚/*.kext')
+rcs=find('56-*/候选/rcs/candidate-build/*.kext')
+manifest={'Contents/Info.plist':'58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2','Contents/_CodeSignature/CodeResources':'6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b','Contents/MacOS/NootedGreen':'3ae6705f18c3057be8622f447f3b43dd712c4a4ec18976f95e49c98bd317a79d'}
+old=read(find('72-*/回退/rcs1.plist'),'f08f7dcb82be75736976001285b33f7129624cc8a4f6ea52e8ced98f2bdf491c')
+base=read(find('72-*/回退/config.plist'),'93ea2309bf7b0ba96f2d4ffddcd55e9d83099bf3884bf9fc7858716caab3e67a')
+new=old.replace(rcs.name.encode(),K.name.encode())
+need(sha(new)=='2f0c516b316ed2b5ca7220864d416b9b927a9c65bf0bde7d69aa537bd4bcd057','config')
+def libs(x,y,xh,mh):
+ need(digest(x)==xh,'bundle '+str(x));read(y,mh)
+ verify(x);verify(y)
+def write(p,b):
+ with p.open('xb') as f:f.write(b);f.flush();os.fsync(f.fileno())
+ need(p.read_bytes()==b,'write '+str(p))
+disk='disk0s10'
+def info():
+ d=plistlib.loads(sp.check_output(['/usr/sbin/diskutil','info','-plist',disk]))
+ need(d['DiskUUID'].upper()=='9C84351A-3C37-40DE-897C-8AA97861A58B' and d['Content']=='EFI' and d['Internal'] and d['DeviceIdentifier']==disk,'incorrect disk')
+ return d
+def mount(ro):
+ need(not info().get('MountPoint'),'already mounted')
+ p=Path(tempfile.mkdtemp(prefix='q1.',dir='/private/tmp'))
+ sp.run(['/usr/sbin/diskutil','mount']+(['readOnly'] if ro else [])+['-mountPoint',p,disk],check=True)
+ need(info()['MountPoint']==str(p) and p.is_mount(),'unexpected mount')
+ return p/'EFI/OC'
+def umount(oc):
+ sp.run(['/usr/sbin/diskutil','unmount',disk],check=True)
+ if oc.parents[1].is_dir():oc.parents[1].rmdir()
+def check(oc,want,staged):
+ need((oc/'config.plist').read_bytes()==want,'config drift')
+ need((oc/'config.before-rcs1-20261216.plist').read_bytes()==base,'baseline backup')
+ for k in [baseline,rcs]:
+  live=oc/'Kexts'/k.name
+  need(tree(live)==tree(k),'rollback '+k.name);verify(live)
+ if staged:
+  need((oc/'config.before-bcs5-20261216.plist').read_bytes()==old,'backup')
+  dest=oc/'Kexts'/K.name
+  need(tree(dest)==manifest,'BCS5');verify(dest)
+ log('config verified',sha(want),'staged',staged)
+def cfg(oc,was,want):
+ temp=oc/'config.q1.stage'
+ write(temp,want)
+ need((oc/'config.plist').read_bytes()==was,'config changed')
+ os.replace(temp,oc/'config.plist')
+
+target=find('79-*/候选/ctx/candidate-build/*.kext')
+expect=dict(manifest)
+expect['Contents/MacOS/NootedGreen']='d1002386d66731372f367b8127667d7ffadbaea62615f8802ab1c06623db8221'
+back='config.before-ctx1-20261216.plist'
+want=read(W/'回退/ctx1.plist','a31066ab5ec40bc13a21a6f9ff2d8e2493ecc45a8e2fef038b6175ff24e55381')
+need(new.count(K.name.encode())==1 and new.replace(K.name.encode(),target.name.encode())==want,'configuration mismatch')
+d=plistlib.loads(new)
+entry=d['Kernel']['Add'][30]
+need(entry['BundlePath']==K.name and entry['Enabled'] and entry['ExecutablePath']=='Contents/MacOS/NootedGreen','entry')
+entry['BundlePath']=target.name
+need(plistlib.loads(want)==d,'other configuration differences')
+
+prev,previousManifest,was,oldback=target,expect,want,back
+target=find('82-*/候选/ctx2/candidate-build/*.kext')
+expect=dict(manifest)
+expect['Contents/MacOS/NootedGreen']='e60eaaf0b31f41f1052faaef126845444c519df71119724a2b520fb413824016'
+back='config.before-ctx2-20261216.plist'
+want=read(W/'回退/config.plist','c65758eb5bc92dbe3b0accfdd5d248b0ecd4c298bbf69de9b993f56915fc4aa8')
+need(was.count(prev.name.encode())==1 and was.replace(prev.name.encode(),target.name.encode())==want,'config mismatch')
+entry['BundlePath']=target.name
+need(plistlib.loads(want)==d,'config diff')
+def current(oc,config):
+ check(oc,config,True)
+ need((oc/oldback).read_bytes()==new,'BCS5 rollback')
+ live=oc/'Kexts'/prev.name
+ need(tree(live)==previousManifest,'CTX1 rollback');verify(live)
+
+ctx2,ctx2Manifest,ctx1config,ctx1back,was=target,expect,was,back,want
+target=find('87-*/候选/q1/candidate-build/*.kext')
+expect=dict(manifest)
+expect['Contents/MacOS/NootedGreen']='f6dfef370b61086e489357176e06a30780d783607091e0438cc5e25f0771bd81'
+back='config.before-q1-20261216.plist'
+want=read(W/'q1.plist','ed994b4fd9c8d1efd4193d096d69656e1a2baa81f4e4be898c2be986a418092e')
+need(was.count(ctx2.name.encode())==1 and was.replace(ctx2.name.encode(),target.name.encode())==want,'Q1 config')
+entry['BundlePath']=target.name
+need(plistlib.loads(want)==d,'Q1 diff')
+def checkCtx2(oc,config):
+ current(oc,config)
+ need((oc/ctx1back).read_bytes()==ctx1config,'CTX1 backup')
+ live=oc/'Kexts'/ctx2.name
+ need(tree(live)==ctx2Manifest,'CTX2 rollback');verify(live)
+def local():
+ libs(L,M,xn,mn)
+ for k,files in [(K,manifest),(prev,previousManifest),(ctx2,ctx2Manifest),(target,expect)]:
+  need(tree(k)==files,'kext changed');verify(k)
+ log('local kexts and system libraries verified',target.name,sha(want))
+def validate(oc,config):
+ checkCtx2(oc,config)
+ need((oc/back).read_bytes()==was,'backup invalid')
+ live=oc/'Kexts'/target.name
+ need(tree(live)==expect,'Q1 changed');verify(live)
+ log('verified backup',back,sha(was),'and Q1',expect['Contents/MacOS/NootedGreen'])
+def stage(oc):
+ checkCtx2(oc,was)
+ need(shutil.disk_usage(oc).free>10000000,'space')
+ if not (oc/back).exists():write(oc/back,was)
+ need((oc/back).read_bytes()==was,'backup')
+ dest=oc/'Kexts'/target.name
+ if not dest.exists():
+  tmp=oc/'Kexts'/'q1.staging'
+  shutil.copytree(target,tmp,copy_function=shutil.copyfile)
+  need(tree(tmp)==expect,'staging');verify(tmp);tmp.rename(dest)
+ validate(oc,was)
+def apply(oc):
+ stage(oc)
+ try:
+  cfg(oc,was,want);os.sync();validate(oc,want)
+ except BaseException:
+  if (oc/'config.plist').read_bytes()==want:
+   cfg(oc,want,was);os.sync();validate(oc,was)
+  raise
+def run():
+ local()
+ need(os.getuid()==0,'admin')
+ oc=mount(False)
+ try:apply(oc)
+ finally:umount(oc)
+ oc=mount(True)
+ try:
+  validate(oc,want)
+  log('read only remount verified',oc)
+ finally:umount(oc)
+ need(not info().get('MountPoint'),'still mounted')
+ local()
+ log('Q1 verified. CTX2 backup retained. Manual restart pending.')
+if __name__=='__main__':
+ if sys.argv[1:]==['install']:run()
+ else:local()

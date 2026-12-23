@@ -1,0 +1,218 @@
+{
+  "timeouts": [
+    {
+      "seq": 1,
+      "channel": 32,
+      "before_ns": 7273286024496,
+      "after_ns": 7276483643817,
+      "duration_ms": 3197.619321,
+      "submitted": 835143,
+      "returned": 835142,
+      "cached": 835142,
+      "after_submitted": 835143,
+      "after_returned": 835142,
+      "result_nonzero": false,
+      "calls": 1,
+      "valid": 3,
+      "engine": 2,
+      "bank": 1,
+      "slots": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "context_id": 0,
+      "context_channel": 0,
+      "context_ring": 0
+    },
+    {
+      "seq": 2,
+      "channel": 1,
+      "before_ns": 7277484689274,
+      "after_ns": 7280514436813,
+      "duration_ms": 3029.747539,
+      "submitted": 642102,
+      "returned": 642099,
+      "cached": 642099,
+      "after_submitted": 642102,
+      "after_returned": 642099,
+      "result_nonzero": true,
+      "calls": 1,
+      "valid": 3,
+      "engine": 0,
+      "bank": 0,
+      "slots": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "context_id": 1910,
+      "context_channel": 14,
+      "context_ring": 14
+    }
+  ],
+  "reset": {
+    "own": 0,
+    "sib": 1,
+    "flags": "0xd",
+    "did": "0x2d",
+    "exDid": "0x100",
+    "own_resubmitted": false,
+    "sib_resubmitted": false,
+    "before": 7280694341097,
+    "after": 7280694642050,
+    "stages": {
+      "own_before": {
+        "valid": 1,
+        "bank": 0,
+        "csb_head": 3,
+        "flag": 1,
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "progress": 2319101
+      },
+      "sib_before": {
+        "valid": 1,
+        "bank": 0,
+        "csb_head": 3,
+        "flag": 1,
+        "occupied": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "progress": 476074
+      },
+      "own_after": {
+        "valid": 1,
+        "bank": 1,
+        "csb_head": 7,
+        "flag": 0,
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "progress": 2319101
+      },
+      "sib_after": {
+        "valid": 1,
+        "bank": 0,
+        "csb_head": 3,
+        "flag": 1,
+        "occupied": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "progress": 476074
+      },
+      "sib_replayed": {
+        "valid": 1,
+        "bank": 0,
+        "csb_head": 7,
+        "flag": 1,
+        "occupied": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "progress": 476074
+      }
+    }
+  },
+  "cross": {
+    "number": 1,
+    "seq": 1,
+    "channel": 32,
+    "epoch": 1,
+    "after_epoch": 1,
+    "returned_nonnull": false,
+    "before": {
+      "time": 7273286024496,
+      "lanes": {
+        "28": {
+          "valid": 3,
+          "sent": 59275,
+          "done": 59275,
+          "wait": 0,
+          "work": 1,
+          "target": 0,
+          "needed": 0,
+          "returned": 0,
+          "state": "unknown"
+        },
+        "32": {
+          "valid": 15,
+          "sent": 835143,
+          "done": 835142,
+          "wait": 1,
+          "work": 1,
+          "target": 8,
+          "needed": 1078722,
+          "returned": 1078721,
+          "state": "not_reached"
+        }
+      },
+      "candidates": []
+    },
+    "after": {
+      "time": 7276483643817,
+      "lanes": {
+        "28": {
+          "valid": 3,
+          "sent": 59275,
+          "done": 59275,
+          "wait": 0,
+          "work": 1,
+          "target": 0,
+          "needed": 0,
+          "returned": 0,
+          "state": "unknown"
+        },
+        "32": {
+          "valid": 15,
+          "sent": 835143,
+          "done": 835142,
+          "wait": 1,
+          "work": 1,
+          "target": 8,
+          "needed": 1078722,
+          "returned": 1078721,
+          "state": "not_reached"
+        }
+      },
+      "candidates": []
+    },
+    "stable_candidates": []
+  },
+  "restart": {
+    "Application": "eight",
+    "Signature": "800",
+    "Date/Time": "Tue Dec 15 20:13:47 2026",
+    "id": 1910,
+    "sha256": "e6570d6ee2abcf2d77f90e1079f4712ea7cdb700e40f10d4447d2b1215ed1837"
+  },
+  "testloader": "[v9mtlinitfix v4.30.1:eight pid=9536] installed hooks ",
+  "bcs_trace_last": [
+    42477810,
+    9000,
+    7273286024496,
+    2,
+    32,
+    835143,
+    835142,
+    0,
+    42477810
+  ]
+}

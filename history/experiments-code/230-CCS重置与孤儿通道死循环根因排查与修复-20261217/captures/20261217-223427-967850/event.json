@@ -1,0 +1,28 @@
+{
+  "timeout_ms": 2996.569955,
+  "valid_before_after": [
+    15,
+    15
+  ],
+  "context_valid_id_channel_ring": [
+    [
+      7,
+      209,
+      27,
+      27
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "active_elapsed": 8205192493,
+  "driver_reset_interval_ms": 0.269939,
+  "orphan_state_enabled_retired": [
+    0,
+    0
+  ],
+  "cross_wait_records": 0
+}

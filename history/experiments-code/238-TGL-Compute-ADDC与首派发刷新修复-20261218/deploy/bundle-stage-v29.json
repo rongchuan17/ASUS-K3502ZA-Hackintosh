@@ -1,0 +1,17 @@
+{
+  "old_v26_bundle_digest": "12b7fa8e890be535cf63a73f41487b90d644e6db772986510a69831233e27120",
+  "old_v26_libxedrv_sha256": "f46821b0be842a215d63b5699fd49f1775b8b048ab6a700143bda08eb287b950",
+  "new_v29_bundle_digest": "9173a6dae0220d803152eba7f9e81e048069f25415219bfadf358038c5ac85e3",
+  "new_v29_libxedrv_sha256": "62d0d28fbdb870504ab310998f3dfda65e852b542f1f6cf6f4e4e47de096bd3b",
+  "new_v29_libxedrv_uuid": "DFD94872-12D4-3319-83B8-16265359D787",
+  "driver_lc_uuid": "2B849E57-AC6A-3216-A67B-38E080603585",
+  "changed_files": {
+    "Contents/MacOS/AppleIntelTGLGraphicsMTLDriver": "b0c9caaaa32e1565ad28fc6ab165cbc5eba39ebcf6aa6e07cfae9a3b6524f6c2",
+    "Contents/MacOS/libxedrv.dylib": "62d0d28fbdb870504ab310998f3dfda65e852b542f1f6cf6f4e4e47de096bd3b",
+    "Contents/_CodeSignature/CodeResources": "410e18e4991a4205f6b37898272010e60d0fe787acd3f69679c766b65834ba37"
+  },
+  "text_section_lines": 40020,
+  "text_section_identical": true,
+  "codesign_strict_deep": true,
+  "file_count": 63
+}

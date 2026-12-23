@@ -1,0 +1,67 @@
+[
+  {
+    "number": 1,
+    "seq": 1,
+    "channel": 32,
+    "epoch": 1,
+    "after_epoch": 1,
+    "returned_nonnull": false,
+    "before": {
+      "time": 7273286024496,
+      "lanes": {
+        "28": {
+          "valid": 3,
+          "sent": 59275,
+          "done": 59275,
+          "wait": 0,
+          "work": 1,
+          "target": 0,
+          "needed": 0,
+          "returned": 0,
+          "state": "unknown"
+        },
+        "32": {
+          "valid": 15,
+          "sent": 835143,
+          "done": 835142,
+          "wait": 1,
+          "work": 1,
+          "target": 8,
+          "needed": 1078722,
+          "returned": 1078721,
+          "state": "not_reached"
+        }
+      },
+      "candidates": []
+    },
+    "after": {
+      "time": 7276483643817,
+      "lanes": {
+        "28": {
+          "valid": 3,
+          "sent": 59275,
+          "done": 59275,
+          "wait": 0,
+          "work": 1,
+          "target": 0,
+          "needed": 0,
+          "returned": 0,
+          "state": "unknown"
+        },
+        "32": {
+          "valid": 15,
+          "sent": 835143,
+          "done": 835142,
+          "wait": 1,
+          "work": 1,
+          "target": 8,
+          "needed": 1078722,
+          "returned": 1078721,
+          "state": "not_reached"
+        }
+      },
+      "candidates": []
+    },
+    "stable_candidates": []
+  }
+]

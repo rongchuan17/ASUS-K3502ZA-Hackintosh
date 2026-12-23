@@ -1,0 +1,108 @@
+{
+  "replay": {
+    "archive-B": {
+      "rc": 0,
+      "same": true,
+      "ok": true,
+      "errors": []
+    },
+    "archive-BO": {
+      "rc": 0,
+      "same": true,
+      "ok": true,
+      "errors": []
+    },
+    "native-B": {
+      "rc": 1,
+      "same": true,
+      "ok": false,
+      "errors": [
+        "native-quiet-r1: hit_valid=91.49% hit_expected=91.38% (<95.0%)",
+        "native-heavy-r1: hit_valid=81.29% hit_expected=80.66% (<95.0%)",
+        "native-heavy-r1: latency host_lag P50=20.877ms / P99=45.943ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+        "native-heavy-r2: hit_valid=79.79% hit_expected=79.21% (<95.0%)",
+        "native-heavy-r2: latency host_lag P50=28.889ms / P99=45.492ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+        "native-heavy-r3: hit_valid=81.1% hit_expected=80.38% (<95.0%)",
+        "native-heavy-r3: latency host_lag P50=28.882ms / P99=45.796ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}"
+      ]
+    },
+    "native-BO": {
+      "rc": 1,
+      "same": true,
+      "ok": false,
+      "errors": [
+        "native-quiet-r1: hit_valid=91.49% hit_expected=91.38% (<95.0%)",
+        "native-heavy-r1: hit_valid=81.29% hit_expected=80.66% (<95.0%)",
+        "native-heavy-r1: latency host_lag P50=20.877ms / P99=45.943ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+        "native-heavy-r2: hit_valid=79.79% hit_expected=79.21% (<95.0%)",
+        "native-heavy-r2: latency host_lag P50=28.889ms / P99=45.492ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+        "native-heavy-r3: hit_valid=81.1% hit_expected=80.38% (<95.0%)",
+        "native-heavy-r3: latency host_lag P50=28.882ms / P99=45.796ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}"
+      ]
+    }
+  },
+  "synthetic_only": {
+    "control": {
+      "accepted": true,
+      "errors": []
+    },
+    "no_part_a_results": {
+      "accepted": true,
+      "errors": []
+    },
+    "missing_csv_refs": {
+      "accepted": true,
+      "errors": []
+    },
+    "reset_inconsistent": {
+      "accepted": true,
+      "errors": []
+    },
+    "other_boot_p104": {
+      "accepted": true,
+      "errors": []
+    },
+    "zero_cb_checked": {
+      "accepted": true,
+      "errors": []
+    },
+    "copy_heavy": {
+      "accepted": true,
+      "errors": []
+    },
+    "negative_lag": {
+      "accepted": true,
+      "errors": []
+    },
+    "missing_runtime": {
+      "accepted": true,
+      "errors": []
+    },
+    "no_telemetry": {
+      "accepted": false,
+      "errors": [
+        "ioreg_v9bd_before/ioreg_v9bd_after missing"
+      ]
+    },
+    "no_rounds": {
+      "accepted": false,
+      "errors": [
+        "part_b_native_cadence.rounds missing or empty",
+        "quiet_rounds=0 < 1",
+        "heavy_rounds=0 < 3"
+      ]
+    },
+    "low_expected": {
+      "accepted": false,
+      "errors": [
+        "native-heavy-r1: hit_valid=99.39% hit_expected=20.0% (<95.0%)"
+      ]
+    },
+    "p203_failed": {
+      "accepted": false,
+      "errors": [
+        "part_a_extra_v9bd.p203_sync_recovery failed or missing"
+      ]
+    }
+  }
+}

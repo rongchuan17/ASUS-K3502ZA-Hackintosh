@@ -1,0 +1,449 @@
+{
+  "tag": "exp1_132524",
+  "timestamp": "2026-12-17T13:25:39",
+  "aborted": null,
+  "sysctl_before": {
+    "single_el": 0,
+    "rcs_single_el": 0,
+    "async_idle": 0,
+    "async_ccs": 0,
+    "single_el_blocks": 0,
+    "rcs_single_el_blocks": 0,
+    "rcs_el1_seen": 0,
+    "async_defers": 0,
+    "async_ccs_defers": 0,
+    "async_hw_waits": 0,
+    "wait_pri_wins": 0,
+    "csb_sem_fix_n": 0,
+    "csb_sem_fix_bcs": 0,
+    "rec_801_seen": 0
+  },
+  "sysctl_after": {
+    "single_el": 0,
+    "rcs_single_el": 0,
+    "async_idle": 0,
+    "async_ccs": 0,
+    "single_el_blocks": 0,
+    "rcs_single_el_blocks": 0,
+    "rcs_el1_seen": 0,
+    "async_defers": 0,
+    "async_ccs_defers": 0,
+    "async_hw_waits": 0,
+    "wait_pri_wins": 0,
+    "csb_sem_fix_n": 0,
+    "csb_sem_fix_bcs": 0,
+    "rec_801_seen": 0
+  },
+  "sysctl_deltas": {
+    "single_el": 0,
+    "rcs_single_el": 0,
+    "async_idle": 0,
+    "async_ccs": 0,
+    "single_el_blocks": 0,
+    "rcs_single_el_blocks": 0,
+    "rcs_el1_seen": 0,
+    "async_defers": 0,
+    "async_ccs_defers": 0,
+    "async_hw_waits": 0,
+    "wait_pri_wins": 0,
+    "csb_sem_fix_n": 0,
+    "csb_sem_fix_bcs": 0,
+    "rec_801_seen": 0
+  },
+  "counter_deltas": {
+    "perf-rb-submits-rcs": 47817,
+    "perf-rb-submits-ccs": 11565,
+    "perf-rb-submits-bcs": 967,
+    "rec-resets": 0,
+    "gpu-reset-diag-count": 0,
+    "csb-invalid-bank-guards": 0,
+    "wake-timeout-count": 0,
+    "bcs5-count": 0,
+    "bcs5-expired": 0,
+    "rcs-single-el-blocks": 0,
+    "rcs-el1-seen": 0,
+    "csb-sem-fix-bcs": 0
+  },
+  "health_before_issues": [],
+  "health_after_issues": [],
+  "health_before_notes": [],
+  "health_after_notes": [],
+  "gpu_restarts_before": 0,
+  "gpu_restarts_after": 0,
+  "gpu_restart_files_before": [
+    {
+      "file": "Kernel_2026-12-10-145807_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-10T23:23:12",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-11-112019_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-12T00:06:43",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-11-160456_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-12T00:06:57",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-11-172603_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-12T00:06:43",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-13-163356_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-13T23:23:47",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-13-163749_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-13T23:23:47",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-13-203037_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-13T23:23:38",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-14-000218_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-14T23:23:39",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-14-013021_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-14T23:23:37",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-14-141837_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-14T23:23:49",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-14-181832_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-14T23:23:33",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-15-080221_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:05",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-15-083718_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:05",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-15-125421_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:10",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-15-201347_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:20",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-15-223614_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:03",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-15-230446_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:09",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-16-110911_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:39",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-16-191553_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:58",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-16-191637_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:51",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-16-204722_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:58",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-16-220403_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:44",
+      "matches": [
+        "0x7a000004"
+      ]
+    }
+  ],
+  "gpu_restart_files_after": [
+    {
+      "file": "Kernel_2026-12-10-145807_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-10T23:23:12",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-11-112019_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-12T00:06:43",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-11-160456_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-12T00:06:57",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-11-172603_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-12T00:06:43",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-13-163356_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-13T23:23:47",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-13-163749_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-13T23:23:47",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-13-203037_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-13T23:23:38",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-14-000218_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-14T23:23:39",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-14-013021_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-14T23:23:37",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-14-141837_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-14T23:23:49",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-14-181832_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-14T23:23:33",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-15-080221_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:05",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-15-083718_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:05",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-15-125421_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:10",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-15-201347_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:20",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-15-223614_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:03",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-15-230446_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-15T23:24:09",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-16-110911_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:39",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-16-191553_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:58",
+      "matches": []
+    },
+    {
+      "file": "Kernel_2026-12-16-191637_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:51",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-16-204722_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:58",
+      "matches": [
+        "0x7a000004"
+      ]
+    },
+    {
+      "file": "Kernel_2026-12-16-220403_123456deMacBook-Pro.gpuRestart",
+      "mtime": "2026-12-16T23:23:44",
+      "matches": [
+        "0x7a000004"
+      ]
+    }
+  ],
+  "temp_max_c": 93,
+  "present_120hz": {
+    "interval": {
+      "n": 419,
+      "median": 8.3332,
+      "p95": 8.3497,
+      "p99": 8.4302,
+      "maximum": 16.6675
+    },
+    "fps": 118.865,
+    "threshold": 12.0,
+    "longCount": 4,
+    "longPct": 0.955,
+    "over1_5": 4,
+    "over25": 0,
+    "over33": 0,
+    "gpu": {
+      "n": 420,
+      "median": 0.0038,
+      "p95": 0.0043,
+      "p99": 0.0046,
+      "maximum": 0.0047
+    },
+    "acquire": {
+      "n": 420,
+      "median": 5.0114,
+      "p95": 5.9801,
+      "p99": 6.5223,
+      "maximum": 22.2749
+    },
+    "tickToStart": {
+      "n": 420,
+      "median": 0.0211,
+      "p95": 0.0469,
+      "p99": 0.0631,
+      "maximum": 0.1366
+    },
+    "commitToComplete": {
+      "n": 420,
+      "median": 0.3629,
+      "p95": 0.5857,
+      "p99": 0.71,
+      "maximum": 1.0241
+    },
+    "completionToShow": {
+      "n": 420,
+      "median": 23.6569,
+      "p95": 32.0175,
+      "p99": 32.1539,
+      "maximum": 48.2622
+    },
+    "tickToShow": {
+      "n": 420,
+      "median": 29.0638,
+      "p95": 37.4034,
+      "p99": 45.3293,
+      "maximum": 54.0404
+    }
+  },
+  "workers_with_present": [
+    {
+      "rc": 0,
+      "stdout": "{\"worker\":0,\"ok\":9246,\"err\":0,\"p50_ms\":0.438,\"p95_ms\":0.738,\"p99_ms\":1.059,\"max_ms\":25.769}",
+      "stderr": ""
+    },
+    {
+      "rc": 0,
+      "stdout": "{\"worker\":1,\"ok\":9257,\"err\":0,\"p50_ms\":0.438,\"p95_ms\":0.730,\"p99_ms\":1.068,\"max_ms\":26.005}",
+      "stderr": ""
+    }
+  ],
+  "burst_3x_workers": [
+    {
+      "rc": 0,
+      "stdout": "{\"worker\":10,\"ok\":9234,\"err\":0,\"p50_ms\":0.608,\"p95_ms\":0.803,\"p99_ms\":1.008,\"max_ms\":17.179}",
+      "stderr": ""
+    },
+    {
+      "rc": 0,
+      "stdout": "{\"worker\":11,\"ok\":9260,\"err\":0,\"p50_ms\":0.608,\"p95_ms\":0.794,\"p99_ms\":0.987,\"max_ms\":20.363}",
+      "stderr": ""
+    },
+    {
+      "rc": 0,
+      "stdout": "{\"worker\":12,\"ok\":9255,\"err\":0,\"p50_ms\":0.608,\"p95_ms\":0.784,\"p99_ms\":0.999,\"max_ms\":14.488}",
+      "stderr": ""
+    }
+  ]
+}

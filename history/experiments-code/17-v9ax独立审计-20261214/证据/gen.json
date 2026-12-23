@@ -1,0 +1,254 @@
+[
+  {
+    "off": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 1188.23,
+      "fg_frames": 217.0,
+      "p50_ms": 5.125,
+      "p95_ms": 6.41,
+      "p99_ms": 19.554,
+      "max_ms": 23.775,
+      "mq_waits": 0.0,
+      "mq_timeouts": 0.0,
+      "mq_completed_wakes": 0.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 0.0,
+      "errors": 0.0,
+      "pace": 0
+    },
+    "on": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 16125.93,
+      "fg_frames": 362.0,
+      "p50_ms": 3.243,
+      "p95_ms": 56.755,
+      "p99_ms": 109.108,
+      "max_ms": 13337.019,
+      "mq_waits": 709.0,
+      "mq_timeouts": 47.0,
+      "mq_completed_wakes": 662.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 35.207,
+      "errors": 0.0,
+      "pace": 1
+    },
+    "order": [
+      0,
+      1
+    ]
+  },
+  {
+    "off": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 1855.96,
+      "fg_frames": 213.0,
+      "p50_ms": 5.297,
+      "p95_ms": 55.93,
+      "p99_ms": 71.129,
+      "max_ms": 90.396,
+      "mq_waits": 0.0,
+      "mq_timeouts": 0.0,
+      "mq_completed_wakes": 0.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 0.0,
+      "errors": 0.0,
+      "pace": 0
+    },
+    "on": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 2503.28,
+      "fg_frames": 378.0,
+      "p50_ms": 3.175,
+      "p95_ms": 25.52,
+      "p99_ms": 79.625,
+      "max_ms": 127.955,
+      "mq_waits": 713.0,
+      "mq_timeouts": 44.0,
+      "mq_completed_wakes": 669.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 35.263,
+      "errors": 0.0,
+      "pace": 1
+    },
+    "order": [
+      1,
+      0
+    ]
+  },
+  {
+    "off": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 2398.77,
+      "fg_frames": 220.0,
+      "p50_ms": 5.348,
+      "p95_ms": 64.361,
+      "p99_ms": 115.081,
+      "max_ms": 125.285,
+      "mq_waits": 0.0,
+      "mq_timeouts": 0.0,
+      "mq_completed_wakes": 0.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 0.0,
+      "errors": 0.0,
+      "pace": 0
+    },
+    "on": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 1939.2,
+      "fg_frames": 372.0,
+      "p50_ms": 3.16,
+      "p95_ms": 7.489,
+      "p99_ms": 59.641,
+      "max_ms": 108.315,
+      "mq_waits": 715.0,
+      "mq_timeouts": 31.0,
+      "mq_completed_wakes": 684.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 35.122,
+      "errors": 0.0,
+      "pace": 1
+    },
+    "order": [
+      1,
+      0
+    ]
+  },
+  {
+    "off": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 2467.49,
+      "fg_frames": 232.0,
+      "p50_ms": 5.204,
+      "p95_ms": 62.434,
+      "p99_ms": 79.205,
+      "max_ms": 109.749,
+      "mq_waits": 0.0,
+      "mq_timeouts": 0.0,
+      "mq_completed_wakes": 0.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 0.0,
+      "errors": 0.0,
+      "pace": 0
+    },
+    "on": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 2418.94,
+      "fg_frames": 376.0,
+      "p50_ms": 3.202,
+      "p95_ms": 53.431,
+      "p99_ms": 68.44,
+      "max_ms": 104.835,
+      "mq_waits": 717.0,
+      "mq_timeouts": 35.0,
+      "mq_completed_wakes": 682.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 35.067,
+      "errors": 0.0,
+      "pace": 1
+    },
+    "order": [
+      0,
+      1
+    ]
+  },
+  {
+    "off": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 1780.73,
+      "fg_frames": 218.0,
+      "p50_ms": 5.328,
+      "p95_ms": 33.622,
+      "p99_ms": 67.645,
+      "max_ms": 74.698,
+      "mq_waits": 0.0,
+      "mq_timeouts": 0.0,
+      "mq_completed_wakes": 0.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 0.0,
+      "errors": 0.0,
+      "pace": 0
+    },
+    "on": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 1968.08,
+      "fg_frames": 375.0,
+      "p50_ms": 3.226,
+      "p95_ms": 5.318,
+      "p99_ms": 65.913,
+      "max_ms": 150.663,
+      "mq_waits": 713.0,
+      "mq_timeouts": 7.0,
+      "mq_completed_wakes": 706.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 34.021,
+      "errors": 0.0,
+      "pace": 1
+    },
+    "order": [
+      0,
+      1
+    ]
+  },
+  {
+    "off": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 2298.39,
+      "fg_frames": 227.0,
+      "p50_ms": 5.268,
+      "p95_ms": 55.332,
+      "p99_ms": 105.878,
+      "max_ms": 152.449,
+      "mq_waits": 0.0,
+      "mq_timeouts": 0.0,
+      "mq_completed_wakes": 0.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 0.0,
+      "errors": 0.0,
+      "pace": 0
+    },
+    "on": {
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 2384.59,
+      "fg_frames": 378.0,
+      "p50_ms": 3.07,
+      "p95_ms": 4.988,
+      "p99_ms": 80.191,
+      "max_ms": 423.13,
+      "mq_waits": 716.0,
+      "mq_timeouts": 12.0,
+      "mq_completed_wakes": 704.0,
+      "backoffs": 0.0,
+      "wait_max_ms": 34.832,
+      "errors": 0.0,
+      "pace": 1
+    },
+    "order": [
+      1,
+      0
+    ]
+  }
+]

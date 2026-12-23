@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-14T22:56:04.272371+08:00",
+  "read_only": true,
+  "boot": "F78884FE-8884-4A43-92B6-F4B73333C67C",
+  "active": "NootedGreenK3502ZAV9be2Flow.kext",
+  "loaded": "F38D7AF9-ACA9-3F70-8AF6-497AB42EAB39",
+  "config": "0dda48900a75f1f716a2e6f66c3baf0a2e5b357e31ac8756afc9444d9e75ebac",
+  "rollback": "0a7b56a9cc07206fe627531de11d7fb062e45c2f5f12cfe6a1910c7b23484527",
+  "binary": "f7b28ba79b253bd7b9aaf827636ae42b7ce366d4ebccf8b14a4570dad203ff2e",
+  "backup_verified": 363,
+  "other_original_files_changed": 0,
+  "checked": [
+    "NootedGreenK3502ZAV9bcFullFix.kext",
+    "NootedGreenK3502ZAV9be2Flow.kext",
+    "NootedGreenK3502ZAV9amShutdownFixV2.kext"
+  ],
+  "unmounted": true,
+  "status": "PASS"
+}

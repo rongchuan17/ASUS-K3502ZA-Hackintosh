@@ -1,0 +1,76 @@
+{
+  "status": "RUNTIME_ALERT",
+  "all_userland_ok": true,
+  "kext_ok": true,
+  "efi_checked": false,
+  "detail": {
+    "target_root": "/",
+    "efi_oc": "/Volumes/EFI/EFI/OC",
+    "active_kext": null,
+    "active_kext_sha256": null,
+    "candidate_kext_sha256": "f27c9265d39b795f09a3129fa72bd67b0e5da067bd1cff90a18258b8b034bd46",
+    "candidate_kext_uuid": "B6C9A0DC-D692-3866-B1E7-53C41A937CF7",
+    "v24_kext_sha256": "09ec3e77ff299141e2e83e3ee3d6590d2b6d26579191d9215b57b378066ac343",
+    "components": {
+      "libxedrv": {
+        "live_sha256": "67d85c2e2dff3d7c47cb12f18fc64534ba6197bc3a61196479be28da751a1f30",
+        "candidate_sha256": "67d85c2e2dff3d7c47cb12f18fc64534ba6197bc3a61196479be28da751a1f30",
+        "v24_sha256": "440c49870cdac94fcf0accd407b43a3a487b28967a933041359dc3073556b130",
+        "matches_candidate": true,
+        "matches_v24": false
+      },
+      "libv9mtlinitfix": {
+        "live_sha256": "8e3c4961a5991bf5611a36a98e68d295c4dbc0e6b0a91234c3a7244d396cc7f3",
+        "candidate_sha256": "8e3c4961a5991bf5611a36a98e68d295c4dbc0e6b0a91234c3a7244d396cc7f3",
+        "v24_sha256": "bbdfffeb3b9e4b573de891f178e8d99894c11b8f51af7cc192ff7bf3a3d8b7f1",
+        "matches_candidate": true,
+        "matches_v24": false
+      },
+      "libv9hdr10sync": {
+        "live_sha256": "3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83",
+        "candidate_sha256": "3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83",
+        "v24_sha256": "457159cae88eba1b8d0506f93b1070cc19ee0a429fe3f103c2da6820539c8df6",
+        "matches_candidate": true,
+        "matches_v24": false
+      },
+      "libv9av1_autoload": {
+        "live_sha256": "39cad4a567cfc7ba46b67d312bd809d057c232d238e8d118324764dd186bf165",
+        "candidate_sha256": "39cad4a567cfc7ba46b67d312bd809d057c232d238e8d118324764dd186bf165",
+        "v24_sha256": "7c4d609d878d68bdcaf49cc3664d25ceb2ab5a6d4a6fc3180387295c1ae51928",
+        "matches_candidate": true,
+        "matches_v24": false
+      },
+      "libv9h264enc": {
+        "live_sha256": "babfc91bea7612c913273498aca7f662d13303f76dbec06bec46120e985aa59f",
+        "candidate_sha256": "babfc91bea7612c913273498aca7f662d13303f76dbec06bec46120e985aa59f",
+        "v24_sha256": "639861c3c860f025a729b93b425958d76c17e276e838462b05e2455cdeef2f6d",
+        "matches_candidate": true,
+        "matches_v24": false
+      },
+      "libv9hevcenc": {
+        "live_sha256": "9aac083c0602c8d9d8046e6d9932de978b6f34076f309954e4a1d4f0650e650d",
+        "candidate_sha256": "9aac083c0602c8d9d8046e6d9932de978b6f34076f309954e4a1d4f0650e650d",
+        "v24_sha256": "6fa43709c8020b665eb9b9e6f5ad7df0e29f62d83201cca7099b86cdb4564683",
+        "matches_candidate": true,
+        "matches_v24": false
+      }
+    }
+  },
+  "efi_skipped_non_root": true,
+  "runtime": {
+    "boot_uuid_match": true,
+    "loaded_uuid": "B6C9A0DC-D692-3866-B1E7-53C41A937CF7",
+    "build_tag": "v9av-v24-audit-full-fix",
+    "console_black": "armed-v2-csc-hold",
+    "xe_rec_resets": 0,
+    "xe_wake_timeout_count": 0,
+    "xe_wake_nonbcs_timeout_count": 0,
+    "xe_fwack_timeouts": 0,
+    "reports_since_boot": [
+      "Kernel_2026-12-13-163356_123456deMacBook-Pro.gpuRestart",
+      "Kernel_2026-12-13-163749_123456deMacBook-Pro.gpuRestart",
+      "Kernel_2026-12-13-203037_123456deMacBook-Pro.gpuRestart"
+    ],
+    "runtime_ok": false
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "driver": "BA3AA1C0-FE6B-33B3-9D85-73F848394E3D",
+  "current_boot": "kern.bootsessionuuid: 5DDAE99B-93BA-4D8B-97F5-966898E4BE0C\nkern.boottime: { sec = 1797295299, usec = 817635 } Tue Dec 15 08:41:39 2026\n",
+  "incidents": [
+    {
+      "boot": "792E2A14-4673-4E33-9FDD-3FC031B2540A",
+      "gpu": {
+        "sha256": "f323ec83cda3830f6f5a003a963cb8ac2c9f7b6b45a29248996e4887f64366e6",
+        "application": "Codex (Aperitif)",
+        "sig": 803,
+        "ring_delta": 264,
+        "rcs": {
+          "ACTHD": "0x0a000140",
+          "IPEHR": "0x61040001"
+        },
+        "busy": {
+          "1": [
+            150918,
+            150917
+          ],
+          "15": [
+            640854,
+            640850
+          ],
+          "28": [
+            54061,
+            54053
+          ]
+        }
+      },
+      "watchdog": [
+        {
+          "sha256": "06410b836fcad8ddfda9c03055dd7f08b2d311479a1f5833b862a789156a281e",
+          "time": "2026-12-15 08:04:57.4177 +0800",
+          "reason": [
+            "(1 monitored services unresponsive): checkin with service: WindowServer (0 induced crashes) returned not alive with context:",
+            "unresponsive work processor(s): WindowServer main thread",
+            "40 seconds since last successful checkin, 322 total successful checkins since 3260 seconds ago, has not exited since first loaded"
+          ],
+          "thermal": "ThermalPressureLevelNominal (0)"
+        },
+        {
+          "sha256": "b4d8ecfc44787d4d425572c75fe100db47759353f0d0a22ee3ac1a024bbfbd83",
+          "time": "2026-12-15 08:05:37.4182 +0800",
+          "reason": [
+            "(1 monitored services unresponsive): checkin with service: WindowServer (1 induced crashes) returned not alive with context:",
+            "unresponsive work processor(s): WindowServer main thread",
+            "80 seconds since last successful checkin, 322 total successful checkins since 3300 seconds ago, 39 seconds since last crashed by watchdogd, , has not exited since first loaded"
+          ],
+          "thermal": "ThermalPressureLevelNominal (0)"
+        }
+      ],
+      "stacks": [
+        {
+          "sha256": "265ee601a21b6152201516de3fe5b4157c04fc797197ba2bc3f79a20bad855a8",
+          "time": [
+            "Date/Time:        2026-12-15 08:04:47.418 +0800",
+            "End time:         2026-12-15 08:04:52.964 +0800"
+          ],
+          "main": "Thread 0x3dd    DispatchQueue \"com.apple.main-thread\"(1)    Thread name \"ws_main_thread\"    12 samples (1-12)    priority 79 (base 79)    last ran 35.783s ago",
+          "owner": "Thread 0x6f    Thread name \"IOServiceTerminateThread\"    12 samples (1-12)    priority 92 (base 81)    cpu time 0.213s",
+          "ioreg": 1,
+          "functions": [
+            [
+              12,
+              "IGAccelCommandQueue::commandQueueStop()"
+            ],
+            [
+              12,
+              "IGAccelEventMachine::finishEvent(IOAccelEvent*, unsigned int)"
+            ],
+            [
+              1,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              1,
+              "IGScheduler::resumeCommandStreamer(IGHwCsType)"
+            ],
+            [
+              6,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              6,
+              "IGScheduler5::checkForProgress(IGHwCsType)"
+            ]
+          ]
+        },
+        {
+          "sha256": "a22ba7e311a0cf72dc7c0117b023003140b471e6ddffabffd979126e6cb30159",
+          "time": [
+            "Date/Time:        2026-12-15 08:05:27.418 +0800",
+            "End time:         2026-12-15 08:05:32.957 +0800"
+          ],
+          "main": "Thread 0x3dd    DispatchQueue \"com.apple.main-thread\"(1)    Thread name \"ws_main_thread\"    12 samples (1-12)    priority 79 (base 79)    last ran 75.783s ago",
+          "owner": "Thread 0x6f    Thread name \"IOServiceTerminateThread\"    12 samples (1-12)    priority 92 (base 81)    cpu time 0.204s",
+          "ioreg": 2,
+          "functions": [
+            [
+              12,
+              "IGAccelCommandQueue::commandQueueStop()"
+            ],
+            [
+              12,
+              "IGAccelEventMachine::finishEvent(IOAccelEvent*, unsigned int)"
+            ],
+            [
+              3,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              3,
+              "IGScheduler5::checkForProgress(IGHwCsType)"
+            ],
+            [
+              1,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              1,
+              "IGScheduler::resumeCommandStreamer(IGHwCsType)"
+            ],
+            [
+              4,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              4,
+              "IGScheduler5::checkForProgress(IGHwCsType)"
+            ]
+          ]
+        }
+      ],
+      "first_skip": "08:02:24.783",
+      "last_skip": "08:05:49.710",
+      "prior_waits": [],
+      "skips": 40,
+      "offset_ms_counts": {
+        "0": 40
+      },
+      "waits": 19,
+      "last_unobserved": 0
+    },
+    {
+      "boot": "957D411E-154E-4F84-9E79-7916D65E6473",
+      "gpu": {
+        "sha256": "6d1c718e532958be4940e53c7445440286cf6fbb0f55fd317bedd807cf21a3f5",
+        "application": "WindowServer",
+        "sig": 803,
+        "ring_delta": 264,
+        "rcs": {
+          "ACTHD": "0x0a000140",
+          "IPEHR": "0x61040001"
+        },
+        "busy": {
+          "1": [
+            63807,
+            63806
+          ],
+          "19": [
+            279886,
+            279885
+          ],
+          "27": [
+            16187,
+            16179
+          ],
+          "32": [
+            253873,
+            253872
+          ]
+        }
+      },
+      "watchdog": [
+        {
+          "sha256": "0ba272690a5e6778ec492486753868a227d4620bc45e08a223e1b2605bbafa93",
+          "time": "2026-12-15 08:39:51.2533 +0800",
+          "reason": [
+            "(1 monitored services unresponsive): checkin with service: WindowServer (0 induced crashes) returned not alive with context:",
+            "unresponsive work processor(s): WindowServer main thread",
+            "40 seconds since last successful checkin, 192 total successful checkins since 1960 seconds ago, has not exited since first loaded"
+          ],
+          "thermal": "ThermalPressureLevelNominal (0)"
+        },
+        {
+          "sha256": "79fa8d3b202c428b3074e584316b0098eba6d28cb4897b60320352b86b033463",
+          "time": "2026-12-15 08:40:31.2541 +0800",
+          "reason": [
+            "(1 monitored services unresponsive): checkin with service: WindowServer (1 induced crashes) returned not alive with context:",
+            "unresponsive work processor(s): WindowServer main thread",
+            "80 seconds since last successful checkin, 192 total successful checkins since 2000 seconds ago, 39 seconds since last crashed by watchdogd, , has not exited since first loaded"
+          ],
+          "thermal": "ThermalPressureLevelNominal (0)"
+        }
+      ],
+      "stacks": [
+        {
+          "sha256": "3f7d1e3345ab60e4e17885104d9269004354dafec403e7ff0e6dda8f4487ab32",
+          "time": [
+            "Date/Time:        2026-12-15 08:39:41.253 +0800",
+            "End time:         2026-12-15 08:39:46.795 +0800"
+          ],
+          "main": "Thread 0x3de    DispatchQueue \"com.apple.main-thread\"(1)    Thread name \"ws_main_thread\"    12 samples (1-12)    priority 79 (base 79)    last ran 34.874s ago",
+          "owner": "Thread 0x6f    Thread name \"IOServiceTerminateThread\"    12 samples (1-12)    priority 92 (base 81)    cpu time 0.180s    last ran 0.853s ago",
+          "ioreg": 0,
+          "functions": [
+            [
+              12,
+              "IGAccelCommandQueue::commandQueueStop()"
+            ],
+            [
+              12,
+              "IGAccelEventMachine::finishEvent(IOAccelEvent*, unsigned int)"
+            ],
+            [
+              6,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              6,
+              "IGScheduler5::checkForProgress(IGHwCsType)"
+            ],
+            [
+              1,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              1,
+              "IGScheduler::resumeCommandStreamer(IGHwCsType)"
+            ]
+          ]
+        },
+        {
+          "sha256": "9cf754b4676f908bc6b29475f383db03c0fc8ed61ee73edb009db9a0cd723a4a",
+          "time": [
+            "Date/Time:        2026-12-15 08:40:21.254 +0800",
+            "End time:         2026-12-15 08:40:26.794 +0800"
+          ],
+          "main": "Thread 0x3de    DispatchQueue \"com.apple.main-thread\"(1)    Thread name \"ws_main_thread\"    12 samples (1-12)    priority 79 (base 79)    last ran 74.875s ago",
+          "owner": "Thread 0x6f    Thread name \"IOServiceTerminateThread\"    12 samples (1-12)    priority 93 (base 81)    cpu time 0.181s",
+          "ioreg": 0,
+          "functions": [
+            [
+              12,
+              "IGAccelCommandQueue::commandQueueStop()"
+            ],
+            [
+              12,
+              "IGAccelEventMachine::finishEvent(IOAccelEvent*, unsigned int)"
+            ],
+            [
+              4,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              4,
+              "IGScheduler5::checkForProgress(IGHwCsType)"
+            ],
+            [
+              1,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              1,
+              "IGScheduler::resumeCommandStreamer(IGHwCsType)"
+            ],
+            [
+              3,
+              "IGAccelEventMachine::eventTimeout(int)"
+            ],
+            [
+              3,
+              "IGScheduler5::checkForProgress(IGHwCsType)"
+            ]
+          ]
+        }
+      ],
+      "first_skip": "08:37:22.192",
+      "last_skip": "08:40:56.326",
+      "prior_waits": [
+        [
+          "08:37:06.422",
+          [
+            253873,
+            253872
+          ]
+        ],
+        [
+          "08:37:10.342",
+          [
+            253873,
+            253872
+          ]
+        ],
+        [
+          "08:37:14.949",
+          [
+            253873,
+            253872
+          ]
+        ]
+      ],
+      "skips": 40,
+      "offset_ms_counts": {
+        "0": 39,
+        "1": 1
+      },
+      "waits": 21,
+      "last_unobserved": 1
+    }
+  ]
+}

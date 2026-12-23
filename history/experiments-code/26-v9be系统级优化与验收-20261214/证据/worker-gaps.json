@@ -1,0 +1,35 @@
+[
+  {
+    "group": "bc-wide",
+    "round": "native-heavy-r1",
+    "gaps": 6,
+    "max_ms": 108.009,
+    "intervals_in_or_near_gaps": 47,
+    "misses_in_or_near_gaps": 23,
+    "outside_count": 1685,
+    "outside_misses": 450,
+    "outside_hit_pct": 73.29
+  },
+  {
+    "group": "bc-wide",
+    "round": "native-heavy-r2",
+    "gaps": 1,
+    "max_ms": 20.619,
+    "intervals_in_or_near_gaps": 8,
+    "misses_in_or_near_gaps": 2,
+    "outside_count": 1725,
+    "outside_misses": 264,
+    "outside_hit_pct": 84.7
+  },
+  {
+    "group": "bc-wide",
+    "round": "native-heavy-r3",
+    "gaps": 1,
+    "max_ms": 16.381,
+    "intervals_in_or_near_gaps": 8,
+    "misses_in_or_near_gaps": 5,
+    "outside_count": 1740,
+    "outside_misses": 466,
+    "outside_hit_pct": 73.22
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-12-18T18:45:50+08:00",
+  "boottime": "Fri Dec 18 18:42:20 2026",
+  "kext_loaded": "NootedGreenK3502ZAV27Perf1.kext",
+  "module_uuid": "E2515820-2818-3D28-A781-BC732B53CA27",
+  "sha256": "26b4aa96ca6115c23f4cbaf3db2a45f5aea6663e82a102cb94682bf0d6f378fe",
+  "xepm_state": {
+    "hwp": 1,
+    "hwp_auto": 1,
+    "hwp_syncs": 2,
+    "epp": 48,
+    "eet_off": 1,
+    "cst": 1,
+    "route": 1,
+    "gt_adaptive": 1,
+    "gt_min_mhz": 450,
+    "gt_cur_floor_mhz_idle": 450,
+    "gt_busy_pct_idle": 2,
+    "fw_grace_ms": 10
+  },
+  "hwp_msr_all_12_cores_verified": {
+    "p_cores_0_to_3": "cap=58/32/21/1 -> req min=1 max=58 des=0 epp=48 pkg=0",
+    "e_cores_4_to_11": "cap=33/18/16/1 -> req min=1 max=33 des=0 epp=48 pkg=0"
+  },
+  "before_vs_after_12t_all_core_clock": {
+    "before_v27_ccs6": {
+      "P0_to_P3_GHz": [4.18, 0.69, 4.18, 0.69],
+      "E0_to_E7_GHz": [0.80, 0.80, 0.80, 0.80, 0.80, 0.80, 0.80, 0.80],
+      "sum_Gcyc_s": 16.11,
+      "pkg_W": 22.0,
+      "pkg_C": 66
+    },
+    "after_v27_perf1_fan_mode0": {
+      "P0_to_P3_GHz": [3.74, 3.74, 3.72, 3.72],
+      "E0_to_E7_GHz": [2.88, 2.88, 2.88, 2.88, 2.89, 2.89, 2.89, 2.89],
+      "sum_Gcyc_s": 37.99,
+      "delta_pct": "+135.8%",
+      "pkg_W": 38.1,
+      "pkg_C": 94
+    }
+  },
+  "clean_1t_turbo_on_previously_stuck_P1_APIC8": {
+    "before_GHz": 0.69,
+    "after_GHz": 4.37,
+    "pkg_W": 14.5,
+    "pkg_C": 62
+  },
+  "gpu_ccs0_sustained_fma_10_windows": {
+    "before_v27_ccs6": "win 5->6 dropped to 450 MHz (busy=9%, 377.3 GFLOPS, -62.3%), win 7 capped 1050 MHz",
+    "after_v27_perf1": "win 1..9 locked 1500 MHz, busy=100%, 904-997 GFLOPS, 0 drops, clean decay to 450 MHz at idle"
+  },
+  "idle_power_verified": {
+    "before_v27_ccs6_pkg_W": 1.38,
+    "after_v27_perf1_pkg_W": 1.31,
+    "after_ia_W": 0.73,
+    "after_gt_W": 0.08,
+    "after_pkg_C": 51
+  },
+  "gpu_health_counters": {
+    "xe_rec_resets": 0,
+    "xe_gpu_reset_diag_count": 0,
+    "xe_wake_timeout_count": 0,
+    "rec_801_seen": 0
+  },
+  "fan_mode_note": "Observed CurrentMode=0 (default boot quiet/standard mode). Press F8 to switch to CurrentMode=2 (Performance) before Geekbench 7."
+}

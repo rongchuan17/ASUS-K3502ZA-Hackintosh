@@ -1,0 +1,61 @@
+{
+  "power_source": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7798883)\t100%; charged; 0:00 remaining present: true",
+  "duration_s": 3.0,
+  "ws_cpu_samples": [
+    30.9,
+    43.5
+  ],
+  "ws_cpu_max": 43.5,
+  "rcs_per_s": 274.0,
+  "bcs_per_s": 275.67,
+  "ccs_per_s": 0.0,
+  "temps": {
+    "TC0P": 83.0,
+    "TC0D": 86.0,
+    "TCXC": 86.0
+  },
+  "rpm": 4144.0,
+  "top_procs_end": [
+    [
+      44.6,
+      "Codex (Aperitif)"
+    ],
+    [
+      43.5,
+      "WindowServer"
+    ],
+    [
+      19.6,
+      "Codex (Aperitif Renderer)"
+    ],
+    [
+      1.5,
+      "Python"
+    ],
+    [
+      1.3,
+      "codex"
+    ],
+    [
+      0.8,
+      "logd"
+    ],
+    [
+      0.7,
+      "trustd"
+    ],
+    [
+      0.4,
+      "ASUS\u6307\u7eb9\u89e3\u9501"
+    ]
+  ],
+  "health_before": {
+    "xe-rec-resets": 0,
+    "xe-rec-801-seen": 0,
+    "xe-wake-timeout-count": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-wake-nonbcs-timeout-count": 0,
+    "xe-wake-bcs-timeout-count": 0
+  },
+  "clean": false
+}

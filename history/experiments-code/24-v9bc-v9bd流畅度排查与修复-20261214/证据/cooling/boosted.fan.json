@@ -1,0 +1,21 @@
+{
+  "Build": "k35fan-v1.2.0-smc-sensors-modes",
+  "CPUFanRPM": 4152,
+  "CurrentMode": 2,
+  "ECReportedCPUTemperatureC": 93,
+  "F0TS": 519,
+  "FactoryMaximumTargetRPM": 7380,
+  "FactoryMinimumRunningRPM": 2198,
+  "FirmwareMatched": true,
+  "LastACPIResult": 0,
+  "LastResult": "ok",
+  "LeaseActive": true,
+  "OriginalMode": 0,
+  "ProfileValid": true,
+  "RawProfileStatus": 196610,
+  "RecoveryRequired": false,
+  "RemainingAwakeSeconds": 130,
+  "RestoreRetries": 0,
+  "SampleAwakeNanoseconds": 1782975072133,
+  "Stopping": false
+}

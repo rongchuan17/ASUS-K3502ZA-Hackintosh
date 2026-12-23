@@ -1,0 +1,142 @@
+{
+  "schema": "v9bb-v421-regression-v1",
+  "dylib": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/29-v9be2\u9a71\u52a8\u5e76\u53d1\u590d\u6838-20261215/\u5019\u9009/metal-v421/libv9mtlinitfix.dylib",
+  "total": 19,
+  "passed": 19,
+  "failures": [],
+  "results": [
+    {
+      "name": "res_r15_5rounds_105w",
+      "rc": 0,
+      "elapsed_s": 8.81,
+      "ok": true,
+      "note": "windows=105 bad_lt16=0 px_bad=0"
+    },
+    {
+      "name": "test_p202_resource_sync",
+      "rc": 0,
+      "elapsed_s": 3.13,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "test_v410_sync_edges",
+      "rc": 0,
+      "elapsed_s": 3.22,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "test_v411_resources_extended",
+      "rc": 0,
+      "elapsed_s": 1.9,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "test_v411_clear_extended",
+      "rc": 0,
+      "elapsed_s": 1.38,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "test_v24_mipmap_full",
+      "rc": 0,
+      "elapsed_s": 0.4,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "guard49",
+      "rc": 0,
+      "elapsed_s": 18.28,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "edges",
+      "rc": 0,
+      "elapsed_s": 1.98,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "managed",
+      "rc": 0,
+      "elapsed_s": 4.82,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "test_hdr10_xq_syphon_v46",
+      "rc": 0,
+      "elapsed_s": 1.86,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "depth:D32-65",
+      "rc": 0,
+      "elapsed_s": 0.62,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "depth:D32S8-65",
+      "rc": 0,
+      "elapsed_s": 0.31,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "depth:D32-load",
+      "rc": 0,
+      "elapsed_s": 0.29,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "depth:D32S8-split",
+      "rc": 0,
+      "elapsed_s": 0.28,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "stencil:d32s8",
+      "rc": 0,
+      "elapsed_s": 0.27,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "stencil:split",
+      "rc": 0,
+      "elapsed_s": 0.24,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "stencil:post",
+      "rc": 0,
+      "elapsed_s": 0.25,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "video:av1-1080p-8bit",
+      "rc": 0,
+      "elapsed_s": 1.61,
+      "ok": true,
+      "note": "frames=60/60 hw=True ref_match=True"
+    },
+    {
+      "name": "video:av1-4k-10bit",
+      "rc": 0,
+      "elapsed_s": 2.58,
+      "ok": true,
+      "note": "frames=15/15 hw=True ref_match=True"
+    }
+  ]
+}

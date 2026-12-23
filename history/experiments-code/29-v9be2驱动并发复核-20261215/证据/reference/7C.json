@@ -1,0 +1,465 @@
+{
+  "metrics": {
+    "mode": 12.0,
+    "buffers": 3.0,
+    "max_inflight": 1.0,
+    "dl_latency": 1.0,
+    "slack_periods": 2.0,
+    "sec": 30.0,
+    "wall": 1797290618.434907,
+    "media_to_wall": 1797289804.150937,
+    "max_fps": 120.0,
+    "period_ms": 8.3332,
+    "ticks_120hz": 3600.0,
+    "expected_60hz": 1800.0,
+    "submitted": 1680,
+    "coalesced_60hz_slots": 0.0,
+    "shown": 1679,
+    "valid_intervals": 1678.0,
+    "non_pos_intervals": 0.0,
+    "hit_2x": 934,
+    "hit_valid_pct": 55.66,
+    "hit_expected_pct": 51.92,
+    "alt_3_1_pairs": 291,
+    "unsubmitted_or_dropped": 121.0,
+    "cb_errs": 0.0,
+    "dt_p50_ms": 16.669,
+    "dt_p95_ms": 25.094,
+    "dt_p99_ms": 33.398,
+    "dt_max_ms": 58.333,
+    "host_lag_p50_ms": 27.867,
+    "host_lag_p95_ms": 85.483,
+    "host_lag_p99_ms": 95.524,
+    "submit_lag_p50_ms": 27.387,
+    "submit_lag_p95_ms": 72.343,
+    "submit_lag_p99_ms": 80.71,
+    "drwait_p50_ms": 0.122,
+    "drwait_p95_ms": 14.041,
+    "pregpu_p50_ms": 4.494,
+    "pregpu_p95_ms": 9.188,
+    "pregpu_p99_ms": 15.743,
+    "pregpu_max_ms": 29.273,
+    "gpu_p95_ms": 0.0072,
+    "positive_intervals": 1678,
+    "gt33_count": 66,
+    "max_missing_run": 1,
+    "draw_p95_ms": 14.075,
+    "draw_p99_ms": 22.548,
+    "gpu_p99_ms": 0.008,
+    "pf_even_p50_ms": 8.12,
+    "pf_odd_p50_ms": 8.11,
+    "worker_gpu_p50_ms": 2.345,
+    "worker_gpu_p99_ms": 2.542,
+    "worker_status_ok": true,
+    "worker_rows_match": true,
+    "tag": "7C",
+    "load": "heavy",
+    "mode_arg": 12,
+    "seconds_arg": 30,
+    "probe_wall_start": 1797290617.658574,
+    "probe_wall_end": 1797290649.0158982,
+    "kernel_health_deltas": {
+      "xe-rec-resets": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-rec-801-seen": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-wake-timeout-count": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-gpu-reset-diag-count": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-wake-nonbcs-timeout-count": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-wake-bcs-timeout-count": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      }
+    },
+    "kernel_health_clean": true,
+    "engine_deltas": {
+      "xe-perf-rb-submits-rcs": 8231,
+      "xe-perf-rb-submits-ccs": 15587,
+      "xe-perf-rb-submits-bcs": 6544,
+      "xe-perf-rb-submits-vcs0": 0,
+      "xe-rcs-single-el-blocks": 8153,
+      "xe-fw-grace-hits": 22090,
+      "xe-fw-grace-misses": 159,
+      "xe-fw-grace-releases": 155,
+      "xe-fw-hold-render-ms": 378,
+      "xe-fw-hold-media-ms": 0,
+      "xe-fw-hold-blitter-ms": 11723,
+      "xe-fw-expired-arm-clamps": 0,
+      "xe-fw-stale-wake-drops": 0,
+      "xe-fw-timer-armed": 1,
+      "xe-fw-active-submitters": 0,
+      "xe-fw-oldest-held-ms": 40417
+    },
+    "csv": "7C.csv",
+    "csv_sha256": "34fcb11638d597f098d419865cb9a83c54705fb13c437a61a327f610d3a94984",
+    "sensors_before": {
+      "temps": {
+        "TC0P": 75.0,
+        "TC0D": 77.0,
+        "TCXC": 77.0
+      },
+      "rpm": 2435.0,
+      "cpu_ticks": [
+        192003,
+        101285,
+        676977,
+        0
+      ]
+    },
+    "sensors_after": {
+      "temps": {
+        "TC0P": 92.0,
+        "TC0D": 85.0,
+        "TCXC": 85.0
+      },
+      "rpm": 2429.0,
+      "cpu_ticks": [
+        202569,
+        105003,
+        711622,
+        0
+      ]
+    },
+    "ws_cpu_before_after": [
+      0.6,
+      28.6
+    ],
+    "ws_cpu_during_median": 38.45,
+    "tcxc_during_min_max": [
+      91.0,
+      93.0
+    ],
+    "top_procs_after": [
+      [
+        99.2,
+        "duetexpertd"
+      ],
+      [
+        36.2,
+        "Codex (Aperitif)"
+      ],
+      [
+        28.6,
+        "WindowServer"
+      ],
+      [
+        13.9,
+        "Python"
+      ],
+      [
+        12.3,
+        "Codex (Aperitif Renderer)"
+      ],
+      [
+        0.8,
+        "BiomeAgent"
+      ],
+      [
+        0.5,
+        "taskgated"
+      ],
+      [
+        0.3,
+        "ASUS指纹解锁"
+      ]
+    ],
+    "extra_bg_stdout": null,
+    "worker_batches": 15588,
+    "worker_ms_per_batch": 2.592,
+    "worker_errors": 0,
+    "worker_full_coverage": true,
+    "worker_csv": "7C.worker.csv",
+    "worker_csv_sha256": "bd05c957574ed080b0c1a9171830ecadb23d2d7eae85dfdb56f7408162ed9f12"
+  },
+  "start": {
+    "time": 1797290616.5477152,
+    "hz": "power=AC lowPowerMode=0 disabled=0 target_hz=120 current=1440x810@120.00Hz\n",
+    "boot": "792E2A14-4673-4E33-9FDD-3FC031B2540A",
+    "health": {
+      "xe-rec-resets": 0,
+      "xe-rec-801-seen": 0,
+      "xe-wake-nonbcs-timeout-count": 0,
+      "xe-wake-bcs-timeout-count": 0,
+      "xe-wake-timeout-count": 0,
+      "xe-gpu-reset-diag-count": 0,
+      "xe-fwack-timeouts": 0,
+      "xe-fwack-req-timeouts": 0,
+      "xe-boot-fw-ack-timeouts": 0,
+      "xe-csb-invalid-bank-guards": 0,
+      "xe-wa-boot-applicable": 7680,
+      "xe-wa-boot-satisfied": 3072,
+      "xe-wa-boot-attempted": 4608,
+      "xe-wa-boot-verified": 0,
+      "xe-wa-boot-unverifiable": 4608,
+      "xe-wa-boot-cg-banks": 51,
+      "xe-wa-boot-reasons": 1134869,
+      "xe-wa-boot-9424-pre": -2,
+      "xe-wa-boot-9424-post": -2,
+      "xe-wa-boot-cg0-post": 4194304,
+      "xe-wa-boot-cg1-post": 4194304,
+      "xe-wa-boot-cg2-post": 0,
+      "xe-wa-boot-vdbox-fuse": 917754,
+      "xe-wa-boot-fw-ack-mask": 15,
+      "xe-wa-rec-applicable": 0,
+      "xe-wa-rec-satisfied": 0,
+      "xe-wa-rec-attempted": 0,
+      "xe-wa-rec-verified": 0,
+      "xe-wa-rec-unverifiable": 0,
+      "xe-wa-rec-reasons": 0,
+      "xe-rec-801-post-resubmit-ok": 0,
+      "xe-rec-rcs-post-cb-ok": 0,
+      "xe-rec-801-post-cb-ok": 0,
+      "xe-rec-801-post-cb-pending": 0,
+      "xe-rec-801-post-cb-latency-us": 0,
+      "xe-rec-801-post-work-ok": 0,
+      "xe-wake-epoch": 0,
+      "xe-wake-5000-count": 1,
+      "xe-wake-5001-count": 1,
+      "xe-perf-rb-submits-rcs": 347789,
+      "xe-perf-rb-submits-ccs": 148313,
+      "xe-perf-rb-submits-bcs": 276597,
+      "xe-perf-rb-submits-vcs0": 322,
+      "xe-rcs-single-el-blocks": 308123,
+      "xe-fw-grace-hits": 607874,
+      "xe-fw-grace-misses": 6709,
+      "xe-fw-grace-releases": 6464,
+      "xe-fw-hold-render-ms": 558556,
+      "xe-fw-hold-media-ms": 1407,
+      "xe-fw-hold-blitter-ms": 270239,
+      "xe-fw-expired-arm-clamps": 0,
+      "xe-fw-stale-wake-drops": 0,
+      "xe-fw-timer-armed": 0,
+      "xe-fw-active-submitters": 0,
+      "xe-fw-oldest-held-ms": 0
+    },
+    "mode": {
+      "epp": 48,
+      "high_pri_credits": 16,
+      "pri_boost": 1,
+      "rcs_single_el": 1,
+      "single_el": 1,
+      "fw_grace_ms": 15,
+      "submit_diag": 0,
+      "async_idle": 1,
+      "async_ccs": 1
+    },
+    "thermal": {
+      "t": 274.921250686,
+      "temp": 77,
+      "tj": 100,
+      "bits": 14,
+      "pkg": 224076766,
+      "ia": 149286315,
+      "gt": 63364155
+    }
+  },
+  "end": {
+    "time": 1797290661.225525,
+    "hz": "power=AC lowPowerMode=0 disabled=0 target_hz=120 current=1440x810@120.00Hz\n",
+    "boot": "792E2A14-4673-4E33-9FDD-3FC031B2540A",
+    "health": {
+      "xe-rec-resets": 0,
+      "xe-rec-801-seen": 0,
+      "xe-wake-nonbcs-timeout-count": 0,
+      "xe-wake-bcs-timeout-count": 0,
+      "xe-wake-timeout-count": 0,
+      "xe-gpu-reset-diag-count": 0,
+      "xe-fwack-timeouts": 0,
+      "xe-fwack-req-timeouts": 0,
+      "xe-boot-fw-ack-timeouts": 0,
+      "xe-csb-invalid-bank-guards": 0,
+      "xe-wa-boot-applicable": 7680,
+      "xe-wa-boot-satisfied": 3072,
+      "xe-wa-boot-attempted": 4608,
+      "xe-wa-boot-verified": 0,
+      "xe-wa-boot-unverifiable": 4608,
+      "xe-wa-boot-cg-banks": 51,
+      "xe-wa-boot-reasons": 1134869,
+      "xe-wa-boot-9424-pre": -2,
+      "xe-wa-boot-9424-post": -2,
+      "xe-wa-boot-cg0-post": 4194304,
+      "xe-wa-boot-cg1-post": 4194304,
+      "xe-wa-boot-cg2-post": 0,
+      "xe-wa-boot-vdbox-fuse": 917754,
+      "xe-wa-boot-fw-ack-mask": 15,
+      "xe-wa-rec-applicable": 0,
+      "xe-wa-rec-satisfied": 0,
+      "xe-wa-rec-attempted": 0,
+      "xe-wa-rec-verified": 0,
+      "xe-wa-rec-unverifiable": 0,
+      "xe-wa-rec-reasons": 0,
+      "xe-rec-801-post-resubmit-ok": 0,
+      "xe-rec-rcs-post-cb-ok": 0,
+      "xe-rec-801-post-cb-ok": 0,
+      "xe-rec-801-post-cb-pending": 0,
+      "xe-rec-801-post-cb-latency-us": 0,
+      "xe-rec-801-post-work-ok": 0,
+      "xe-wake-epoch": 0,
+      "xe-wake-5000-count": 1,
+      "xe-wake-5001-count": 1,
+      "xe-perf-rb-submits-rcs": 356466,
+      "xe-perf-rb-submits-ccs": 163901,
+      "xe-perf-rb-submits-bcs": 283734,
+      "xe-perf-rb-submits-vcs0": 322,
+      "xe-rcs-single-el-blocks": 316722,
+      "xe-fw-grace-hits": 630734,
+      "xe-fw-grace-misses": 6905,
+      "xe-fw-grace-releases": 6656,
+      "xe-fw-hold-render-ms": 599867,
+      "xe-fw-hold-media-ms": 1407,
+      "xe-fw-hold-blitter-ms": 282864,
+      "xe-fw-expired-arm-clamps": 0,
+      "xe-fw-stale-wake-drops": 0,
+      "xe-fw-timer-armed": 1,
+      "xe-fw-active-submitters": 0,
+      "xe-fw-oldest-held-ms": 546
+    },
+    "mode": {
+      "epp": 48,
+      "high_pri_credits": 16,
+      "pri_boost": 1,
+      "rcs_single_el": 1,
+      "single_el": 1,
+      "fw_grace_ms": 15,
+      "submit_diag": 0,
+      "async_idle": 1,
+      "async_ccs": 1
+    },
+    "thermal": {
+      "t": 319.539467717,
+      "temp": 92,
+      "tj": 100,
+      "bits": 14,
+      "pkg": 235553900,
+      "ia": 154865506,
+      "gt": 68646005
+    }
+  },
+  "versions": [
+    [
+      "v4.21",
+      "cadence_probe_v7"
+    ],
+    [
+      "v4.21",
+      "bg_load_worker_v2"
+    ]
+  ],
+  "measurement": {
+    "seconds": 30.996,
+    "first": 1797290617.72634,
+    "last": 1797290648.722474,
+    "pkg": 15.87,
+    "ia": 7.35,
+    "gt": 7.66,
+    "rcs": 218.38,
+    "bcs": 151.41,
+    "ccs": 373.63,
+    "temp": [
+      88,
+      92.0,
+      93
+    ],
+    "meter_pct": 0.522,
+    "idle_min": 383.45,
+    "codex": 31,
+    "ws": 31,
+    "window": [
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      }
+    ],
+    "health": true,
+    "sched": {
+      "wait_pri_wins": 0,
+      "async_hw_waits": 0,
+      "async_defers": 8339,
+      "rcs_el1_seen": 0,
+      "rcs-single-el-blocks": 6692,
+      "bcs_idlw": 0,
+      "ccs_idlw": 0
+    }
+  },
+  "focus": [
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat",
+    "chat"
+  ],
+  "valid": true,
+  "passed": false
+}

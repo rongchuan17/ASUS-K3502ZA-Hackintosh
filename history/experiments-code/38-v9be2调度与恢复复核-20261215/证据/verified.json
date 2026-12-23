@@ -1,0 +1,50 @@
+{
+  "31": 279,
+  "32": 106,
+  "33": 39,
+  "34": 32,
+  "35": 207,
+  "36": 101,
+  "37": 60,
+  "ref": {
+    "uuid": "F38D7AF9-ACA9-3F70-8AF6-497AB42EAB39",
+    "sha": "f7b28ba79b253bd7b9aaf827636ae42b7ce366d4ebccf8b14a4570dad203ff2e",
+    "files": 60,
+    "changed": [],
+    "warnings": 285
+  },
+  "post": {
+    "uuid": "63669B32-EFD2-37FF-8714-89FDC524B57A",
+    "sha": "30b8b03b42a1c4f4eda9c085b9151ce703278c551c032b81f707daab80279414",
+    "files": 60,
+    "changed": [
+      "kern_gen11.cpp"
+    ],
+    "warnings": 285
+  },
+  "pair": {
+    "uuid": "FE540D8F-A0A6-385F-B7DE-8BFE94B4B674",
+    "sha": "e243a27643692ca85d4d5068becf2009d9479753140619a2f0a1cdb8a36f4d37",
+    "files": 60,
+    "changed": [
+      "ASUSWakeSourceTrace.hpp",
+      "kern_gen11.cpp"
+    ],
+    "warnings": 285
+  },
+  "historical": {
+    "xe-rec-rcs-post-cb-ok": 1,
+    "xe-rec-801-post-cb-ok": 0,
+    "xe-rec-801-post-cb-latency-us": 63,
+    "xe-csb-sem-fix-n": 0,
+    "xe-rec-pend-resubmits": 2,
+    "xe-wake-last-timeout-idx": 28,
+    "xe-wake-last-timeout-submitted": 54061,
+    "xe-wake-last-timeout-returned": 54053
+  },
+  "lead_ms": 1136.302642,
+  "to_reset_ms": 9177.636613,
+  "userlib": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88",
+  "latest_gpu_report": "2026-12-15-083718",
+  "time": "2026-12-15T12:47:18.203060+08:00"
+}

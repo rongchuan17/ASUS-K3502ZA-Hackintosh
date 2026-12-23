@@ -1,0 +1,114 @@
+[
+  {
+    "name": "h264-1080p-8bit",
+    "warm": 1,
+    "rc": 0,
+    "reference": 60,
+    "frames": 60,
+    "unique_pts": 60,
+    "matches": 60,
+    "equal": true,
+    "hardware": true,
+    "fmt": [
+      "0x34323076"
+    ],
+    "input_sha": "8f5493e308219c191efef875e9cbf65a245230310d496f9783583c356c776d4b",
+    "ref_sha": "c36a089a4510ff10e20105508ce0a233d2c190b981db2e8c921c05b7fc4aca1c"
+  },
+  {
+    "name": "vp9-1080p-8bit",
+    "warm": 1,
+    "rc": 0,
+    "reference": 30,
+    "frames": 30,
+    "unique_pts": 30,
+    "matches": 30,
+    "equal": true,
+    "hardware": true,
+    "fmt": [
+      "0x34323076"
+    ],
+    "input_sha": "900f74f516020a0ec9d44640269b3d37f9b0f28bd81e98a8df328683025d69f9",
+    "ref_sha": "e3a040a830483ec1d6c0312923ed8a28538b76d3a2d105b744897072123b03af"
+  },
+  {
+    "name": "av1-1080p-8bit",
+    "warm": 0,
+    "rc": 0,
+    "reference": 60,
+    "frames": 60,
+    "unique_pts": 60,
+    "matches": 60,
+    "equal": true,
+    "hardware": true,
+    "fmt": [
+      "0x34323076"
+    ],
+    "input_sha": "dfe2a0f05bfdf09e3b40b7ed5e71b01ff811bac6011c1ffbb9c3f6f58f24e3c3",
+    "ref_sha": "346a2b38f904b0cef17a31eb3f5e98742f47aa123c231c51e5553ba6408be381"
+  },
+  {
+    "name": "av1-1080p-8bit",
+    "warm": 1,
+    "rc": 0,
+    "reference": 60,
+    "frames": 60,
+    "unique_pts": 60,
+    "matches": 60,
+    "equal": true,
+    "hardware": true,
+    "fmt": [
+      "0x34323076"
+    ],
+    "input_sha": "dfe2a0f05bfdf09e3b40b7ed5e71b01ff811bac6011c1ffbb9c3f6f58f24e3c3",
+    "ref_sha": "346a2b38f904b0cef17a31eb3f5e98742f47aa123c231c51e5553ba6408be381"
+  },
+  {
+    "name": "av1-1080p-10bit",
+    "warm": 1,
+    "rc": 0,
+    "reference": 30,
+    "frames": 30,
+    "unique_pts": 30,
+    "matches": 30,
+    "equal": true,
+    "hardware": true,
+    "fmt": [
+      "0x78343230"
+    ],
+    "input_sha": "76f326c7a3b1030bb2b954fe6f1ddd7d1cf7cb2edca9cb166a1c486c06c0ddd5",
+    "ref_sha": "c734f3251e8447c01ea3ed8d77f4cb4b3cc6097805f9bd4bf02231a84f8cf542"
+  },
+  {
+    "name": "av1-4k-8bit",
+    "warm": 1,
+    "rc": 0,
+    "reference": 30,
+    "frames": 30,
+    "unique_pts": 30,
+    "matches": 30,
+    "equal": true,
+    "hardware": true,
+    "fmt": [
+      "0x34323076"
+    ],
+    "input_sha": "77b77b4e5c7fb107758b75d703f4a741bbdca1acb45a3721b603c92ed5bf82a9",
+    "ref_sha": "0f7b24a272c96d10ceee562b8121eacbeefe034a54778f236928a9e4245d8490"
+  },
+  {
+    "name": "av1-4k-10bit",
+    "warm": 1,
+    "rc": 0,
+    "reference": 15,
+    "frames": 15,
+    "unique_pts": 15,
+    "matches": 15,
+    "equal": true,
+    "hardware": true,
+    "fmt": [
+      "0x78343230"
+    ],
+    "input_sha": "a1a84da53623dc306a1081c745e3db249bd463bf4aaf5b8afa8ae257e66c6844",
+    "ref_sha": "b20da3eae06cd60cd7489444507b29b57d280178dfc989e80cd303ff7bcae529"
+  }
+]

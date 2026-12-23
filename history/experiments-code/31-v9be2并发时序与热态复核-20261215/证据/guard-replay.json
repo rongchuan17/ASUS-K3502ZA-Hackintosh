@@ -1,0 +1,150 @@
+{
+  "1A": {
+    "samples": 45,
+    "first": null,
+    "issues": [],
+    "timing_valid": true
+  },
+  "2C": {
+    "samples": 45,
+    "first": null,
+    "issues": [],
+    "timing_valid": true
+  },
+  "3C": {
+    "samples": 45,
+    "first": null,
+    "issues": [],
+    "timing_valid": true
+  },
+  "4A": {
+    "samples": 45,
+    "first": {
+      "line": 42,
+      "reason": "thermal",
+      "wall": 1797292792.039851
+    },
+    "issues": [
+      {
+        "line": 42,
+        "reason": "thermal",
+        "wall": 1797292792.039851
+      }
+    ],
+    "timing_valid": true
+  },
+  "5A": {
+    "samples": 45,
+    "first": null,
+    "issues": [],
+    "timing_valid": true
+  },
+  "6C": {
+    "samples": 45,
+    "first": {
+      "line": 27,
+      "reason": "thermal",
+      "wall": 1797292868.541391
+    },
+    "issues": [
+      {
+        "line": 27,
+        "reason": "thermal",
+        "wall": 1797292868.541391
+      }
+    ],
+    "timing_valid": true
+  },
+  "recovery": {
+    "samples": 41,
+    "first": {
+      "line": 27,
+      "reason": "wake-timeout-count",
+      "wall": 1797292938.945395
+    },
+    "issues": [
+      {
+        "line": 27,
+        "reason": "wake-timeout-count",
+        "wall": 1797292938.945395
+      },
+      {
+        "line": 28,
+        "reason": "wake-timeout-count",
+        "wall": 1797292939.939067
+      },
+      {
+        "line": 29,
+        "reason": "wake-timeout-count",
+        "wall": 1797292940.938843
+      },
+      {
+        "line": 30,
+        "reason": "wake-timeout-count",
+        "wall": 1797292941.940212
+      },
+      {
+        "line": 31,
+        "reason": "wake-timeout-count",
+        "wall": 1797292942.939193
+      },
+      {
+        "line": 32,
+        "reason": "wake-timeout-count",
+        "wall": 1797292944.851256
+      },
+      {
+        "line": 33,
+        "reason": "wake-timeout-count",
+        "wall": 1797292944.9455462
+      },
+      {
+        "line": 33,
+        "reason": "interval",
+        "wall": 1797292944.9455462
+      },
+      {
+        "line": 34,
+        "reason": "wake-timeout-count",
+        "wall": 1797292945.941515
+      },
+      {
+        "line": 35,
+        "reason": "wake-timeout-count",
+        "wall": 1797292946.9455662
+      },
+      {
+        "line": 36,
+        "reason": "wake-timeout-count",
+        "wall": 1797292947.9435902
+      },
+      {
+        "line": 37,
+        "reason": "wake-timeout-count",
+        "wall": 1797292949.4516392
+      },
+      {
+        "line": 38,
+        "reason": "wake-timeout-count",
+        "wall": 1797292949.951263
+      },
+      {
+        "line": 39,
+        "reason": "wake-timeout-count",
+        "wall": 1797292950.945888
+      },
+      {
+        "line": 40,
+        "reason": "wake-timeout-count",
+        "wall": 1797292951.941016
+      },
+      {
+        "line": 41,
+        "reason": "wake-timeout-count",
+        "wall": 1797292952.9438481
+      }
+    ],
+    "timing_valid": false
+  },
+  "mock_tests": 9
+}

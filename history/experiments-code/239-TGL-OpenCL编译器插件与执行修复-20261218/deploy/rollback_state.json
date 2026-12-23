@@ -1,0 +1,11 @@
+{
+  "applied_utc": "2026-12-18T07:52:17.189092+00:00",
+  "source_dylib": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/239-TGL-OpenCL\u7f16\u8bd1\u5668\u63d2\u4ef6\u4e0e\u6267\u884c\u4fee\u590d-20261218/build/libCLVMIGCPlugin.dylib",
+  "source_sha256_presign": "d7fa21fb17e41ea16ff235615491458c98240ba5d006b7cd795e624a2cb6b377",
+  "target_dylib": "/Library/GPUBundles/XeOpenCL/libCLVMIGCPlugin.dylib",
+  "installed_sha256": "60afaccee042a9f46fedf041e9ac3d550f716acaaeee99e84f988271b1792547",
+  "codesign_id": "com.k3502za.xeopencl.libCLVMIGCPlugin",
+  "dir_preexisted": false,
+  "dylib_preexisted": false,
+  "backup_path": null
+}

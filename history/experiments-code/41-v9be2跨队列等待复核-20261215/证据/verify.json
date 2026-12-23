@@ -1,0 +1,20 @@
+{
+  "changes": [
+    "ASUSBcsBatchTrace.hpp",
+    "ASUSCrossWait.hpp",
+    "ASUSUiTimeoutDiag.hpp",
+    "ASUSUiTimeoutInstall.hpp",
+    "kern_gen11.cpp"
+  ],
+  "files": 61,
+  "source_rebuilt": true,
+  "signature": true,
+  "old_warning_count": 285,
+  "new_warning_count": 285,
+  "extra": {},
+  "dropped": {},
+  "base": "F38D7AF9-ACA9-3F70-8AF6-497AB42EAB39",
+  "candidate": "FD61D1D2-DB92-3A1E-BB8F-5759ABF8D068",
+  "sha": "cdbb74607a7e53ef5b282f536c0434499032c519c1d491616c532bbe0badfbc6",
+  "installed": false
+}

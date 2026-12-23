@@ -1,0 +1,133 @@
+{
+  "before": {
+    "Build": "k35fan-v1.2.0-smc-sensors-modes",
+    "CPUFanRPM": 2399,
+    "CurrentMode": 0,
+    "ECReportedCPUTemperatureC": 93,
+    "F0TS": 898,
+    "FactoryMaximumTargetRPM": 7380,
+    "FactoryMinimumRunningRPM": 2198,
+    "FirmwareMatched": true,
+    "LastACPIResult": 0,
+    "LastResult": "ok",
+    "LeaseActive": false,
+    "ProfileValid": true,
+    "RawProfileStatus": 196608,
+    "RecoveryRequired": false,
+    "RemainingAwakeSeconds": 0,
+    "RestoreRetries": 0,
+    "SampleAwakeNanoseconds": 1906536297500,
+    "Stopping": false
+  },
+  "after": {
+    "Build": "k35fan-v1.2.0-smc-sensors-modes",
+    "CPUFanRPM": 2399,
+    "CurrentMode": 0,
+    "ECReportedCPUTemperatureC": 93,
+    "F0TS": 898,
+    "FactoryMaximumTargetRPM": 7380,
+    "FactoryMinimumRunningRPM": 2198,
+    "FirmwareMatched": true,
+    "LastACPIResult": 0,
+    "LastResult": "ok",
+    "LeaseActive": false,
+    "ProfileValid": true,
+    "RawProfileStatus": 196608,
+    "RecoveryRequired": false,
+    "RemainingAwakeSeconds": 0,
+    "RestoreRetries": 0,
+    "SampleAwakeNanoseconds": 1906536297500,
+    "Stopping": false
+  },
+  "rpm": [
+    {
+      "t": 1797292153.0340438,
+      "rpm": 4120.0
+    },
+    {
+      "t": 1797292155.052211,
+      "rpm": 4128.0
+    },
+    {
+      "t": 1797292157.074836,
+      "rpm": 4120.0
+    },
+    {
+      "t": 1797292159.10416,
+      "rpm": 4120.0
+    },
+    {
+      "t": 1797292161.1185448,
+      "rpm": 4120.0
+    },
+    {
+      "t": 1797292163.143269,
+      "rpm": 4120.0
+    },
+    {
+      "t": 1797292165.16313,
+      "rpm": 4112.0
+    },
+    {
+      "t": 1797292167.184441,
+      "rpm": 4120.0
+    }
+  ],
+  "measurement": {
+    "seconds": 16.003,
+    "first": 1797292153.045155,
+    "last": 1797292169.048259,
+    "pkg": 19.36,
+    "ia": 11.53,
+    "gt": 6.95,
+    "rcs": 265.39,
+    "bcs": 175.09,
+    "ccs": 0.0,
+    "temp": [
+      85,
+      87,
+      92
+    ],
+    "meter_pct": 0.336,
+    "idle_min": 59.47,
+    "codex": 16,
+    "ws": 16,
+    "window": [
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 1431,
+        "name": "ChatGPT",
+        "height": 702
+      }
+    ],
+    "health": true,
+    "sched": {
+      "wait_pri_wins": 0,
+      "async_hw_waits": 0,
+      "async_defers": 4512,
+      "rcs_el1_seen": 0,
+      "rcs-single-el-blocks": 4086,
+      "bcs_idlw": 0,
+      "ccs_idlw": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "edges": 198,
+  "managed": 4152,
+  "depth": 4,
+  "stencil": 3,
+  "test_v411_clear_extended": "grid_cases=578 total_fails=0",
+  "test_v24_mipmap_full": "cases=16 pixels_channels_checked=5903 fails=0",
+  "test_v411_resources_extended": "EXTENDED_RESOURCES_SUMMARY fails=0",
+  "test_hdr10_xq_syphon_v46": "failedCases=0",
+  "test_p202_resource_sync": "under_drains=0 px_errors=0 cb_errors=0",
+  "test_v410_sync_edges": "frames=30 errors=0"
+}

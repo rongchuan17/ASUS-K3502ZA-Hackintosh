@@ -1,0 +1,64 @@
+{
+  "all_passed": true,
+  "optimize_flag": 0,
+  "cases": {
+    "original_v9az_receipt": {
+      "ok": true,
+      "overall_passed": false,
+      "heavy": "2/3"
+    },
+    "synthetic_all_pass": {
+      "ok": true,
+      "overall_passed": true
+    },
+    "fresh_low_hits": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "PASS"
+    },
+    "reuse_no_rounds": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "PASS"
+    },
+    "reuse_bad_worker": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "PASS"
+    },
+    "reuse_missing_counter": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "UNVERIFIED_COUNTER_MISSING"
+    },
+    "reuse_zero_rcs": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "PASS"
+    },
+    "reuse_one_health_failure": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "FAIL"
+    },
+    "negative_delta": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "FAIL"
+    },
+    "wrong_boot_session": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "FAIL"
+    },
+    "latency_over_budget": {
+      "ok": true,
+      "overall_passed": false,
+      "runtime_health_verdict": "PASS"
+    },
+    "csv_tampered": {
+      "ok": true,
+      "overall_passed": false
+    }
+  }
+}

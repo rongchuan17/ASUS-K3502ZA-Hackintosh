@@ -1,0 +1,61 @@
+{
+  "power_source": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=7798883)\t100%; charged; 0:00 remaining present: true",
+  "duration_s": 3.0,
+  "ws_cpu_samples": [
+    19.3,
+    25.7
+  ],
+  "ws_cpu_max": 25.7,
+  "rcs_per_s": 287.33,
+  "bcs_per_s": 364.0,
+  "ccs_per_s": 0.0,
+  "temps": {
+    "TC0P": 73.0,
+    "TC0D": 81.0,
+    "TCXC": 81.0
+  },
+  "rpm": 4152.0,
+  "top_procs_end": [
+    [
+      48.7,
+      "Codex (Aperitif)"
+    ],
+    [
+      25.7,
+      "WindowServer"
+    ],
+    [
+      18.7,
+      "Codex (Aperitif Renderer)"
+    ],
+    [
+      4.0,
+      "duetexpertd"
+    ],
+    [
+      2.4,
+      "Python"
+    ],
+    [
+      1.6,
+      "BiomeAgent"
+    ],
+    [
+      0.6,
+      "bluetoothd"
+    ],
+    [
+      0.4,
+      "locationd"
+    ]
+  ],
+  "health_before": {
+    "xe-rec-resets": 0,
+    "xe-rec-801-seen": 0,
+    "xe-wake-timeout-count": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-wake-nonbcs-timeout-count": 0,
+    "xe-wake-bcs-timeout-count": 0
+  },
+  "clean": false
+}

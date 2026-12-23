@@ -1,0 +1,65 @@
+{
+  "stats": {
+    "files": 159,
+    "ccs_files": 38,
+    "boundary_loss": 10,
+    "overlap": 42,
+    "same_file": 4,
+    "sessions": 10,
+    "unique_traces": 34
+  },
+  "open": {
+    "samples": 32,
+    "starts": 1609,
+    "following": {
+      "0x18": 1442,
+      "0x8002": 166,
+      "cut": 1
+    },
+    "max_to_next_us": 42279.147,
+    "near": 136,
+    "near_with_rcs_end": 73,
+    "near_next": {
+      "0x18": 134,
+      "0x8002": 2
+    },
+    "with_rcs_end": 511,
+    "cut_us": [
+      0.0
+    ]
+  },
+  "803": {
+    "samples": 1,
+    "starts": 11,
+    "following": {
+      "0x18": 7,
+      "0x8002": 3,
+      "cut": 1
+    },
+    "max_to_next_us": 2774.943,
+    "near": 2,
+    "near_with_rcs_end": 0,
+    "near_next": {
+      "0x18": 2
+    },
+    "with_rcs_end": 2,
+    "cut_us": [
+      5983464.897
+    ]
+  },
+  "801": {
+    "samples": 1,
+    "starts": 59,
+    "following": {
+      "0x18": 59
+    },
+    "max_to_next_us": 55.092,
+    "near": 2,
+    "near_with_rcs_end": 2,
+    "near_next": {
+      "0x18": 2
+    },
+    "with_rcs_end": 3,
+    "cut_us": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": 0,
+  "ms": 43.303621,
+  "time": "2026-12-15T13:41:05.101411",
+  "sha": {
+    "recent.bin": "131ae0e10bbc621d351f0f5f2b1e7b0361262f4534d5064a08cddf1cb899c897",
+    "reset.bin": "f2e4532a1a254914dfbcb3a48bc152f34fea1f3f815b368b600dbcc0dc028897",
+    "end.bin": "493c0af7d19dac6393a07b1b005f721a6c5a957233ffb4a1587c0509cedbe516",
+    "batch.bin": "c1b6fc5d97abf451227f9d4825386c4f47b94adf744f74f01d0dfea6dca1b3a9",
+    "timeout.bin": "332ae58e03f5f108703d9c591adf062c6d46e05e7fd0560781d17f5d57b24f9f",
+    "orphan.bin": "8bfbf544497da208d6b4c687693370b11eef655ac0694cd72b0d899bc405f05e",
+    "start.bin": "493c0af7d19dac6393a07b1b005f721a6c5a957233ffb4a1587c0509cedbe516",
+    "trace.bin": "959ce42d5079ed2c21aaed7073ad4f02f314232ce66f0aa3999959c200e1ba1a"
+  }
+}

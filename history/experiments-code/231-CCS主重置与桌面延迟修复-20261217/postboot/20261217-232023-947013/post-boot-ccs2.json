@@ -1,0 +1,43 @@
+{
+  "all_passed": true,
+  "boot_session_uuid": "945E508F-8C8B-4A85-BAA6-92F1E7EBEF3C",
+  "ccs2_kext_loaded": true,
+  "gpu_restarts_since_boot": [],
+  "stage1_installed": true,
+  "telemetry": {
+    "xe-bcs5-confirmed": 0,
+    "xe-bcs5-count": 0,
+    "xe-bcs5-expired": 0,
+    "xe-bcs5-stable": 0,
+    "xe-csb-sem-fix-bcs": 0,
+    "xe-ctx1-init-calls": 128,
+    "xe-ctx1-init-elapsed-ns": 79198266,
+    "xe-ctx1-init-flush-ns": 78571474,
+    "xe-ctx1-init-invalid": 0,
+    "xe-ctx1-init-repairs": 0,
+    "xe-ctx1-slot-calls": 122,
+    "xe-ctx1-slot-elapsed-ns": 56009113,
+    "xe-ctx1-slot-flush-ns": 55502584,
+    "xe-ctx1-slot-invalid": 0,
+    "xe-ctx1-slot-repairs": 2,
+    "xe-ctx2-changed": 0,
+    "xe-ctx2-different": 0,
+    "xe-ctx2-guard": 32,
+    "xe-ctx2-header": 0,
+    "xe-ctx2-target": 96,
+    "xe-ctx2-unmapped": 0,
+    "xe-fw-grace-hits": 252007,
+    "xe-fw-grace-misses": 26628,
+    "xe-fw-grace-ms": 10,
+    "xe-gt-cur-floor-mhz": 1500,
+    "xe-perf-rb-submits-bcs": 160763,
+    "xe-perf-rb-submits-ccs": 23453,
+    "xe-perf-rb-submits-rcs": 160819,
+    "xe-rec-resets": 0,
+    "xe-stranded-wakes": 0,
+    "xe-wake-timeout-count": 0
+  },
+  "wake_source_build": [
+    "v26-v9bf3-bcs5-ctx2-lean"
+  ]
+}

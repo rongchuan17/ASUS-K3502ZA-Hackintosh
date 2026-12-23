@@ -1,0 +1,150 @@
+{
+  "schema": "v9ay-p201-replays-v1",
+  "total": 17,
+  "passed": 17,
+  "cases": [
+    {
+      "suite": "proof_py",
+      "case": "control",
+      "delta_status": "PASS",
+      "install_status": "PASS",
+      "graphics_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "install_fail",
+      "delta_status": "PASS",
+      "install_status": "FAIL",
+      "graphics_status": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "before_fail",
+      "delta_status": "FAIL",
+      "install_status": "PASS",
+      "graphics_status": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "no_reports",
+      "delta_status": "UNVERIFIED_INCOMPLETE_DATA",
+      "install_status": "PASS",
+      "graphics_status": "UNVERIFIED",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "before_unknown",
+      "delta_status": "UNVERIFIED_INCOMPLETE_DATA",
+      "install_status": "PASS",
+      "graphics_status": "UNVERIFIED",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "prior_report",
+      "delta_status": "FAIL",
+      "install_status": "PASS",
+      "graphics_status": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "empty_suite",
+      "delta_status": "PASS",
+      "install_status": "PASS",
+      "graphics_status": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "other_session",
+      "delta_status": "UNVERIFIED_CROSS_BOOT",
+      "install_status": "PASS",
+      "graphics_status": "UNVERIFIED",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "subtests_failed",
+      "delta_status": "PASS",
+      "install_status": "PASS",
+      "graphics_status": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "proof_py",
+      "case": "cadence_failed",
+      "delta_status": "PASS",
+      "install_status": "PASS",
+      "graphics_status": "FAIL",
+      "status": "PASS"
+    },
+    {
+      "suite": "gates_py",
+      "case": "original",
+      "rc": 0,
+      "passed_cases": 13,
+      "total_cases": 13,
+      "failures_count": 0,
+      "status": "PASS"
+    },
+    {
+      "suite": "gates_py",
+      "case": "flat_dynamic_4Mbps",
+      "rc": 0,
+      "passed_cases": 12,
+      "total_cases": 13,
+      "failures_count": 1,
+      "status": "PASS"
+    },
+    {
+      "suite": "gates_py",
+      "case": "lost_one_case",
+      "rc": 0,
+      "passed_cases": 12,
+      "total_cases": 12,
+      "failures_count": 1,
+      "status": "PASS"
+    },
+    {
+      "suite": "gates_py",
+      "case": "bad_return",
+      "rc": 1,
+      "passed_cases": 0,
+      "total_cases": 13,
+      "failures_count": 14,
+      "status": "PASS"
+    },
+    {
+      "suite": "gates_py",
+      "case": "missing_encoder_frames",
+      "rc": 0,
+      "passed_cases": 11,
+      "total_cases": 13,
+      "failures_count": 2,
+      "status": "PASS"
+    },
+    {
+      "suite": "gates_py",
+      "case": "no_rt_done",
+      "rc": 0,
+      "passed_cases": 10,
+      "total_cases": 13,
+      "failures_count": 3,
+      "status": "PASS"
+    },
+    {
+      "suite": "gates_py",
+      "case": "rt_0_for_one_sec",
+      "rc": 0,
+      "passed_cases": 12,
+      "total_cases": 13,
+      "failures_count": 1,
+      "status": "PASS"
+    }
+  ]
+}

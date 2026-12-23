@@ -1,0 +1,36 @@
+{
+  "args": [
+    "/usr/bin/log",
+    "show",
+    "--start",
+    "2026-12-13 18:05:18",
+    "--end",
+    "2026-12-13 18:51:42",
+    "--style",
+    "compact",
+    "--info",
+    "--predicate",
+    "(process==\"kernel\" AND (eventMessage CONTAINS[c] \"GPURestart\" OR eventMessage CONTAINS[c] \"timeout waiting for IntelAccelerator\" OR eventMessage CONTAINS[c] \"waitForStamp\" OR eventMessage CONTAINS[c] \"GPU Hang\")) OR (process==\"WindowServer\" AND (eventMessage CONTAINS[c] \"GPU reset\" OR eventMessage CONTAINS[c] \"dropped frame\" OR eventMessage CONTAINS[c] \"fence wait\"))"
+  ],
+  "exit": 0,
+  "errors": "",
+  "control": [
+    [
+      "2026-12-13 18:05:21.877",
+      "waitForStamp"
+    ],
+    [
+      "2026-12-13 18:05:25.878",
+      "waitForStamp"
+    ],
+    [
+      "2026-12-13 18:05:25.878",
+      "GPURestartDequeued"
+    ],
+    [
+      "2026-12-13 18:05:25.879",
+      "GPURestartSkipped"
+    ]
+  ],
+  "following": []
+}

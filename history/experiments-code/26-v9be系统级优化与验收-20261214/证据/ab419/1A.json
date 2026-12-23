@@ -1,0 +1,263 @@
+{
+  "mode": 12.0,
+  "buffers": 3.0,
+  "max_inflight": 1.0,
+  "dl_latency": 1.0,
+  "slack_periods": 2.0,
+  "sec": 30.0,
+  "wall": 1797258554.918709,
+  "media_to_wall": 1797253339.664606,
+  "max_fps": 120.0,
+  "period_ms": 8.3332,
+  "ticks_120hz": 3599.0,
+  "expected_60hz": 1800.0,
+  "submitted": 1770,
+  "coalesced_60hz_slots": 0.0,
+  "shown": 1769,
+  "valid_intervals": 1768.0,
+  "non_pos_intervals": 0.0,
+  "hit_2x": 1358,
+  "hit_valid_pct": 76.81,
+  "hit_expected_pct": 75.49,
+  "alt_3_1_pairs": 80,
+  "unsubmitted_or_dropped": 31.0,
+  "cb_errs": 0.0,
+  "dt_p50_ms": 16.666,
+  "dt_p95_ms": 25.03,
+  "dt_p99_ms": 33.375,
+  "dt_max_ms": 50.031,
+  "host_lag_p50_ms": 29.025,
+  "host_lag_p95_ms": 45.691,
+  "host_lag_p99_ms": 54.113,
+  "submit_lag_p50_ms": 28.707,
+  "submit_lag_p95_ms": 45.359,
+  "submit_lag_p99_ms": 53.7,
+  "drwait_p50_ms": 0.073,
+  "drwait_p95_ms": 0.155,
+  "pregpu_p50_ms": 3.631,
+  "pregpu_p95_ms": 10.727,
+  "pregpu_p99_ms": 19.84,
+  "pregpu_max_ms": 48.162,
+  "gpu_p95_ms": 0.0064,
+  "positive_intervals": 1768,
+  "gt33_count": 64,
+  "max_missing_run": 1,
+  "draw_p95_ms": 0.155,
+  "draw_p99_ms": 0.403,
+  "gpu_p99_ms": 0.007,
+  "pf_even_p50_ms": 7.7,
+  "pf_odd_p50_ms": 7.7,
+  "worker_gpu_p50_ms": 2.033,
+  "worker_gpu_p99_ms": 2.324,
+  "worker_status_ok": true,
+  "worker_rows_match": true,
+  "tag": "1A",
+  "load": "heavy",
+  "mode_arg": 12,
+  "seconds_arg": 30,
+  "probe_wall_start": 1797258554.348675,
+  "probe_wall_end": 1797258585.462623,
+  "kernel_health_deltas": {
+    "xe-rec-resets": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-rec-801-seen": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-gpu-reset-diag-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-nonbcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "xe-wake-bcs-timeout-count": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    }
+  },
+  "kernel_health_clean": true,
+  "engine_deltas": {
+    "xe-perf-rb-submits-rcs": 9966,
+    "xe-perf-rb-submits-ccs": 16040,
+    "xe-perf-rb-submits-bcs": 7643,
+    "xe-perf-rb-submits-vcs0": 0,
+    "xe-rcs-single-el-blocks": 9684,
+    "xe-fw-grace-hits": 25182,
+    "xe-fw-grace-misses": 144,
+    "xe-fw-grace-releases": 144,
+    "xe-fw-hold-render-ms": 1925,
+    "xe-fw-hold-media-ms": 0,
+    "xe-fw-hold-blitter-ms": 13084,
+    "xe-fw-expired-arm-clamps": 0,
+    "xe-fw-stale-wake-drops": 0,
+    "xe-fw-timer-armed": 0,
+    "xe-fw-active-submitters": 0,
+    "xe-fw-oldest-held-ms": 38103
+  },
+  "csv": "1A.csv",
+  "csv_sha256": "61d22baa7f22c125e2f141706747f1e94dbe781bed307e5d1500106924ef7962",
+  "sensors_before": {
+    "temps": {
+      "TC0P": 91.0,
+      "TC0D": 82.0,
+      "TCXC": 82.0
+    },
+    "rpm": 4136.0,
+    "cpu_ticks": [
+      525778,
+      275626,
+      5432179,
+      0
+    ]
+  },
+  "sensors_after": {
+    "temps": {
+      "TC0P": 92.0,
+      "TC0D": 74.0,
+      "TCXC": 74.0
+    },
+    "rpm": 4136.0,
+    "cpu_ticks": [
+      528693,
+      277474,
+      5476140,
+      0
+    ]
+  },
+  "ws_cpu_before_after": [
+    33.5,
+    3.5
+  ],
+  "ws_cpu_during_median": 32.95,
+  "tcxc_during_min_max": [
+    79.0,
+    93.0
+  ],
+  "top_procs_after": [
+    [
+      3.9,
+      "Codex (Aperitif)"
+    ],
+    [
+      3.5,
+      "WindowServer"
+    ],
+    [
+      2.9,
+      "Codex (Aperitif Renderer)"
+    ],
+    [
+      1.6,
+      "meter"
+    ],
+    [
+      1.5,
+      "ContinuityCaptureAgent"
+    ],
+    [
+      1.2,
+      "rapportd"
+    ],
+    [
+      0.7,
+      "Python"
+    ],
+    [
+      0.6,
+      "com.apple.cmio.registerassistantservice"
+    ]
+  ],
+  "extra_bg_stdout": null,
+  "worker_batches": 16437,
+  "worker_ms_per_batch": 2.458,
+  "worker_errors": 0,
+  "worker_full_coverage": true,
+  "worker_csv": "1A.worker.csv",
+  "worker_csv_sha256": "565e511d0af540465614f84a17b363d225a6ea253456e25a8354828f01f703d8",
+  "versions": [
+    [
+      "v4.17",
+      "cadence_probe_v7"
+    ],
+    [
+      "v4.17",
+      "bg_load_worker_v2"
+    ]
+  ],
+  "measurement": {
+    "seconds": 31.002,
+    "first": 1797258554.401731,
+    "last": 1797258585.404254,
+    "pkg": 16.35,
+    "ia": 6.6,
+    "gt": 8.93,
+    "rcs": 249.92,
+    "bcs": 179.47,
+    "ccs": 401.1,
+    "temp": [
+      89,
+      92.0,
+      94
+    ],
+    "meter_pct": 0.528,
+    "idle_min": 221.07,
+    "codex": 31,
+    "ws": 31,
+    "window": [
+      {
+        "width": 697,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 697,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 697,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 697,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 697,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 697,
+        "name": "ChatGPT",
+        "height": 702
+      }
+    ],
+    "health": true,
+    "sched": {
+      "wait_pri_wins": 0,
+      "async_hw_waits": 0,
+      "async_defers": 10503,
+      "rcs_el1_seen": 0,
+      "rcs-single-el-blocks": 7711,
+      "bcs_idlw": 0,
+      "ccs_idlw": 0
+    }
+  }
+}

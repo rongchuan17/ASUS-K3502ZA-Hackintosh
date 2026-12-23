@@ -1,0 +1,29 @@
+{
+  "count": 125,
+  "first": "12:59:22.359",
+  "last": "13:10:10.248",
+  "seconds": 647.889,
+  "total_delay_s": 399.6,
+  "window_fraction": 0.6167723174803091,
+  "median_ms": 3195.0,
+  "range_ms": [
+    3053.0,
+    3516.0
+  ],
+  "median_gap_ms": 2001.0,
+  "via32": 18,
+  "delta": {
+    "async_ccs": 0,
+    "single_el": 0,
+    "high_pri_credits": 0,
+    "async_defers": 9219,
+    "async_ccs_defers": 0,
+    "async_hw_waits": 0,
+    "single_el_blocks": 12933,
+    "bcs_idlw": 0,
+    "ccs_idlw": 0,
+    "rcs_single_el_blocks": 7265,
+    "rcs_el1_seen": 0,
+    "csb_sem_fix_n": 0
+  }
+}

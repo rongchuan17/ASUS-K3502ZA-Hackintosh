@@ -1,0 +1,27 @@
+{
+  "via": {
+    "n": 18,
+    "threads": {
+      "e0ac": 5,
+      "1094e": 2,
+      "13e1c": 6,
+      "14715": 5
+    },
+    "median_ms": 3205.5,
+    "sum_ms": 57705.0
+  },
+  "direct": {
+    "n": 107,
+    "threads": {
+      "907": 107
+    },
+    "median_ms": 3193.0,
+    "sum_ms": 341895.0
+  },
+  "control_waits": 22,
+  "control_median_us": 252.4265,
+  "control_max_us": 1121.518,
+  "gap_us": 11010.187,
+  "gap_ratio": 9.817218270237303,
+  "anchor_delta_ns": 975
+}

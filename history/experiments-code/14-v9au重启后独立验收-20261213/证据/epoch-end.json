@@ -1,0 +1,150 @@
+{
+  "entries": 7,
+  "counts": [
+    23,
+    23,
+    0
+  ],
+  "epochs": [
+    {
+      "epoch": 1,
+      "begin_ns": 244227128915,
+      "states": [
+        1,
+        2
+      ],
+      "result": 0,
+      "end_ms": 358.1602,
+      "plane_reason": 1,
+      "plane_ms": 660.1884,
+      "bcs_idx": 32,
+      "bcs_ms": 365.1415,
+      "stamp": 17682,
+      "timeout_ms": null
+    },
+    {
+      "epoch": 2,
+      "begin_ns": 326515907562,
+      "states": [
+        1,
+        2
+      ],
+      "result": 0,
+      "end_ms": 366.5653,
+      "plane_reason": 1,
+      "plane_ms": 642.1145,
+      "bcs_idx": 32,
+      "bcs_ms": 378.6128,
+      "stamp": 19452,
+      "timeout_ms": null
+    },
+    {
+      "epoch": 3,
+      "begin_ns": 362720645327,
+      "states": [
+        1,
+        2
+      ],
+      "result": 0,
+      "end_ms": 358.6176,
+      "plane_reason": 1,
+      "plane_ms": 728.5482,
+      "bcs_idx": 32,
+      "bcs_ms": 373.4321,
+      "stamp": 19714,
+      "timeout_ms": null
+    },
+    {
+      "epoch": 4,
+      "begin_ns": 369133318347,
+      "states": [
+        1,
+        2
+      ],
+      "result": 0,
+      "end_ms": 356.0282,
+      "plane_reason": 0,
+      "plane_ms": null,
+      "bcs_idx": 32,
+      "bcs_ms": 362.2658,
+      "stamp": 19858,
+      "timeout_ms": null
+    },
+    {
+      "epoch": 5,
+      "begin_ns": 407209058347,
+      "states": [
+        1,
+        2
+      ],
+      "result": 0,
+      "end_ms": 354.5908,
+      "plane_reason": 1,
+      "plane_ms": 611.7645,
+      "bcs_idx": 32,
+      "bcs_ms": 60.3702,
+      "stamp": 20076,
+      "timeout_ms": null
+    },
+    {
+      "epoch": 6,
+      "begin_ns": 458315022853,
+      "states": [
+        0,
+        2
+      ],
+      "result": 0,
+      "end_ms": 517.4406,
+      "plane_reason": 1,
+      "plane_ms": 833.3516,
+      "bcs_idx": 32,
+      "bcs_ms": 712.7907,
+      "stamp": 20322,
+      "timeout_ms": null
+    },
+    {
+      "epoch": 7,
+      "begin_ns": 1496158532344,
+      "states": [
+        0,
+        2
+      ],
+      "result": 0,
+      "end_ms": 599.615,
+      "plane_reason": 1,
+      "plane_ms": 986.5543,
+      "bcs_idx": 32,
+      "bcs_ms": 657.4019,
+      "stamp": 21604,
+      "timeout_ms": null
+    }
+  ],
+  "resets": [
+    {
+      "engines": [
+        0,
+        1
+      ],
+      "flags": 77,
+      "begin_ns": 378734287956,
+      "end_ns": 378734538474
+    }
+  ],
+  "ui": [
+    {
+      "index": 1,
+      "before_ns": 375551280707,
+      "before": [
+        18582,
+        18562,
+        18562
+      ],
+      "after_ns": 378555798254,
+      "after": [
+        18582,
+        18562,
+        18562
+      ]
+    }
+  ]
+}

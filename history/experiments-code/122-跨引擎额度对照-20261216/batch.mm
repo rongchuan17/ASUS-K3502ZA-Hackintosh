@@ -1,0 +1,85 @@
+#import <Foundation/Foundation.h>
+#import <Metal/Metal.h>
+#include <unistd.h>
+#include <time.h>
+#include <algorithm>
+#include <atomic>
+static uint64_t now(){return clock_gettime_nsec_np(CLOCK_UPTIME_RAW);}
+static NSString* shader=@R"(
+#include <metal_stdlib>
+using namespace metal;
+vertex float4 vert(uint i [[vertex_id]]) {
+ const float2 p[3]={float2(-1,-1),float2(3,-1),float2(-1,3)};
+ return float4(p[i],0,1);
+}
+inline float4 pixel(uint2 pos,uint2 u) {
+ uint x=pos.x+(pos.y<<10)+u.y*1048576u;
+ for(uint j=0;j<u.x;++j) x=(x^(x>>13))*1664525u+1013904223u;
+ return float4(uint4(x,x>>8,x>>16,x>>24)&255u)/255.f;
+}
+fragment float4 work(float4 p [[position]],constant uint2 &u [[buffer(0)]]) {
+ return pixel(uint2(p.xy),u);
+}
+kernel void other(texture2d<float,access::write> dst [[texture(0)]],constant uint2 &u [[buffer(0)]],uint2 pos [[thread_position_in_grid]]) {
+ dst.write(pixel(pos,u),pos);
+}
+)";
+static std::atomic<uint64_t> scheduled[64],completed[64];
+static unsigned pixels[1024*1024],reference[2][1024*1024];
+int main(){@autoreleasepool{
+ auto dev=MTLCreateSystemDefaultDevice();auto q=[dev newCommandQueue];
+ NSError* err=nil;
+ auto lib=[dev newLibraryWithSource:shader options:nil error:&err];
+ if(!lib){NSLog(@"%@",err);return 2;}
+ auto cp=[dev newComputePipelineStateWithFunction:[lib newFunctionWithName:@"other"] error:&err];
+ if(!cp){NSLog(@"%@",err);return 6;}
+ auto desc=[MTLRenderPipelineDescriptor new];
+ desc.vertexFunction=[lib newFunctionWithName:@"vert"];desc.fragmentFunction=[lib newFunctionWithName:@"work"];
+ desc.colorAttachments[0].pixelFormat=MTLPixelFormatRGBA8Unorm;
+ auto rp=[dev newRenderPipelineStateWithDescriptor:desc error:&err];
+ auto td=[MTLTextureDescriptor texture2DDescriptorWithPixelFormat:MTLPixelFormatRGBA8Unorm width:512 height:512 mipmapped:NO];
+ td.usage=MTLTextureUsageRenderTarget|MTLTextureUsageShaderWrite;td.storageMode=MTLStorageModeShared;
+ auto q2=[dev newCommandQueue];
+ if(!q||!q2||!rp)return 3;
+ id<MTLTexture> tex[11];
+ for(unsigned j=0;j<11;j++){
+  tex[j]=[dev newTextureWithDescriptor:td];if(!tex[j])return 3;
+ }
+ static unsigned out[512*512];
+ for(int i=0;i<12;i++)@autoreleasepool{
+  usleep(42000);
+  id<MTLCommandBuffer> cb[11];
+  for(unsigned j=0;j<11;j++){
+   cb[j]=[(j<6?q2:q) commandBuffer];
+   unsigned u[2]={64u,unsigned(i)*11+j};
+   if(j<6){
+    auto ce=[cb[j] computeCommandEncoder];if(!ce)return 4;
+    [ce setComputePipelineState:cp];[ce setTexture:tex[j] atIndex:0];[ce setBytes:u length:sizeof(u) atIndex:0];
+    [ce dispatchThreads:MTLSizeMake(512,512,1) threadsPerThreadgroup:MTLSizeMake(16,8,1)];[ce endEncoding];
+   }else{
+    auto p=[MTLRenderPassDescriptor renderPassDescriptor];
+    auto a=p.colorAttachments[0];a.texture=tex[j];a.loadAction=MTLLoadActionDontCare;a.storeAction=MTLStoreActionStore;
+    auto e=[cb[j] renderCommandEncoderWithDescriptor:p];if(!e)return 4;
+    [e setRenderPipelineState:rp];[e setFragmentBytes:u length:sizeof(u) atIndex:0];
+    [e drawPrimitives:MTLPrimitiveTypeTriangle vertexStart:0 vertexCount:3];[e endEncoding];
+   }
+   completed[j]=0;
+   [cb[j] addCompletedHandler:^(id<MTLCommandBuffer>){completed[j]=now();}];
+  }
+  uint64_t ts[12];
+  for(int j=0;j<11;j++){ts[j]=now();[cb[j] commit];}ts[11]=now();
+  for(int j=0;j<11;j++){[cb[j] waitUntilCompleted];if(!completed[j]||cb[j].status!=4||cb[j].error)return 5;}
+  auto f=now();
+  if(f-ts[0]>50000000)return 6;
+  for(unsigned j=0;j<11;j++){
+   [tex[j] getBytes:out bytesPerRow:2048 fromRegion:MTLRegionMake2D(0,0,512,512) mipmapLevel:0];
+   for(unsigned pos=(i*43+j)%239;pos<512u*512u;pos+=239){
+    unsigned x=pos%512+(pos/512<<10)+(i*11u+j)*1048576u;
+    for(int k=0;k<64;k++)x=(x^(x>>13))*1664525u+1013904223u;
+    if(out[pos]!=x){fprintf(stderr,"wrong %d %u %u %x %x\n",i,j,pos,x,out[pos]);return 7;}
+   }
+  }
+  printf("%d %llu %llu %llu %llu %llu %llu %llu\n",i,ts[0],ts[10],ts[11],completed[5].load(),completed[6].load(),completed[10].load(),f);fflush(stdout);
+ }
+ return 0;
+}}

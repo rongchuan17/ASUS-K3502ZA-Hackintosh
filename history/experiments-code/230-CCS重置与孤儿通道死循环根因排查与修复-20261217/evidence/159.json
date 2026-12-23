@@ -1,0 +1,282 @@
+{
+  "timeout-stranded-diag-v1": {
+    "next": 2,
+    "records": [
+      {
+        "ns": 1800104733268,
+        "index": 32,
+        "engine": 2,
+        "sent": 322353,
+        "done": 322352,
+        "bank": 0,
+        "flag": 1,
+        "empty": 1,
+        "pending": 0,
+        "wait": 1,
+        "bound": 1,
+        "target": 27,
+        "needed": 3331,
+        "peer": 3329,
+        "satisfied": 0,
+        "head": 56,
+        "tail": 56,
+        "wake": 0,
+        "valid": 15,
+        "paused": false
+      },
+      {
+        "ns": 1804298547812,
+        "index": 25,
+        "engine": 1,
+        "sent": 11534,
+        "done": 11533,
+        "bank": 1,
+        "flag": 1,
+        "empty": 1,
+        "pending": 0,
+        "wait": 0,
+        "bound": 1,
+        "target": 0,
+        "needed": 0,
+        "peer": 0,
+        "satisfied": 0,
+        "head": 270,
+        "tail": 270,
+        "wake": 0,
+        "valid": 9,
+        "paused": false
+      }
+    ],
+    "sha256": "72705ebf007333010cddfe742d3dc0a9ca86ed281ab2cb27b15cb3f46e6b0f39"
+  },
+  "ui-timeout-v1": {
+    "next": 4,
+    "records": [
+      {
+        "index": 24,
+        "before": [
+          2907,
+          2899,
+          2899,
+          1
+        ],
+        "after": [
+          2907,
+          2899,
+          2899,
+          1
+        ],
+        "active": [
+          3,
+          1,
+          0,
+          1
+        ],
+        "occupied": "1---",
+        "calls": 1,
+        "nonnull": true
+      },
+      {
+        "index": 32,
+        "before": [
+          322353,
+          322352,
+          322352,
+          1
+        ],
+        "after": [
+          322353,
+          322352,
+          322352,
+          1
+        ],
+        "active": [
+          3,
+          2,
+          0,
+          2
+        ],
+        "occupied": "----",
+        "calls": 1,
+        "nonnull": false
+      },
+      {
+        "index": 15,
+        "before": [
+          2793,
+          2792,
+          2792,
+          1
+        ],
+        "after": [
+          2793,
+          2792,
+          2792,
+          1
+        ],
+        "active": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "occupied": "1---",
+        "calls": 1,
+        "nonnull": true
+      },
+      {
+        "index": 25,
+        "before": [
+          11534,
+          11533,
+          11533,
+          1
+        ],
+        "after": [
+          11534,
+          11533,
+          11533,
+          2
+        ],
+        "active": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "occupied": "----",
+        "calls": 0,
+        "nonnull": false
+      }
+    ],
+    "sha256": "59c22bb02c09a64ba49d15c832b327da3e5f02796a0d202b98465d2e0b4a9ed6"
+  },
+  "gpu-reset-v1": {
+    "next": 2,
+    "records": [
+      {
+        "own_sib_flags_did_ex": [
+          1,
+          0,
+          13,
+          45,
+          256
+        ],
+        "streams": [
+          {
+            "valid_bank_csb_flag": [
+              1,
+              0,
+              2,
+              1
+            ],
+            "occupied": "1---",
+            "progress": 9005
+          },
+          {
+            "valid_bank_csb_flag": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "occupied": "----",
+            "progress": 451382
+          },
+          {
+            "valid_bank_csb_flag": [
+              1,
+              1,
+              7,
+              0
+            ],
+            "occupied": "1---",
+            "progress": 9005
+          },
+          {
+            "valid_bank_csb_flag": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "occupied": "----",
+            "progress": 451382
+          },
+          {
+            "valid_bank_csb_flag": [
+              1,
+              1,
+              7,
+              1
+            ],
+            "occupied": "----",
+            "progress": 451382
+          }
+        ]
+      },
+      {
+        "own_sib_flags_did_ex": [
+          0,
+          1,
+          45,
+          45,
+          256
+        ],
+        "streams": [
+          {
+            "valid_bank_csb_flag": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "occupied": "1---",
+            "progress": 456680
+          },
+          {
+            "valid_bank_csb_flag": [
+              1,
+              0,
+              4,
+              1
+            ],
+            "occupied": "1---",
+            "progress": 18869
+          },
+          {
+            "valid_bank_csb_flag": [
+              1,
+              1,
+              7,
+              0
+            ],
+            "occupied": "1---",
+            "progress": 456680
+          },
+          {
+            "valid_bank_csb_flag": [
+              1,
+              0,
+              4,
+              1
+            ],
+            "occupied": "1---",
+            "progress": 18869
+          },
+          {
+            "valid_bank_csb_flag": [
+              1,
+              1,
+              7,
+              0
+            ],
+            "occupied": "1---",
+            "progress": 18869
+          }
+        ]
+      }
+    ],
+    "sha256": "6053607a1b260638bdb5e00da2707367b3e5e9aaa919fcfff1eb774f1d29d8f3"
+  }
+}

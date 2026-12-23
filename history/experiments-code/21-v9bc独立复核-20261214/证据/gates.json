@@ -1,0 +1,100 @@
+{
+  "replay": {
+    "first-B": {
+      "rc": 1,
+      "same": true,
+      "ok": false,
+      "errors": [
+        "part_a_native_regression passed=17/19 failures=[{'name': 'test_p202_resource_sync', 'rc': 4, 'note': ''}, {'name': 'guard49', 'rc': 65, 'note': ''}]",
+        "part_a_extra_v9bc.p203_sync_recovery failed or missing",
+        "part_a_extra_v9bc.all_passed is not True",
+        "native-heavy-r1: hit_valid=95.1% hit_expected=94.94% (<95.0%)"
+      ]
+    },
+    "first-BO": {
+      "rc": 1,
+      "same": true,
+      "ok": false,
+      "errors": [
+        "part_a_native_regression passed=17/19 failures=[{'name': 'test_p202_resource_sync', 'rc': 4, 'note': ''}, {'name': 'guard49', 'rc': 65, 'note': ''}]",
+        "part_a_extra_v9bc.p203_sync_recovery failed or missing",
+        "part_a_extra_v9bc.all_passed is not True",
+        "native-heavy-r1: hit_valid=95.1% hit_expected=94.94% (<95.0%)"
+      ]
+    },
+    "latest-B": {
+      "rc": 0,
+      "same": true,
+      "ok": true,
+      "errors": []
+    },
+    "latest-BO": {
+      "rc": 0,
+      "same": true,
+      "ok": true,
+      "errors": []
+    }
+  },
+  "synthetic_only": {
+    "control": {
+      "accepted": true,
+      "errors": []
+    },
+    "no_part_a_results": {
+      "accepted": true,
+      "errors": []
+    },
+    "missing_csv_refs": {
+      "accepted": true,
+      "errors": []
+    },
+    "reset_inconsistent": {
+      "accepted": true,
+      "errors": []
+    },
+    "other_boot_p104": {
+      "accepted": true,
+      "errors": []
+    },
+    "zero_cb_checked": {
+      "accepted": true,
+      "errors": []
+    },
+    "copy_heavy": {
+      "accepted": true,
+      "errors": []
+    },
+    "negative_lag": {
+      "accepted": true,
+      "errors": []
+    },
+    "missing_runtime": {
+      "accepted": true,
+      "errors": []
+    },
+    "no_telemetry": {
+      "accepted": true,
+      "errors": []
+    },
+    "no_rounds": {
+      "accepted": false,
+      "errors": [
+        "part_b_native_cadence.rounds missing or empty",
+        "quiet_rounds=0 < 1",
+        "heavy_rounds=0 < 3"
+      ]
+    },
+    "low_expected": {
+      "accepted": false,
+      "errors": [
+        "native-heavy-r1: hit_valid=95.83% hit_expected=20.0% (<95.0%)"
+      ]
+    },
+    "p203_failed": {
+      "accepted": false,
+      "errors": [
+        "part_a_extra_v9bc.p203_sync_recovery failed or missing"
+      ]
+    }
+  }
+}

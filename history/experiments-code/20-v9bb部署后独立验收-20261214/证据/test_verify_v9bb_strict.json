@@ -1,0 +1,76 @@
+{
+  "all_passed": true,
+  "optimize_flag": 0,
+  "cases": {
+    "actual": {
+      "ok": true,
+      "overall_passed": true
+    },
+    "low_hit": {
+      "ok": true,
+      "overall_passed": false
+    },
+    "no_rounds": {
+      "ok": true,
+      "overall_passed": false
+    },
+    "missing_counter": {
+      "ok": true,
+      "runtime_health_verdict": "UNVERIFIED_COUNTER_MISSING"
+    },
+    "inconsistent_reset": {
+      "ok": true,
+      "runtime_health_verdict": "FAIL"
+    },
+    "no_csv": {
+      "ok": true,
+      "overall_passed": false
+    },
+    "worker_missing": {
+      "ok": true,
+      "overall_passed": false
+    },
+    "extra_failed": {
+      "ok": true,
+      "extra_functional_verdict": "FAIL"
+    },
+    "no_extra": {
+      "ok": true,
+      "extra_functional_verdict": "FAIL"
+    },
+    "latency_negative": {
+      "ok": true,
+      "cadence_latency_verdict": "FAIL"
+    },
+    "sleep_failed": {
+      "ok": true,
+      "power_sleep_shutdown_verdict": "FAIL",
+      "overall_passed": false
+    },
+    "efi_failed": {
+      "ok": true,
+      "efi_verdict": "FAIL",
+      "overall_passed": false
+    },
+    "missing_log": {
+      "ok": true,
+      "overall_passed": false
+    },
+    "latency_inverted": {
+      "ok": true,
+      "overall_passed": false
+    },
+    "extra_wrong_boot": {
+      "ok": true,
+      "overall_passed": false
+    },
+    "csv_tampered": {
+      "ok": true,
+      "overall_passed": false
+    },
+    "worker_csv_tampered": {
+      "ok": true,
+      "overall_passed": false
+    }
+  }
+}

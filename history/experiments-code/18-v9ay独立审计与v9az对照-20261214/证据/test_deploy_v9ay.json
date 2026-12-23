@@ -1,0 +1,55 @@
+{
+  "schema": "v9ay-p101-deploy-tests-v1",
+  "total": 12,
+  "passed": 12,
+  "cases": [
+    {
+      "case": "1_first_install_from_v24",
+      "status": "PASS"
+    },
+    {
+      "case": "2_same_version_identical_noop",
+      "status": "PASS"
+    },
+    {
+      "case": "3_same_version_repair_zero_gap_and_lkg_preserved",
+      "status": "PASS"
+    },
+    {
+      "case": "4_default_rollback_prev_restores_lkg_not_mixed",
+      "status": "PASS"
+    },
+    {
+      "case": "5_same_name_kext_content_swap_zero_gap_via_bridge",
+      "status": "PASS"
+    },
+    {
+      "case": "6_apply_faults_copy_config_verify_auto_recover",
+      "status": "PASS"
+    },
+    {
+      "case": "7_all_5_rollback_paths_2nd_file_fail_zero_mixed_state",
+      "status": "PASS"
+    },
+    {
+      "case": "8_report17_recovery_pending_blocks_apply_and_all_rollbacks",
+      "status": "PASS"
+    },
+    {
+      "case": "9_report17_spoofed_candidate_kext_sha_rejected_by_known_good",
+      "status": "PASS"
+    },
+    {
+      "case": "10_report17_in_progress_blocks_and_resume_archives_history",
+      "status": "PASS"
+    },
+    {
+      "case": "11_consecutive_v9ax_cycles_and_v24_config_parity",
+      "status": "PASS"
+    },
+    {
+      "case": "12_p201_signature_801_not_masked_by_event",
+      "status": "PASS"
+    }
+  ]
+}

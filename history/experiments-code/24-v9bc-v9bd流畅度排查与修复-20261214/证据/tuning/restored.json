@@ -1,0 +1,271 @@
+{
+  "mode": [
+    48,
+    16,
+    15
+  ],
+  "idle": {
+    "sec": 10.0,
+    "busy": 16.8,
+    "idle_min": 0.0,
+    "rcs": 325.99,
+    "bcs": 397.98,
+    "ccs": 0.0,
+    "render": 924.62,
+    "blitter": 730.69,
+    "active": 10.03,
+    "tcxc": [
+      90.0,
+      93.0,
+      93.0
+    ],
+    "fan": 4144.0,
+    "qtime_per_s_1e6": {
+      "pid 216, WindowServer": 572.929,
+      "pid 732, Codex (Aperitif)": 60.69
+    },
+    "changes": {
+      "pid 216, WindowServer": 18,
+      "pid 732, Codex (Aperitif)": 10
+    },
+    "ps_mean": {
+      "Codex (Aperitif Renderer)": 51.8,
+      "Codex (Aperitif)": 41.7,
+      "WindowServer": 39.0,
+      "SCIM_Extension": 13.4,
+      "ChatGPT": 9.8,
+      "Python": 5.1,
+      "codex": 3.8
+    }
+  },
+  "desktop_w": {
+    "pkg": 24.67,
+    "ia": 15.41,
+    "gt": 8.19
+  },
+  "loaded_w": {
+    "pkg": 16.35,
+    "ia": 7.68,
+    "gt": 7.72
+  },
+  "rapl": [
+    {
+      "t": 209.928371586,
+      "temp": 90,
+      "tj": 100,
+      "bits": 14,
+      "pkg": 441324500,
+      "ia": 287814815,
+      "gt": 131341160
+    },
+    {
+      "t": 220.191416083,
+      "temp": 92,
+      "tj": 100,
+      "bits": 14,
+      "pkg": 445473024,
+      "ia": 290405730,
+      "gt": 132718844
+    },
+    {
+      "t": 243.152435632,
+      "temp": 85,
+      "tj": 100,
+      "bits": 14,
+      "pkg": 451624675,
+      "ia": 293294264,
+      "gt": 135623798
+    }
+  ],
+  "metrics": {
+    "mode": 12.0,
+    "buffers": 3.0,
+    "max_inflight": 1.0,
+    "dl_latency": 1.0,
+    "slack_periods": 2.0,
+    "sec": 12.0,
+    "wall": 1797254931.271244,
+    "media_to_wall": 1797253339.585072,
+    "max_fps": 120.0,
+    "period_ms": 8.3332,
+    "ticks_120hz": 1440.0,
+    "expected_60hz": 720.0,
+    "submitted": 687,
+    "coalesced_60hz_slots": 0.0,
+    "shown": 685,
+    "valid_intervals": 684.0,
+    "non_pos_intervals": 0.0,
+    "hit_2x": 336,
+    "hit_valid_pct": 49.12,
+    "hit_expected_pct": 46.73,
+    "alt_3_1_pairs": 89,
+    "unsubmitted_or_dropped": 34.0,
+    "cb_errs": 0.0,
+    "dt_p50_ms": 16.67,
+    "dt_p95_ms": 25.078,
+    "dt_p99_ms": 33.353,
+    "dt_max_ms": 50.056,
+    "host_lag_p50_ms": 36.508,
+    "host_lag_p95_ms": 62.186,
+    "host_lag_p99_ms": 78.33,
+    "submit_lag_p50_ms": 36.141,
+    "submit_lag_p95_ms": 56.924,
+    "submit_lag_p99_ms": 65.298,
+    "drwait_p50_ms": 0.082,
+    "drwait_p95_ms": 5.252,
+    "pregpu_p50_ms": 6.577,
+    "pregpu_p95_ms": 12.684,
+    "pregpu_p99_ms": 23.332,
+    "pregpu_max_ms": 25.078,
+    "gpu_p95_ms": 0.0071,
+    "positive_intervals": 684,
+    "gt33_count": 32,
+    "max_missing_run": 2,
+    "draw_p95_ms": 5.394,
+    "draw_p99_ms": 14.112,
+    "gpu_p99_ms": 0.008,
+    "pf_even_p50_ms": 15.9,
+    "pf_odd_p50_ms": 15.65,
+    "worker_gpu_p50_ms": 2.179,
+    "worker_gpu_p99_ms": 2.79,
+    "worker_status_ok": true,
+    "worker_rows_match": true,
+    "tag": "restored",
+    "load": "heavy",
+    "mode_arg": 12,
+    "seconds_arg": 12,
+    "probe_wall_start": 1797254930.584026,
+    "probe_wall_end": 1797254943.804679,
+    "kernel_health_deltas": {
+      "xe-rec-resets": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-rec-801-seen": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-wake-timeout-count": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-gpu-reset-diag-count": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-wake-nonbcs-timeout-count": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      "xe-wake-bcs-timeout-count": {
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      }
+    },
+    "kernel_health_clean": true,
+    "engine_deltas": {
+      "xe-perf-rb-submits-rcs": 7053,
+      "xe-perf-rb-submits-ccs": 6222,
+      "xe-perf-rb-submits-bcs": 5077,
+      "xe-perf-rb-submits-vcs0": 0,
+      "xe-rcs-single-el-blocks": 6061,
+      "xe-fw-grace-hits": 13700,
+      "xe-fw-grace-misses": 571,
+      "xe-fw-grace-releases": 561,
+      "xe-fw-hold-render-ms": 22210,
+      "xe-fw-hold-media-ms": 0,
+      "xe-fw-hold-blitter-ms": 11609,
+      "xe-fw-expired-arm-clamps": 0,
+      "xe-fw-stale-wake-drops": 0,
+      "xe-fw-timer-armed": 0,
+      "xe-fw-active-submitters": 0,
+      "xe-fw-oldest-held-ms": -7
+    },
+    "csv": "restored.csv",
+    "csv_sha256": "347610738be077b3b22900c9df24a5f6b1e36c3eb9fd974512bac2093571c3c4",
+    "sensors_before": {
+      "temps": {
+        "TC0P": 92.0,
+        "TC0D": 90.0,
+        "TCXC": 90.0
+      },
+      "rpm": 4144.0,
+      "cpu_ticks": [
+        191291,
+        95580,
+        1615089,
+        0
+      ]
+    },
+    "sensors_after": {
+      "temps": {
+        "TC0P": 92.0,
+        "TC0D": 89.0,
+        "TCXC": 89.0
+      },
+      "rpm": 4144.0,
+      "cpu_ticks": [
+        193215,
+        96820,
+        1639089,
+        0
+      ]
+    },
+    "ws_cpu_before_after": [
+      23.6,
+      29.9
+    ],
+    "ws_cpu_during_median": 31.1,
+    "tcxc_during_min_max": [
+      89.0,
+      93.0
+    ],
+    "top_procs_after": [
+      [
+        29.9,
+        "WindowServer"
+      ],
+      [
+        25.7,
+        "Codex (Aperitif)"
+      ],
+      [
+        16.0,
+        "Codex (Aperitif Renderer)"
+      ],
+      [
+        0.7,
+        "fseventsd"
+      ],
+      [
+        0.6,
+        "logd"
+      ],
+      [
+        0.5,
+        "bluetoothd"
+      ],
+      [
+        0.5,
+        "ASUS指纹解锁"
+      ],
+      [
+        0.4,
+        "searchpartyd"
+      ]
+    ],
+    "extra_bg_stdout": null,
+    "worker_batches": 6284,
+    "worker_ms_per_batch": 3.569,
+    "worker_errors": 0,
+    "worker_full_coverage": true,
+    "worker_csv": "restored.worker.csv",
+    "worker_csv_sha256": "aa12c94e336e30bfd564ee3cf1bdae78af630a6b6ddbd92356bd810436d02732"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "v9ax-p101-deploy-tests-v1",
+  "total": 10,
+  "passed": 10,
+  "cases": [
+    {
+      "case": "1_first_install_from_v24",
+      "status": "PASS"
+    },
+    {
+      "case": "2_same_version_identical_noop",
+      "status": "PASS"
+    },
+    {
+      "case": "3_same_version_repair_zero_gap_and_lkg_preserved",
+      "status": "PASS",
+      "gaps": []
+    },
+    {
+      "case": "4_default_rollback_prev_restores_lkg_not_mixed",
+      "status": "PASS"
+    },
+    {
+      "case": "5_same_name_kext_content_swap_zero_gap_via_bridge",
+      "status": "PASS"
+    },
+    {
+      "case": "6_apply_faults_copy_config_verify_auto_recover",
+      "status": "PASS"
+    },
+    {
+      "case": "7_all_4_rollback_paths_2nd_file_fail_zero_mixed_state",
+      "status": "PASS"
+    },
+    {
+      "case": "8_recovery_pending_blocks_apply_and_resume_tx_recovers",
+      "status": "PASS"
+    },
+    {
+      "case": "9_consecutive_apply_noop_rollback_cycles",
+      "status": "PASS"
+    },
+    {
+      "case": "10_v24_rollback_and_config_parity",
+      "status": "PASS"
+    }
+  ]
+}

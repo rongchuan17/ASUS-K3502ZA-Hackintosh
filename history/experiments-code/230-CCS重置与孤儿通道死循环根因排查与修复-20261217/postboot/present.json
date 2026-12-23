@@ -1,0 +1,144 @@
+{
+  "interval": {
+    "n": 419,
+    "median": 8.3339,
+    "p95": 8.4294,
+    "p99": 16.6707,
+    "maximum": 25.0642
+  },
+  "fps": 116.121,
+  "threshold": 12.0,
+  "longCount": 12,
+  "longPct": 2.864,
+  "over1_5": 12,
+  "over25": 2,
+  "over33": 0,
+  "gpu": {
+    "n": 420,
+    "median": 0.0042,
+    "p95": 0.0095,
+    "p99": 0.0097,
+    "maximum": 0.0295
+  },
+  "acquire": {
+    "n": 420,
+    "median": 5.3724,
+    "p95": 5.8864,
+    "p99": 14.0792,
+    "maximum": 21.893
+  },
+  "tickToStart": {
+    "n": 420,
+    "median": 0.0418,
+    "p95": 0.0915,
+    "p99": 0.1369,
+    "maximum": 0.2108
+  },
+  "commitToComplete": {
+    "n": 420,
+    "median": 0.339,
+    "p95": 0.6053,
+    "p99": 1.1128,
+    "maximum": 2.8811
+  },
+  "completionToShow": {
+    "n": 420,
+    "median": 31.302,
+    "p95": 32.1272,
+    "p99": 47.7964,
+    "maximum": 56.3072
+  },
+  "tickToShow": {
+    "n": 420,
+    "median": 37.3311,
+    "p95": 45.3886,
+    "p99": 54.1242,
+    "maximum": 70.7849
+  },
+  "long": [
+    {
+      "frame": 107,
+      "ms": 16.6707,
+      "tickGap": 8.4035,
+      "acquire": 5.6209,
+      "completeBeforePrevious": 14.3871
+    },
+    {
+      "frame": 108,
+      "ms": 25.013,
+      "tickGap": 8.277,
+      "acquire": 6.2676,
+      "completeBeforePrevious": 20.4926
+    },
+    {
+      "frame": 109,
+      "ms": 16.6572,
+      "tickGap": 8.342,
+      "acquire": 5.3958,
+      "completeBeforePrevious": 39.6501
+    },
+    {
+      "frame": 110,
+      "ms": 16.6546,
+      "tickGap": 8.9204,
+      "acquire": 21.5037,
+      "completeBeforePrevious": 31.2536
+    },
+    {
+      "frame": 113,
+      "ms": 16.6356,
+      "tickGap": 17.2513,
+      "acquire": 6.0467,
+      "completeBeforePrevious": 21.5041
+    },
+    {
+      "frame": 115,
+      "ms": 16.6853,
+      "tickGap": 8.33,
+      "acquire": 5.3119,
+      "completeBeforePrevious": 30.1119
+    },
+    {
+      "frame": 116,
+      "ms": 25.0642,
+      "tickGap": 8.4036,
+      "acquire": 14.5249,
+      "completeBeforePrevious": 30.6824
+    },
+    {
+      "frame": 250,
+      "ms": 16.6382,
+      "tickGap": 8.5273,
+      "acquire": 5.4598,
+      "completeBeforePrevious": 14.2799
+    },
+    {
+      "frame": 256,
+      "ms": 16.6412,
+      "tickGap": 7.4465,
+      "acquire": 5.8864,
+      "completeBeforePrevious": 22.8571
+    },
+    {
+      "frame": 288,
+      "ms": 16.6339,
+      "tickGap": 8.3441,
+      "acquire": 5.2011,
+      "completeBeforePrevious": 23.4785
+    },
+    {
+      "frame": 305,
+      "ms": 16.699,
+      "tickGap": 8.4143,
+      "acquire": 5.0677,
+      "completeBeforePrevious": 23.574
+    },
+    {
+      "frame": 306,
+      "ms": 16.6437,
+      "tickGap": 8.7823,
+      "acquire": 5.49,
+      "completeBeforePrevious": 30.8432
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "next": 1,
+  "records": [
+    {
+      "index": 27,
+      "before": [
+        1953,
+        1952,
+        1952,
+        1
+      ],
+      "after": [
+        1953,
+        1952,
+        1952,
+        1
+      ],
+      "active": [
+        3,
+        1,
+        0,
+        1
+      ],
+      "occupied": "1---",
+      "calls": 1,
+      "nonnull": true
+    }
+  ],
+  "sha256": "be08196af17235c1f261c12a6fd051b61a24ec2fc25520726ff6142fd4ebb3e0"
+}

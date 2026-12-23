@@ -1,0 +1,91 @@
+{
+  "schema": "v9ba-strict-verdict-v1",
+  "evaluated_at": "2026-12-14T18:06:16.567673",
+  "boot_session": "84A88A4E-644B-4C8C-A5C8-E94D11E79D29",
+  "install_verdict": "PASS",
+  "native_functional_verdict": "PASS",
+  "runtime_health_verdict": "PASS",
+  "cadence_hit_verdict": "PASS",
+  "cadence_latency_verdict": "PASS",
+  "heavy_rounds_passed": "3/3",
+  "power_sleep_shutdown_verdict": "UNVERIFIED",
+  "efi_verdict": "UNVERIFIED",
+  "latency_budget_ms": {
+    "host_lag_p50_max_ms": 32.0,
+    "host_lag_p99_max_ms": 45.0
+  },
+  "rcs_efficiency_metrics": {
+    "native-quiet-r1": {
+      "rcs_submits": 6245,
+      "ccs_submits": 0
+    },
+    "native-heavy-r1": {
+      "rcs_submits": 4353,
+      "ccs_submits": 19697
+    },
+    "native-heavy-r2": {
+      "rcs_submits": 4051,
+      "ccs_submits": 19786
+    },
+    "native-heavy-r3": {
+      "rcs_submits": 4244,
+      "ccs_submits": 19166
+    }
+  },
+  "round_reports": [
+    {
+      "tag": "native-quiet-r1",
+      "hit_valid_pct": 98.72,
+      "hit_expected_pct": 98.61,
+      "host_lag_p50_ms": 20.115,
+      "host_lag_p99_ms": 28.722,
+      "pregpu_p50_ms": 0.241,
+      "pregpu_p99_ms": 1.433,
+      "pregpu_max_ms": 9.372,
+      "hit_ok": true,
+      "latency_ok": true,
+      "issues": []
+    },
+    {
+      "tag": "native-heavy-r1",
+      "hit_valid_pct": 99.72,
+      "hit_expected_pct": 99.61,
+      "host_lag_p50_ms": 20.288,
+      "host_lag_p99_ms": 20.84,
+      "pregpu_p50_ms": 3.506,
+      "pregpu_p99_ms": 5.921,
+      "pregpu_max_ms": 8.732,
+      "hit_ok": true,
+      "latency_ok": true,
+      "issues": []
+    },
+    {
+      "tag": "native-heavy-r2",
+      "hit_valid_pct": 98.44,
+      "hit_expected_pct": 98.28,
+      "host_lag_p50_ms": 28.673,
+      "host_lag_p99_ms": 36.52,
+      "pregpu_p50_ms": 2.466,
+      "pregpu_p99_ms": 6.31,
+      "pregpu_max_ms": 19.477,
+      "hit_ok": true,
+      "latency_ok": true,
+      "issues": []
+    },
+    {
+      "tag": "native-heavy-r3",
+      "hit_valid_pct": 98.5,
+      "hit_expected_pct": 98.33,
+      "host_lag_p50_ms": 29.018,
+      "host_lag_p99_ms": 37.347,
+      "pregpu_p50_ms": 2.328,
+      "pregpu_p99_ms": 7.142,
+      "pregpu_max_ms": 19.812,
+      "hit_ok": true,
+      "latency_ok": true,
+      "issues": []
+    }
+  ],
+  "failure_reasons": [],
+  "overall_passed": true
+}

@@ -1,0 +1,31 @@
+{
+  "tag": "3D",
+  "draw": false,
+  "ticks": 2399,
+  "shown": 1194,
+  "submitted": 1197,
+  "hits": 903,
+  "he": 75.31,
+  "hv": 75.69,
+  "nonpos": 0,
+  "late": 155,
+  "lag50": 29.107,
+  "lag99": 70.828,
+  "lead50": 21.316,
+  "lead99": 22.088,
+  "drawable99": 14.549,
+  "target_to_shown99": 54.25,
+  "aftertarget": 9,
+  "skips": 0,
+  "chat": 20,
+  "other": 0,
+  "w": [
+    697
+  ],
+  "batches": 11316,
+  "rcs": 205.12,
+  "ccs": 429.08,
+  "bcs": 195.91,
+  "pkg": 16.55,
+  "peak": 93
+}

@@ -1,0 +1,109 @@
+{
+  "31": 279,
+  "32": 106,
+  "33": 39,
+  "34": 32,
+  "35": 207,
+  "36": 101,
+  "37": 60,
+  "38": 199,
+  "Retry39": {
+    "files": 60,
+    "warning_count": 285,
+    "uuid": "5B607860-A5D9-35C1-9112-10852CF80BE2",
+    "sha": "ed9d974d2777b91d2a04ed510cd59cf04a75302272e454bd6e980dee5abdc24b"
+  },
+  "Rotate39": {
+    "files": 60,
+    "warning_count": 287,
+    "uuid": "E42DEC80-4A56-389E-B652-CE4323CB418A",
+    "sha": "9c55da689546234f328f13f6830c1266bf7b2e701780aabf2aa0f80811eaa9dd"
+  },
+  "Wait39": {
+    "files": 60,
+    "warning_count": 287,
+    "uuid": "00FFE340-945B-3F13-B88D-681E1AE57BE1",
+    "sha": "abc66c6be0b2d5738d83feac525382d10d2f0414fee7be7b0dbaacee475e1000"
+  },
+  "gen11_text": {
+    "length": 376442,
+    "changed_string_offsets": 690,
+    "same_scheduler_bytes": {
+      "0x31640": 848,
+      "0x31990": 528,
+      "0x33cb0": 2272,
+      "0x52e90": 496,
+      "0x53080": 1984
+    }
+  },
+  "Wait39b": {
+    "files": 60,
+    "warning_count": 285,
+    "uuid": "10DC6C70-DDE1-336F-837E-4B91A350EA6D",
+    "sha": "76b43a94a05d885c04b2703803ec17aeaef67a2cadfbf8faadce8a4c575f42e3"
+  },
+  "retry_timings": {
+    "faster": 7,
+    "above_10": 6,
+    "at_least_75pct": 2
+  },
+  "rotate_timings": {
+    "faster": 23,
+    "above_10": 0,
+    "at_least_75pct": 17
+  },
+  "repeat_timings": {
+    "faster": 17,
+    "above_10": 0,
+    "at_least_75pct": 10
+  },
+  "controls": {
+    "40": {
+      "n": 64,
+      "boots": 8,
+      "types": {
+        "0x18": 62,
+        "0x8002": 2
+      },
+      "max_us": 10159.391
+    },
+    "50": {
+      "n": 68,
+      "boots": 8,
+      "types": {
+        "0x18": 66,
+        "0x8002": 2
+      },
+      "max_us": 10159.391
+    },
+    "100": {
+      "n": 73,
+      "boots": 8,
+      "types": {
+        "0x18": 71,
+        "0x8002": 2
+      },
+      "max_us": 10159.391
+    },
+    "200": {
+      "n": 73,
+      "boots": 8,
+      "types": {
+        "0x18": 71,
+        "0x8002": 2
+      },
+      "max_us": 10159.391
+    },
+    "500": {
+      "n": 81,
+      "boots": 8,
+      "types": {
+        "0x18": 79,
+        "0x8002": 2
+      },
+      "max_us": 10159.391
+    }
+  },
+  "last_report": "2026-12-15-125421",
+  "checked": "2026-12-15T13:01:34.261949+08:00"
+}

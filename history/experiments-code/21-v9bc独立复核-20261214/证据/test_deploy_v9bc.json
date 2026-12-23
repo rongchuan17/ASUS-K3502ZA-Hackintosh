@@ -1,0 +1,60 @@
+{
+  "schema": "v9bc-deploy-sandbox-tests-v1",
+  "passed": true,
+  "total": 9,
+  "passed_count": 9,
+  "tests": {
+    "fresh_apply_from_v24": {
+      "status": "PASS",
+      "kext_install_mode": "STAGED_FRESH_OR_INACTIVE"
+    },
+    "apply_from_v9ba_and_idempotent": {
+      "status": "PASS",
+      "mode1": "STAGED_FRESH_OR_INACTIVE",
+      "mode2": "NOOP_ALREADY_INSTALLED"
+    },
+    "apply_from_v9bb_and_rollback_prev": {
+      "status": "PASS",
+      "rollback_pointer": "last-known-good.json"
+    },
+    "same_name_content_change_bridged": {
+      "status": "PASS",
+      "mode": "BRIDGED_SAME_NAME_SWAP"
+    },
+    "faults_auto_recover": {
+      "status": "PASS",
+      "faults": {
+        "copy_interrupt": "AUTO_RECOVERED",
+        "userland_write_fail_2nd": "AUTO_RECOVERED",
+        "config_update_fail": "AUTO_RECOVERED",
+        "verify_fail": "AUTO_RECOVERED"
+      }
+    },
+    "recovery_pending_blocks_and_resume_tx": {
+      "status": "PASS",
+      "archived_tx": "tx-20261214-200146-b366ed"
+    },
+    "rollback_matrix_and_fault_recovery": {
+      "status": "PASS",
+      "rolled_back": [
+        "ROLLED_BACK_V9BB",
+        "ROLLED_BACK_V9BA",
+        "ROLLED_BACK_V9AV",
+        "ROLLED_BACK_V24"
+      ]
+    },
+    "reject_spoofed_kext_snapshot": {
+      "status": "PASS",
+      "rejected_reason": "kext (NootedGreenK3502ZAV9bbFullFix.kext, 60631acf4b44) does not match userland release family ['v9bb', 'v9bc']"
+    },
+    "p201_diagnostic_classification": {
+      "status": "PASS",
+      "current_boot": 2,
+      "dedup_current_boot": 1,
+      "merged_companions": 1,
+      "rewritten_historical": 1,
+      "unverified": 1,
+      "signature": "801"
+    }
+  }
+}

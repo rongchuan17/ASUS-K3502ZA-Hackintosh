@@ -1,0 +1,31 @@
+{
+  "tag": "4R",
+  "draw": true,
+  "ticks": 2400,
+  "shown": 1171,
+  "submitted": 1173,
+  "hits": 886,
+  "he": 73.89,
+  "hv": 75.73,
+  "nonpos": 0,
+  "late": 62,
+  "lag50": 20.302,
+  "lag99": 54.095,
+  "lead50": 11.841,
+  "lead99": 17.336,
+  "drawable99": 0.22,
+  "target_to_shown99": 41.698,
+  "aftertarget": 2,
+  "skips": 27,
+  "chat": 20,
+  "other": 0,
+  "w": [
+    697
+  ],
+  "batches": 11306,
+  "rcs": 218.84,
+  "ccs": 442.42,
+  "bcs": 125.32,
+  "pkg": 16.33,
+  "peak": 94
+}

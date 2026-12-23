@@ -1,0 +1,11 @@
+{
+  "mode": "exp1-noelsqidle",
+  "usb_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "file_count": 179,
+  "total_bytes": 47847444,
+  "config_plist_sha256": "0c932c53af7b64c191e40e320be18a78aec76d88d7073aab6db18bebd8a3e5d8",
+  "v25_baseline_plist_sha256": "2e1b7c0d0153757695bcf6b3c2440f93c4fc5e57554b20c8bf7c8bdcf019e3a9",
+  "nootedgreen_v25_sha256": "92ff426b0fedadab5620e15d5f7ccc90c1cd248de9cb48ba300796b101d96f09",
+  "codesign_rc": 0,
+  "usb_free_mib": 36.35
+}

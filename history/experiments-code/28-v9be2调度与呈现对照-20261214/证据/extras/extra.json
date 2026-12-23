@@ -1,0 +1,54 @@
+{
+  "p203_sync_recovery": {
+    "rc": 0,
+    "ok": true,
+    "metrics": {
+      "baseline_normal_ok": 36.0,
+      "baseline_normal_avg_us": 27.0,
+      "p1_bypass": 0.0,
+      "p1_bypass_ns": 0.0,
+      "cooldown_noncrit_throt": 400.0,
+      "cooldown_crit_bypass": 40.0,
+      "cooldown_crit_bypass_avg_us": 29.0,
+      "p2_normal_delta": 0.0,
+      "p2_normal_ns_delta": 0.0,
+      "recovery_normal_ok": 48.0,
+      "recovery_normal_avg_us": 30.0,
+      "recovery_bypass_avg_us": 0.0,
+      "recovery_noncrit_throt": 0.0,
+      "sync_failed": 0.0,
+      "px_err": 0.0,
+      "cb_err": 0.0
+    },
+    "stdout": "P203_RECOVERY_V2 baseline_normal_ok=36 baseline_normal_avg_us=27 p1_bypass=0 p1_bypass_ns=0 cooldown_noncrit_throt=400 cooldown_crit_bypass=40 cooldown_crit_bypass_avg_us=29 p2_normal_delta=0 p2_normal_ns_delta=0 recovery_normal_ok=48 recovery_normal_avg_us=30 recovery_bypass_avg_us=0 recovery_noncrit_throt=0 sync_failed=0 px_err=0 cb_err=0"
+  },
+  "p104_gen_workload_v3": {
+    "rc": 0,
+    "ok": true,
+    "boot_session": "F78884FE-8884-4A43-92B6-F4B73333C67C",
+    "metrics": {
+      "boot_matched": 1.0,
+      "counters_valid": 1.0,
+      "bg_queues": 4.0,
+      "depth": 4.0,
+      "bg_draws": 2880.0,
+      "elapsed_ms": 1651.9,
+      "fg_frames": 372.0,
+      "cb_checked": 3252.0,
+      "cb_expected": 3252.0,
+      "cb_exact": 1.0,
+      "p50_ms": 3.904,
+      "p95_ms": 8.233,
+      "p99_ms": 11.435,
+      "max_ms": 12.247,
+      "reset_delta": 0.0,
+      "rec801_delta": 0.0,
+      "diag_delta": 0.0,
+      "wake_to_delta": 0.0,
+      "kernel_clean": 1.0,
+      "errors": 0.0
+    },
+    "stdout": "P104_GEN_V3 boot=F78884FE-8884-4A43-92B6-F4B73333C67C boot_matched=1 counters_valid=1 bg_queues=4 depth=4 bg_draws=2880 elapsed_ms=1651.90 fg_frames=372 cb_checked=3252 cb_expected=3252 cb_exact=1 p50_ms=3.904 p95_ms=8.233 p99_ms=11.435 max_ms=12.247 reset_delta=0 rec801_delta=0 diag_delta=0 wake_to_delta=0 kernel_clean=1 errors=0"
+  },
+  "all_passed": true
+}

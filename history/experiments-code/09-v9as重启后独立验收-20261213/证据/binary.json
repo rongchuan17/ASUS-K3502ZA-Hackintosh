@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/07-\u589e\u91cf\u8bca\u65ad/20261213-v24-\u56db\u9879\u6838\u5fc3\u4e0e\u6027\u80fd\u4fee\u590d\u5019\u9009/kernel-v9as/candidate-build/NootedGreenK3502ZAV9asAuditFix.kext",
+  "module_uuid": "91CBB584-7774-35DE-A92D-DCC2816FF0EB",
+  "sha256": "6e217372c4531065f52cd6756921cac3fe5d085171f457b5197bf1f2126cddba",
+  "codesign_strict": true,
+  "v24_shutdown_fix_preserved": true,
+  "old_asusWillShutdown_absent": true,
+  "required_strings_verified": [
+    "v9as-v24-audit-4p1-perf-fix",
+    "xe-boot-fw-ack-invalid",
+    "xe-fwack-invalid",
+    "xe-fwack-fallbacks",
+    "xe-fwack-max-wait-us",
+    "xe-fw-idle-veto-mask",
+    "xe-rec-unknown-skips",
+    "xe-rec-pend-unstable-skips",
+    "xe-csb-sem-fix-stagnant-abort",
+    "asus-console-output-black",
+    "armed-v2-csc-hold"
+  ],
+  "host_test_suites_passed": [
+    "v24_shutdown_v2",
+    "reset_and_boot_ack_19",
+    "scheduling_and_idle",
+    "csb_wait_identity",
+    "csb_trace_freeze",
+    "runtime_fw_ack_and_budget",
+    "extended_p1_p2_checks"
+  ]
+}

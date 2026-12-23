@@ -1,0 +1,566 @@
+[
+  {
+    "t": 0.0,
+    "temp_c": 92,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 61.4,
+        "cputime_s": 949.06
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 31.4,
+        "cputime_s": 79.07
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 111.0,
+        "cputime_s": 104.84
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 45.2,
+        "cputime_s": 25.38
+      }
+    ]
+  },
+  {
+    "t": 0.65,
+    "temp_c": 87,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 52.2,
+        "cputime_s": 949.43
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 28.1,
+        "cputime_s": 79.26
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 110.6,
+        "cputime_s": 105.54
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 37.0,
+        "cputime_s": 25.63
+      }
+    ]
+  },
+  {
+    "t": 1.31,
+    "temp_c": 90,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 58.5,
+        "cputime_s": 949.8
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 27.3,
+        "cputime_s": 79.44
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 111.7,
+        "cputime_s": 106.27
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 43.2,
+        "cputime_s": 25.88
+      }
+    ]
+  },
+  {
+    "t": 1.97,
+    "temp_c": 90,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 47.1,
+        "cputime_s": 950.15
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 30.3,
+        "cputime_s": 79.64
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 120.7,
+        "cputime_s": 107.07
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 39.8,
+        "cputime_s": 26.14
+      }
+    ]
+  },
+  {
+    "t": 2.62,
+    "temp_c": 85,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 47.7,
+        "cputime_s": 950.49
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 25.4,
+        "cputime_s": 79.82
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 114.9,
+        "cputime_s": 107.84
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 27.9,
+        "cputime_s": 26.35
+      }
+    ]
+  },
+  {
+    "t": 3.29,
+    "temp_c": 87,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 68.3,
+        "cputime_s": 950.94
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 28.3,
+        "cputime_s": 80.0
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 115.6,
+        "cputime_s": 108.6
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 37.9,
+        "cputime_s": 26.59
+      }
+    ]
+  },
+  {
+    "t": 3.92,
+    "temp_c": 90,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 57.7,
+        "cputime_s": 951.34
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 30.8,
+        "cputime_s": 80.2
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 111.9,
+        "cputime_s": 109.35
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 40.2,
+        "cputime_s": 26.85
+      }
+    ]
+  },
+  {
+    "t": 4.63,
+    "temp_c": 92,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 38.1,
+        "cputime_s": 951.65
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 13.2,
+        "cputime_s": 80.32
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 56.9,
+        "cputime_s": 109.8
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 21.2,
+        "cputime_s": 26.99
+      }
+    ]
+  },
+  {
+    "t": 5.27,
+    "temp_c": 94,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 54.6,
+        "cputime_s": 952.0
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 1.7,
+        "cputime_s": 80.33
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 5.0,
+        "cputime_s": 109.8
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 1.8,
+        "cputime_s": 26.99
+      }
+    ]
+  },
+  {
+    "t": 5.91,
+    "temp_c": 87,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 36.7,
+        "cputime_s": 952.25
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 4.2,
+        "cputime_s": 80.38
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 13.8,
+        "cputime_s": 109.86
+      }
+    ]
+  },
+  {
+    "t": 6.54,
+    "temp_c": 90,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 25.7,
+        "cputime_s": 952.39
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 14.2,
+        "cputime_s": 80.45
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 55.8,
+        "cputime_s": 110.19
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 15.7,
+        "cputime_s": 27.1
+      }
+    ]
+  },
+  {
+    "t": 7.2,
+    "temp_c": 93,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 42.2,
+        "cputime_s": 952.66
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 18.6,
+        "cputime_s": 80.56
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 78.8,
+        "cputime_s": 110.64
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 24.8,
+        "cputime_s": 27.23
+      }
+    ]
+  },
+  {
+    "t": 7.82,
+    "temp_c": 90,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 48.3,
+        "cputime_s": 953.01
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 24.1,
+        "cputime_s": 80.72
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 88.3,
+        "cputime_s": 111.22
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 25.7,
+        "cputime_s": 27.38
+      }
+    ]
+  },
+  {
+    "t": 8.48,
+    "temp_c": 93,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 39.2,
+        "cputime_s": 953.24
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 17.2,
+        "cputime_s": 80.82
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 82.6,
+        "cputime_s": 111.71
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 21.8,
+        "cputime_s": 27.53
+      }
+    ]
+  },
+  {
+    "t": 9.09,
+    "temp_c": 97,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 61.7,
+        "cputime_s": 953.65
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 26.0,
+        "cputime_s": 80.98
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 112.4,
+        "cputime_s": 112.41
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 37.2,
+        "cputime_s": 27.75
+      }
+    ]
+  },
+  {
+    "t": 9.71,
+    "temp_c": 92,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 51.4,
+        "cputime_s": 953.94
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 26.7,
+        "cputime_s": 81.15
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 109.6,
+        "cputime_s": 113.12
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 33.7,
+        "cputime_s": 27.95
+      }
+    ]
+  },
+  {
+    "t": 10.37,
+    "temp_c": 86,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 51.9,
+        "cputime_s": 954.27
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 20.6,
+        "cputime_s": 81.3
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 113.3,
+        "cputime_s": 113.88
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 34.0,
+        "cputime_s": 28.15
+      }
+    ]
+  },
+  {
+    "t": 11.03,
+    "temp_c": 87,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 59.6,
+        "cputime_s": 954.63
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 27.8,
+        "cputime_s": 81.47
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 119.9,
+        "cputime_s": 114.67
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 37.3,
+        "cputime_s": 28.4
+      }
+    ]
+  },
+  {
+    "t": 11.68,
+    "temp_c": 92,
+    "procs": [
+      {
+        "pid": 216,
+        "name": "WindowServer",
+        "pcpu": 53.0,
+        "cputime_s": 954.97
+      },
+      {
+        "pid": 476,
+        "name": "Safari",
+        "pcpu": 27.1,
+        "cputime_s": 81.65
+      },
+      {
+        "pid": 882,
+        "name": "com.apple.WebKit.GPU",
+        "pcpu": 112.7,
+        "cputime_s": 115.44
+      },
+      {
+        "pid": 3826,
+        "name": "com.apple.WebKit.WebContent",
+        "pcpu": 26.8,
+        "cputime_s": 28.58
+      }
+    ]
+  }
+]

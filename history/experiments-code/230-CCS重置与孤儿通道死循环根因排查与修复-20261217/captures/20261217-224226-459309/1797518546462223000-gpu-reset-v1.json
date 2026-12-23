@@ -1,0 +1,67 @@
+{
+  "next": 1,
+  "records": [
+    {
+      "own_sib_flags_did_ex": [
+        1,
+        0,
+        45,
+        45,
+        256
+      ],
+      "streams": [
+        {
+          "valid_bank_csb_flag": [
+            1,
+            0,
+            4,
+            1
+          ],
+          "occupied": "1---",
+          "progress": 10961
+        },
+        {
+          "valid_bank_csb_flag": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "occupied": "1---",
+          "progress": 105931
+        },
+        {
+          "valid_bank_csb_flag": [
+            1,
+            1,
+            7,
+            0
+          ],
+          "occupied": "1---",
+          "progress": 10961
+        },
+        {
+          "valid_bank_csb_flag": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "occupied": "1---",
+          "progress": 105931
+        },
+        {
+          "valid_bank_csb_flag": [
+            1,
+            1,
+            7,
+            0
+          ],
+          "occupied": "1---",
+          "progress": 105931
+        }
+      ]
+    }
+  ],
+  "sha256": "d0d151a632ed0bae5ca67e16813e0cb11a192c2f9aacc87c2d6231c58243b354"
+}

@@ -1,0 +1,42 @@
+{
+  "tag": "heavy1",
+  "depth": 1,
+  "ticks": 2400,
+  "nonpositive": 0,
+  "tick99": 9.327,
+  "tick_gap": 0,
+  "target_gap": 0,
+  "dispatch99": 0.098,
+  "drawable99": 1.208,
+  "submit99": 0.59,
+  "queue99": 13.55,
+  "completion99": 1.603,
+  "display99": 37.62,
+  "callback99": 0.385,
+  "skipped": 11,
+  "still_outstanding": 11,
+  "no_drawable": 0,
+  "submitted": 1189,
+  "shown": 1187,
+  "hits": 1037,
+  "he": 86.49,
+  "hv": 87.44,
+  "lag50": 28.305,
+  "lag99": 54.032,
+  "late": 52,
+  "early_gpu": 35,
+  "early_complete": 33,
+  "worker": 11100,
+  "chat": 20,
+  "other": 0,
+  "size": [
+    [
+      697,
+      702
+    ]
+  ],
+  "rcs": 167.87,
+  "ccs": 430.52,
+  "pkg": 15.55,
+  "peak": 93
+}

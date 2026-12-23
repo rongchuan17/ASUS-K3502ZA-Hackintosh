@@ -1,0 +1,2107 @@
+{
+  "summary": {
+    "seconds": 60.005,
+    "first": 1797256816.83747,
+    "last": 1797256876.842983,
+    "pkg": 8.14,
+    "ia": 4.91,
+    "gt": 2.56,
+    "rcs": 172.13,
+    "bcs": 202.9,
+    "ccs": 0.0,
+    "temp": [
+      55,
+      61,
+      86
+    ],
+    "meter_pct": 0.427,
+    "idle_min": 12.13,
+    "codex": 60,
+    "ws": 60,
+    "window": [
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      },
+      {
+        "width": 587,
+        "name": "ChatGPT",
+        "height": 702
+      }
+    ],
+    "health": true,
+    "sched": {
+      "wait_pri_wins": 0,
+      "async_hw_waits": 0,
+      "async_defers": 11467,
+      "rcs_el1_seen": 0,
+      "rcs-single-el-blocks": 10150,
+      "bcs_idlw": 0,
+      "ccs_idlw": 0
+    }
+  },
+  "sections": {
+    "chat-idle": [
+      {
+        "seconds": 1.004,
+        "first": 1797256816.83747,
+        "last": 1797256817.841737,
+        "pkg": 18.59,
+        "ia": 11.41,
+        "gt": 6.25,
+        "rcs": 236.99,
+        "bcs": 188.2,
+        "ccs": 0.0,
+        "temp": [
+          65,
+          70.0,
+          75
+        ],
+        "meter_pct": 0.386,
+        "idle_min": 12.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 677,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 217,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.001,
+        "first": 1797256817.841737,
+        "last": 1797256818.84241,
+        "pkg": 8.65,
+        "ia": 4.87,
+        "gt": 3.05,
+        "rcs": 501.66,
+        "bcs": 663.54,
+        "ccs": 0.0,
+        "temp": [
+          64,
+          69.5,
+          75
+        ],
+        "meter_pct": 0.359,
+        "idle_min": 13.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 210,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 502,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.996,
+        "first": 1797256818.84241,
+        "last": 1797256819.83808,
+        "pkg": 11.25,
+        "ia": 6.32,
+        "gt": 4.16,
+        "rcs": 132.58,
+        "bcs": 174.76,
+        "ccs": 0.0,
+        "temp": [
+          64,
+          68.0,
+          72
+        ],
+        "meter_pct": 0.235,
+        "idle_min": 14.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 277,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 132,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.004,
+        "first": 1797256819.83808,
+        "last": 1797256820.8415918,
+        "pkg": 16.99,
+        "ia": 9.33,
+        "gt": 6.78,
+        "rcs": 313.9,
+        "bcs": 412.55,
+        "ccs": 0.0,
+        "temp": [
+          72,
+          74.0,
+          76
+        ],
+        "meter_pct": 0.475,
+        "idle_min": 15.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 549,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 315,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.997,
+        "first": 1797256820.8415918,
+        "last": 1797256821.838808,
+        "pkg": 16.95,
+        "ia": 10.21,
+        "gt": 5.84,
+        "rcs": 425.18,
+        "bcs": 564.57,
+        "ccs": 0.0,
+        "temp": [
+          76,
+          77.0,
+          78
+        ],
+        "meter_pct": 0.404,
+        "idle_min": 16.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 524,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 424,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256821.838808,
+        "last": 1797256822.84133,
+        "pkg": 29.9,
+        "ia": 20.92,
+        "gt": 7.89,
+        "rcs": 543.65,
+        "bcs": 724.2,
+        "ccs": 0.0,
+        "temp": [
+          78,
+          79.5,
+          81
+        ],
+        "meter_pct": 0.375,
+        "idle_min": 17.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 983,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 544,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.996,
+        "first": 1797256822.84133,
+        "last": 1797256823.8377728,
+        "pkg": 12.42,
+        "ia": 9.07,
+        "gt": 2.6,
+        "rcs": 595.1,
+        "bcs": 561.99,
+        "ccs": 0.0,
+        "temp": [
+          62,
+          71.5,
+          81
+        ],
+        "meter_pct": 0.487,
+        "idle_min": 18.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 138,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 564,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256823.8377728,
+        "last": 1797256824.837757,
+        "pkg": 5.26,
+        "ia": 2.93,
+        "gt": 1.72,
+        "rcs": 12.0,
+        "bcs": 0.0,
+        "ccs": 0.0,
+        "temp": [
+          62,
+          62.0,
+          62
+        ],
+        "meter_pct": 0.499,
+        "idle_min": 19.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 80,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 10,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.003,
+        "first": 1797256824.837757,
+        "last": 1797256825.840276,
+        "pkg": 18.31,
+        "ia": 12.32,
+        "gt": 5.16,
+        "rcs": 93.76,
+        "bcs": 3.99,
+        "ccs": 0.0,
+        "temp": [
+          62,
+          74.0,
+          86
+        ],
+        "meter_pct": 0.36,
+        "idle_min": 20.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 216,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 88,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256825.840276,
+        "last": 1797256826.840745,
+        "pkg": 10.65,
+        "ia": 8.08,
+        "gt": 1.86,
+        "rcs": 261.88,
+        "bcs": 0.0,
+        "ccs": 0.0,
+        "temp": [
+          61,
+          73.5,
+          86
+        ],
+        "meter_pct": 0.504,
+        "idle_min": 21.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 108,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 199,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.997,
+        "first": 1797256826.840745,
+        "last": 1797256827.837899,
+        "pkg": 1.42,
+        "ia": 0.72,
+        "gt": 0.17,
+        "rcs": 4.01,
+        "bcs": 0.0,
+        "ccs": 0.0,
+        "temp": [
+          59,
+          60.0,
+          61
+        ],
+        "meter_pct": 0.48,
+        "idle_min": 22.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 5,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 3,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.001,
+        "first": 1797256827.837899,
+        "last": 1797256828.838434,
+        "pkg": 1.56,
+        "ia": 0.85,
+        "gt": 0.17,
+        "rcs": 4.0,
+        "bcs": 0.0,
+        "ccs": 0.0,
+        "temp": [
+          59,
+          59.5,
+          60
+        ],
+        "meter_pct": 0.519,
+        "idle_min": 23.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 4,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 4,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.001,
+        "first": 1797256828.838434,
+        "last": 1797256829.8393068,
+        "pkg": 1.33,
+        "ia": 0.67,
+        "gt": 0.17,
+        "rcs": 4.0,
+        "bcs": 0.0,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          59.0,
+          60
+        ],
+        "meter_pct": 0.38,
+        "idle_min": 24.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 4,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 4,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256829.8393068,
+        "last": 1797256830.84144,
+        "pkg": 8.49,
+        "ia": 5.32,
+        "gt": 2.5,
+        "rcs": 6.99,
+        "bcs": 0.0,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          64.5,
+          71
+        ],
+        "meter_pct": 0.434,
+        "idle_min": 25.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 168,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 6,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.996,
+        "first": 1797256830.84144,
+        "last": 1797256831.837755,
+        "pkg": 10.2,
+        "ia": 5.77,
+        "gt": 3.72,
+        "rcs": 240.89,
+        "bcs": 0.0,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          65.5,
+          71
+        ],
+        "meter_pct": 0.507,
+        "idle_min": 26.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 136,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 201,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.005,
+        "first": 1797256831.837755,
+        "last": 1797256832.842547,
+        "pkg": 9.58,
+        "ia": 7.7,
+        "gt": 1.23,
+        "rcs": 50.76,
+        "bcs": 0.0,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          64.5,
+          69
+        ],
+        "meter_pct": 0.3,
+        "idle_min": 27.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 133,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 40,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.999,
+        "first": 1797256832.842547,
+        "last": 1797256833.841546,
+        "pkg": 7.4,
+        "ia": 4.15,
+        "gt": 2.58,
+        "rcs": 112.11,
+        "bcs": 143.14,
+        "ccs": 0.0,
+        "temp": [
+          69,
+          70.0,
+          71
+        ],
+        "meter_pct": 0.452,
+        "idle_min": 28.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 197,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 111,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256833.841546,
+        "last": 1797256834.8419771,
+        "pkg": 10.06,
+        "ia": 5.57,
+        "gt": 3.78,
+        "rcs": 313.87,
+        "bcs": 419.82,
+        "ccs": 0.0,
+        "temp": [
+          61,
+          66.0,
+          71
+        ],
+        "meter_pct": 0.509,
+        "idle_min": 29.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 241,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 314,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.997,
+        "first": 1797256834.8419771,
+        "last": 1797256835.8392649,
+        "pkg": 1.5,
+        "ia": 0.8,
+        "gt": 0.16,
+        "rcs": 91.25,
+        "bcs": 120.33,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          59.5,
+          61
+        ],
+        "meter_pct": 0.512,
+        "idle_min": 30.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 10,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 91,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.003,
+        "first": 1797256835.8392649,
+        "last": 1797256836.842227,
+        "pkg": 7.44,
+        "ia": 4.41,
+        "gt": 2.36,
+        "rcs": 6.98,
+        "bcs": 8.97,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          67.5,
+          77
+        ],
+        "meter_pct": 0.154,
+        "idle_min": 31.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 185,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 7,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.995,
+        "first": 1797256836.842227,
+        "last": 1797256837.837723,
+        "pkg": 10.48,
+        "ia": 5.92,
+        "gt": 3.82,
+        "rcs": 333.5,
+        "bcs": 441.99,
+        "ccs": 0.0,
+        "temp": [
+          62,
+          69.5,
+          77
+        ],
+        "meter_pct": 0.333,
+        "idle_min": 32.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 268,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 332,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.001,
+        "first": 1797256837.837723,
+        "last": 1797256838.839119,
+        "pkg": 1.43,
+        "ia": 0.71,
+        "gt": 0.19,
+        "rcs": 81.89,
+        "bcs": 106.85,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          60.0,
+          62
+        ],
+        "meter_pct": 0.49,
+        "idle_min": 33.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 4,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 82,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.001,
+        "first": 1797256838.839119,
+        "last": 1797256839.8402581,
+        "pkg": 6.69,
+        "ia": 3.72,
+        "gt": 2.33,
+        "rcs": 6.99,
+        "bcs": 8.99,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          63.0,
+          68
+        ],
+        "meter_pct": 0.352,
+        "idle_min": 34.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 173,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 7,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.998,
+        "first": 1797256839.8402581,
+        "last": 1797256840.838752,
+        "pkg": 10.89,
+        "ia": 6.36,
+        "gt": 3.76,
+        "rcs": 349.53,
+        "bcs": 465.7,
+        "ccs": 0.0,
+        "temp": [
+          62,
+          65.0,
+          68
+        ],
+        "meter_pct": 0.215,
+        "idle_min": 35.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 260,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 349,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256840.838752,
+        "last": 1797256841.840961,
+        "pkg": 6.8,
+        "ia": 4.9,
+        "gt": 1.29,
+        "rcs": 172.62,
+        "bcs": 226.5,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          60.0,
+          62
+        ],
+        "meter_pct": 0.424,
+        "idle_min": 36.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 160,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 173,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.001,
+        "first": 1797256841.840961,
+        "last": 1797256842.841996,
+        "pkg": 6.6,
+        "ia": 3.53,
+        "gt": 2.42,
+        "rcs": 10.99,
+        "bcs": 10.99,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          63.5,
+          69
+        ],
+        "meter_pct": 0.428,
+        "idle_min": 37.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 178,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 11,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.997,
+        "first": 1797256842.841996,
+        "last": 1797256843.838846,
+        "pkg": 10.2,
+        "ia": 5.72,
+        "gt": 3.77,
+        "rcs": 363.15,
+        "bcs": 481.52,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          64.5,
+          69
+        ],
+        "meter_pct": 0.36,
+        "idle_min": 38.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 250,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 360,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.999,
+        "first": 1797256843.838846,
+        "last": 1797256844.837778,
+        "pkg": 1.36,
+        "ia": 0.7,
+        "gt": 0.19,
+        "rcs": 56.06,
+        "bcs": 72.08,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          58.5,
+          60
+        ],
+        "meter_pct": 0.365,
+        "idle_min": 39.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 9,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 56,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.004,
+        "first": 1797256844.837778,
+        "last": 1797256845.841969,
+        "pkg": 6.59,
+        "ia": 3.71,
+        "gt": 2.25,
+        "rcs": 6.97,
+        "bcs": 8.96,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          62.5,
+          68
+        ],
+        "meter_pct": 0.604,
+        "idle_min": 40.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 162,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 7,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.997,
+        "first": 1797256845.841969,
+        "last": 1797256846.838859,
+        "pkg": 10.16,
+        "ia": 5.64,
+        "gt": 3.79,
+        "rcs": 360.13,
+        "bcs": 478.5,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          64.0,
+          68
+        ],
+        "meter_pct": 0.487,
+        "idle_min": 41.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 238,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 359,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.999,
+        "first": 1797256846.838859,
+        "last": 1797256847.837889,
+        "pkg": 1.53,
+        "ia": 0.86,
+        "gt": 0.16,
+        "rcs": 46.04,
+        "bcs": 60.06,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          59.0,
+          60
+        ],
+        "meter_pct": 0.412,
+        "idle_min": 42.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 7,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 46,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.003,
+        "first": 1797256847.837889,
+        "last": 1797256848.84044,
+        "pkg": 6.71,
+        "ia": 3.85,
+        "gt": 2.22,
+        "rcs": 6.98,
+        "bcs": 8.98,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          63.5,
+          69
+        ],
+        "meter_pct": 0.614,
+        "idle_min": 43.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 177,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 7,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256848.84044,
+        "last": 1797256849.8421412,
+        "pkg": 9.94,
+        "ia": 5.4,
+        "gt": 3.84,
+        "rcs": 375.36,
+        "bcs": 501.15,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          64.5,
+          69
+        ],
+        "meter_pct": 0.36,
+        "idle_min": 44.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 268,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 376,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.996,
+        "first": 1797256849.8421412,
+        "last": 1797256850.8377872,
+        "pkg": 1.32,
+        "ia": 0.66,
+        "gt": 0.19,
+        "rcs": 38.17,
+        "bcs": 48.21,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          58.5,
+          60
+        ],
+        "meter_pct": 0.356,
+        "idle_min": 45.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 8,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 38,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.003,
+        "first": 1797256850.8377872,
+        "last": 1797256851.840755,
+        "pkg": 6.73,
+        "ia": 3.83,
+        "gt": 2.26,
+        "rcs": 6.98,
+        "bcs": 8.97,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          62.5,
+          68
+        ],
+        "meter_pct": 0.512,
+        "idle_min": 46.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 156,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 7,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256851.840755,
+        "last": 1797256852.842959,
+        "pkg": 10.67,
+        "ia": 6.14,
+        "gt": 3.79,
+        "rcs": 386.16,
+        "bcs": 515.87,
+        "ccs": 0.0,
+        "temp": [
+          59,
+          63.5,
+          68
+        ],
+        "meter_pct": 0.51,
+        "idle_min": 47.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 266,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 387,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256852.842959,
+        "last": 1797256853.8424911,
+        "pkg": 1.62,
+        "ia": 0.91,
+        "gt": 0.16,
+        "rcs": 27.01,
+        "bcs": 33.02,
+        "ccs": 0.0,
+        "temp": [
+          56,
+          57.5,
+          59
+        ],
+        "meter_pct": 0.498,
+        "idle_min": 48.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 9,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 27,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.998,
+        "first": 1797256853.8424911,
+        "last": 1797256854.840849,
+        "pkg": 12.29,
+        "ia": 8.2,
+        "gt": 3.31,
+        "rcs": 68.11,
+        "bcs": 89.15,
+        "ccs": 0.0,
+        "temp": [
+          56,
+          62.5,
+          69
+        ],
+        "meter_pct": 0.257,
+        "idle_min": 49.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 322,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 68,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256854.840849,
+        "last": 1797256855.840395,
+        "pkg": 14.11,
+        "ia": 9.5,
+        "gt": 3.85,
+        "rcs": 440.2,
+        "bcs": 589.27,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          64.5,
+          69
+        ],
+        "meter_pct": 0.486,
+        "idle_min": 50.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 302,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 440,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256855.840395,
+        "last": 1797256856.840586,
+        "pkg": 1.38,
+        "ia": 0.71,
+        "gt": 0.15,
+        "rcs": 19.0,
+        "bcs": 24.0,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          58.5,
+          60
+        ],
+        "meter_pct": 0.384,
+        "idle_min": 51.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 5,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 19,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.998,
+        "first": 1797256856.840586,
+        "last": 1797256857.8383799,
+        "pkg": 5.92,
+        "ia": 3.1,
+        "gt": 2.19,
+        "rcs": 7.02,
+        "bcs": 9.02,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          62.5,
+          68
+        ],
+        "meter_pct": 0.606,
+        "idle_min": 52.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 175,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 7,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.999,
+        "first": 1797256857.8383799,
+        "last": 1797256858.8378072,
+        "pkg": 9.76,
+        "ia": 5.25,
+        "gt": 3.79,
+        "rcs": 400.23,
+        "bcs": 531.31,
+        "ccs": 0.0,
+        "temp": [
+          59,
+          63.5,
+          68
+        ],
+        "meter_pct": 0.372,
+        "idle_min": 53.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 249,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 400,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.001,
+        "first": 1797256858.8378072,
+        "last": 1797256859.839289,
+        "pkg": 1.17,
+        "ia": 0.54,
+        "gt": 0.15,
+        "rcs": 13.98,
+        "bcs": 17.97,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          58.0,
+          59
+        ],
+        "meter_pct": 0.355,
+        "idle_min": 54.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 7,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 14,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256859.839289,
+        "last": 1797256860.841646,
+        "pkg": 6.76,
+        "ia": 3.83,
+        "gt": 2.28,
+        "rcs": 9.98,
+        "bcs": 10.97,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          62.5,
+          68
+        ],
+        "meter_pct": 0.43,
+        "idle_min": 55.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 182,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 10,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.996,
+        "first": 1797256860.841646,
+        "last": 1797256861.837951,
+        "pkg": 9.98,
+        "ia": 5.47,
+        "gt": 3.79,
+        "rcs": 404.5,
+        "bcs": 533.98,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          64.0,
+          68
+        ],
+        "meter_pct": 0.491,
+        "idle_min": 56.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 258,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 403,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256861.837951,
+        "last": 1797256862.837775,
+        "pkg": 1.42,
+        "ia": 0.7,
+        "gt": 0.16,
+        "rcs": 14.0,
+        "bcs": 18.0,
+        "ccs": 0.0,
+        "temp": [
+          56,
+          58.0,
+          60
+        ],
+        "meter_pct": 0.495,
+        "idle_min": 57.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 9,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 14,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.003,
+        "first": 1797256862.837775,
+        "last": 1797256863.840691,
+        "pkg": 10.73,
+        "ia": 7.15,
+        "gt": 2.82,
+        "rcs": 20.94,
+        "bcs": 29.91,
+        "ccs": 0.0,
+        "temp": [
+          56,
+          62.5,
+          69
+        ],
+        "meter_pct": 0.367,
+        "idle_min": 58.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 309,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 20,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256863.840691,
+        "last": 1797256864.842963,
+        "pkg": 10.7,
+        "ia": 6.13,
+        "gt": 3.84,
+        "rcs": 473.93,
+        "bcs": 629.58,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          63.5,
+          69
+        ],
+        "meter_pct": 0.3,
+        "idle_min": 59.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 263,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 476,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.999,
+        "first": 1797256864.842963,
+        "last": 1797256865.841693,
+        "pkg": 1.44,
+        "ia": 0.73,
+        "gt": 0.17,
+        "rcs": 14.02,
+        "bcs": 18.02,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          57.5,
+          58
+        ],
+        "meter_pct": 0.494,
+        "idle_min": 60.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 7,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 14,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.998,
+        "first": 1797256865.841693,
+        "last": 1797256866.840028,
+        "pkg": 6.78,
+        "ia": 3.92,
+        "gt": 2.17,
+        "rcs": 7.01,
+        "bcs": 9.01,
+        "ccs": 0.0,
+        "temp": [
+          57,
+          62.5,
+          68
+        ],
+        "meter_pct": 0.441,
+        "idle_min": 61.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 148,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 7,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256866.840028,
+        "last": 1797256867.841847,
+        "pkg": 16.37,
+        "ia": 9.67,
+        "gt": 5.87,
+        "rcs": 408.26,
+        "bcs": 531.04,
+        "ccs": 0.0,
+        "temp": [
+          68,
+          68.5,
+          69
+        ],
+        "meter_pct": 0.587,
+        "idle_min": 62.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 374,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 409,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.996,
+        "first": 1797256867.841847,
+        "last": 1797256868.837892,
+        "pkg": 7.1,
+        "ia": 4.13,
+        "gt": 2.33,
+        "rcs": 208.83,
+        "bcs": 26.1,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          63.5,
+          69
+        ],
+        "meter_pct": 0.376,
+        "idle_min": 63.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 110,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 206,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.001,
+        "first": 1797256868.837892,
+        "last": 1797256869.839011,
+        "pkg": 6.29,
+        "ia": 3.48,
+        "gt": 2.17,
+        "rcs": 8.99,
+        "bcs": 8.99,
+        "ccs": 0.0,
+        "temp": [
+          58,
+          63.0,
+          68
+        ],
+        "meter_pct": 0.642,
+        "idle_min": 64.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 186,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 9,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.003,
+        "first": 1797256869.839011,
+        "last": 1797256870.84193,
+        "pkg": 9.89,
+        "ia": 5.37,
+        "gt": 3.77,
+        "rcs": 392.86,
+        "bcs": 517.49,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          64.0,
+          68
+        ],
+        "meter_pct": 0.57,
+        "idle_min": 65.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 245,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 394,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256870.84193,
+        "last": 1797256871.8421578,
+        "pkg": 1.47,
+        "ia": 0.75,
+        "gt": 0.2,
+        "rcs": 14.0,
+        "bcs": 18.0,
+        "ccs": 0.0,
+        "temp": [
+          55,
+          57.5,
+          60
+        ],
+        "meter_pct": 0.43,
+        "idle_min": 66.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 7,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 14,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 0.996,
+        "first": 1797256871.8421578,
+        "last": 1797256872.838331,
+        "pkg": 9.58,
+        "ia": 6.77,
+        "gt": 2.12,
+        "rcs": 7.03,
+        "bcs": 9.03,
+        "ccs": 0.0,
+        "temp": [
+          55,
+          62.0,
+          69
+        ],
+        "meter_pct": 0.289,
+        "idle_min": 67.14,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 142,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 7,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256872.838331,
+        "last": 1797256873.83797,
+        "pkg": 9.95,
+        "ia": 5.43,
+        "gt": 3.79,
+        "rcs": 392.15,
+        "bcs": 522.19,
+        "ccs": 0.0,
+        "temp": [
+          60,
+          64.5,
+          69
+        ],
+        "meter_pct": 0.536,
+        "idle_min": 68.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 271,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 392,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.002,
+        "first": 1797256873.83797,
+        "last": 1797256874.8398108,
+        "pkg": 1.28,
+        "ia": 0.62,
+        "gt": 0.16,
+        "rcs": 13.97,
+        "bcs": 17.97,
+        "ccs": 0.0,
+        "temp": [
+          56,
+          58.0,
+          60
+        ],
+        "meter_pct": 0.38,
+        "idle_min": 69.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 8,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 14,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.0,
+        "first": 1797256874.8398108,
+        "last": 1797256875.840183,
+        "pkg": 6.31,
+        "ia": 3.55,
+        "gt": 2.14,
+        "rcs": 20.99,
+        "bcs": 29.99,
+        "ccs": 0.0,
+        "temp": [
+          56,
+          62.0,
+          68
+        ],
+        "meter_pct": 0.318,
+        "idle_min": 70.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 180,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 21,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      },
+      {
+        "seconds": 1.003,
+        "first": 1797256875.840183,
+        "last": 1797256876.842983,
+        "pkg": 10.06,
+        "ia": 5.52,
+        "gt": 3.79,
+        "rcs": 390.91,
+        "bcs": 520.55,
+        "ccs": 0.0,
+        "temp": [
+          59,
+          63.5,
+          68
+        ],
+        "meter_pct": 0.37,
+        "idle_min": 71.13,
+        "codex": 1,
+        "ws": 1,
+        "window": [
+          {
+            "width": 587,
+            "name": "ChatGPT",
+            "height": 702
+          }
+        ],
+        "health": true,
+        "sched": {
+          "wait_pri_wins": 0,
+          "async_hw_waits": 0,
+          "async_defers": 270,
+          "rcs_el1_seen": 0,
+          "rcs-single-el-blocks": 392,
+          "bcs_idlw": 0,
+          "ccs_idlw": 0
+        }
+      }
+    ]
+  }
+}

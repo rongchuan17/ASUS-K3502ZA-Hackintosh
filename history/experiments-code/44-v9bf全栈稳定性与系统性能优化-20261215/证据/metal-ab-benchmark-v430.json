@@ -1,0 +1,957 @@
+{
+  "baseline_sensors": {
+    "ver": 1,
+    "ncpu": 12,
+    "tjmax_c": 100,
+    "temp_c": 92,
+    "max_core_c": 81,
+    "pkg_j": 72023.15911865234,
+    "ia_j": 47280.110107421875,
+    "gt_j": 19540.658569335938,
+    "t": 0.100874473
+  },
+  "baseline_counters": {
+    "xe-rec-resets": 0,
+    "xe-wake-timeout-count": 0
+  },
+  "post_counters": {
+    "xe-rec-resets": 0,
+    "xe-wake-timeout-count": 0
+  },
+  "hook_identities": {
+    "v4.17": "[v9mtlinitfix v4.17:bench_metal_ab pid=5875] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x101ca7620 blit=0x1021f340d comp=0x1021f3524 sig=0x7ff825929816 sync=0x1021cbcb3 commit=0x101ca7d50)",
+    "v4.28": "[v9mtlinitfix v4.28:bench_metal_ab pid=5882] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x101190a00 blit=0x1018c340d comp=0x1018c3524 sig=0x7ff825929816 sync=0x10189bcb3 commit=0x101377d50)",
+    "v4.30": "[v9mtlinitfix v4.30:bench_metal_ab pid=5888] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x10f3d1ac0 blit=0x10fb0340d comp=0x10fb03524 sig=0x7ff825929816 sync=0x10fadbcb3 commit=0x10f5b7d50)"
+  },
+  "summary_median": {
+    "v4.17": {
+      "commit_overhead": {
+        "total_wall_ms": 1468.624,
+        "commit_cpu_ns": 8039.9,
+        "commit_wall_mean_ns": 7211.5,
+        "p50_ns": 4056,
+        "p99_ns": 50243
+      },
+      "render_enc_overhead": {
+        "enc_cpu_ns": 69625.7,
+        "enc_wall_mean_ns": 325260.0,
+        "p50_ns": 46369,
+        "p99_ns": 15221114
+      },
+      "multiqueue_2x2": {
+        "wall_ms": 377.373,
+        "cbs_per_s": 678.4,
+        "p50_us": 310.72,
+        "p99_us": 27288.96
+      },
+      "multiqueue_4x2": {
+        "wall_ms": 332.394,
+        "cbs_per_s": 770.2,
+        "p50_us": 112.03,
+        "p99_us": 31121.35
+      },
+      "multiqueue_4x4": {
+        "wall_ms": 582.108,
+        "cbs_per_s": 879.6,
+        "p50_us": 400.04,
+        "p99_us": 30287.0
+      },
+      "pacing_120hz": {
+        "hit_pct": 51.67,
+        "gpu_p50_us": 5130.0,
+        "gpu_p99_us": 25999.4,
+        "interval_p50_ms": 10.342,
+        "interval_p99_ms": 26.027
+      },
+      "power": {
+        "pkg_w_median": 21.387,
+        "gt_w_median": 8.397,
+        "max_temp_c": 82
+      }
+    },
+    "v4.28": {
+      "commit_overhead": {
+        "total_wall_ms": 1438.26,
+        "commit_cpu_ns": 7840.5,
+        "commit_wall_mean_ns": 6717.4,
+        "p50_ns": 3763,
+        "p99_ns": 50082
+      },
+      "render_enc_overhead": {
+        "enc_cpu_ns": 71311.2,
+        "enc_wall_mean_ns": 316245.8,
+        "p50_ns": 44035,
+        "p99_ns": 8449202
+      },
+      "multiqueue_2x2": {
+        "wall_ms": 413.951,
+        "cbs_per_s": 618.4,
+        "p50_us": 319.7,
+        "p99_us": 27377.89
+      },
+      "multiqueue_4x2": {
+        "wall_ms": 331.942,
+        "cbs_per_s": 771.2,
+        "p50_us": 117.52,
+        "p99_us": 29519.68
+      },
+      "multiqueue_4x4": {
+        "wall_ms": 603.455,
+        "cbs_per_s": 848.4,
+        "p50_us": 451.99,
+        "p99_us": 29385.43
+      },
+      "pacing_120hz": {
+        "hit_pct": 50.0,
+        "gpu_p50_us": 5752.2,
+        "gpu_p99_us": 26344.9,
+        "interval_p50_ms": 10.43,
+        "interval_p99_ms": 26.355
+      },
+      "power": {
+        "pkg_w_median": 21.243,
+        "gt_w_median": 8.391,
+        "max_temp_c": 79
+      }
+    },
+    "v4.30": {
+      "commit_overhead": {
+        "total_wall_ms": 1496.971,
+        "commit_cpu_ns": 7071.7,
+        "commit_wall_mean_ns": 5998.4,
+        "p50_ns": 3463,
+        "p99_ns": 43450
+      },
+      "render_enc_overhead": {
+        "enc_cpu_ns": 53263.3,
+        "enc_wall_mean_ns": 277144.5,
+        "p50_ns": 30368,
+        "p99_ns": 15307055
+      },
+      "multiqueue_2x2": {
+        "wall_ms": 379.975,
+        "cbs_per_s": 673.7,
+        "p50_us": 317.93,
+        "p99_us": 26090.55
+      },
+      "multiqueue_4x2": {
+        "wall_ms": 307.908,
+        "cbs_per_s": 831.4,
+        "p50_us": 82.0,
+        "p99_us": 29429.06
+      },
+      "multiqueue_4x4": {
+        "wall_ms": 576.928,
+        "cbs_per_s": 887.5,
+        "p50_us": 463.65,
+        "p99_us": 31030.69
+      },
+      "pacing_120hz": {
+        "hit_pct": 50.0,
+        "gpu_p50_us": 7346.4,
+        "gpu_p99_us": 25466.1,
+        "interval_p50_ms": 10.501,
+        "interval_p99_ms": 25.489
+      },
+      "power": {
+        "pkg_w_median": 21.278,
+        "gt_w_median": 8.303,
+        "max_temp_c": 79
+      }
+    }
+  },
+  "trials": [
+    {
+      "trial": 0,
+      "version": "v4.17",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 92,
+        "max_core_c": 82,
+        "pkg_j": 72024.97534179688,
+        "ia_j": 47281.35906982422,
+        "gt_j": 19541.148803710938,
+        "t": 0.160778416
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 92,
+        "max_core_c": 82,
+        "pkg_j": 72166.2265625,
+        "ia_j": 47359.84582519531,
+        "gt_j": 19595.994506835938,
+        "t": 6.89345285
+      },
+      "pkg_w": 20.98,
+      "gt_w": 8.146,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1468.624,
+          "commit_cpu_ns": 7956.5,
+          "commit_wall_mean_ns": 6871.6,
+          "p50_ns": 4056,
+          "p99_ns": 48912
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 73321.9,
+          "enc_wall_mean_ns": 303588.2,
+          "p50_ns": 52333,
+          "p99_ns": 8174892
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 377.373,
+          "cbs_per_s": 678.4,
+          "p50_us": 310.72,
+          "p99_us": 26878.09
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 265.901,
+          "cbs_per_s": 962.8,
+          "p50_us": 91.74,
+          "p99_us": 30752.17
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 506.825,
+          "cbs_per_s": 1010.2,
+          "p50_us": 443.47,
+          "p99_us": 28093.48
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 62,
+          "hit_pct": 51.67,
+          "gpu_p50_us": 4875.9,
+          "gpu_p99_us": 25999.4,
+          "interval_p50_ms": 10.329,
+          "interval_p99_ms": 26.027
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.17:bench_metal_ab pid=5835] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x101e5c620 blit=0x1023a840d comp=0x1023a8524 sig=0x7ff825929816 sync=0x102380cb3 commit=0x101e5cd50)"
+    },
+    {
+      "trial": 1,
+      "version": "v4.28",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 93,
+        "max_core_c": 87,
+        "pkg_j": 72167.96398925781,
+        "ia_j": 47360.99884033203,
+        "gt_j": 19596.505432128906,
+        "t": 6.952967535
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 89,
+        "max_core_c": 78,
+        "pkg_j": 72312.97778320312,
+        "ia_j": 47441.47607421875,
+        "gt_j": 19652.943359375,
+        "t": 13.85325553
+      },
+      "pkg_w": 21.016,
+      "gt_w": 8.179,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1438.26,
+          "commit_cpu_ns": 7724.3,
+          "commit_wall_mean_ns": 6435.4,
+          "p50_ns": 3763,
+          "p99_ns": 44521
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 62533.5,
+          "enc_wall_mean_ns": 268144.8,
+          "p50_ns": 43684,
+          "p99_ns": 2920725
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 365.825,
+          "cbs_per_s": 699.8,
+          "p50_us": 319.7,
+          "p99_us": 28808.85
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 331.942,
+          "cbs_per_s": 771.2,
+          "p50_us": 115.28,
+          "p99_us": 28228.12
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 603.455,
+          "cbs_per_s": 848.4,
+          "p50_us": 451.99,
+          "p99_us": 31088.74
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 60,
+          "hit_pct": 50.0,
+          "gpu_p50_us": 7818.5,
+          "gpu_p99_us": 28756.1,
+          "interval_p50_ms": 10.437,
+          "interval_p99_ms": 28.788
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.28:bench_metal_ab pid=5842] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x103b42a00 blit=0x10427540d comp=0x104275524 sig=0x7ff825929816 sync=0x10424dcb3 commit=0x103d29d50)"
+    },
+    {
+      "trial": 2,
+      "version": "v4.30",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 93,
+        "max_core_c": 83,
+        "pkg_j": 72314.88177490234,
+        "ia_j": 47442.74969482422,
+        "gt_j": 19653.498107910156,
+        "t": 13.914710654
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 90,
+        "max_core_c": 79,
+        "pkg_j": 72479.05084228516,
+        "ia_j": 47538.850158691406,
+        "gt_j": 19712.831604003906,
+        "t": 21.240381538
+      },
+      "pkg_w": 22.41,
+      "gt_w": 8.099,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1911.723,
+          "commit_cpu_ns": 6795.8,
+          "commit_wall_mean_ns": 5998.4,
+          "p50_ns": 3145,
+          "p99_ns": 41141
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 52318.5,
+          "enc_wall_mean_ns": 274551.3,
+          "p50_ns": 30368,
+          "p99_ns": 5614196
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 370.443,
+          "cbs_per_s": 691.1,
+          "p50_us": 317.93,
+          "p99_us": 26090.55
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 307.908,
+          "cbs_per_s": 831.4,
+          "p50_us": 91.75,
+          "p99_us": 29429.06
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 576.928,
+          "cbs_per_s": 887.5,
+          "p50_us": 384.91,
+          "p99_us": 30736.41
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 60,
+          "hit_pct": 50.0,
+          "gpu_p50_us": 5030.8,
+          "gpu_p99_us": 26611.9,
+          "interval_p50_ms": 10.521,
+          "interval_p99_ms": 26.696
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.30:bench_metal_ab pid=5848] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x10c42dac0 blit=0x10cb5f40d comp=0x10cb5f524 sig=0x7ff825929816 sync=0x10cb37cb3 commit=0x10c613d50)"
+    },
+    {
+      "trial": 3,
+      "version": "v4.30",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 92,
+        "max_core_c": 79,
+        "pkg_j": 72481.05743408203,
+        "ia_j": 47540.10510253906,
+        "gt_j": 19713.49200439453,
+        "t": 21.312886746
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 92,
+        "max_core_c": 79,
+        "pkg_j": 72623.3335571289,
+        "ia_j": 47617.587158203125,
+        "gt_j": 19770.283935546875,
+        "t": 28.152952057
+      },
+      "pkg_w": 20.8,
+      "gt_w": 8.303,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1496.971,
+          "commit_cpu_ns": 7071.7,
+          "commit_wall_mean_ns": 5825.0,
+          "p50_ns": 3463,
+          "p99_ns": 43450
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 53263.3,
+          "enc_wall_mean_ns": 277144.5,
+          "p50_ns": 29831,
+          "p99_ns": 15307055
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 441.69,
+          "cbs_per_s": 579.6,
+          "p50_us": 337.55,
+          "p99_us": 30591.73
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 284.821,
+          "cbs_per_s": 898.8,
+          "p50_us": 82.0,
+          "p99_us": 28237.92
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 561.633,
+          "cbs_per_s": 911.6,
+          "p50_us": 463.65,
+          "p99_us": 31030.69
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 59,
+          "hit_pct": 49.17,
+          "gpu_p50_us": 9033.1,
+          "gpu_p99_us": 23974.7,
+          "interval_p50_ms": 10.501,
+          "interval_p99_ms": 24.328
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.30:bench_metal_ab pid=5856] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x10c3edac0 blit=0x10cb1f40d comp=0x10cb1f524 sig=0x7ff825929816 sync=0x10caf7cb3 commit=0x10c5d3d50)"
+    },
+    {
+      "trial": 4,
+      "version": "v4.28",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 90,
+        "max_core_c": 87,
+        "pkg_j": 72624.98602294922,
+        "ia_j": 47618.764099121094,
+        "gt_j": 19770.69024658203,
+        "t": 28.213674457
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 89,
+        "max_core_c": 78,
+        "pkg_j": 72778.00732421875,
+        "ia_j": 47702.89343261719,
+        "gt_j": 19831.138244628906,
+        "t": 35.417187661
+      },
+      "pkg_w": 21.243,
+      "gt_w": 8.391,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1406.332,
+          "commit_cpu_ns": 7918.2,
+          "commit_wall_mean_ns": 6717.4,
+          "p50_ns": 3760,
+          "p99_ns": 50082
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 71311.2,
+          "enc_wall_mean_ns": 327850.1,
+          "p50_ns": 44035,
+          "p99_ns": 17470784
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 447.53,
+          "cbs_per_s": 572.0,
+          "p50_us": 315.39,
+          "p99_us": 27377.89
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 376.456,
+          "cbs_per_s": 680.0,
+          "p50_us": 135.47,
+          "p99_us": 48017.92
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 557.291,
+          "cbs_per_s": 918.7,
+          "p50_us": 388.76,
+          "p99_us": 29374.38
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 62,
+          "hit_pct": 51.67,
+          "gpu_p50_us": 5752.2,
+          "gpu_p99_us": 26344.9,
+          "interval_p50_ms": 10.43,
+          "interval_p99_ms": 26.355
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.28:bench_metal_ab pid=5863] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x100a9da00 blit=0x1011d040d comp=0x1011d0524 sig=0x7ff825929816 sync=0x1011a8cb3 commit=0x100c84d50)"
+    },
+    {
+      "trial": 5,
+      "version": "v4.17",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 90,
+        "max_core_c": 87,
+        "pkg_j": 72779.29864501953,
+        "ia_j": 47703.72204589844,
+        "gt_j": 19831.539123535156,
+        "t": 35.468745425
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 90,
+        "max_core_c": 78,
+        "pkg_j": 72929.64642333984,
+        "ia_j": 47786.81872558594,
+        "gt_j": 19890.569580078125,
+        "t": 42.498617932
+      },
+      "pkg_w": 21.387,
+      "gt_w": 8.397,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1469.626,
+          "commit_cpu_ns": 8039.9,
+          "commit_wall_mean_ns": 7211.5,
+          "p50_ns": 3960,
+          "p99_ns": 50243
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 67561.5,
+          "enc_wall_mean_ns": 331446.9,
+          "p50_ns": 43767,
+          "p99_ns": 15221114
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 323.994,
+          "cbs_per_s": 790.1,
+          "p50_us": 315.17,
+          "p99_us": 27288.96
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 332.394,
+          "cbs_per_s": 770.2,
+          "p50_us": 112.03,
+          "p99_us": 31611.04
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 582.108,
+          "cbs_per_s": 879.6,
+          "p50_us": 376.51,
+          "p99_us": 30287.0
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 59,
+          "hit_pct": 49.17,
+          "gpu_p50_us": 5661.3,
+          "gpu_p99_us": 25534.2,
+          "interval_p50_ms": 10.569,
+          "interval_p99_ms": 25.685
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.17:bench_metal_ab pid=5869] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x10cef8620 blit=0x10d44440d comp=0x10d444524 sig=0x7ff825929816 sync=0x10d41ccb3 commit=0x10cef8d50)"
+    },
+    {
+      "trial": 6,
+      "version": "v4.17",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 93,
+        "max_core_c": 87,
+        "pkg_j": 72931.4662475586,
+        "ia_j": 47788.068420410156,
+        "gt_j": 19891.069580078125,
+        "t": 42.555043928
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 90,
+        "max_core_c": 79,
+        "pkg_j": 73081.09088134766,
+        "ia_j": 47870.69812011719,
+        "gt_j": 19949.918334960938,
+        "t": 49.518983187
+      },
+      "pkg_w": 21.486,
+      "gt_w": 8.45,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1449.722,
+          "commit_cpu_ns": 8719.0,
+          "commit_wall_mean_ns": 7687.6,
+          "p50_ns": 4257,
+          "p99_ns": 55109
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 69625.7,
+          "enc_wall_mean_ns": 325260.0,
+          "p50_ns": 46369,
+          "p99_ns": 16161929
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 399.806,
+          "cbs_per_s": 640.3,
+          "p50_us": 288.64,
+          "p99_us": 27714.78
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 351.077,
+          "cbs_per_s": 729.2,
+          "p50_us": 116.2,
+          "p99_us": 31121.35
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 587.784,
+          "cbs_per_s": 871.1,
+          "p50_us": 400.04,
+          "p99_us": 31135.33
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 62,
+          "hit_pct": 51.67,
+          "gpu_p50_us": 5130.0,
+          "gpu_p99_us": 27622.5,
+          "interval_p50_ms": 10.342,
+          "interval_p99_ms": 27.653
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.17:bench_metal_ab pid=5875] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x101ca7620 blit=0x1021f340d comp=0x1021f3524 sig=0x7ff825929816 sync=0x1021cbcb3 commit=0x101ca7d50)"
+    },
+    {
+      "trial": 7,
+      "version": "v4.28",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 93,
+        "max_core_c": 88,
+        "pkg_j": 73082.64031982422,
+        "ia_j": 47871.73504638672,
+        "gt_j": 19950.370849609375,
+        "t": 49.566428567
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 89,
+        "max_core_c": 79,
+        "pkg_j": 73235.20025634766,
+        "ia_j": 47955.674865722656,
+        "gt_j": 20010.628356933594,
+        "t": 56.729808575
+      },
+      "pkg_w": 21.297,
+      "gt_w": 8.412,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1449.923,
+          "commit_cpu_ns": 7840.5,
+          "commit_wall_mean_ns": 6801.7,
+          "p50_ns": 3861,
+          "p99_ns": 53320
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 80571.0,
+          "enc_wall_mean_ns": 316245.8,
+          "p50_ns": 56580,
+          "p99_ns": 8449202
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 413.951,
+          "cbs_per_s": 618.4,
+          "p50_us": 322.72,
+          "p99_us": 25457.68
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 307.39,
+          "cbs_per_s": 832.8,
+          "p50_us": 117.52,
+          "p99_us": 29519.68
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 645.092,
+          "cbs_per_s": 793.7,
+          "p50_us": 511.09,
+          "p99_us": 29385.43
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 60,
+          "hit_pct": 50.0,
+          "gpu_p50_us": 5626.6,
+          "gpu_p99_us": 22601.0,
+          "interval_p50_ms": 10.363,
+          "interval_p99_ms": 22.629
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.28:bench_metal_ab pid=5882] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x101190a00 blit=0x1018c340d comp=0x1018c3524 sig=0x7ff825929816 sync=0x10189bcb3 commit=0x101377d50)"
+    },
+    {
+      "trial": 8,
+      "version": "v4.30",
+      "pre_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 92,
+        "max_core_c": 79,
+        "pkg_j": 73236.60247802734,
+        "ia_j": 47956.564208984375,
+        "gt_j": 20011.07745361328,
+        "t": 56.781262101
+      },
+      "post_sensors": {
+        "ver": 1,
+        "ncpu": 12,
+        "tjmax_c": 100,
+        "temp_c": 89,
+        "max_core_c": 77,
+        "pkg_j": 73383.63946533203,
+        "ia_j": 48037.110778808594,
+        "gt_j": 20069.51544189453,
+        "t": 63.691666828
+      },
+      "pkg_w": 21.278,
+      "gt_w": 8.457,
+      "rows": [
+        {
+          "mode": "commit_overhead",
+          "iters": 2000,
+          "total_wall_ms": 1395.432,
+          "commit_cpu_ns": 9069.9,
+          "commit_wall_mean_ns": 7611.0,
+          "p50_ns": 4257,
+          "p99_ns": 55976
+        },
+        {
+          "mode": "render_enc_overhead",
+          "iters": 2000,
+          "enc_cpu_ns": 56386.3,
+          "enc_wall_mean_ns": 306348.2,
+          "p50_ns": 32604,
+          "p99_ns": 16215971
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 2,
+          "total_cbs": 256,
+          "wall_ms": 379.975,
+          "cbs_per_s": 673.7,
+          "p50_us": 293.39,
+          "p99_us": 25766.09
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 2,
+          "queues": 4,
+          "total_cbs": 256,
+          "wall_ms": 313.5,
+          "cbs_per_s": 816.6,
+          "p50_us": 72.39,
+          "p99_us": 48367.36
+        },
+        {
+          "mode": "multiqueue",
+          "threads": 4,
+          "queues": 4,
+          "total_cbs": 512,
+          "wall_ms": 612.221,
+          "cbs_per_s": 836.3,
+          "p50_us": 479.46,
+          "p99_us": 32935.33
+        },
+        {
+          "mode": "pacing_120hz",
+          "frames": 120,
+          "hits": 61,
+          "hit_pct": 50.83,
+          "gpu_p50_us": 7346.4,
+          "gpu_p99_us": 25466.1,
+          "interval_p50_ms": 10.48,
+          "interval_p99_ms": 25.489
+        }
+      ],
+      "stderr_hook": "[v9mtlinitfix v4.30:bench_metal_ab pid=5888] installed hooks (rcsOff=776 curEncOff=24 wakeOff=445 rend=0x10f3d1ac0 blit=0x10fb0340d comp=0x10fb03524 sig=0x7ff825929816 sync=0x10fadbcb3 commit=0x10f5b7d50)"
+    }
+  ]
+}

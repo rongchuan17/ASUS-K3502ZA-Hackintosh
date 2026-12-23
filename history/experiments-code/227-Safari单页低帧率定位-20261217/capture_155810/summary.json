@@ -1,0 +1,250 @@
+{
+  "capture_dir": "/Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/227-Safari单页低帧率定位-20261217/capture_155810",
+  "duration_s": 14.01,
+  "pkg_avg_w": 1000079408.67,
+  "gt_avg_w": 1000059790.09,
+  "temp_max_c": 97,
+  "gpu_deltas": {
+    "async_ccs_defers": 0,
+    "async_defers": 10205,
+    "async_hw_waits": 1,
+    "bcs5-count": 0,
+    "csb-invalid-bank-guards": 0,
+    "csb-sem-fix-bcs": 0,
+    "csb_sem_fix_bcs": 0,
+    "csb_sem_fix_n": 0,
+    "perf-rb-submits-bcs": 1695,
+    "perf-rb-submits-ccs": 0,
+    "perf-rb-submits-rcs": 8123,
+    "rcs_single_el_blocks": 6279,
+    "rec-resets": 0,
+    "single_el_blocks": 7985,
+    "wake-timeout-count": 0
+  },
+  "gpu_rates_per_s": {
+    "rcs_per_s": 579.9,
+    "ccs_per_s": 0.0,
+    "bcs_per_s": 121.0
+  },
+  "process_cpu_summary": [
+    {
+      "pid": 882,
+      "name": "com.apple.WebKit.GPU",
+      "rss_mb": 683.4,
+      "cpu_delta_s": 12.38,
+      "avg_cpu_pct": 88.4,
+      "peak_pcpu": 120.7
+    },
+    {
+      "pid": 216,
+      "name": "WindowServer",
+      "rss_mb": 273.1,
+      "cpu_delta_s": 7.2,
+      "avg_cpu_pct": 51.4,
+      "peak_pcpu": 68.3
+    },
+    {
+      "pid": 3826,
+      "name": "com.apple.WebKit.WebContent",
+      "rss_mb": 238.7,
+      "cpu_delta_s": 3.75,
+      "avg_cpu_pct": 26.8,
+      "peak_pcpu": 45.2
+    },
+    {
+      "pid": 476,
+      "name": "Safari",
+      "rss_mb": 255.6,
+      "cpu_delta_s": 3.15,
+      "avg_cpu_pct": 22.5,
+      "peak_pcpu": 31.4
+    },
+    {
+      "pid": 785,
+      "name": "com.apple.Safari.History",
+      "rss_mb": 52.6,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 796,
+      "name": "com.apple.WebKit.WebContent",
+      "rss_mb": 81.4,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 797,
+      "name": "SafariNotificationAgent",
+      "rss_mb": 75.7,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 839,
+      "name": "SafariBookmarksSyncAgent",
+      "rss_mb": 79.2,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 846,
+      "name": "com.apple.Safari.ContentBlockerLoader",
+      "rss_mb": 94.8,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 847,
+      "name": "SafariLaunchAgent",
+      "rss_mb": 72.5,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 884,
+      "name": "com.apple.Safari.SandboxBroker",
+      "rss_mb": 82.9,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 893,
+      "name": "com.apple.Safari.SearchHelper",
+      "rss_mb": 42.1,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 895,
+      "name": "com.apple.Safari.SafeBrowsing.Service",
+      "rss_mb": 13.6,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 979,
+      "name": "com.apple.SafariPlatformSupport.Helper",
+      "rss_mb": 26.7,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 1176,
+      "name": "com.apple.SafariPlatformSupport.Helper",
+      "rss_mb": 26.5,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 3824,
+      "name": "com.apple.WebKit.WebContent",
+      "rss_mb": 343.2,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 3839,
+      "name": "com.apple.SafariPlatformSupport.Helper",
+      "rss_mb": 26.3,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 4573,
+      "name": "com.apple.WebKit.WebContent",
+      "rss_mb": 58.2,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    },
+    {
+      "pid": 4642,
+      "name": "com.apple.SafariPlatformSupport.Helper",
+      "rss_mb": 26.5,
+      "cpu_delta_s": 0.0,
+      "avg_cpu_pct": 0.0,
+      "peak_pcpu": 0.0
+    }
+  ],
+  "top_of_stack": {
+    "webcontent_hot_3826": [
+      "        __psynch_cvwait  (in libsystem_kernel.dylib)        20759",
+      "        __workq_kernreturn  (in libsystem_kernel.dylib)        6321",
+      "        mach_msg2_trap  (in libsystem_kernel.dylib)        1471",
+      "        semaphore_timedwait_trap  (in libsystem_kernel.dylib)        162",
+      "        start_wqthread  (in libsystem_pthread.dylib)        69",
+      "        WebCore::LayoutIntegration::InlineContentPainter::paint()  (in WebCore)        25",
+      "        WebCore::TextBoxPainter::paintForeground(WebCore::StyledMarkedText const&)  (in WebCore)        15",
+      "        WebCore::RenderBlock::paint(WebCore::PaintInfo&, WebCore::LayoutPoint const&)  (in WebCore)        10",
+      "        WebCore::RenderBlockFlow::paintInlineChildren(WebCore::PaintInfo&, WebCore::LayoutPoint const&)  (in WebCore)        7",
+      "        WebCore::RenderLayerCompositor::requiresCompositingLayer(WebCore::RenderLayer const&, WebCore::RenderLayerCompositor::RequiresCompositingData&) const  (in WebCore)        7",
+      "        WebCore::RenderTableSection::paintCell(WebCore::RenderTableCell*, WebCore::PaintInfo&, WebCore::LayoutPoint const&)  (in WebCore)        6",
+      "        WebCore::RenderTableSection::paintObject(WebCore::PaintInfo&, WebCore::LayoutPoint const&)  (in WebCore)        6",
+      "        WebKit::RemoteGraphicsContextProxy::appendStateChangeItemIfNecessary()  (in WebKit)        6",
+      "        WTF::ApproximateTime::now()  (in JavaScriptCore)        5",
+      "        WebCore::RenderLayer::parentClipRects(WebCore::RenderLayer::ClipRectsContext const&) const  (in WebCore)        5",
+      "        kevent_id  (in libsystem_kernel.dylib)        5"
+    ],
+    "webkit_gpu_882": [
+      "        semaphore_wait_trap  (in libsystem_kernel.dylib)        8590",
+      "        __workq_kernreturn  (in libsystem_kernel.dylib)        6998",
+      "        mach_msg2_trap  (in libsystem_kernel.dylib)        1906",
+      "        __psynch_cvwait  (in libsystem_kernel.dylib)        1836",
+      "        kevent_id  (in libsystem_kernel.dylib)        699",
+      "        start_wqthread  (in libsystem_pthread.dylib)        158",
+      "        CA::OGL::Shape::FillRenderer::render_lines(CA::OGL::Shape::Lines&, CA::Bounds const&) const  (in QuartzCore)        84",
+      "        nanov2_malloc_type  (in libsystem_malloc.dylib)        34",
+      "        _platform_memmove$VARIANT$Haswell  (in libsystem_platform.dylib)        33",
+      "        objc_msgSend  (in libobjc.A.dylib)        24",
+      "        _platform_bzero$VARIANT$Haswell  (in libsystem_platform.dylib)        18",
+      "        CFRetain  (in CoreFoundation)        16",
+      "        _CFRelease  (in CoreFoundation)        15",
+      "        CGGlyphBuilderLockBitmaps  (in CoreGraphics)        14",
+      "        TGlyphOutlineDictionaryCache<unsigned short, 64ul, 512ul>::Copy(unsigned int)  (in libFontParser.dylib)        14",
+      "        _CFRetain  (in CoreFoundation)        14",
+      "        madvise  (in libsystem_kernel.dylib)        14",
+      "        _kernelrpc_mach_vm_deallocate_trap  (in libsystem_kernel.dylib)        12",
+      "        WebCore::ColorConversion<WebCore::BoundedGammaEncoded<float, WebCore::DisplayP3Descriptor>, WebCore::BoundedLinearEncoded<float, WebCore::SRGBADescriptor>, void>::convert(WebCore::BoundedLinearEncoded<float, WebCore::SRGBADescriptor> const&)  (in WebCore)        11",
+      "        _dispatch_workloop_worker_thread  (in libdispatch.dylib)        11",
+      "        _nanov2_free  (in libsystem_malloc.dylib)        11",
+      "        CA::ScanConverter::Path::add_monotonic_cube(double, double, double, double, double, double, double, double, int)  (in QuartzCore)        10",
+      "        CFRelease  (in CoreFoundation)        10",
+      "        IPC::StreamConnectionWorkQueue::processStreams()  (in WebKit)        10",
+      "        CA::CG::DrawOp::render(CA::CG::Renderer&) const  (in QuartzCore)        9"
+    ],
+    "safari_476": [
+      "        __workq_kernreturn  (in libsystem_kernel.dylib)        13856",
+      "        mach_msg2_trap  (in libsystem_kernel.dylib)        5114",
+      "        __psynch_cvwait  (in libsystem_kernel.dylib)        2781",
+      "        __select  (in libsystem_kernel.dylib)        1371",
+      "        semaphore_wait_trap  (in libsystem_kernel.dylib)        1371",
+      "        start_wqthread  (in libsystem_pthread.dylib)        57",
+      "        objc_msgSend  (in libobjc.A.dylib)        20",
+      "        _platform_bzero$VARIANT$Haswell  (in libsystem_platform.dylib)        8",
+      "        <deduplicated_symbol>  (in WebKit)        6",
+      "        CVXTime::getCurrentTime(CVTimeStamp*) const  (in CoreVideo)        6",
+      "        _kernelrpc_mach_port_deallocate_trap  (in libsystem_kernel.dylib)        6",
+      "        objc_release  (in libobjc.A.dylib)        6",
+      "        CFEqual  (in CoreFoundation)        5",
+      "        _kernelrpc_mach_port_insert_member_trap  (in libsystem_kernel.dylib)        5",
+      "        _pthread_mutex_firstfit_unlock_slow  (in libsystem_pthread.dylib)        5",
+      "        kevent_id  (in libsystem_kernel.dylib)        5",
+      "        objc_loadWeakRetained  (in libobjc.A.dylib)        5",
+      "        objc_retain  (in libobjc.A.dylib)        5"
+    ]
+  }
+}

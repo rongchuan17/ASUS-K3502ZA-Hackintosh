@@ -1,0 +1,409 @@
+{
+  "watchdog": [
+    {
+      "sha256": "06410b836fcad8ddfda9c03055dd7f08b2d311479a1f5833b862a789156a281e",
+      "time": "2026-12-15 08:04:57.4177 +0800",
+      "pid": 216,
+      "details": [
+        "(1 monitored services unresponsive): checkin with service: WindowServer (0 induced crashes) returned not alive with context:",
+        "unresponsive work processor(s): WindowServer main thread",
+        "40 seconds since last successful checkin, 322 total successful checkins since 3260 seconds ago, has not exited since first loaded"
+      ],
+      "thermal": "ThermalPressureLevelNominal (0)"
+    },
+    {
+      "sha256": "b4d8ecfc44787d4d425572c75fe100db47759353f0d0a22ee3ac1a024bbfbd83",
+      "time": "2026-12-15 08:05:37.4182 +0800",
+      "pid": 216,
+      "details": [
+        "(1 monitored services unresponsive): checkin with service: WindowServer (1 induced crashes) returned not alive with context:",
+        "unresponsive work processor(s): WindowServer main thread",
+        "80 seconds since last successful checkin, 322 total successful checkins since 3300 seconds ago, 39 seconds since last crashed by watchdogd, , has not exited since first loaded"
+      ],
+      "thermal": "ThermalPressureLevelNominal (0)"
+    }
+  ],
+  "spin": [
+    {
+      "sha256": "265ee601a21b6152201516de3fe5b4157c04fc797197ba2bc3f79a20bad855a8",
+      "times": [
+        "Date/Time:        2026-12-15 08:04:47.418 +0800",
+        "End time:         2026-12-15 08:04:52.964 +0800"
+      ],
+      "main": "Thread 0x3dd    DispatchQueue \"com.apple.main-thread\"(1)    Thread name \"ws_main_thread\"    12 samples (1-12)    priority 79 (base 79)    last ran 35.783s ago",
+      "owner": "Thread 0x6f    Thread name \"IOServiceTerminateThread\"    12 samples (1-12)    priority 92 (base 81)    cpu time 0.213s",
+      "tid": "0x6f",
+      "waiting_stack_lines": 16,
+      "ioreg_waiting": 1,
+      "frames": [
+        {
+          "samples": 12,
+          "span": "1-12",
+          "method": "IGAccelCommandQueue::commandQueueStop()"
+        },
+        {
+          "samples": 12,
+          "span": "1-12",
+          "method": "IGAccelEventMachine::finishEvent(IOAccelEvent*, unsigned int)"
+        },
+        {
+          "samples": 1,
+          "span": "1",
+          "method": "IGAccelEventMachine::eventTimeout(int)"
+        },
+        {
+          "samples": 1,
+          "span": "1",
+          "method": "IGScheduler::resumeCommandStreamer(IGHwCsType)"
+        },
+        {
+          "samples": 6,
+          "span": "6-11",
+          "method": "IGAccelEventMachine::eventTimeout(int)"
+        },
+        {
+          "samples": 6,
+          "span": "6-11",
+          "method": "IGScheduler5::checkForProgress(IGHwCsType)"
+        }
+      ]
+    },
+    {
+      "sha256": "a22ba7e311a0cf72dc7c0117b023003140b471e6ddffabffd979126e6cb30159",
+      "times": [
+        "Date/Time:        2026-12-15 08:05:27.418 +0800",
+        "End time:         2026-12-15 08:05:32.957 +0800"
+      ],
+      "main": "Thread 0x3dd    DispatchQueue \"com.apple.main-thread\"(1)    Thread name \"ws_main_thread\"    12 samples (1-12)    priority 79 (base 79)    last ran 75.783s ago",
+      "owner": "Thread 0x6f    Thread name \"IOServiceTerminateThread\"    12 samples (1-12)    priority 92 (base 81)    cpu time 0.204s",
+      "tid": "0x6f",
+      "waiting_stack_lines": 20,
+      "ioreg_waiting": 2,
+      "frames": [
+        {
+          "samples": 12,
+          "span": "1-12",
+          "method": "IGAccelCommandQueue::commandQueueStop()"
+        },
+        {
+          "samples": 12,
+          "span": "1-12",
+          "method": "IGAccelEventMachine::finishEvent(IOAccelEvent*, unsigned int)"
+        },
+        {
+          "samples": 3,
+          "span": "1-3",
+          "method": "IGAccelEventMachine::eventTimeout(int)"
+        },
+        {
+          "samples": 3,
+          "span": "1-3",
+          "method": "IGScheduler5::checkForProgress(IGHwCsType)"
+        },
+        {
+          "samples": 1,
+          "span": "4",
+          "method": "IGAccelEventMachine::eventTimeout(int)"
+        },
+        {
+          "samples": 1,
+          "span": "4",
+          "method": "IGScheduler::resumeCommandStreamer(IGHwCsType)"
+        },
+        {
+          "samples": 4,
+          "span": "9-12",
+          "method": "IGAccelEventMachine::eventTimeout(int)"
+        },
+        {
+          "samples": 4,
+          "span": "9-12",
+          "method": "IGScheduler5::checkForProgress(IGHwCsType)"
+        }
+      ]
+    }
+  ],
+  "graphics_uuid": "BA3AA1C0-FE6B-33B3-9D85-73F848394E3D",
+  "graphics_sha256": "1b2f5aa3131f9b909fe984877e41d5ebcdb2837572b45e1e901a72a6271515a2",
+  "events": {
+    "counts": {
+      "checkGPUProgress-1": 1,
+      "checkGPUProgress-15": 1,
+      "checkGPUProgress-28": 40,
+      "GPURestartDequeued-1": 1,
+      "GPURestartEnqueued-1": 1,
+      "GPURestartEnqueued-15": 1,
+      "GPURestartEnqueued-28": 40,
+      "GPURestartSignaled-1": 1,
+      "GPURestartSignaled-15": 1,
+      "GPURestartSignaled-28": 40,
+      "GPURestartBegin-1": 1,
+      "GPURestartDeferred-15": 1,
+      "GPURestartEnd-1": 1,
+      "GPURestartDequeued-15": 1,
+      "GPURestartDequeued-28": 40,
+      "GPURestartSkipped-28": 40,
+      "GPURestartDeferred-28": 33
+    },
+    "first_skip": [
+      "08:02:24.783",
+      "GPURestartSkipped",
+      28,
+      "0x91c",
+      ""
+    ],
+    "last_skip": [
+      "08:05:49.710",
+      "GPURestartSkipped",
+      28,
+      "0x6f",
+      ""
+    ],
+    "terminate_skips": 19,
+    "first_on_terminate": [
+      "08:04:16.303",
+      "GPURestartSkipped",
+      28,
+      "0x6f",
+      ""
+    ],
+    "median_skip_interval_s": 5.201
+  },
+  "gpu": {
+    "sha256": "f323ec83cda3830f6f5a003a963cb8ac2c9f7b6b45a29248996e4887f64366e6",
+    "summary": [
+      "Event:               GPU Reset",
+      "Application:         Codex (Aperitif)",
+      "Signature:           803",
+      "RCS Ring is:\t - busy - in the ring\t<--  Appears hung",
+      "CCS Ring is:\t - NOT enabled - idle"
+    ],
+    "channel28": [
+      54061,
+      54053
+    ],
+    "postfault_gap": 8
+  },
+  "probe_end": "08:01:14.620",
+  "worker_end": "08:01:23.519",
+  "last_precheck": "2026-12-15T08:01:29.542117+08:00",
+  "to_first_progress_alarm_s": 54.403,
+  "points": [
+    {
+      "at": "08:02:12.945",
+      "temp": 92,
+      "perf-rb-submits-rcs": 1310128,
+      "perf-rb-submits-ccs": 378646,
+      "wake-timeout-count": 0,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:13.944",
+      "temp": 92,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 0,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:14.944",
+      "temp": 92,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 0,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:15.947",
+      "temp": 92,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 0,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:16.946",
+      "temp": 92,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 0,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:17.942",
+      "temp": 92,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 0,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:18.945",
+      "temp": 92,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 1,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:19.939",
+      "temp": 90,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 1,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:20.938",
+      "temp": 93,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 1,
+      "rec-resets": 0,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:21.940",
+      "temp": 90,
+      "perf-rb-submits-rcs": 1310148,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 1,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 0
+    },
+    {
+      "at": "08:02:22.939",
+      "temp": 86,
+      "perf-rb-submits-rcs": 1310150,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 2,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:24.851",
+      "temp": 90,
+      "perf-rb-submits-rcs": 1310150,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 2,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:24.945",
+      "temp": 93,
+      "perf-rb-submits-rcs": 1310150,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 2,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:25.941",
+      "temp": 90,
+      "perf-rb-submits-rcs": 1310155,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 2,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:26.945",
+      "temp": 91,
+      "perf-rb-submits-rcs": 1310234,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 3,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:27.943",
+      "temp": 95,
+      "perf-rb-submits-rcs": 1310234,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 3,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:29.451",
+      "temp": 89,
+      "perf-rb-submits-rcs": 1310234,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 3,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:29.951",
+      "temp": 93,
+      "perf-rb-submits-rcs": 1310234,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 3,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:30.945",
+      "temp": 93,
+      "perf-rb-submits-rcs": 1310259,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 3,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:31.941",
+      "temp": 87,
+      "perf-rb-submits-rcs": 1310464,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 3,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:02:32.943",
+      "temp": 87,
+      "perf-rb-submits-rcs": 1310465,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 4,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    },
+    {
+      "at": "08:03:57.503",
+      "temp": 85,
+      "perf-rb-submits-rcs": 1316786,
+      "perf-rb-submits-ccs": 378684,
+      "wake-timeout-count": 19,
+      "rec-resets": 1,
+      "gpu-reset-diag-count": 1
+    }
+  ],
+  "boots": [
+    {
+      "id": "792E2A14-4673-4E33-9FDD-3FC031B2540A",
+      "start": "07:10:05.000",
+      "sample": "08:03:57.503",
+      "status": "FAIL",
+      "uuid": "F38D7AF9-ACA9-3F70-8AF6-497AB42EAB39",
+      "hz": "power=AC lowPowerMode=0 disabled=0 target_hz=120 current=1440x810@120.00Hz"
+    },
+    {
+      "id": "957D411E-154E-4F84-9E79-7916D65E6473",
+      "start": "08:06:38.000",
+      "sample": "08:10:31.960",
+      "status": "PASS",
+      "uuid": "F38D7AF9-ACA9-3F70-8AF6-497AB42EAB39",
+      "hz": "power=AC lowPowerMode=0 disabled=0 target_hz=120 current=1440x810@120.00Hz"
+    }
+  ]
+}

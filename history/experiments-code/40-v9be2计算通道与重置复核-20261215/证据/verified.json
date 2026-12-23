@@ -1,0 +1,21 @@
+{
+  "prior_files": 1440,
+  "prior": {
+    "31": 279,
+    "32": 106,
+    "33": 39,
+    "34": 32,
+    "35": 207,
+    "36": 101,
+    "37": 60,
+    "38": 199,
+    "39": 417
+  },
+  "source_files": 60,
+  "warnings": 285,
+  "installed": false,
+  "strict_signature": true,
+  "base": "F38D7AF9-ACA9-3F70-8AF6-497AB42EAB39",
+  "candidate": "ECD9C6FB-4388-3B16-A954-76D4749BF4BB",
+  "sha256": "3d8e855d1750b1f536811018de3cec08be70cc5e14d988ffa7b4c5605700ccea"
+}

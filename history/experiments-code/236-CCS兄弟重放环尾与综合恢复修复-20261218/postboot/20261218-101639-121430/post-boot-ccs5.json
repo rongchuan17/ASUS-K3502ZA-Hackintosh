@@ -1,0 +1,30 @@
+{
+  "all_passed": true,
+  "boot_session_uuid": "76189F2E-5F93-4F17-8C06-E3BB3A7C45CE",
+  "ccs5_kext_loaded": true,
+  "gpu_restarts_since_boot": [],
+  "telemetry": {
+    "xe-ccs-duplicate-null": 0,
+    "xe-ccs-resume-notifies": 0,
+    "xe-ccs-sib-tail-fixes": 0,
+    "xe-ccs-sib-tail-stage": 0,
+    "xe-ccs-sib-tail-value": 0,
+    "xe-ccs2-order": 0,
+    "xe-ccs2-rcs-complete": 0,
+    "xe-ccs2-rcs-pending": 0,
+    "xe-ccs2-rcs-us": 0,
+    "xe-rcs-sib-resume-notifies": 0,
+    "xe-rcs-sib-tail-fixes": 0,
+    "xe-rcs-sib-tail-stage": 0,
+    "xe-rcs-sib-tail-value": 0,
+    "xe-rec-ccs-hws-result": 0,
+    "xe-rec-last-actions": 0,
+    "xe-rec-pend-resubmits": 0,
+    "xe-rec-resets": 0,
+    "xe-rec-sibreplays": 0,
+    "xe-rec-sibrestores": 0
+  },
+  "ui_timeout_build": [
+    "ui-timeout-v9bf3-ccs5"
+  ]
+}

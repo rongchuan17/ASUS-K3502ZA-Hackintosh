@@ -1,0 +1,34 @@
+{
+  "time": "2026-12-17T10:59:38.235323",
+  "session": "36EF249F-0E01-425F-9E5C-1DFBB110576A",
+  "sessionMatches": true,
+  "module": true,
+  "build": [
+    "v25-v9bf3-bcs5-ctx2"
+  ],
+  "libs": {
+    "metal": true,
+    "xedrv": true,
+    "hdr": true
+  },
+  "counters": {
+    "csb-invalid-bank-guards": 0,
+    "gpu-reset-diag-count": 0,
+    "rec-resets": 0,
+    "wake-timeout-count": 0,
+    "wake-bcs-timeout-count": 0,
+    "wake-nonbcs-timeout-count": 0,
+    "wake-last-timeout-seq": 0,
+    "stranded-null-timeouts": 0,
+    "fw-underflow": 0,
+    "fw-leakdrops": 0,
+    "bcs5-count": 0,
+    "bcs5-confirmed": 0,
+    "csb-sem-fix-bcs": 0,
+    "ctx2-target": 4,
+    "perf-rb-submits-rcs": 85807,
+    "perf-rb-submits-ccs": 116,
+    "perf-rb-submits-bcs": 85043
+  },
+  "reports": 0
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "v9ax-p201-verify-tests-v1",
+  "total": 5,
+  "passed": 5,
+  "cases": [
+    {
+      "case": "1_cross_boot_mismatch_rejected",
+      "graphics_status": "UNVERIFIED",
+      "delta_status": "UNVERIFIED_CROSS_BOOT",
+      "status": "PASS"
+    },
+    {
+      "case": "2_counter_regression_fail",
+      "graphics_status": "FAIL",
+      "delta_status": "FAIL_COUNTER_REGRESSION",
+      "status": "PASS"
+    },
+    {
+      "case": "3_missing_critical_counter_unverified",
+      "graphics_status": "UNVERIFIED",
+      "delta_status": "UNVERIFIED_INCOMPLETE_DATA",
+      "status": "PASS"
+    },
+    {
+      "case": "4_distinct_1s_apart_not_merged_companion_merged",
+      "raw": 4,
+      "dedup": 3,
+      "merged": 1,
+      "status": "PASS"
+    },
+    {
+      "case": "5_functional_linkage_verified",
+      "status": "PASS"
+    }
+  ]
+}

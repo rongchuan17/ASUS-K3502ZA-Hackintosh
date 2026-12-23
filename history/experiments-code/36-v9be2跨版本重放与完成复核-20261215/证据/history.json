@@ -1,0 +1,245 @@
+{
+  "sources": {
+    "af": {
+      "ASUSGpuResetDiag.hpp": "bc1d5caa39ef8f1f8299d63a567620bd6cee79533376541515cf07c85674d803",
+      "ASUSResetPendingReplay.hpp": "d78e0ae9850b6a764dafd4b0a1fc7abd9623a08f95504c96e7d21d74b0ba0f84",
+      "ASUSUiTimeoutDiag.hpp": "5eba9b7f34eedb6088ad629a492f551ff31bd23195402d631aa2f672bc436c0f",
+      "kern_gen11.cpp": "4f0fb963caa83a92fab13b8ad36de5c61b50abc7fd4b7f0fd3ebcc8780723756"
+    },
+    "be": {
+      "ASUSGpuResetDiag.hpp": "d16d560bbeb58a0689c8230ad495db0deb5bed46fc7b43875a98b17076598487",
+      "ASUSResetPendingReplay.hpp": "32d3ac4924d523d72507a583f03bcfa05bf5c79d4e2c51a5bbd79b513990cfe0",
+      "ASUSUiTimeoutDiag.hpp": "c3261d0061edae54ce7179a798236c0213b24116d84468e72ba9b15cbe77df15",
+      "kern_gen11.cpp": "97a721177ea682d5ae1f8b5c97b268632a42296a69efad48e7f027c9bed9830b"
+    }
+  },
+  "boot": "BF2BDDAB-9B51-4424-AD50-12F2A74EA32C",
+  "captures": [
+    {
+      "time": "2026-12-11T10:05:19.271362+08:00",
+      "boot": "BF2BDDAB-9B51-4424-AD50-12F2A74EA32C",
+      "hashes": {
+        "summary.json": "fd56534ee7dcfea296817274dbe90dcaa054691dc6097f971817d8f7e09becf8",
+        "asus-gpu-reset-v1.bin": "f2e4532a1a254914dfbcb3a48bc152f34fea1f3f815b368b600dbcc0dc028897",
+        "asus-ui-timeout-v1.bin": "332ae58e03f5f108703d9c591adf062c6d46e05e7fd0560781d17f5d57b24f9f"
+      },
+      "reset_count": 0,
+      "timeouts": []
+    },
+    {
+      "time": "2026-12-11T11:20:17.732371+08:00",
+      "boot": "BF2BDDAB-9B51-4424-AD50-12F2A74EA32C",
+      "hashes": {
+        "summary.json": "2ae2cfb6f701170aa418ad0810c328617a5ae4b62def45403eb8aa9fc18c6768",
+        "asus-gpu-reset-v1.bin": "f2e4532a1a254914dfbcb3a48bc152f34fea1f3f815b368b600dbcc0dc028897",
+        "asus-ui-timeout-v1.bin": "d51459f097891025128a750300254282165bf92e0a883693cebb1788efaf1028"
+      },
+      "reset_count": 0,
+      "timeouts": [
+        {
+          "index": 18,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "time": "2026-12-11T11:20:20.012806+08:00",
+      "boot": "BF2BDDAB-9B51-4424-AD50-12F2A74EA32C",
+      "hashes": {
+        "summary.json": "9e17ec7ff97109e33e16e7521a0249f07b795e3b21ff9ca08e8f0cac0ab6e223",
+        "asus-gpu-reset-v1.bin": "ed0ec79d26f0a1550e417f6d7b16571647330b4e20e342057075bd851c60902d",
+        "asus-ui-timeout-v1.bin": "fc36d8e0669a17763c8bff705605ca86a74a59232652330275f9720c33f6d6b8"
+      },
+      "reset_count": 1,
+      "timeouts": [
+        {
+          "index": 18,
+          "complete": true,
+          "before_ns": 4551141155616,
+          "after_ns": 4554157400161,
+          "submitted_before": 6308,
+          "submitted_after": 6308,
+          "gpu_before": 6305,
+          "gpu_after": 6305,
+          "cached_after": 6305,
+          "progress_calls": 1,
+          "progress_first": 1,
+          "active_calls": 1,
+          "active_valid": 3,
+          "engine": 0,
+          "descriptor": 0,
+          "bank": 1,
+          "occupied": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "progress": 598541,
+          "active_output": [
+            true,
+            false
+          ],
+          "non_null_return": true
+        },
+        {
+          "index": 24,
+          "complete": false
+        }
+      ]
+    },
+    {
+      "time": "2026-12-11T11:20:28.284684+08:00",
+      "boot": "BF2BDDAB-9B51-4424-AD50-12F2A74EA32C",
+      "hashes": {
+        "summary.json": "ea4e32d6a63e97bc9dc1ddfd738e3db0810af0f316eec0ecff1892bd575d435e",
+        "asus-gpu-reset-v1.bin": "ed0ec79d26f0a1550e417f6d7b16571647330b4e20e342057075bd851c60902d",
+        "asus-ui-timeout-v1.bin": "a6f952fa4a363eebf073458b6e6eb23fd3c3d06f6d9d7d53b3f0cc8b3db001da"
+      },
+      "reset_count": 1,
+      "timeouts": [
+        {
+          "index": 18,
+          "complete": true,
+          "before_ns": 4551141155616,
+          "after_ns": 4554157400161,
+          "submitted_before": 6308,
+          "submitted_after": 6308,
+          "gpu_before": 6305,
+          "gpu_after": 6305,
+          "cached_after": 6305,
+          "progress_calls": 1,
+          "progress_first": 1,
+          "active_calls": 1,
+          "active_valid": 3,
+          "engine": 0,
+          "descriptor": 0,
+          "bank": 1,
+          "occupied": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "progress": 598541,
+          "active_output": [
+            true,
+            false
+          ],
+          "non_null_return": true
+        },
+        {
+          "index": 24,
+          "complete": true,
+          "before_ns": 4554350142492,
+          "after_ns": 4557552816843,
+          "submitted_before": 8306,
+          "submitted_after": 8306,
+          "gpu_before": 8305,
+          "gpu_after": 8305,
+          "cached_after": 8305,
+          "progress_calls": 1,
+          "progress_first": 1,
+          "active_calls": 1,
+          "active_valid": 3,
+          "engine": 1,
+          "descriptor": 1,
+          "bank": 1,
+          "occupied": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "progress": 6548,
+          "active_output": [
+            false,
+            false
+          ],
+          "non_null_return": false
+        }
+      ]
+    }
+  ],
+  "gpu_sha256": "ae0f786b752605cab2943bb0a098ca479da7130eaf7d9182ee48607bb74ed7d8",
+  "reset_ns": [
+    4554335327332,
+    4554335569154
+  ],
+  "flags": 13,
+  "did": 45,
+  "exDid": 256,
+  "hws_zero_after": true,
+  "stages": [
+    {
+      "stage": "ownBefore",
+      "bank": 1,
+      "csb_head": 2,
+      "flag": 1,
+      "stream": "S1",
+      "slots": [
+        "-",
+        "-",
+        "S2",
+        "-"
+      ],
+      "progress": 598541
+    },
+    {
+      "stage": "sibBefore",
+      "bank": 1,
+      "csb_head": 3,
+      "flag": 1,
+      "stream": "S3",
+      "slots": [
+        "S4",
+        "-",
+        "S4",
+        "-"
+      ],
+      "progress": 6547
+    },
+    {
+      "stage": "ownAfterOrig",
+      "bank": 0,
+      "csb_head": 7,
+      "flag": 0,
+      "stream": "S1",
+      "slots": [
+        "-",
+        "-",
+        "S2",
+        "-"
+      ],
+      "progress": 598541
+    },
+    {
+      "stage": "sibAfterOrig",
+      "bank": 1,
+      "csb_head": 3,
+      "flag": 1,
+      "stream": "S3",
+      "slots": [
+        "S4",
+        "-",
+        "S4",
+        "-"
+      ],
+      "progress": 6547
+    },
+    {
+      "stage": "sibAfterReplay",
+      "bank": 0,
+      "csb_head": 7,
+      "flag": 0,
+      "stream": "S3",
+      "slots": [
+        "S4",
+        "-",
+        "S4",
+        "-"
+      ],
+      "progress": 6547
+    }
+  ]
+}

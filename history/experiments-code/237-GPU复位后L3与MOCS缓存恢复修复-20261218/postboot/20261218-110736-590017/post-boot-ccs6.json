@@ -1,0 +1,43 @@
+{
+  "all_passed": true,
+  "boot_session_uuid": "2C91A263-082F-4BCC-95FC-51D376E28E0D",
+  "ccs6_kext_loaded": true,
+  "gpu_restarts_since_boot": [],
+  "telemetry": {
+    "xe-ccs-duplicate-null": 0,
+    "xe-ccs-resume-notifies": 0,
+    "xe-ccs-sib-tail-fixes": 0,
+    "xe-ccs-sib-tail-stage": 0,
+    "xe-ccs-sib-tail-value": 0,
+    "xe-ccs2-order": 0,
+    "xe-ccs2-rcs-complete": 0,
+    "xe-ccs2-rcs-pending": 0,
+    "xe-ccs2-rcs-us": 0,
+    "xe-rcs-sib-resume-notifies": 0,
+    "xe-rcs-sib-tail-fixes": 0,
+    "xe-rcs-sib-tail-stage": 0,
+    "xe-rcs-sib-tail-value": 0,
+    "xe-rec-ccs-hws-result": 0,
+    "xe-rec-l3mocs-b060-post": 0,
+    "xe-rec-l3mocs-b060-pre": 0,
+    "xe-rec-l3mocs-b060-wiped": 0,
+    "xe-rec-l3mocs-b134-post": 0,
+    "xe-rec-l3mocs-b134-pre": 0,
+    "xe-rec-l3mocs-b134-wiped": 0,
+    "xe-rec-l3mocs-lncf-changed": 0,
+    "xe-rec-l3mocs-lncf-verified": 0,
+    "xe-rec-l3mocs-mismatch": 0,
+    "xe-rec-l3mocs-other-changed": 0,
+    "xe-rec-l3mocs-other-verified": 0,
+    "xe-rec-l3mocs-restores": 0,
+    "xe-rec-l3mocs-snap-ok": 0,
+    "xe-rec-last-actions": 0,
+    "xe-rec-pend-resubmits": 0,
+    "xe-rec-resets": 0,
+    "xe-rec-sibreplays": 0,
+    "xe-rec-sibrestores": 0
+  },
+  "ui_timeout_build": [
+    "ui-timeout-v9bf3-ccs6"
+  ]
+}

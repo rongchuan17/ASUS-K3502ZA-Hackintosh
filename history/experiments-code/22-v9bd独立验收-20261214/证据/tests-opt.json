@@ -1,0 +1,1947 @@
+{
+  "all_passed": true,
+  "cases": {
+    "fallback_part_a_extra_v9ba": {
+      "extra_verdict": "PASS",
+      "overall_passed": true
+    },
+    "fallback_part_a_extra_v9bb": {
+      "extra_verdict": "PASS",
+      "overall_passed": true
+    },
+    "fallback_part_a_extra_v9bc": {
+      "extra_verdict": "PASS",
+      "overall_passed": true
+    },
+    "reject_await_state_nonzero": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "PASS",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "ioreg_v9bd_after.xe-rec-post-cb-await-state=2 != 0",
+        "ioreg_v9bd_after.xe-rec-post-cb-await-state=2 != 0 while xe-rec-resets==0"
+      ],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "FAIL",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 2,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_boot_stage_and_cg_count": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "PASS",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "ioreg_v9bd_after.xe-wa-boot-stage=2 != 1",
+        "ioreg_v9bd_after.xe-wa-boot-cg-target-count=3 != 2"
+      ],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "FAIL",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 3,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 2,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_contaminated_rec_when_zero_resets": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "PASS",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "ioreg_v9bd_after.xe-wa-rec-stage=2 != 0 while xe-rec-resets==0",
+        "ioreg_v9bd_after.xe-rec-801-post-cb-ok=1 != 0 while xe-rec-resets==0"
+      ],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "FAIL",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 1,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 2
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_dyld_contamination": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "FAIL",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "native-quiet-r1: native_no_dyld=False != True"
+      ],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": false,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [
+            "native_no_dyld=False != True"
+          ],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_fewer_than_3_heavy": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "FAIL",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "heavy_rounds=2 < 3"
+      ],
+      "heavy_rounds_passed": "2/2",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_heavy_2_of_3": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "FAIL",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "native-heavy-r2: hit_valid=89.4% hit_expected=97.2% (<95.0%)"
+      ],
+      "heavy_rounds_passed": "2/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": false,
+          "hit_valid_pct": 89.4,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_latency_budget": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "PASS",
+      "cadence_latency_verdict": "FAIL",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "native-heavy-r1: latency host_lag P50=20.5ms / P99=48.1ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}"
+      ],
+      "heavy_rounds_passed": "2/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 48.1,
+          "issues": [],
+          "latency_ok": false,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_low_hit_expected": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "FAIL",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "native-quiet-r1: hit_valid=97.5% hit_expected=42.0% (<95.0%)"
+      ],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 42.0,
+          "hit_ok": false,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_missing_v9bd_telemetry": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "PASS",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "ioreg_v9bd_before/ioreg_v9bd_after missing (legacy receipt lacks v9bd WA/801 telemetry)"
+      ],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "FAIL",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bc_after"
+      }
+    },
+    "reject_p203_fail": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "PASS",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "FAIL",
+      "failure_reasons": [
+        "part_a_extra_v9bd.p203_sync_recovery metrics failed: {'sync_failed': 1, 'px_err': 0, 'cb_err': 0}"
+      ],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_same_boot": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "B60C9C9B-7B60-4BC0-92D1-78B3B4BC4146",
+      "cadence_hit_verdict": "PASS",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "boot_session unchanged from pre_reboot_boot_session (B60C9C9B-7B60-4BC0-92D1-78B3B4BC4146)"
+      ],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "reject_worker_coverage_and_zero_ccs": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "FAIL",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [
+        "native-heavy-r1: worker_full_coverage=False != True",
+        "native-heavy-r2: ccs_submits=0 <= 0 on heavy round"
+      ],
+      "heavy_rounds_passed": "1/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": false,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 0,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": false,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [
+            "worker_full_coverage=False != True"
+          ],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": false,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [
+            "ccs_submits=0 <= 0 on heavy round"
+          ],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    },
+    "valid_v9bd_pass": {
+      "ambient_precheck_summary": {
+        "clean": true,
+        "rcs_per_s": 10.5,
+        "tcxc_c": 58.0,
+        "valid": true,
+        "ws_cpu_max": 8.4
+      },
+      "boot_session": "22222222-3333-4444-5555-666666666666",
+      "cadence_hit_verdict": "PASS",
+      "cadence_latency_verdict": "PASS",
+      "efi_verdict": "UNVERIFIED",
+      "extra_functional_verdict": "PASS",
+      "failure_reasons": [],
+      "heavy_rounds_passed": "3/3",
+      "install_verdict": "PASS",
+      "latency_budget_ms": {
+        "host_lag_p50_max_ms": 32.0,
+        "host_lag_p99_max_ms": 45.0
+      },
+      "native_functional_verdict": "PASS",
+      "overall_passed": true,
+      "power_sleep_shutdown_verdict": "UNVERIFIED",
+      "rcs_efficiency_metrics": {
+        "native-heavy-r1": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r2": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-heavy-r3": {
+          "ccs_submits": 19200,
+          "rcs_submits": 4100
+        },
+        "native-quiet-r1": {
+          "ccs_submits": 12,
+          "rcs_submits": 4100
+        }
+      },
+      "round_reports": [
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "quiet",
+          "pregpu_max_ms": 3.5,
+          "pregpu_p50_ms": 0.12,
+          "pregpu_p99_ms": 0.9,
+          "tag": "native-quiet-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r1"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r2"
+        },
+        {
+          "hit_expected_pct": 97.2,
+          "hit_ok": true,
+          "hit_valid_pct": 97.5,
+          "host_lag_p50_ms": 20.5,
+          "host_lag_p99_ms": 29.0,
+          "issues": [],
+          "latency_ok": true,
+          "load": "heavy",
+          "pregpu_max_ms": 14.0,
+          "pregpu_p50_ms": 1.2,
+          "pregpu_p99_ms": 7.9,
+          "tag": "native-heavy-r3"
+        }
+      ],
+      "runtime_health_verdict": "PASS",
+      "schema": "v9bd-strict-verdict-v1",
+      "v9bd_telemetry_summary": {
+        "keys": {
+          "xe-rec-801-last-completed-seq": 0,
+          "xe-rec-801-orig-work-cb-ok": 0,
+          "xe-rec-801-post-cb-latency-us": 0,
+          "xe-rec-801-post-cb-ok": 0,
+          "xe-rec-801-post-cb-superseded": 0,
+          "xe-rec-post-cb-await-kind": 0,
+          "xe-rec-post-cb-await-state": 0,
+          "xe-rec-post-cb-ctx-mismatch": 0,
+          "xe-rec-post-cb-expected-ctx": 0,
+          "xe-rec-post-cb-late-ignored": 0,
+          "xe-rec-post-cb-reset-seq": 0,
+          "xe-rec-post-cb-superseded": 0,
+          "xe-rec-rcs-last-completed-seq": 0,
+          "xe-rec-rcs-post-cb-latency-us": 0,
+          "xe-rec-rcs-post-cb-ok": 0,
+          "xe-wa-boot-7304-post": 4096,
+          "xe-wa-boot-7304-pre": 4096,
+          "xe-wa-boot-9424-post": -2,
+          "xe-wa-boot-9424-pre": -2,
+          "xe-wa-boot-9550-post": 0,
+          "xe-wa-boot-9550-pre": 0,
+          "xe-wa-boot-cg-banks": 51,
+          "xe-wa-boot-cg-target-count": 2,
+          "xe-wa-boot-cg0-post": 4194304,
+          "xe-wa-boot-cg1-post": 4194304,
+          "xe-wa-boot-cg2-post": 0,
+          "xe-wa-boot-count": 1,
+          "xe-wa-boot-fw-ack-mask": 15,
+          "xe-wa-boot-fw-locked": 2,
+          "xe-wa-boot-mcr-sel": 0,
+          "xe-wa-boot-reasons": 1115413,
+          "xe-wa-boot-stage": 1,
+          "xe-wa-boot-vdbox-fuse": 917754,
+          "xe-wa-rec-7304-post": 0,
+          "xe-wa-rec-7304-pre": 0,
+          "xe-wa-rec-cg-target-count": 0,
+          "xe-wa-rec-count": 0,
+          "xe-wa-rec-fw-locked": 0,
+          "xe-wa-rec-mcr-sel": 0,
+          "xe-wa-rec-stage": 0
+        },
+        "source": "ioreg_v9bd_after"
+      }
+    }
+  },
+  "optimize_flag": 1,
+  "schema": "v9bd-strict-gate-tests-v1",
+  "total_cases": 16
+}

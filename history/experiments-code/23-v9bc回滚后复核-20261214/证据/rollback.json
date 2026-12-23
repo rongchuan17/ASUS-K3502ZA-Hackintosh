@@ -1,0 +1,27 @@
+{
+  "transaction": {
+    "schema": "v9ay-tx-journal-v1",
+    "tx_id": "tx-20261214-210150-87c2de",
+    "action": "restore_from_snapshot",
+    "target_snapshot": "/Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/07-增量诊断/20261214-v9bd-WA回读与801关联修复/deploy/backups/snapshots/20261214-203331-796939-pre-v9bd",
+    "pre_snapshot": "/Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/07-增量诊断/20261214-v9bd-WA回读与801关联修复/deploy/backups/snapshots/20261214-210147-772742-pre-rollback-snap",
+    "state": "COMMITTED",
+    "started_at": "2026-12-14T21:01:50.007139",
+    "finished_at": "2026-12-14T21:01:52.155500"
+  },
+  "previous_journal_hash": "cd54be60fabf966f63bc7e213008f7c49f41e92f0d55b2268662f6824f6d72ce",
+  "previous_kernel": "NootedGreenK3502ZAV9bdFullFix.kext",
+  "restored_kernel": "NootedGreenK3502ZAV9bcFullFix.kext",
+  "config_sha256": "0a7b56a9cc07206fe627531de11d7fb062e45c2f5f12cfe6a1910c7b23484527",
+  "kernel_sha256": "961618a9ad83eca9cfd0599b28a7f9d3ad303e89e2fb6ec676bbb1dd2595c232",
+  "userland": {
+    "libv9mtlinitfix.dylib": "cb9234403711f18bd500b5bc197cce92537b56bea094332b8586f7bf3131ed88",
+    "libxedrv.dylib": "67d85c2e2dff3d7c47cb12f18fc64534ba6197bc3a61196479be28da751a1f30",
+    "libv9hdr10sync.dylib": "3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83",
+    "libv9av1_autoload.dylib": "39cad4a567cfc7ba46b67d312bd809d057c232d238e8d118324764dd186bf165",
+    "libv9h264enc.dylib": "babfc91bea7612c913273498aca7f662d13303f76dbec06bec46120e985aa59f",
+    "libv9hevcenc.dylib": "9536591fcff485b48feb3bfc5c073973b0e51ab7f7fb5725d7aed954c121e07a"
+  },
+  "boot_args_equal": true,
+  "efi_readonly_unmounted": true
+}

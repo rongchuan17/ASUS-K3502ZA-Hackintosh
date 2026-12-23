@@ -1,0 +1,454 @@
+{
+  "schema": "K3502ZA-v9bb-independent-receipt-1",
+  "issued_at": "2026-12-14T18:46:44.853275+08:00",
+  "verdict": "FAIL_PERFORMANCE",
+  "overall_passed": false,
+  "boot_session": "830A1ED6-9A7C-41D9-BDC2-57C024ACB583",
+  "deployed_at": "2026-12-14T18:25:50.130643",
+  "build": "v9bb-fwclamp-wareason-801split",
+  "module_uuid": "3E26B235-691B-3937-A9B7-79936B873D82",
+  "install": "PASS",
+  "efi": {
+    "status": "PASS",
+    "target": "disk0s10",
+    "readonly": true,
+    "unmounted": true,
+    "details": [
+      "disk0s10 9C84351A-3C37-40DE-897C-8AA97861A58B enabled ['NootedGreenK3502ZAV9bbFullFix.kext']",
+      "7626287c29fa86eef3009457c58be9b30403d6606d660355695fff6db10224f6  config.plist",
+      "a452296ce074163c0f142c622dae038859479c2feae94cd73e815157280a6351  Kexts/NootedGreenK3502ZAV9bbFullFix.kext/Contents/MacOS/NootedGreen",
+      "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2  Kexts/NootedGreenK3502ZAV9bbFullFix.kext/Contents/Info.plist",
+      "config_matches_receipt True kext_matches_receipt True plist_matches_candidate True",
+      "unmounted True"
+    ]
+  },
+  "rollback_snapshot": "v9ba verified offline",
+  "runtime": "PASS",
+  "zero_counters": {
+    "xe-rec-resets": 0,
+    "xe-rec-801-seen": 0,
+    "xe-wake-nonbcs-timeout-count": 0,
+    "xe-wake-bcs-timeout-count": 0,
+    "xe-wake-timeout-count": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fwack-req-timeouts": 0,
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-csb-invalid-bank-guards": 0
+  },
+  "current_reports": [],
+  "functional": {
+    "total": 19,
+    "passed": 19,
+    "failures": [],
+    "results": [
+      {
+        "name": "res_r15_5rounds_105w",
+        "rc": 0,
+        "elapsed_s": 4.22,
+        "ok": true,
+        "note": "windows=105 bad_lt16=0 px_bad=0"
+      },
+      {
+        "name": "test_p202_resource_sync",
+        "rc": 0,
+        "elapsed_s": 3.3,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_v410_sync_edges",
+        "rc": 0,
+        "elapsed_s": 3.24,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_v411_resources_extended",
+        "rc": 0,
+        "elapsed_s": 0.91,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_v411_clear_extended",
+        "rc": 0,
+        "elapsed_s": 0.62,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_v24_mipmap_full",
+        "rc": 0,
+        "elapsed_s": 0.21,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "guard49",
+        "rc": 0,
+        "elapsed_s": 18.17,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "edges",
+        "rc": 0,
+        "elapsed_s": 0.76,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "managed",
+        "rc": 0,
+        "elapsed_s": 1.38,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "test_hdr10_xq_syphon_v46",
+        "rc": 0,
+        "elapsed_s": 0.88,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "depth:D32-65",
+        "rc": 0,
+        "elapsed_s": 0.31,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "depth:D32S8-65",
+        "rc": 0,
+        "elapsed_s": 0.17,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "depth:D32-load",
+        "rc": 0,
+        "elapsed_s": 0.2,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "depth:D32S8-split",
+        "rc": 0,
+        "elapsed_s": 0.17,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "stencil:d32s8",
+        "rc": 0,
+        "elapsed_s": 0.26,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "stencil:split",
+        "rc": 0,
+        "elapsed_s": 0.13,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "stencil:post",
+        "rc": 0,
+        "elapsed_s": 0.12,
+        "ok": true,
+        "note": ""
+      },
+      {
+        "name": "video:av1-1080p-8bit",
+        "rc": 0,
+        "elapsed_s": 0.82,
+        "ok": true,
+        "note": "frames=60/60 hw=True ref_match=True"
+      },
+      {
+        "name": "video:av1-4k-10bit",
+        "rc": 0,
+        "elapsed_s": 2.46,
+        "ok": true,
+        "note": "frames=15/15 hw=True ref_match=True"
+      }
+    ]
+  },
+  "extra": {
+    "p203_sync_recovery": {
+      "rc": 0,
+      "ok": true,
+      "metrics": {
+        "baseline_normal_ok": 36,
+        "baseline_normal_avg_us": 156,
+        "p1_bypass": 0,
+        "p1_bypass_ns": 0,
+        "cooldown_noncrit_throt": 400,
+        "cooldown_crit_bypass": 40,
+        "cooldown_crit_bypass_avg_us": 10,
+        "p2_normal_delta": 0,
+        "p2_normal_ns_delta": 0,
+        "recovery_normal_ok": 48,
+        "recovery_normal_avg_us": 15,
+        "recovery_bypass_avg_us": 0,
+        "recovery_noncrit_throt": 0,
+        "sync_failed": 0,
+        "px_err": 0,
+        "cb_err": 0
+      },
+      "stdout": "P203_RECOVERY_V2 baseline_normal_ok=36 baseline_normal_avg_us=156 p1_bypass=0 p1_bypass_ns=0 cooldown_noncrit_throt=400 cooldown_crit_bypass=40 cooldown_crit_bypass_avg_us=10 p2_normal_delta=0 p2_normal_ns_delta=0 recovery_normal_ok=48 recovery_normal_avg_us=15 recovery_bypass_avg_us=0 recovery_noncrit_throt=0 sync_failed=0 px_err=0 cb_err=0"
+    },
+    "p104_gen_workload_v3": {
+      "rc": 0,
+      "ok": true,
+      "boot_session": "830A1ED6-9A7C-41D9-BDC2-57C024ACB583",
+      "metrics": {
+        "boot_matched": 1.0,
+        "counters_valid": 1.0,
+        "bg_queues": 4.0,
+        "depth": 4.0,
+        "bg_draws": 2880.0,
+        "elapsed_ms": 2087.07,
+        "fg_frames": 381.0,
+        "cb_checked": 3261.0,
+        "cb_expected": 3261.0,
+        "cb_exact": 1.0,
+        "p50_ms": 3.952,
+        "p95_ms": 12.487,
+        "p99_ms": 16.492,
+        "max_ms": 30.02,
+        "reset_delta": 0.0,
+        "rec801_delta": 0.0,
+        "diag_delta": 0.0,
+        "wake_to_delta": 0.0,
+        "kernel_clean": 1.0,
+        "errors": 0.0
+      },
+      "stdout": "P104_GEN_V3 boot=830A1ED6-9A7C-41D9-BDC2-57C024ACB583 boot_matched=1 counters_valid=1 bg_queues=4 depth=4 bg_draws=2880 elapsed_ms=2087.07 fg_frames=381 cb_checked=3261 cb_expected=3261 cb_exact=1 p50_ms=3.952 p95_ms=12.487 p99_ms=16.492 max_ms=30.020 reset_delta=0 rec801_delta=0 diag_delta=0 wake_to_delta=0 kernel_clean=1 errors=0"
+    },
+    "all_passed": true
+  },
+  "manual": {
+    "sleep_wake": "PASS_USER_REPORTED",
+    "shutdown_cold_start": "PASS_USER_REPORTED",
+    "time_available": false
+  },
+  "automated_sleep": "UNVERIFIED_NO_SLEEP_IN_BOOT",
+  "automated_shutdown": "UNVERIFIED_REQUIRES_REBOOT_CYCLE",
+  "stage_A_source": {
+    "stage_A_source": "07-增量诊断/20261214-v9bb-重启后独立验收/evidence/post_reboot_v9bb.json",
+    "stage_A_sha256": "3549bb4830458e3f9b7fe992281436695809228ea546420636f391b3dbfd8811",
+    "stage_A_time": "2026-12-14T18:34:33.492653",
+    "stage_B_start": "2026-12-14T18:39:57.793846",
+    "stage_B_only": true
+  },
+  "original": {
+    "schema": "v9bb-strict-verdict-v2",
+    "evaluated_at": "2026-12-14T18:45:20.317668",
+    "boot_session": "830A1ED6-9A7C-41D9-BDC2-57C024ACB583",
+    "install_verdict": "PASS",
+    "native_functional_verdict": "PASS",
+    "extra_functional_verdict": "PASS",
+    "runtime_health_verdict": "PASS",
+    "cadence_hit_verdict": "FAIL",
+    "cadence_latency_verdict": "FAIL",
+    "heavy_rounds_passed": "0/3",
+    "power_sleep_shutdown_verdict": "UNVERIFIED",
+    "efi_verdict": "UNVERIFIED",
+    "latency_budget_ms": {
+      "host_lag_p50_max_ms": 32.0,
+      "host_lag_p99_max_ms": 45.0
+    },
+    "rcs_efficiency_metrics": {
+      "native-quiet-r1": {
+        "rcs_submits": 8278,
+        "ccs_submits": 25
+      },
+      "native-heavy-r1": {
+        "rcs_submits": 6049,
+        "ccs_submits": 13989
+      },
+      "native-heavy-r2": {
+        "rcs_submits": 7446,
+        "ccs_submits": 14984
+      },
+      "native-heavy-r3": {
+        "rcs_submits": 4352,
+        "ccs_submits": 17557
+      }
+    },
+    "round_reports": [
+      {
+        "tag": "native-quiet-r1",
+        "hit_valid_pct": 87.76,
+        "hit_expected_pct": 11.56,
+        "host_lag_p50_ms": 20.568,
+        "host_lag_p99_ms": 37.429,
+        "pregpu_p50_ms": 0.147,
+        "pregpu_p99_ms": 6.875,
+        "pregpu_max_ms": 16.171,
+        "hit_ok": false,
+        "latency_ok": true,
+        "issues": []
+      },
+      {
+        "tag": "native-heavy-r1",
+        "hit_valid_pct": 46.65,
+        "hit_expected_pct": 21.29,
+        "host_lag_p50_ms": 36.551,
+        "host_lag_p99_ms": 162.552,
+        "pregpu_p50_ms": 4.623,
+        "pregpu_p99_ms": 133.768,
+        "pregpu_max_ms": 912.607,
+        "hit_ok": false,
+        "latency_ok": false,
+        "issues": []
+      },
+      {
+        "tag": "native-heavy-r2",
+        "hit_valid_pct": 55.0,
+        "hit_expected_pct": 38.85,
+        "host_lag_p50_ms": 20.8,
+        "host_lag_p99_ms": 153.12,
+        "pregpu_p50_ms": 6.284,
+        "pregpu_p99_ms": 114.975,
+        "pregpu_max_ms": 342.704,
+        "hit_ok": false,
+        "latency_ok": false,
+        "issues": []
+      },
+      {
+        "tag": "native-heavy-r3",
+        "hit_valid_pct": 56.45,
+        "hit_expected_pct": 54.97,
+        "host_lag_p50_ms": 20.661,
+        "host_lag_p99_ms": 54.024,
+        "pregpu_p50_ms": 4.992,
+        "pregpu_p99_ms": 23.863,
+        "pregpu_max_ms": 48.514,
+        "hit_ok": false,
+        "latency_ok": false,
+        "issues": []
+      }
+    ],
+    "failure_reasons": [
+      "native-quiet-r1: hit_valid=87.76% hit_expected=11.56% (<95.0%)",
+      "native-heavy-r1: hit_valid=46.65% hit_expected=21.29% (<95.0%)",
+      "native-heavy-r1: latency host_lag P50=36.551ms / P99=162.552ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+      "native-heavy-r2: hit_valid=55.0% hit_expected=38.85% (<95.0%)",
+      "native-heavy-r2: latency host_lag P50=20.8ms / P99=153.12ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+      "native-heavy-r3: hit_valid=56.45% hit_expected=54.97% (<95.0%)",
+      "native-heavy-r3: latency host_lag P50=20.661ms / P99=54.024ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}"
+    ],
+    "overall_passed": false
+  },
+  "retest": {
+    "schema": "v9bb-strict-verdict-v2",
+    "evaluated_at": "2026-12-14T18:45:21.654519",
+    "boot_session": "830A1ED6-9A7C-41D9-BDC2-57C024ACB583",
+    "install_verdict": "PASS",
+    "native_functional_verdict": "PASS",
+    "extra_functional_verdict": "PASS",
+    "runtime_health_verdict": "PASS",
+    "cadence_hit_verdict": "FAIL",
+    "cadence_latency_verdict": "FAIL",
+    "heavy_rounds_passed": "0/3",
+    "power_sleep_shutdown_verdict": "UNVERIFIED",
+    "efi_verdict": "UNVERIFIED",
+    "latency_budget_ms": {
+      "host_lag_p50_max_ms": 32.0,
+      "host_lag_p99_max_ms": 45.0
+    },
+    "rcs_efficiency_metrics": {
+      "native-quiet-r1": {
+        "rcs_submits": 12793,
+        "ccs_submits": 0
+      },
+      "native-heavy-r1": {
+        "rcs_submits": 13746,
+        "ccs_submits": 12035
+      },
+      "native-heavy-r2": {
+        "rcs_submits": 12527,
+        "ccs_submits": 11681
+      },
+      "native-heavy-r3": {
+        "rcs_submits": 14684,
+        "ccs_submits": 12276
+      }
+    },
+    "round_reports": [
+      {
+        "tag": "native-quiet-r1",
+        "hit_valid_pct": 29.86,
+        "hit_expected_pct": 29.79,
+        "host_lag_p50_ms": 29.183,
+        "host_lag_p99_ms": 53.915,
+        "pregpu_p50_ms": 0.146,
+        "pregpu_p99_ms": 5.899,
+        "pregpu_max_ms": 7.637,
+        "hit_ok": false,
+        "latency_ok": false,
+        "issues": []
+      },
+      {
+        "tag": "native-heavy-r1",
+        "hit_valid_pct": 46.55,
+        "hit_expected_pct": 37.91,
+        "host_lag_p50_ms": 37.482,
+        "host_lag_p99_ms": 87.31,
+        "pregpu_p50_ms": 5.717,
+        "pregpu_p99_ms": 37.647,
+        "pregpu_max_ms": 45.547,
+        "hit_ok": false,
+        "latency_ok": false,
+        "issues": []
+      },
+      {
+        "tag": "native-heavy-r2",
+        "hit_valid_pct": 41.15,
+        "hit_expected_pct": 32.3,
+        "host_lag_p50_ms": 37.488,
+        "host_lag_p99_ms": 95.888,
+        "pregpu_p50_ms": 6.044,
+        "pregpu_p99_ms": 42.149,
+        "pregpu_max_ms": 66.314,
+        "hit_ok": false,
+        "latency_ok": false,
+        "issues": []
+      },
+      {
+        "tag": "native-heavy-r3",
+        "hit_valid_pct": 49.17,
+        "hit_expected_pct": 44.52,
+        "host_lag_p50_ms": 37.513,
+        "host_lag_p99_ms": 79.072,
+        "pregpu_p50_ms": 4.693,
+        "pregpu_p99_ms": 25.215,
+        "pregpu_max_ms": 49.854,
+        "hit_ok": false,
+        "latency_ok": false,
+        "issues": []
+      }
+    ],
+    "failure_reasons": [
+      "native-quiet-r1: hit_valid=29.86% hit_expected=29.79% (<95.0%)",
+      "native-quiet-r1: latency host_lag P50=29.183ms / P99=53.915ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+      "native-heavy-r1: hit_valid=46.55% hit_expected=37.91% (<95.0%)",
+      "native-heavy-r1: latency host_lag P50=37.482ms / P99=87.31ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+      "native-heavy-r2: hit_valid=41.15% hit_expected=32.3% (<95.0%)",
+      "native-heavy-r2: latency host_lag P50=37.488ms / P99=95.888ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+      "native-heavy-r3: hit_valid=49.17% hit_expected=44.52% (<95.0%)",
+      "native-heavy-r3: latency host_lag P50=37.513ms / P99=79.072ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}"
+    ],
+    "overall_passed": false
+  },
+  "notes": [
+    "Original CLI EFI verdict reflects an unmounted volume. See separate direct EFI check.",
+    "Prior stage A retained on the same boot. Only stage B was rerun.",
+    "Manual reports have no event timestamps."
+  ]
+}

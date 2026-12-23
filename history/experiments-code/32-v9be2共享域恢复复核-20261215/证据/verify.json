@@ -1,0 +1,14 @@
+{
+  "module_uuid": "74A3C655-6BF1-3492-9EAC-00EA7FBC4ADA",
+  "sha256": "8104f8d81a84e65cb8f426076623a5e8609cca702715530387ed969a8b8a2e0e",
+  "boot_session": "957D411E-154E-4F84-9E79-7916D65E6473",
+  "loaded_at_0810": "F38D7AF9-ACA9-3F70-8AF6-497AB42EAB39",
+  "candidate_installed": false,
+  "sign_verify": true,
+  "warning_counts": [
+    285,
+    285
+  ],
+  "warning_changes": {},
+  "source_count": 62
+}

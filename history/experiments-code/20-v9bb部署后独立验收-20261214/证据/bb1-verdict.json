@@ -1,0 +1,100 @@
+{
+  "schema": "v9bb-strict-verdict-v2",
+  "evaluated_at": "2026-12-14T18:45:20.317668",
+  "boot_session": "830A1ED6-9A7C-41D9-BDC2-57C024ACB583",
+  "install_verdict": "PASS",
+  "native_functional_verdict": "PASS",
+  "extra_functional_verdict": "PASS",
+  "runtime_health_verdict": "PASS",
+  "cadence_hit_verdict": "FAIL",
+  "cadence_latency_verdict": "FAIL",
+  "heavy_rounds_passed": "0/3",
+  "power_sleep_shutdown_verdict": "UNVERIFIED",
+  "efi_verdict": "UNVERIFIED",
+  "latency_budget_ms": {
+    "host_lag_p50_max_ms": 32.0,
+    "host_lag_p99_max_ms": 45.0
+  },
+  "rcs_efficiency_metrics": {
+    "native-quiet-r1": {
+      "rcs_submits": 8278,
+      "ccs_submits": 25
+    },
+    "native-heavy-r1": {
+      "rcs_submits": 6049,
+      "ccs_submits": 13989
+    },
+    "native-heavy-r2": {
+      "rcs_submits": 7446,
+      "ccs_submits": 14984
+    },
+    "native-heavy-r3": {
+      "rcs_submits": 4352,
+      "ccs_submits": 17557
+    }
+  },
+  "round_reports": [
+    {
+      "tag": "native-quiet-r1",
+      "hit_valid_pct": 87.76,
+      "hit_expected_pct": 11.56,
+      "host_lag_p50_ms": 20.568,
+      "host_lag_p99_ms": 37.429,
+      "pregpu_p50_ms": 0.147,
+      "pregpu_p99_ms": 6.875,
+      "pregpu_max_ms": 16.171,
+      "hit_ok": false,
+      "latency_ok": true,
+      "issues": []
+    },
+    {
+      "tag": "native-heavy-r1",
+      "hit_valid_pct": 46.65,
+      "hit_expected_pct": 21.29,
+      "host_lag_p50_ms": 36.551,
+      "host_lag_p99_ms": 162.552,
+      "pregpu_p50_ms": 4.623,
+      "pregpu_p99_ms": 133.768,
+      "pregpu_max_ms": 912.607,
+      "hit_ok": false,
+      "latency_ok": false,
+      "issues": []
+    },
+    {
+      "tag": "native-heavy-r2",
+      "hit_valid_pct": 55.0,
+      "hit_expected_pct": 38.85,
+      "host_lag_p50_ms": 20.8,
+      "host_lag_p99_ms": 153.12,
+      "pregpu_p50_ms": 6.284,
+      "pregpu_p99_ms": 114.975,
+      "pregpu_max_ms": 342.704,
+      "hit_ok": false,
+      "latency_ok": false,
+      "issues": []
+    },
+    {
+      "tag": "native-heavy-r3",
+      "hit_valid_pct": 56.45,
+      "hit_expected_pct": 54.97,
+      "host_lag_p50_ms": 20.661,
+      "host_lag_p99_ms": 54.024,
+      "pregpu_p50_ms": 4.992,
+      "pregpu_p99_ms": 23.863,
+      "pregpu_max_ms": 48.514,
+      "hit_ok": false,
+      "latency_ok": false,
+      "issues": []
+    }
+  ],
+  "failure_reasons": [
+    "native-quiet-r1: hit_valid=87.76% hit_expected=11.56% (<95.0%)",
+    "native-heavy-r1: hit_valid=46.65% hit_expected=21.29% (<95.0%)",
+    "native-heavy-r1: latency host_lag P50=36.551ms / P99=162.552ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+    "native-heavy-r2: hit_valid=55.0% hit_expected=38.85% (<95.0%)",
+    "native-heavy-r2: latency host_lag P50=20.8ms / P99=153.12ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}",
+    "native-heavy-r3: hit_valid=56.45% hit_expected=54.97% (<95.0%)",
+    "native-heavy-r3: latency host_lag P50=20.661ms / P99=54.024ms exceeds budget {'host_lag_p50_max_ms': 32.0, 'host_lag_p99_max_ms': 45.0}"
+  ],
+  "overall_passed": false
+}

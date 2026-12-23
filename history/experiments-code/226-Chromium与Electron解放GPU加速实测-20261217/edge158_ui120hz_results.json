@@ -1,0 +1,291 @@
+[
+  {
+    "mode_id": "U0_guard_restricted",
+    "desc": "v4.2同款限流(关GPU栅格/ZeroCopy/GMB+显存封顶)",
+    "flags": [
+      "--disable-gpu-rasterization",
+      "--disable-zero-copy",
+      "--disable-gpu-memory-buffer-compositor-resources",
+      "--force-gpu-mem-available-mb=256",
+      "--force-gpu-mem-discardable-limit-mb=64",
+      "--skia-resource-cache-limit-mb=64"
+    ],
+    "measure_sec": 18.38,
+    "page_report": {
+      "mode": "U0_guard_restricted",
+      "dpr": 2,
+      "viewport": [
+        1360,
+        670
+      ],
+      "frames": 1865,
+      "fps": 116.56468558785474,
+      "meanMs": 8.57892761394102,
+      "p50Ms": 8.399999999999636,
+      "p95Ms": 9.299999999999272,
+      "p99Ms": 17,
+      "maxMs": 17.600000000000364,
+      "gt12ms": 55,
+      "gt16ms": 29,
+      "gt25ms": 0
+    },
+    "power": {
+      "pkg_w": 31.58,
+      "ia_w": 22.3,
+      "gt_w": 8.1,
+      "temp_end_c": 82,
+      "temp_peak_c": 87,
+      "gt_floor_end_mhz": 1500
+    },
+    "cpu_mem": {
+      "ws_cpu_avg": 0.0,
+      "ws_cpu_max": 0.0,
+      "edge_total_cpu_avg": 145.0,
+      "gpu_cpu_avg": 76.7,
+      "rend_cpu_avg": 64.8,
+      "gpu_rss_mb_avg": 56.1,
+      "edge_total_rss_mb_avg": 787.0,
+      "gpu_vmmap": {
+        "ioaccel_virtual_mb": 35.9,
+        "ioaccel_resident_mb": 33.4,
+        "ioaccel_dirty_mb": 33.4,
+        "ioaccel_regions": 122,
+        "iosurface_virtual_mb": 58.3,
+        "iosurface_resident_mb": 16.5,
+        "iosurface_regions": 78
+      }
+    },
+    "ioaccel": {
+      "orphan_mb_start": 671.5,
+      "orphan_mb_peak": 673.8,
+      "orphan_mb_end": 674.6,
+      "orphan_mb_post_exit": 688.3,
+      "recovery_delta": 0
+    },
+    "kernel": {
+      "async_defers_per_sec": 1003.1,
+      "rcs_submits_delta": 12253,
+      "bcs_submits_delta": 13720,
+      "resets_delta": 0,
+      "wake_timeouts_delta": 0,
+      "fw_leakdrops_delta": 0,
+      "gpu_restarts_delta": 0
+    }
+  },
+  {
+    "mode_id": "U1_gpu_raster_only_capped",
+    "desc": "仅放开GPU栅格化(保留关ZeroCopy/GMB+显存封顶)",
+    "flags": [
+      "--enable-gpu-rasterization",
+      "--disable-zero-copy",
+      "--disable-gpu-memory-buffer-compositor-resources",
+      "--force-gpu-mem-available-mb=256",
+      "--force-gpu-mem-discardable-limit-mb=64",
+      "--skia-resource-cache-limit-mb=64"
+    ],
+    "measure_sec": 16.97,
+    "page_report": {
+      "mode": "U1_gpu_raster_only_capped",
+      "dpr": 2,
+      "viewport": [
+        1360,
+        670
+      ],
+      "frames": 1904,
+      "fps": 119.0007437546484,
+      "meanMs": 8.403308823529416,
+      "p50Ms": 8.300000000001091,
+      "p95Ms": 9.200000000000728,
+      "p99Ms": 9.5,
+      "maxMs": 17.399999999997817,
+      "gt12ms": 16,
+      "gt16ms": 5,
+      "gt25ms": 0
+    },
+    "power": {
+      "pkg_w": 32.08,
+      "ia_w": 21.67,
+      "gt_w": 9.2,
+      "temp_end_c": 86,
+      "temp_peak_c": 93,
+      "gt_floor_end_mhz": 1500
+    },
+    "cpu_mem": {
+      "ws_cpu_avg": 0.0,
+      "ws_cpu_max": 0.0,
+      "edge_total_cpu_avg": 119.5,
+      "gpu_cpu_avg": 69.1,
+      "rend_cpu_avg": 49.3,
+      "gpu_rss_mb_avg": 63.0,
+      "edge_total_rss_mb_avg": 773.9,
+      "gpu_vmmap": {
+        "ioaccel_virtual_mb": 25.1,
+        "ioaccel_resident_mb": 18.0,
+        "ioaccel_dirty_mb": 18.0,
+        "ioaccel_regions": 92,
+        "iosurface_virtual_mb": 56.6,
+        "iosurface_resident_mb": 0.0,
+        "iosurface_regions": 12
+      }
+    },
+    "ioaccel": {
+      "orphan_mb_start": 689.5,
+      "orphan_mb_peak": 690.6,
+      "orphan_mb_end": 690.6,
+      "orphan_mb_post_exit": 689.5,
+      "recovery_delta": 0
+    },
+    "kernel": {
+      "async_defers_per_sec": 664.8,
+      "rcs_submits_delta": 8801,
+      "bcs_submits_delta": 3887,
+      "resets_delta": 0,
+      "wake_timeouts_delta": 0,
+      "fw_leakdrops_delta": 0,
+      "gpu_restarts_delta": 0
+    }
+  },
+  {
+    "mode_id": "U2_full_gpu_capped",
+    "desc": "全放开GPU栅格+ZeroCopy+GMB(保留v4.2显存封顶)",
+    "flags": [
+      "--enable-gpu-rasterization",
+      "--enable-zero-copy",
+      "--enable-gpu-memory-buffer-compositor-resources",
+      "--force-gpu-mem-available-mb=256",
+      "--force-gpu-mem-discardable-limit-mb=64",
+      "--skia-resource-cache-limit-mb=64"
+    ],
+    "measure_sec": 17.94,
+    "page_report": {
+      "mode": "U2_full_gpu_capped",
+      "dpr": 2,
+      "viewport": [
+        1360,
+        670
+      ],
+      "frames": 1892,
+      "fps": 118.25295632390811,
+      "meanMs": 8.45644820295983,
+      "p50Ms": 8.300000000001091,
+      "p95Ms": 9.299999999999272,
+      "p99Ms": 16.40000000000009,
+      "maxMs": 17.30000000000109,
+      "gt12ms": 28,
+      "gt16ms": 9,
+      "gt25ms": 0
+    },
+    "power": {
+      "pkg_w": 30.19,
+      "ia_w": 19.93,
+      "gt_w": 9.06,
+      "temp_end_c": 89,
+      "temp_peak_c": 92,
+      "gt_floor_end_mhz": 1500
+    },
+    "cpu_mem": {
+      "ws_cpu_avg": 0.0,
+      "ws_cpu_max": 0.0,
+      "edge_total_cpu_avg": 121.7,
+      "gpu_cpu_avg": 69.2,
+      "rend_cpu_avg": 48.2,
+      "gpu_rss_mb_avg": 62.8,
+      "edge_total_rss_mb_avg": 766.9,
+      "gpu_vmmap": {
+        "ioaccel_virtual_mb": 27.1,
+        "ioaccel_resident_mb": 20.7,
+        "ioaccel_dirty_mb": 20.7,
+        "ioaccel_regions": 96,
+        "iosurface_virtual_mb": 121.6,
+        "iosurface_resident_mb": 0.2,
+        "iosurface_regions": 34
+      }
+    },
+    "ioaccel": {
+      "orphan_mb_start": 689.6,
+      "orphan_mb_peak": 691.4,
+      "orphan_mb_end": 695.6,
+      "orphan_mb_post_exit": 692.0,
+      "recovery_delta": 0
+    },
+    "kernel": {
+      "async_defers_per_sec": 619.4,
+      "rcs_submits_delta": 10096,
+      "bcs_submits_delta": 4639,
+      "resets_delta": 0,
+      "wake_timeouts_delta": 0,
+      "fw_leakdrops_delta": 0,
+      "gpu_restarts_delta": 0
+    }
+  },
+  {
+    "mode_id": "U3_full_gpu_uncapped",
+    "desc": "完全原生裸跑(全放开+无显存封顶)",
+    "flags": [
+      "--enable-gpu-rasterization",
+      "--enable-zero-copy",
+      "--enable-gpu-memory-buffer-compositor-resources"
+    ],
+    "measure_sec": 18.25,
+    "page_report": {
+      "mode": "U3_full_gpu_uncapped",
+      "dpr": 2,
+      "viewport": [
+        1360,
+        670
+      ],
+      "frames": 1902,
+      "fps": 118.8779719492987,
+      "meanMs": 8.411987381703472,
+      "p50Ms": 8.300000000001091,
+      "p95Ms": 9.200000000000273,
+      "p99Ms": 9.5,
+      "maxMs": 17.700000000000728,
+      "gt12ms": 18,
+      "gt16ms": 9,
+      "gt25ms": 0
+    },
+    "power": {
+      "pkg_w": 31.93,
+      "ia_w": 21.95,
+      "gt_w": 8.76,
+      "temp_end_c": 89,
+      "temp_peak_c": 92,
+      "gt_floor_end_mhz": 1500
+    },
+    "cpu_mem": {
+      "ws_cpu_avg": 0.0,
+      "ws_cpu_max": 0.0,
+      "edge_total_cpu_avg": 123.0,
+      "gpu_cpu_avg": 68.7,
+      "rend_cpu_avg": 49.4,
+      "gpu_rss_mb_avg": 62.6,
+      "edge_total_rss_mb_avg": 738.6,
+      "gpu_vmmap": {
+        "ioaccel_virtual_mb": 27.3,
+        "ioaccel_resident_mb": 20.7,
+        "ioaccel_dirty_mb": 20.7,
+        "ioaccel_regions": 98,
+        "iosurface_virtual_mb": 122.9,
+        "iosurface_resident_mb": 0.2,
+        "iosurface_regions": 35
+      }
+    },
+    "ioaccel": {
+      "orphan_mb_start": 693.0,
+      "orphan_mb_peak": 693.8,
+      "orphan_mb_end": 698.9,
+      "orphan_mb_post_exit": 695.1,
+      "recovery_delta": 0
+    },
+    "kernel": {
+      "async_defers_per_sec": 658.7,
+      "rcs_submits_delta": 9922,
+      "bcs_submits_delta": 4584,
+      "resets_delta": 0,
+      "wake_timeouts_delta": 0,
+      "fw_leakdrops_delta": 0,
+      "gpu_restarts_delta": 0
+    }
+  }
+]
