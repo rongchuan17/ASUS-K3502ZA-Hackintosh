@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-12-18T19:14:00+08:00",
+  "event": "S0ix sleep -> wake verification",
+  "hwp_syncs": 3,
+  "xePmOnWake_triggered": true,
+  "eet_off": 1,
+  "cst": 1,
+  "epp": 48,
+  "all_12_cores_req": {
+    "p_cores_0_to_3": "min=1 max=58 des=0 epp=48 pkg=0",
+    "e_cores_4_to_11": "min=1 max=33 des=0 epp=48 pkg=0"
+  },
+  "post_wake_12t_perf_mode": {
+    "sec1_P_GHz": [4.16, 4.17, 4.17, 4.17],
+    "sec1_E_GHz": [3.08, 3.08, 3.08, 3.08, 3.08, 3.08, 3.08, 3.08],
+    "peak_sum_Gcyc_s": 41.32,
+    "sustained_8s_sum_Gcyc_s": 40.45,
+    "vs_before_16_11": "+156.5% peak / +151.1% sustained",
+    "pkg_W_peak_to_8s": [47.9, 46.1, 45.3, 44.2, 43.7, 43.0, 42.4, 42.1],
+    "pkg_C": "88-92C"
+  },
+  "post_wake_gpu_health": {
+    "xe_rec_resets": 0,
+    "xe_gpu_reset_diag_count": 0,
+    "xe_wake_timeout_count": 0,
+    "rec_801_seen": 0,
+    "gt_cur_floor_mhz_idle": 450,
+    "gt_busy_pct_idle": 1
+  }
+}

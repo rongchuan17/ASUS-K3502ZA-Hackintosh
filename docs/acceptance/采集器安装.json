@@ -1,0 +1,12 @@
+{
+  "running": true,
+  "sha256": "829ee258ca1dc451105a007e8779c51d35053c7efe3e0cc3909d5cc8b95db465",
+  "new_capture": "20261211-011551-427904-startup",
+  "labels": {
+    "5071": "csb-entry-native-conversion",
+    "2087": "ring-tail",
+    "2086": "status-high-csb-pointer-ring-head",
+    "5070": "csb-entry-raw"
+  },
+  "reason": "startup"
+}

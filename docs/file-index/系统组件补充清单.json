@@ -1,0 +1,174 @@
+{
+  "items": [
+    {
+      "source": "/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/Info.plist",
+      "archive": "01-当前已验证基线/系统安装文件/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/Info.plist",
+      "kind": "file",
+      "size": 767,
+      "sha256": "c7c8ad8efcdbf5ffdd79b688073a0e582f46a8e55500ecabf6f35616827097eb",
+      "source_mtime": "2026-11-21T20:25:02.722601+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录",
+      "archive": "01-当前已验证基线/系统安装文件/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录",
+      "kind": "file",
+      "size": 71280,
+      "sha256": "1faa86126eb53e265f035e724e07f31b1d0ecac9bb76a956a6bcdcd1aed71078",
+      "source_mtime": "2026-11-21T20:25:02.720859+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/_CodeSignature/CodeResources",
+      "archive": "01-当前已验证基线/系统安装文件/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/_CodeSignature/CodeResources",
+      "kind": "file",
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+      "source_mtime": "2026-11-21T20:25:02.723990+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Library/Application Support/ASUSFingerprintLogin/config.plist",
+      "archive": "01-当前已验证基线/系统安装文件/Library/Application Support/ASUSFingerprintLogin/config.plist",
+      "kind": "file",
+      "size": 370,
+      "sha256": "0dea9e99f4371f6c7e69f9c8a373e17ca7ec1e995d481622a948acdd70528bc5",
+      "source_mtime": "2026-11-21T15:36:44.944225+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/usr/local/lib/pam/pam_ft9366.so",
+      "archive": "01-当前已验证基线/系统安装文件/usr/local/lib/pam/pam_ft9366.so",
+      "kind": "file",
+      "size": 73568,
+      "sha256": "b573f95e2eb9284c6676d04787c668bc25d8b84ae6bec188d32ffac2b1df062b",
+      "source_mtime": "2026-11-20T14:05:25.288875+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/etc/pam.d/sudo_local",
+      "archive": "01-当前已验证基线/系统安装文件/etc/pam.d/sudo_local",
+      "kind": "file",
+      "size": 120,
+      "sha256": "8671084c1267cb78e0d3ec11ae3da7dcd6306f2f2e40e0c5bfd01c78340b8aba",
+      "source_mtime": "2026-11-20T14:01:16.928318+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS电源键确认.app/Contents/Info.plist",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS电源键确认.app/Contents/Info.plist",
+      "kind": "file",
+      "size": 596,
+      "sha256": "de131b2669dc6230cd7bb553203aefe9c0842c1928f23d6ea2a273b64579b53f",
+      "source_mtime": "2026-10-29T18:40:38.285499+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS电源键确认.app/Contents/MacOS/PowerDialog",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS电源键确认.app/Contents/MacOS/PowerDialog",
+      "kind": "file",
+      "size": 43040,
+      "sha256": "2ffce14fed98883cfa8ce35a2c6003b6a20f232cbe569ba77ddb21992d36ae81",
+      "source_mtime": "2026-10-29T18:40:39.883606+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS电源键确认.app/Contents/_CodeSignature/CodeResources",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS电源键确认.app/Contents/_CodeSignature/CodeResources",
+      "kind": "file",
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+      "source_mtime": "2026-10-29T18:40:39.880042+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS电源键诊断.app/Contents/Info.plist",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS电源键诊断.app/Contents/Info.plist",
+      "kind": "file",
+      "size": 789,
+      "sha256": "2839dd86f3b61b604f5cfbc132dcb268a070c16943bade42f21099924e1c0e1f",
+      "source_mtime": "2026-10-29T18:30:43.314988+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS电源键诊断.app/Contents/MacOS/PowerButtonObserver",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS电源键诊断.app/Contents/MacOS/PowerButtonObserver",
+      "kind": "file",
+      "size": 48656,
+      "sha256": "20bb42ebeb22d23da3a8592d5f7333d4e988a8474a5eaedf64660e172b6d345b",
+      "source_mtime": "2026-10-29T18:36:42.004931+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS电源键诊断.app/Contents/_CodeSignature/CodeResources",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS电源键诊断.app/Contents/_CodeSignature/CodeResources",
+      "kind": "file",
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+      "source_mtime": "2026-10-29T18:36:42.004097+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS指纹解锁.app/Contents/Info.plist",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS指纹解锁.app/Contents/Info.plist",
+      "kind": "file",
+      "size": 895,
+      "sha256": "9cef99876afcf855e0cce43f88e010ac793a3cd42c66f013474b47171a409576",
+      "source_mtime": "2026-11-20T14:01:16.674239+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS指纹解锁.app/Contents/MacOS/ASUS指纹解锁",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS指纹解锁.app/Contents/MacOS/ASUS指纹解锁",
+      "kind": "file",
+      "size": 112912,
+      "sha256": "e51d2cde0f34d7c6ac7756470319eddaf71a5b8162c539ceac790157565f7f3f",
+      "source_mtime": "2026-11-20T14:01:16.673808+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS指纹解锁.app/Contents/_CodeSignature/CodeResources",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS指纹解锁.app/Contents/_CodeSignature/CodeResources",
+      "kind": "file",
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+      "source_mtime": "2026-11-20T14:01:16.672984+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS键盘背光.app/Contents/Info.plist",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS键盘背光.app/Contents/Info.plist",
+      "kind": "file",
+      "size": 899,
+      "sha256": "35445701e29aae2f2018c68ad53ea38e1191910aa5d528eaa1dbc596e7c8974b",
+      "source_mtime": "2026-11-21T13:50:27.206527+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS键盘背光.app/Contents/MacOS/ASUS键盘背光",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS键盘背光.app/Contents/MacOS/ASUS键盘背光",
+      "kind": "file",
+      "size": 66368,
+      "sha256": "f29248dadd788687fb50b55a60663fcc8d65e83ee5cf293252e98376f54ab297",
+      "source_mtime": "2026-11-21T13:50:29.650256+08:00",
+      "method": "apfs-clone"
+    },
+    {
+      "source": "/Users/a123456/Applications/ASUS键盘背光.app/Contents/_CodeSignature/CodeResources",
+      "archive": "01-当前已验证基线/系统安装文件/Users/a123456/Applications/ASUS键盘背光.app/Contents/_CodeSignature/CodeResources",
+      "kind": "file",
+      "size": 2200,
+      "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+      "source_mtime": "2026-11-21T13:50:29.644453+08:00",
+      "method": "apfs-clone"
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "files": 18,
+    "bytes": 431260,
+    "clones": 18,
+    "copies": 0,
+    "symlinks": 0
+  }
+}

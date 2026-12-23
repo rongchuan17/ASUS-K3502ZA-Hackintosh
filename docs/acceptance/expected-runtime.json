@@ -1,0 +1,19 @@
+{
+  "libraries": {
+    "libv9mtlinitfix.dylib": {
+      "version": "4.7-exfix-queue1",
+      "sha256": "a1820c2941b9621ddaf43a6ace2e8e4f5cd6c29b0d5b6c6e4c73eadc803591c5"
+    },
+    "libv9hdr10sync.dylib": {
+      "version": "4.4-exfix",
+      "sha256": "f8a3de647166cfd9925c7a712891e515cf7f9e272157c578224784a230c723bb"
+    }
+  },
+  "kernel": {
+    "name": "v9af-gdrst-wa-ccs-complete",
+    "uuid": "F0238EA4-7001-3CFE-9E58-35F6BE0A0D5F",
+    "sha256": "3f9c8deecbfe1abe7152d157c4bfb7cb970201eb53ac7c327867cd2b21f5bbd3",
+    "activation": "user normal reboot; no automatic reboot",
+    "acceptance": "v9ae + GDRST v9p/CCS WA restore + CCS0 0x1a050/xeEngIdle/xeEngineBase + IRQ-safe thread_call prealloc"
+  }
+}

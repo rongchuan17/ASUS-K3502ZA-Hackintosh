@@ -1,0 +1,49 @@
++-o S0ixStandby  <class S0ixStandby, id 0x1000003b5, registered, matched, active, busy 0 (0 ms), retain 5>
+    {
+      "DSM enabled" = Yes
+      "DSM function filter" = "0xffffffff"
+      "IOMatchedAtBoot" = Yes
+      "EC wake" = "armed during Deep Idle (-s0ixecwake): EC GPE 0x6e (K3502ZA-20261122-builtin-v1), enable at I/O 0x187d bit 6"
+      "Recent log" = ("0.714 LPIT residency counter at 0xfe00193c, 32-bit, 8197 Hz, now 0","0.714 MSR 0xE2 0x74008008: limit C10, CFG lock on, pkg demotion off/undemote on","0.714 EC wake armed during Deep Idle (-s0ixecwake): EC GPE 0x6e (K3502ZA-20261122-builtin-v1), enable at I/O 0x187d bit 6","0.714 started on PEPD (Intel 0x7f, Microsoft 0x0, AMD 0x0, dsm on)","10.715 GPU 00:02.0 8086:9a49, no reset (tested on Tiger Lake only; -s0ixgpureset enables it)","30.715 battery full state: stuck: on AC, not charging, 2980/2996, FullyCharged No: macOS dark-wakes every few minutes (see docs/BATTER")
+      "LPIT status" = "ok"
+      "DSM AMD mask" = 0
+      "AC RTC wake block" = "off (boot-arg -s0ixacnortc)"
+      "IONameMatched" = "PNP0D80"
+      "CPU model" = 154
+      "Battery full state" = "stuck: on AC, not charging, 2979/2996, FullyCharged No: macOS dark-wakes every few minutes (see docs/BATTERY-FULL.md)"
+      "DSM Intel mask" = 127
+      "LPIT source" = "getACPITableData"
+      "SLP_S0 blocker report" = "unavailable"
+      "Residency counter address" = "0xfe00193c"
+      "DSM Microsoft mask" = 0
+      "EC GPE now" = "enabled"
+      "IOPlatformActiveAction" = 32768
+      "K3502ZA Built-in defaults" = "K3502ZA-20261122-builtin-v1"
+      "Fixed power button wake" = "ready: PM1_EN 0x1802 bit 8, Deep Idle only"
+      "Residency counter frequency" = 8197
+      "IOPlatformSleepAction" = 32768
+      "Display DMC firmware" = "loaded: program 0x0b004040, ssp base 0x00086fc0, htp 0x01240108"
+      "C-state meter" = Yes
+      "Residency counter at start" = 0
+      "Sleep count" = 0
+      "S0ixPlatforms" = {"cpu-8c"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Non-blocking IPs"=("ISH"),"Name"="Tiger Lake-LP","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108}}
+      "IOPlatformQuiesceAction" = 32768
+      "PKG_CST_CONFIG_CONTROL" = "0x74008008: limit C10, CFG lock on, pkg demotion off/undemote on"
+      "CFBundleIdentifier" = "com.labrouss.S0ixStandby"
+      "Awake power button shutdown requests" = 0
+      "IOProviderClass" = "IOACPIPlatformDevice"
+      "IONameMatch" = ("PNP0D80")
+      "Awake power button sleep requests" = 0
+      "IOClass" = "S0ixStandby"
+      "CFBundleIdentifierKernel" = "com.labrouss.S0ixStandby"
+      "D3 unbound devices" = No
+      "IOPlatformWakeAction" = 32768
+      "GPU" = "00:02.0 8086:9a49, no reset (tested on Tiger Lake only; -s0ixgpureset enables it)"
+      "IOGeneralInterest" = "IOCommand is not serializable"
+      "IOMatchCategory" = "IODefaultMatchCategory"
+      "Display power now" = "DC_STATE_EN 0x00000000 (DC5/DC6 off), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00000401, CTL2 0x00000c03, SOUTH_CHICKEN1 0x00000901"
+      "IOProbeScore" = 1000
+      "Awake power button sleep" = "armed: release after 500 ms, shutdown after 2000 ms"
+    }
+    
+

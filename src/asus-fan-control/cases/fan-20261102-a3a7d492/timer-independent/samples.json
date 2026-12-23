@@ -1,0 +1,858 @@
+[
+  {
+    "elapsed": 0.04588272700000001,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 929662697760,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 0.395700832,
+    "command": [
+      "boost",
+      "30"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 1.41400622,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 2.436994982,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 3.451284218,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 4.47482839,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 5.489258055,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 6.505829921,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 7.540053032,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 8.573010308999999,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 9.592018705,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 10.625941093,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 11.638475011999999,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 12.674342789999999,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 13.691617099999998,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 14.712810249999999,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 15.743575493,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 16.776712989,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 17.791914239,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 18.818994075000003,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 19.862157105,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 20.873707664,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 21.896590935000003,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 22.914181652,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 23.955406743,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 24.975799627,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 25.998826361000003,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 27.022262264000002,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 28.058780613,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 29.079509191,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 30.110269783,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 62,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 930006842896,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 31.137367446000003,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 58,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 960140703641,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  },
+  {
+    "elapsed": 31.158963199000002,
+    "command": [
+      "snapshot"
+    ],
+    "exit": 0,
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 58,
+      "FanTelemetryStatus": "RPM unavailable: firmware value is not validated",
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 960140703641,
+      "Stopping": false,
+      "UnvalidatedFirmwareFanValue": 14
+    }
+  }
+]

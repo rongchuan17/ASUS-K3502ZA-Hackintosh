@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "5B165643-5842-329C-A0A6-E418FDFCC346",
+  "sha256": "bab08be28788937a449c5968d1a2ca5ca08fddb11f8af665b54ee135b1b24eb8",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-lane-equalization/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-lane-equalization/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "a7fcd94ae6c397b0055fe2446c099f4db895359669924fc3473513ec47d8c261",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

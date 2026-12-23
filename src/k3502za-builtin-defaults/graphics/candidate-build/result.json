@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "7E7EC997-D9C6-314A-8CFB-C2125473F802",
+  "sha256": "3341ebf08063c37f641d4841b2a8cf24eb16a828242cc5342398718e1609fe39",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/k3502za-builtin-defaults-20261122/graphics/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/k3502za-builtin-defaults-20261122/graphics/source",
+  "source_files": 41,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "a725e5d436ac47ab463f59a87d78b1e25572ede0e15c7b9e4d5cea782757d424",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

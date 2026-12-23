@@ -1,0 +1,22 @@
+{
+  "mode": "candidate",
+  "module_uuid": "0476EF63-14A2-392C-8A61-CB7290A45671",
+  "sha256": "fa2ad7e82a9495112f047b661749292c28cec47040b0079b160d79fbf91ed206",
+  "info_plist_sha256": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2",
+  "code_resources_sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/255-v31KpiFix\u4e09\u6b21\u5ba1\u8ba1\u5168\u9762\u4fee\u590d\u4e0e\u90e8\u7f72-20261222/kernel/candidate-build/NootedGreenK3502ZAV32AuditFix.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u5b8c\u6574\u57fa\u7ebf\u4e0e\u8bb0\u5f55-20261122/255-v31KpiFix\u4e09\u6b21\u5ba1\u8ba1\u5168\u9762\u4fee\u590d\u4e0e\u90e8\u7f72-20261222/kernel/source",
+  "source_files": 76,
+  "warning_count": 236,
+  "undef_count": 412,
+  "v30_undef_count": 411,
+  "added_undef_vs_v30": [
+    "_IOLockFree"
+  ],
+  "removed_undef_vs_v30": [],
+  "kpi_gate_passed": true,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "c1efb5aa5d510217a2e162fb2b2fc7eaed23de537da379af6c80a394389e2709",
+  "installed": false,
+  "power_actions": []
+}

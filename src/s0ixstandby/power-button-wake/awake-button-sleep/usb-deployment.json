@@ -1,0 +1,15 @@
+{
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "device": "disk2s4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "adee037e2c592193bef0f64413edf0d8580a1988137e194fbfe83fd12f35cb7c",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-awake-button-sleep-20261114-151533",
+  "backup_sha256": "2315c8a7136f304c48995008a6013b946c8429e26c65d6232acb3e824b010dc6",
+  "kext": "/Volumes/OC/EFI/OC/Kexts/S0ixStandbyAwakeButtonSleep.kext",
+  "kext_file_sha256": {
+    "Contents/Info.plist": "23fcd6f0a5af97aa58e51798e34ea179540443d4319c54e0989f3762d4a7a0f4",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+    "Contents/MacOS/S0ixStandby": "61026d213a85e080e8d5798c9e706d8d8469c11fab36ca420c6a4f31bda4ac33"
+  },
+  "kext_uuid": "C8CA560D-2731-3074-8AFE-5C6C518A6C3C"
+}

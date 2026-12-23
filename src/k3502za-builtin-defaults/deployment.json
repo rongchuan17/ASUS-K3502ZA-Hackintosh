@@ -1,0 +1,30 @@
+{
+  "action": "apply",
+  "config_sha256": "fc818b00565d4c0a86c48c6fde63b3a1b494a637e8310b702ce099f49de54b11",
+  "verified_efi_files": 426,
+  "new_bundles": {
+    "graphics": "NootedGreenK3502ZABuiltInDefaults.kext",
+    "s0ix": "S0ixStandbyK3502ZABuiltInDefaults.kext"
+  },
+  "boot_args": "-vi2c-force-polling ctrsmt=full -allow3d -disablegfxfirmware amfi_get_out_of_my_way=1 alcid=28 -tgldmic -btleadv -itlawdlcoexprobe -itlawdliface -itlawdlnativeup -itlawdlcoexrx -itlawdlcoextx -itlawdlcoexmulti -itlawdlcoexdata -itlawdlmitx -itlawdlelicit -itlawdlcaps -itlawdlsvcmerge -itlawdlawsync -itlawdlcoexbatx -itlawdlcoexpeerpause",
+  "boot_arg_count": 22,
+  "boot_arg_bytes": 338,
+  "migrated_count": 35,
+  "original_bundles_retained": true,
+  "on_efi_backup": "/private/tmp/k3502za-bootargs-efi/EFI/OC/config.plist.bak-before-builtin-defaults-20261122",
+  "time": "2026-11-22T00:52:39.378690+08:00",
+  "partition_uuid": "9C84351A-3C37-40DE-897C-8AA97861A58B",
+  "nvram_written": false,
+  "reboot_performed": false,
+  "real_boot_and_sleep_validation": "passed — user reported 均正常 on 2026-11-22",
+  "efi_unmounted_after_verified_write": true,
+  "user_acceptance": {
+    "date": "2026-11-22",
+    "timezone": "Asia/Shanghai",
+    "user_report": "均正常",
+    "result": "passed",
+    "scope": "User confirms normal display, brightness, audio, lid and power-button sleep/wake following requested reboot validation.",
+    "evidence_type": "user-reported; no additional instrumented capture",
+    "baseline_status": "validated daily-use EFI with built-in graphics and S0ix defaults"
+  }
+}

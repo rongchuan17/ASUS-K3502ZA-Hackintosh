@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "553C0265-71B8-33F2-9172-1007F213B5B1",
+  "sha256": "b52f468067f04937ef0c573a84ac5ed1f5cc5dd42d036a1f70a585c1c1ead7cc",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-training-trace/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-training-trace/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "7e3998caf8d0afc9ed519311bc681c3102aeaef022058bbda7d7711877580275",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

@@ -1,0 +1,15 @@
+{
+  "device": "disk2s4",
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "18322127615a2470e543f7fc5c94f45f84471da6658c6c6f2ddccbaaab974ca0",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-hda-wake-timeout-20261114",
+  "backup_sha256": "4f8fdc69017ce7aeb7a1660b18d04d7d4d3187c99ac5126ca7619db5ac6186d1",
+  "kext": "/Volumes/OC/EFI/OC/Kexts/NootedGreenEDPWakePlaneHoldHDAWake.kext",
+  "kext_uuid": "7092477A-4443-3170-8357-A2172BFB5C24",
+  "kext_manifest": {
+    "Contents/Info.plist": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+    "Contents/MacOS/NootedGreen": "e5cf007c3346f7877bd703754fd95bc9256edde56f3f3513c75b1defcbb83a65"
+  }
+}

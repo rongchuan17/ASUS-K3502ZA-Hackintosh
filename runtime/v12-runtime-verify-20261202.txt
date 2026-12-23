@@ -1,0 +1,25 @@
+ASUS-K3502ZA-20261202-v12 Runtime Verification Snapshot
+Captured: 2026-12-02T21:15:00+08:00 (Asia/Shanghai)
+Uptime: 21:15  up 57 mins, 2 users
+
+boot-args:
+  ctrsmt=full -allow3d -disablegfxfirmware alcid=28 -tgldmic -btleadv ps2kbdonly=1 -s0ixacnortc gfxrst=1 ngreenV130=1 -ngreenpm -disablegfxpreemption -ngreenasyncidle keepsyms=1 -ngreengva -ngreenasuspanel -btleadvnodupfilter -itlwmwpa3 -ngreenasusd13tc
+
+IntelAccelerator:
+  recoveryCount = 0 (0 new .gpuRestart since 20:11 after v12 fix deployed; Edge 158 + Antigravity both running full Metal 2 HW acceleration cleanly)
+
+libv9mtlinitfix.dylib v2 auto-load verification (zero DYLD_INSERT_LIBRARIES):
+  - Normal Metal process: [v9mtlinitfix v1] installed hooks; device=Intel(R) TGL Unknown q1=VALID q2=VALID; bad_b138=0, bad_2084=0
+  - OnDeviceModelService process: [v9mtlinitfix v2] OnDeviceModelService GPU shield ACTIVE (newCommandQueue -> nil); q1=NIL q2=NIL (exit=0)
+
+Microsoft Edge 158 (158.0.4370.45) full HW acceleration verification:
+  - Skia Graphite (GraphiteDawnMetal) + ANGLE_METAL WebGL 2.0 (60/60, err=0)
+  - Video Decode: H.264 / HEVC 8&10-bit / AV1 4K 8&10-bit all powerEfficient=true (VideoToolbox HW)
+  - Video Encode: WebCodecs 1080p H.264 15/15 err=null (libv9h264enc VCS0 VDEnc)
+  - macOS policy (com.microsoft.Edge): GenAILocalFoundationalModelSettings=1, BuiltInAIAPIsEnabled=0
+  - Local State optimization_guide.on_device.performance_class_version = "158.0.4370.45" (performance_class=2)
+
+Antigravity GPU Guard v4.1 exclusions (exclude.txt):
+  - com.microsoft.edgemac
+  - com.google.antigravity (trial unlock; GPU helper PID 1811 confirmed running without --disable-skia-graphite)
+  - Remaining guarded apps (7): balenaEtcher, ChatGPT, Claude, DeepSeek Harness, OpenCode, Quark, Termius

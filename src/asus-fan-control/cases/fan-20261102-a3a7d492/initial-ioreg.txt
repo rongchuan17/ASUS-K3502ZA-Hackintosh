@@ -1,0 +1,16 @@
++-o AsusK35FanControl  <class AsusK35FanControl, id 0x1000003be, registered, matched, active, busy 0 (0 ms), retain 5>
+    {
+      "IOProbeScore" = 500
+      "CFBundleIdentifier" = "org.local.asus.K35FanControl"
+      "IOMatchCategory" = "AsusK35FanControl"
+      "IOClass" = "AsusK35FanControl"
+      "IOPropertyMatch" = {"_UID"="ATK"}
+      "IOProviderClass" = "IOACPIPlatformDevice"
+      "CFBundleIdentifierKernel" = "org.local.asus.K35FanControl"
+      "IONameMatch" = "PNP0C14"
+      "IOMatchedAtBoot" = Yes
+      "IONameMatched" = "PNP0C14"
+      "State" = {"RestoreRetries"=0,"LastResult"="no-lease","SampleAwakeNanoseconds"=336501164833,"ECReportedCPUTemperatureC"=58,"Build"="k35fan-v1-factory-lease","RemainingAwakeSeconds"=0,"ProfileValid"=Yes,"LeaseActive"=No,"RawProfileStatus"=196608,"CPUFanRPM"=14,"FirmwareMatched"=Yes,"LastACPIResult"=0,"RecoveryRequired"=No,"Stopping"=No,"CurrentMode"=0}
+    }
+    
+

@@ -1,0 +1,14 @@
+{
+  "device": "disk3s4",
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "e50e6bf1ed2e5c875da99efc8dee07fed21d558ab60e8552906374bc1a387939",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-xhci-wake-map-20261116",
+  "backup_sha256": "9ef5421a7211c16d1370516119efbfd7f696700190d31175efdec4a9a324929a",
+  "kext": "UTBK3502ZAXHCI.kext",
+  "kext_plist_sha256": "c4857563900ef2211feb7918095dd2d273050d7c3b54ea96be4ca1c6a52f6ef2",
+  "omitted_ports": [
+    "0x0e",
+    "0x0f"
+  ]
+}

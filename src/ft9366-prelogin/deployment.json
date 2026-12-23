@@ -1,0 +1,154 @@
+{
+  "installed_at": "2026-11-21T15:46:46.179167+08:00",
+  "account": "a123456",
+  "uid": 501,
+  "version": "1.0.6-ui-confirm",
+  "files": {
+    "/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-service": "765acbf70b99d9bcb7f73cff42c5ce42cd3b2e63e05291ed84d9f3e6ed30d3f0",
+    "/Library/LaunchDaemons/org.local.asus.ft9366-prelogin-service.plist": "682d8f05c6a83ebf26516ef5ddf44e665482b089420bdede3fd3e12d5f9a8dce",
+    "/Library/LaunchAgents/org.local.asus.ft9366-prelogin-agent.plist": "eb080372dd274c2ab3c3db8f600b74763d64c2594392efddebfc042ce7dff0b9",
+    "/Library/Application Support/ASUSFingerprintLogin/config.plist": "0dea9e99f4371f6c7e69f9c8a373e17ca7ec1e995d481622a948acdd70528bc5",
+    "/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录": "1faa86126eb53e265f035e724e07f31b1d0ecac9bb76a956a6bcdcd1aed71078",
+    "/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-launcher": "080200cebb8c7862509fed8a8bf26e7a74976e3b2bf459113baf1c74d8e8e326"
+  },
+  "previous_components_present": false,
+  "credentials_configured": true,
+  "accessibility_verified": true,
+  "prelogin_test": "PASS: real LoginWindow correct-finger login, unregistered-finger rejection, manual password login, and original lock-screen fingerprint unlock.",
+  "unchanged": [
+    "EFI",
+    "system.login.console",
+    "original user lock-screen helper",
+    "PAM sudo configuration"
+  ],
+  "protected_fingers": 2,
+  "accessibility_checks": {},
+  "integration_checks": [
+    "signed-in user credential request denied",
+    "oversized request rejected; service remained available",
+    "1.0.1 launcher exits without graphics on active-user session; unchanged root GUI identity remains AX-authorized and broker configured"
+  ],
+  "verified_at": "2026-11-21T15:51:02.601854+08:00",
+  "launcher_fix_at": "2026-11-21T16:03:24.218126+08:00",
+  "startup_fix": "Wait for console loginwindow and CGSession readiness before exec of unchanged trusted GUI agent.",
+  "launcher_fix_checks": {
+    "launcher": "prelogin launcher 1.0.1 started; uid=0\nprelogin launcher exiting: user session active",
+    "permission": "accessibility=yes uid=0 daemon=yes account=a123456 credential=yes protected_fingers=2 loginwindow=no"
+  },
+  "updated_at": "2026-11-21T20:25:03.136079+08:00",
+  "credential_readability_verified": true,
+  "unified_login_state": "No named console user is accepted only with root-owned /dev/console and a live root system loginwindow; normal users, root login and missing state rejected.",
+  "v102_checks": {
+    "launcher": "prelogin launcher 1.0.2 started; uid=0\nprelogin launcher exiting: user session active",
+    "agent": "loginwindow agent 1.0.2 started without AppKit initialization; accessibility=yes prelogin=no\nuser session active; prelogin agent exiting",
+    "status": "accessibility=yes uid=0 daemon=yes account=a123456 credential=yes protected_fingers=2 loginwindow=no readable=yes keychain_status=0"
+  },
+  "credential_service": "org.local.asus.ft9366-prelogin.v2",
+  "legacy_credential": "Original v1 encrypted item retained for rollback; unused by new service.",
+  "final_verified_at": "2026-11-21T16:33:18.785827+08:00",
+  "accessibility_refresh": "User explicitly authorized temporary off/on. Toggle alone retained stale code requirement; scoped Apple tccutil reset and re-adding installed app restored root trust.",
+  "regression_checks": [
+    "observed NULL console user / UID -1 with root console and root loginwindow accepted",
+    "normal user, root login, missing console, missing root loginwindow and contradictory user state rejected",
+    "root launcher and headless worker exited correctly with signed-in user",
+    "signed-in user credential request denied",
+    "root AX=yes and v2 keychain readable=yes; two protected fingerprints",
+    "compiled with Werror and code signatures verified"
+  ],
+  "entry_fix_at": "2026-11-21T17:13:54.075250+08:00",
+  "launch_identity_fix": "Launchd starts the already-authorized app --prelogin directly; no intermediate executable and no prelogin AppKit initialization.",
+  "tcc_evidence": "v102-prelogin-tcc.log: AUTHREQ_SUBJECT was /Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-launcher despite accessing app identity.",
+  "previous_ax_checks_scope": "Direct root diagnostics passed; previous wrapped LoginWindow entry failed. Historical permission checks alone were not a complete prelogin test.",
+  "direct_entry_checks": {
+    "installed-entry": "loginwindow agent 1.0.6-ui-confirm started without AppKit initialization; accessibility=yes prelogin=no\nuser session active; prelogin agent exiting",
+    "status": "accessibility=yes uid=0 daemon=yes account=a123456 credential=yes protected_fingers=2 loginwindow=no readable=yes keychain_status=0"
+  },
+  "validation_scope": "Logout LoginWindow fingerprint login, unregistered-finger rejection, manual password, and original lock-screen fingerprint unlock passed. User confirmed successful reboot retest with the same client; the earlier post-reboot nonmatch is retained separately.",
+  "direct_entry_verified_at": "2026-11-21T17:15:51.187043+08:00",
+  "ui_fix": "Require the frontmost Apple-signed SecurityAgent login window, target FocusedUser, and the same locally focused UserPasswordTextField before writing and invoking its AXConfirm action.",
+  "ui_regression_checks": [
+    "client-only x86_64 build with Werror and verified app signature",
+    "system paths and UID fixture checks",
+    "observed SecurityAgent login layout accepted",
+    "cross-window, background, wrong local focus, and non-secure field rejected",
+    "client imports no keyboard event-posting API"
+  ],
+  "biometric_match_in_loginwindow_verified": true,
+  "credential_delivery_to_agent_verified": true,
+  "ui_actual_login_verified": true,
+  "ui_final_checked_at": "2026-11-21T17:43:19.029325+08:00",
+  "ui_permission_refresh": "Only this updated app was reset/re-added under the existing explicit user authorization; user completed native Settings verification; same root entry returned accessibility=yes.",
+  "latest_actual_login_test": {
+    "result": "passed",
+    "client_version": "1.0.6-ui-confirm",
+    "session": "LoginWindow after logging out",
+    "confirmed_by_user": "Right index finger entered the desktop.",
+    "wrong_finger_matched": false,
+    "correct_finger_matched": true,
+    "secure_password_write_status": 0,
+    "ax_confirm_status": 0,
+    "evidence": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121/login-ui-confirm-20261121.log",
+    "manual_password_regression": "passed; user confirmed password-only desktop login after logout",
+    "original_lock_screen_regression": "passed; user confirmed biometric unlock after restoring original app Accessibility",
+    "original_lock_screen_match_time": "2026-11-21T20:34:38+08:00",
+    "sudo_pam_configuration": "existing module and sudo_local entry verified"
+  },
+  "handoff": {
+    "captured_at": "2026-11-21T19:51:50.202451+08:00",
+    "document": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/reference/FT9366指纹登录-详细交接记录-20261121.md",
+    "prompt": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/reference/FT9366指纹登录-接手AI提示词-20261121.txt",
+    "runtime_changed_by_handoff": false,
+    "further_focus_fix_implemented": false,
+    "source_mirror_verified": true
+  },
+  "ui_diagnostics": {
+    "first_form_rejection": "login_action_unrecognized",
+    "global_focus_status": -25204,
+    "app_focus_is_password": true,
+    "password_settable": true,
+    "observed_action": "AXConfirm",
+    "evidence": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121/login-ui-diagnostics-20261121.log"
+  },
+  "previous_client_backup": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121/build/backup-1.0.5-ui-diagnostics/ASUS指纹登录.app",
+  "last_failed_login_test": {
+    "result": "failed",
+    "client_version": "1.0.4-ui-host",
+    "fingerprint_matched": true,
+    "credential_delivered": true,
+    "actual_client_accessibility": "yes",
+    "observed_security_agent_pids": [
+      423,
+      442
+    ],
+    "security_agent_nodes": 15,
+    "root_loginwindow_nodes": 1,
+    "global_focus_status": -25204,
+    "global_focus_pid": 0,
+    "first_rejection_gate": "not determined; counts/roles/login action not logged",
+    "password_submission": false,
+    "evidence_directory": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121/handoff-20261121"
+  },
+  "ui_actual_login_verified_at": "2026-11-21T20:30:39.372276+08:00",
+  "regression_verified_at": "2026-11-21T20:37:10.427086+08:00",
+  "latest_reboot_login_test": {
+    "result": "passed",
+    "client_version": "1.0.6-ui-confirm",
+    "verified_by": "user reported successful reboot retest",
+    "attempt_number": null,
+    "logged_match_status_reviewed": false,
+    "recorded_at": "2026-11-22T00:25:19.880914+08:00"
+  },
+  "previous_failed_reboot_login_test": {
+    "result": "failed",
+    "booted_at": "2026-11-21T20:38:38+08:00",
+    "client_version": "1.0.6-ui-confirm",
+    "accessibility": true,
+    "loginwindow_agent_pid": 286,
+    "sensor_opened": true,
+    "finger": "right index, confirmed by user",
+    "captured_touches": 1,
+    "matched": false,
+    "ui_submission_reached": false,
+    "evidence": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121/login-ui-reboot-20261121.log"
+  }
+}

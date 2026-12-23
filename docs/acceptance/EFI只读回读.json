@@ -1,0 +1,10 @@
+{
+  "partition_uuid": "9C84351A-3C37-40DE-897C-8AA97861A58B",
+  "read_only": true,
+  "snapshot_source": "v20 EFI baseline + verified v9am kext & config.rollback-v9al-before-defensive-v9am-20261211.plist",
+  "files": 287,
+  "enabled_kexts": 36,
+  "active_graphics": "NootedGreenK3502ZACsbFwV9am.kext",
+  "config_sha256": "3fa9520029fadbca8be589ec9ca122c161f6d4a523a28f971d163fe4eae72719",
+  "all_bytes_matched": true
+}

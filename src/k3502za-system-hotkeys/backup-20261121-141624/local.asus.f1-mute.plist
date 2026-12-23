@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Comment</key>
+	<string>F1静音，F2音量减，F3音量加，F4屏幕亮度减，F5屏幕亮度加</string>
+	<key>Label</key>
+	<string>local.asus.f1-mute</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/hidutil</string>
+		<string>property</string>
+		<string>--set</string>
+		<string>{"UserKeyMapping":[{"HIDKeyboardModifierMappingSrc":30064771130,"HIDKeyboardModifierMappingDst":51539607778},{"HIDKeyboardModifierMappingSrc":30064771131,"HIDKeyboardModifierMappingDst":51539607786},{"HIDKeyboardModifierMappingSrc":30064771132,"HIDKeyboardModifierMappingDst":51539607785},{"HIDKeyboardModifierMappingSrc":30064771133,"HIDKeyboardModifierMappingDst":51539607664},{"HIDKeyboardModifierMappingSrc":30064771134,"HIDKeyboardModifierMappingDst":51539607663}]}</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+</dict>
+</plist>

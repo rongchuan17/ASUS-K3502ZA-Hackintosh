@@ -1,0 +1,22 @@
+(
+        {
+        HIDKeyboardModifierMappingDst = 51539607778;
+        HIDKeyboardModifierMappingSrc = 30064771130;
+    },
+        {
+        HIDKeyboardModifierMappingDst = 51539607786;
+        HIDKeyboardModifierMappingSrc = 30064771131;
+    },
+        {
+        HIDKeyboardModifierMappingDst = 51539607785;
+        HIDKeyboardModifierMappingSrc = 30064771132;
+    },
+        {
+        HIDKeyboardModifierMappingDst = 51539607664;
+        HIDKeyboardModifierMappingSrc = 30064771133;
+    },
+        {
+        HIDKeyboardModifierMappingDst = 51539607663;
+        HIDKeyboardModifierMappingSrc = 30064771134;
+    }
+)

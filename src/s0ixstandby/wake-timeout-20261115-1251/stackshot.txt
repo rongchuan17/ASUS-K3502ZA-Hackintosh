@@ -1,0 +1,591 @@
+Date/Time:        2026-11-15 12:51:47.874 +0800
+OS Version:       Mac OS X 26.7.1 (Build 25G241)
+Architecture:     x86_64
+Report Version:   72
+
+Data Source:      Stackshots
+Shared Cache:     31374756-89B4-34E8-A34F-56C5D57216A1 slid base address 0x7ff814147000, slide 0x14147000 (System Primary)
+Shared Cache:     DF6211BC-69BC-36F0-B1D1-B9EC846AC4B1 slid base address 0x7ff829820000, slide 0x29820000 (DriverKit)
+
+Duration:         <0.001s
+Steps:            1
+
+Boot args:        -v debug=0x100 keepsyms=1 -vi2c-force-polling ctrsmt=full -ngreenasusdiag -ngreenasuspanel -ngreentglwithgfx -allow3d swd_panic=1 -disablegfxfirmware ngreen-dmc=adlp -ngreenv189 -ngreenkeepefi -ngreenxefix -ngreenfixbootmode ngreenSched=4 ngreenV142=3 amfi_get_out_of_my_way=1 ngreen-eu=80 ngreen-l3=6 -ngreennoblr alcid=28 -ngreenasusauxbl -ngreenasusnvramfix -ngreenasuscursorarb -ngreenasuscursordiag -ngreenasuslinearcursor -ngreenasusd13tc -ngreenasusbcslegacy -ngreenasusuitrace rtc=2 -ngreenasusfbtdivguard -s0ixdbg -ngreenfbdpms -ngreenasusedpwake -ngreenasusedphbr3 -ngreenasusedphbr2restore -ngreenasusedprateselect -ngreenasusedpdpll -ngreenasusedpphy -ngreenasusedptransport -s0ixecwake s0ixecgpe=0x6e -s0ixpwrbtnwake -ngreenasusedpplanehold -s0ixpwrbtnsleep -ngreenhdawake -ngreenfbintrguard -tgldmic 
+
+Time Awake Since Boot: 7162s
+
+Models:           UNKNOWN
+
+
+
+Process:          kernel_task [0]
+UUID:             1291D44A-C0CD-3AC7-A9E4-CA2749B33959
+Path:             /System/Library/Kernels/kernel
+Version:          Darwin Kernel Version 25.6.0: Tue Aug 18 17:46:40 PDT 2026; root:xnu-12377.161.15.700.19~2/RELEASE_X86_64
+Architecture:     x86_64
+Memory Limit:     0MB
+Jetsam Priority:  999
+Footprint:        16.82 MB
+Time Since Fork:  9545s
+Num samples:      1 (1)
+Num threads:      53
+
+  Thread 0x18e    1 sample (1)    priority 97 (base 97)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  SMCWatchDogTimer::watchdogThread() + 214 (com.apple.driver.AppleSMC + 65072) [0xffffff8001c7ae30] 1
+     *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+       *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+         *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x6e    1 sample (1)    priority 95 (base 95)    last ran 35.924s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  mapping_replenish + 645 (kernel + 1898293) [0xffffff80004b7735] 1
+     *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+       *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+         *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x16019    Thread name "thread call high #14"    1 sample (1)    priority 93 (base 93)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (kernel + 874216) [0xffffff80003bd6e8] 1
+     *1  ??? (kernel + 870104) [0xffffff80003bc6d8] 1
+       *1  ??? [0x0] 1
+         *1  IOWorkLoop::runAction(int (*)(OSObject*, void*, void*, void*, void*), OSObject*, void*, void*, void*, void*) + 62 (kernel + 8264734) [0xffffff8000ac9c1e] 1
+           *1  ??? [0x0] 1
+             *1  ??? [0x0] 1
+               *1  ??? [0x0] 1
+                 *1  ??? [0x0] (running) 1
+
+  Thread 0x6f    Thread name "IOServiceTerminateThread"    1 sample (1)    priority 81 (base 81)    last ran 34.695s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOService::terminateThread(void*, int) + 333 (kernel + 8115357) [0xffffff8000aa549d] 1
+     *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+       *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+         *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+           *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x167    Thread name "aks events"    1 sample (1)    priority 81 (base 81)    last ran 960.554s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  AppleKeyStore::handle_events() + 82 (com.apple.driver.AppleKeyStore + 11104) [0xffffff8001a75b60] 1
+     *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+       *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+         *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+           *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x169    1 sample (1)    priority 81 (base 81)    last ran 7159.745s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  LDMCheckParity(void*) + 16 (com.apple.driver.AppleLockdownMode + 2402) [0xffffff8001b47962] 1
+     *1  LDMShouldEnforceParity() + 122 (com.apple.driver.AppleLockdownMode + 2045) [0xffffff8001b477fd] 1
+       *1  IOService::waitForMatchingServiceWithToken(OSDictionary*, unsigned long long, IOUserServerCheckInToken*) + 359 (kernel + 8087383) [0xffffff8000a9e757] 1
+         *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+           *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+             *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+               *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x16c    1 sample (1)    priority 81 (base 81)    last ran 7070.333s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  spar::Thread<spar::WorkQueue<EndpointSecurityClient>*>::threadEntry(void*, int) + 31 (com.apple.iokit.EndpointSecurity + 568943) [0xffffff80020e7e6f] 1
+     *1  invocation function for block in spar::WorkQueue<EndpointSecurityClient>::create(void (spar::SharedPtrIsh<EndpointSecurityClient, (spar::SharedPtrVariant)0>&&) block_pointer) + 95 (com.apple.iokit.EndpointSecurity + 568143) [0xffffff80020e7b4f] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x1c7    Thread name "IONVMeController"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 310 (kernel + 8262774) [0xffffff8000ac9476] 1
+     *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+       *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+         *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x1ca    1 sample (1)    priority 81 (base 81)    last ran 7157.063s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 310 (kernel + 8262774) [0xffffff8000ac9476] 1
+     *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+       *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+         *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x1cb    Thread name "VM_io_reprioritize_thread"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  Thread_continue + 0 (kernel + 12352) [0xffffff80002eb040] 1
+
+  Thread 0x1cc    Thread name "thread call kernel #1"    1 sample (1)    priority 81 (base 81)    last ran 7157.061s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (kernel + 874216) [0xffffff80003bd6e8] 1
+     *1  ??? (kernel + 870104) [0xffffff80003bc6d8] 1
+       *1  _init_thread_wrapper(void*, void*) + 23 (com.apple.driver.AppleMobileFileIntegrity + 83076) [0xffffff8001b82484] 1
+         *1  AMFIUpdateDeviceState_Thread(void*, int) + 44 (com.apple.driver.AppleMobileFileIntegrity + 30982) [0xffffff8001b75906] 1
+           *1  IOService::waitForMatchingServiceWithToken(OSDictionary*, unsigned long long, IOUserServerCheckInToken*) + 359 (kernel + 8087383) [0xffffff8000a9e757] 1
+             *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+               *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+                 *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+                   *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x220    1 sample (1)    priority 81 (base 81)    last ran 36.944s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? [0x0] 1
+     *1  ??? [0x0] 1
+       *1  IORecursiveLockSleep + 44 (kernel + 7993660) [0xffffff8000a8793c] 1
+         *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+           *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+             *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+               *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x221    1 sample (1)    priority 81 (base 81)    last ran 35.386s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? [0x0] 1
+     *1  ??? [0x0] 1
+       *1  IORecursiveLockSleep + 44 (kernel + 7993660) [0xffffff8000a8793c] 1
+         *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+           *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+             *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+               *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x261    Thread name "AppleUSB30XHCIPort@0d200000"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 71 (kernel + 8262535) [0xffffff8000ac9387] 1
+     *1  IOWorkLoop::runEventSources() + 238 (kernel + 8265006) [0xffffff8000ac9d2e] 1
+       *1  AppleUSBHostPortInterruptEventSource::checkForWork() + 672 (com.apple.iokit.IOUSBHostFamily + 99620) [0xffffff8002e0e524] 1
+         *1  IOInterruptEventSource::checkForWork() + 290 (kernel + 8270610) [0xffffff8000acb312] 1
+           *1  AppleUSBXHCIPort::interruptOccurred(IOInterruptEventSource*, int) + 1660 (com.apple.driver.usb.AppleUSBXHCI + 139338) [0xffffff8002f3404a] 1
+             *1  AppleUSB30XHCIPort::warmReset() + 300 (com.apple.driver.usb.AppleUSBXHCI + 180636) [0xffffff8002f3e19c] 1
+               *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+                 *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+                   *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x263    Thread name "AppleUSB30XHCIPort@0d300000"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 71 (kernel + 8262535) [0xffffff8000ac9387] 1
+     *1  IOWorkLoop::runEventSources() + 238 (kernel + 8265006) [0xffffff8000ac9d2e] 1
+       *1  AppleUSBHostPortInterruptEventSource::checkForWork() + 672 (com.apple.iokit.IOUSBHostFamily + 99620) [0xffffff8002e0e524] 1
+         *1  IOInterruptEventSource::checkForWork() + 290 (kernel + 8270610) [0xffffff8000acb312] 1
+           *1  AppleUSBXHCIPort::interruptOccurred(IOInterruptEventSource*, int) + 1660 (com.apple.driver.usb.AppleUSBXHCI + 139338) [0xffffff8002f3404a] 1
+             *1  AppleUSB30XHCIPort::warmReset() + 300 (com.apple.driver.usb.AppleUSBXHCI + 180636) [0xffffff8002f3e19c] 1
+               *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+                 *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+                   *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x265    Thread name "AppleUSB30XHCIPort@0d400000"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 71 (kernel + 8262535) [0xffffff8000ac9387] 1
+     *1  IOWorkLoop::runEventSources() + 238 (kernel + 8265006) [0xffffff8000ac9d2e] 1
+       *1  AppleUSBHostPortInterruptEventSource::checkForWork() + 672 (com.apple.iokit.IOUSBHostFamily + 99620) [0xffffff8002e0e524] 1
+         *1  IOInterruptEventSource::checkForWork() + 290 (kernel + 8270610) [0xffffff8000acb312] 1
+           *1  AppleUSBXHCIPort::interruptOccurred(IOInterruptEventSource*, int) + 1660 (com.apple.driver.usb.AppleUSBXHCI + 139338) [0xffffff8002f3404a] 1
+             *1  AppleUSB30XHCIPort::warmReset() + 300 (com.apple.driver.usb.AppleUSBXHCI + 180636) [0xffffff8002f3e19c] 1
+               *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+                 *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+                   *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x267    Thread name "AppleUSB30XHCIPort@0d500000"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 71 (kernel + 8262535) [0xffffff8000ac9387] 1
+     *1  IOWorkLoop::runEventSources() + 238 (kernel + 8265006) [0xffffff8000ac9d2e] 1
+       *1  AppleUSBHostPortInterruptEventSource::checkForWork() + 672 (com.apple.iokit.IOUSBHostFamily + 99620) [0xffffff8002e0e524] 1
+         *1  IOInterruptEventSource::checkForWork() + 290 (kernel + 8270610) [0xffffff8000acb312] 1
+           *1  AppleUSBXHCIPort::interruptOccurred(IOInterruptEventSource*, int) + 1660 (com.apple.driver.usb.AppleUSBXHCI + 139338) [0xffffff8002f3404a] 1
+             *1  AppleUSB30XHCIPort::warmReset() + 300 (com.apple.driver.usb.AppleUSBXHCI + 180636) [0xffffff8002f3e19c] 1
+               *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+                 *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+                   *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x289    Thread name "AppleUSB30XHCIPort@14e00000"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 71 (kernel + 8262535) [0xffffff8000ac9387] 1
+     *1  IOWorkLoop::runEventSources() + 238 (kernel + 8265006) [0xffffff8000ac9d2e] 1
+       *1  AppleUSBHostPortInterruptEventSource::checkForWork() + 672 (com.apple.iokit.IOUSBHostFamily + 99620) [0xffffff8002e0e524] 1
+         *1  IOInterruptEventSource::checkForWork() + 290 (kernel + 8270610) [0xffffff8000acb312] 1
+           *1  AppleUSBXHCIPort::interruptOccurred(IOInterruptEventSource*, int) + 356 (com.apple.driver.usb.AppleUSBXHCI + 138034) [0xffffff8002f33b32] 1
+             *1  IOCommandGate::runAction(int (*)(OSObject*, void*, void*, void*, void*), void*, void*, void*, void*) + 168 (kernel + 8275736) [0xffffff8000acc718] 1
+               *1  AppleUSBHostPort::forcePowerGated(AppleUSBHostPort::tPowerState, unsigned int) + 2284 (com.apple.iokit.IOUSBHostFamily + 123228) [0xffffff8002e1415c] 1
+                 *1  IOEventSource::sleepGate(void*, unsigned long long, unsigned int) + 84 (kernel + 8269876) [0xffffff8000acb034] 1
+                   *1  IOWorkLoop::sleepGate(void*, unsigned long long, unsigned int) + 128 (kernel + 8265600) [0xffffff8000ac9f80] 1
+                     *1  lck_mtx_sleep_deadline + 105 (kernel + 579513) [0xffffff80003757b9] 1
+                       *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+                         *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+                           *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x28b    Thread name "AppleUSB30XHCIPort@14f00000"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 71 (kernel + 8262535) [0xffffff8000ac9387] 1
+     *1  IOWorkLoop::runEventSources() + 238 (kernel + 8265006) [0xffffff8000ac9d2e] 1
+       *1  AppleUSBHostPortInterruptEventSource::checkForWork() + 672 (com.apple.iokit.IOUSBHostFamily + 99620) [0xffffff8002e0e524] 1
+         *1  IOInterruptEventSource::checkForWork() + 290 (kernel + 8270610) [0xffffff8000acb312] 1
+           *1  AppleUSBXHCIPort::interruptOccurred(IOInterruptEventSource*, int) + 356 (com.apple.driver.usb.AppleUSBXHCI + 138034) [0xffffff8002f33b32] 1
+             *1  IOCommandGate::runAction(int (*)(OSObject*, void*, void*, void*, void*), void*, void*, void*, void*) + 168 (kernel + 8275736) [0xffffff8000acc718] 1
+               *1  AppleUSBHostPort::forcePowerGated(AppleUSBHostPort::tPowerState, unsigned int) + 2284 (com.apple.iokit.IOUSBHostFamily + 123228) [0xffffff8002e1415c] 1
+                 *1  IOEventSource::sleepGate(void*, unsigned long long, unsigned int) + 84 (kernel + 8269876) [0xffffff8000acb034] 1
+                   *1  IOWorkLoop::sleepGate(void*, unsigned long long, unsigned int) + 128 (kernel + 8265600) [0xffffff8000ac9f80] 1
+                     *1  lck_mtx_sleep_deadline + 105 (kernel + 579513) [0xffffff80003757b9] 1
+                       *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+                         *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+                           *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x28e    Thread name "ApplePS2KeyboardDevice"    1 sample (1)    priority 81 (base 81)    last ran 34.798s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOWorkLoop::threadMain() + 71 (kernel + 8262535) [0xffffff8000ac9387] 1
+     *1  IOWorkLoop::runEventSources() + 238 (kernel + 8265006) [0xffffff8000ac9d2e] 1
+       *1  IOInterruptEventSource::checkForWork() + 290 (kernel + 8270610) [0xffffff8000acb312] 1
+         *1  ??? [0x0] 1
+           *1  ??? [0x0] 1
+             *1  ??? [0x0] 1
+               *1  IOCommandGate::runAction(int (*)(OSObject*, void*, void*, void*, void*), void*, void*, void*, void*) + 73 (kernel + 8275641) [0xffffff8000acc6b9] 1
+                 *1  IOWorkLoop::closeGate() + 40 (kernel + 8264136) [0xffffff8000ac99c8] 1
+                   *1  ??? (kernel + 1979195) [0xffffff80004cb33b] 1
+                     *1  lck_mtx_lock_wait_x86 + 305 (kernel + 1981265) [0xffffff80004cbb51] 1
+                       *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+                         *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+                           *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] (blocked by turnstile waiting for kernel_task [0] thread 0x16019) 1
+
+  Thread 0x2e9    1 sample (1)    priority 81 (base 81)    last ran 4773.420s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  IOHDIXHDDriveInKernel::kernelIOThread(void*) + 140 (com.apple.driver.DiskImages.KernelBacked + 3758) [0xffffff80025caeae] 1
+     *1  ??? (kernel + 754174) [0xffffff80003a01fe] 1
+       *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+         *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+           *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x78c    Thread name "lifs_req_callback"    1 sample (1)    priority 81 (base 81)    last ran 7128.689s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_req_callback_thread + 306 (com.apple.filesystems.lifs + 16077) [0xffffff80033c1ecd] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x78d    Thread name "lifs_io_strategy"    1 sample (1)    priority 81 (base 81)    last ran 7128.684s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_io_strategy_thread + 293 (com.apple.filesystems.lifs + 56504) [0xffffff80033cbcb8] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x7bb    Thread name "lifs_req_callback"    1 sample (1)    priority 81 (base 81)    last ran 2039.536s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_req_callback_thread + 306 (com.apple.filesystems.lifs + 16077) [0xffffff80033c1ecd] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x7bc    Thread name "lifs_io_strategy"    1 sample (1)    priority 81 (base 81)    last ran 7128.590s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_io_strategy_thread + 293 (com.apple.filesystems.lifs + 56504) [0xffffff80033cbcb8] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x8f6    Thread name "lifs_req_callback"    1 sample (1)    priority 81 (base 81)    last ran 3895.377s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_req_callback_thread + 306 (com.apple.filesystems.lifs + 16077) [0xffffff80033c1ecd] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x8fb    Thread name "lifs_endio"    1 sample (1)    priority 81 (base 81)    last ran 7119.531s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_endio_thread + 284 (com.apple.filesystems.lifs + 57219) [0xffffff80033cbf83] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x1738    Thread name "lifs_req_callback"    1 sample (1)    priority 81 (base 81)    last ran 35.709s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_req_callback_thread + 306 (com.apple.filesystems.lifs + 16077) [0xffffff80033c1ecd] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x1739    Thread name "lifs_endio"    1 sample (1)    priority 81 (base 81)    last ran 7041.516s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_endio_thread + 284 (com.apple.filesystems.lifs + 57219) [0xffffff80033cbf83] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x17f1    Thread name "lifs_req_callback"    1 sample (1)    priority 81 (base 81)    last ran 3895.210s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_req_callback_thread + 306 (com.apple.filesystems.lifs + 16077) [0xffffff80033c1ecd] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x17f3    Thread name "lifs_endio"    1 sample (1)    priority 81 (base 81)    last ran 7040.452s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_endio_thread + 284 (com.apple.filesystems.lifs + 57219) [0xffffff80033cbf83] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x18e5    Thread name "lifs_req_callback"    1 sample (1)    priority 81 (base 81)    last ran 3895.211s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_req_callback_thread + 306 (com.apple.filesystems.lifs + 16077) [0xffffff80033c1ecd] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x18e6    Thread name "lifs_endio"    1 sample (1)    priority 81 (base 81)    last ran 7039.286s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  lifs_endio_thread + 284 (com.apple.filesystems.lifs + 57219) [0xffffff80033cbf83] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23eb    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23ec    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23ed    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23ee    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23ef    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f0    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f1    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f2    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f3    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f4    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f5    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f6    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f7    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f8    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23f9    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x23fa    1 sample (1)    priority 81 (base 81)    last ran 7010.373s ago
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (<4CD336BD-BCF5-3611-AE3A-B105378847E2> + 359390) [0xffffff7f95f18bde] 1
+     *1  ??? (kernel + 6160412) [0xffffff80008c801c] 1
+       *1  lck_mtx_sleep + 97 (kernel + 579313) [0xffffff80003756f1] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x14ffc    Thread name "apfs_transaction_flusher"    1 sample (1)    priority 81 (base 81)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0 and passive>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  tx_flush_thread + 720 (com.apple.filesystems.apfs + 1405241) [0xffffff800326c139] 1
+     *1  ??? (kernel + 6160185) [0xffffff80008c7f39] 1
+       *1  lck_mtx_sleep_deadline + 105 (kernel + 579513) [0xffffff80003757b9] 1
+         *1  thread_block_reason + 240 (kernel + 677376) [0xffffff800038d600] 1
+           *1  ??? (kernel + 684269) [0xffffff800038f0ed] 1
+             *1  machine_switch_context + 215 (kernel + 1993991) [0xffffff80004ced07] 1
+
+  Thread 0x6b    Thread name "daemon.thread-backtrace"    1 sample (1)    priority 80 (base 80)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  Thread_continue + 0 (kernel + 12352) [0xffffff80002eb040] 1
+
+  Thread 0x16020    Thread name "thread call high #18"    1 sample (1)    priority 47 (base 93)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  ??? (kernel + 874216) [0xffffff80003bd6e8] 1
+     *1  ??? (kernel + 870104) [0xffffff80003bc6d8] 1
+       *1  IOService::watchdog_timer_expired(void*, void*) + 108 (kernel + 8147948) [0xffffff8000aad3ec] 1
+         *1  IOPMrootDomain::takeStackshot(bool) + 543 (kernel + 8821647) [0xffffff8000b51b8f] 1
+           *1  stack_snapshot_from_kernel + 329 (kernel + 177737) [0xffffff8000313649] 1
+             *1  ??? (kernel + 179456) [0xffffff8000313d00] 1
+               *1  DebuggerTrapWithState + 103 (kernel + 463175) [0xffffff8000359147] (running) 1
+
+  Thread 0xdc    Thread name "idle #8"    1 sample (1)    priority 0 (base 0)
+  <jetsam priority 999 (requested 999, assertion 0), process memory limit 0MB, IO tier 0>
+ *1  call_continuation + 46 (kernel + 12702) [0xffffff80002eb19e] 1
+   *1  idle_thread + 92 (kernel + 703500) [0xffffff8000393c0c] 1
+     *1  processor_idle + 258 (kernel + 702850) [0xffffff8000393982] 1
+       *1  machine_idle + 755 (kernel + 2028771) [0xffffff80004d74e3] (running) 1
+
+  Binary Images:
+   *0xffffff7f95ec1000 -                ???  ???                                                          <4CD336BD-BCF5-3611-AE3A-B105378847E2>
+   *0xffffff80002e8000 - 0xffffff8000ce4fff  kernel (12377.161.15.700.19)                                 <1291D44A-C0CD-3AC7-A9E4-CA2749B33959>  /System/Library/Kernels/kernel
+   *0xffffff8001a73000 - 0xffffff8001b2bfff  com.apple.driver.AppleKeyStore (2155.160.13.0.1)             <7276CD5B-65BF-3FB4-8853-4B1866BBDD7C>  com.apple.driver.AppleKeyStore
+   *0xffffff8001b47000 - 0xffffff8001b62fff  com.apple.driver.AppleLockdownMode (80.120.2)                <AFE13C01-1B7E-368A-8A31-20C082EA80F1>  com.apple.driver.AppleLockdownMode
+   *0xffffff8001b6e000 - 0xffffff8001bb4fff  com.apple.driver.AppleMobileFileIntegrity (1045.160.3.700.2) <40346830-00EF-3293-98B1-AE32CC6C5AD0>  com.apple.driver.AppleMobileFileIntegrity
+   *0xffffff8001c6b000 - 0xffffff8001c89fff  com.apple.driver.AppleSMC (752.160.2)                        <B1B2524F-5C4C-3923-9EB0-DDAF52C67847>  com.apple.driver.AppleSMC
+   *0xffffff800205d000 - 0xffffff8002119fff  com.apple.iokit.EndpointSecurity (589.160.2)                 <78AC5C35-C165-3EA5-9F4F-2ADC14D911C7>  com.apple.iokit.EndpointSecurity
+   *0xffffff80025ca000 - 0xffffff80025d8fff  com.apple.driver.DiskImages.KernelBacked (683.160.3.701.2)   <DF12B41B-EFD7-3BC1-BAF4-929B926A2254>  com.apple.driver.DiskImages.KernelBacked
+   *0xffffff8002df6000 - 0xffffff8002e80fff  com.apple.iokit.IOUSBHostFamily (1504.160.4.700.1)           <AB1CBC87-FCA9-34C1-8F95-30E490B92D2D>  com.apple.iokit.IOUSBHostFamily
+   *0xffffff8002f12000 - 0xffffff8002f57fff  com.apple.driver.usb.AppleUSBXHCI (1504.160.4.700.1)         <4F5E24C5-4FEA-32DA-A8AD-D2FEFEF3ABF2>  com.apple.driver.usb.AppleUSBXHCI
+   *0xffffff8003115000 - 0xffffff80032e3fff  com.apple.filesystems.apfs (2811.160.7.701.3)                <DB9C281D-CFB2-3F13-B823-874C5ECB514B>  com.apple.filesystems.apfs
+   *0xffffff80033be000 - 0xffffff80033e1fff  com.apple.filesystems.lifs (737.160.1.0.2)                   <7405A20A-DD41-3671-9CB3-568A683E7AA7>  com.apple.filesystems.lifs

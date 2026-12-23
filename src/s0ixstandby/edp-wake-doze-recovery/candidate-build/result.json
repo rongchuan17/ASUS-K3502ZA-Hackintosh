@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "F9E01D36-04B6-369E-A04E-2B020F90CBB2",
+  "sha256": "8160419d94e1fdd581df9f70c302aa737be13457a66643a00f577c9beb7ad879",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-doze-recovery/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-doze-recovery/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "f76b8c0eecbb22bc78a084c9379b6892877c45d25e2bcc779f6f5ba2804200fd",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

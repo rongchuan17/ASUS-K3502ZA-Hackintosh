@@ -1,0 +1,238 @@
+pcm6 (DMIC), dir 1: Entry: hw_params
+[   48.901346] sof-audio-pci-intel-tgl 0000:00:1f.3: FW Poll Status: reg[0x80]=0x40000 successful
+[   48.901365] sof-audio-pci-intel-tgl 0000:00:1f.3: FW Poll Status: reg[0x80]=0x40000 successful
+[   48.901367] sof-audio-pci-intel-tgl 0000:00:1f.3: period_bytes: 0x4000, bufsize: 0x10000
+[   48.901368] sof-audio-pci-intel-tgl 0000:00:1f.3: periods: 4
+[   48.901381] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30100000
+[   48.902193] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30100000
+[   48.902196] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 40
+[   48.902199] Message payload: 00000000: 00000039 0000000a 00000038 00000000
+[   48.902201] Message payload: 00000010: 000003e8 00000000 00001388 00000000
+[   48.902202] Message payload: 00000020: 00000000 00000001
+[   48.902204] sof-audio-pci-intel-tgl 0000:00:1f.3: widget PIPELINE.10.DMIC0.IN setup complete
+[   48.902206] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30010000
+[   48.902491] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30010000
+[   48.902495] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 88
+[   48.902497] Message payload: 00000000: 00000038 00000002 0000000a 00000000
+[   48.902499] Message payload: 00000010: 00000010 00000024 00000000 00000002
+[   48.902500] Message payload: 00000020: 00000000 00000000 00000002 00000000
+[   48.902501] Message payload: 00000030: 00000000 00000000 00000001 00000000
+[   48.902502] Message payload: 00000040: 00000002 00000000 c2b00d27 4150ffbc
+[   48.902503] Message payload: 00000050: 5c241aa5 4be5c579
+[   48.902505] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x80010000
+[   48.902887] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x80010000
+[   48.902900] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 208
+[   48.902906] Message payload: 00000000: 00000002 00000000 01000000 00000000
+[   48.902908] Message payload: 00000010: 00000000 00000000 00000000 00000000
+[   48.902909] Message payload: 00000020: 00000000 00000000 00000000 00000000
+[   48.902910] Message payload: 00000030: 00000001 00249f00 00493e00 0000bb80
+[   48.902911] Message payload: 00000040: 00000000 00200020 003c0028 00000001
+[   48.902912] Message payload: 00000050: 00000000 00000000 000000c8 00000000
+[   48.902913] Message payload: 00000060: 00000000 00000000 00000000 00000000
+[   48.902914] Message payload: 00000070: 00000000 00010000 00000001 00000000
+[   48.902915] Message payload: 00000080: 00000000 00000000 00000000 00000000
+[   48.902916] Message payload: 00000090: 00000000 00000000 00000000 00000000
+[   48.902916] Message payload: 000000a0: 00000000 00000000 00000000 00000000
+[   48.902917] Message payload: 000000b0: 00000000 00000000 00000000 00000000
+[   48.902918] Message payload: 000000c0: 00000000 00000000 00000000 00000000
+[   48.902920] sof-audio-pci-intel-tgl 0000:00:1f.3: widget DMIC0.IN setup complete
+[   48.902923] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30200000
+[   48.903045] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30200000
+[   48.903047] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 36
+[   48.903048] Message payload: 00000000: 00000037 0000000c 0000000a 00000000
+[   48.903049] Message payload: 00000010: 00000000 00000300 00000071 00000000
+[   48.903050] Message payload: 00000020: 00000000
+[   48.903051] sof-audio-pci-intel-tgl 0000:00:1f.3: widget BUF10.2 setup complete
+[   48.903052] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30010000
+[   48.903225] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30010000
+[   48.903226] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 196
+[   48.903227] Message payload: 00000000: 00000034 0000000d 0000000a 00000000
+[   48.903228] Message payload: 00000010: 00000010 00000024 00000000 00000002
+[   48.903229] Message payload: 00000020: 00000002 00000000 00000002 00000000
+[   48.903230] Message payload: 00000030: 00000000 00000000 00000058 00000000
+[   48.903231] Message payload: 00000040: 00000000 00000000 00000000 00000000
+[   48.903232] Message payload: 00000050: 00000000 00000000 00000000 00000058
+[   48.903233] Message payload: 00000060: 00000002 00000001 00000000 00000000
+[   48.903234] Message payload: 00000070: 00000000 00000000 00000000 00000000
+[   48.903235] Message payload: 00000080: 00000001 00000001 00000000 00000000
+[   48.903237] Message payload: 00000090: 00000000 00000000 c078df4c 7f86ae23
+[   48.903238] Message payload: 000000a0: 1ff51b12 c015c9db 1ff51b12 fffffffc
+[   48.903239] Message payload: 000000b0: 00004fd0 5150c0e6 4ec827f9 05c75183
+[   48.903240] Message payload: 000000c0: 2fd142b6
+[   48.903243] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x50030000
+[   48.903520] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x50030000
+[   48.903522] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 204
+[   48.903524] Message payload: 00000000: 00000000 00000034 00000005 00000003
+[   48.903525] Message payload: 00000010: 00000000 00000000 00000000 00000000
+[   48.903526] Message payload: 00000020: 00000000 00000000 00000000 00000000
+[   48.903527] Message payload: 00000030: 00000058 00000000 00000000 00000000
+[   48.903528] Message payload: 00000040: 00000000 00000000 00000000 00000000
+[   48.903529] Message payload: 00000050: 00000000 00464f53 00000000 00000058
+[   48.903530] Message payload: 00000060: 0300e000 00000000 00000000 00000000
+[   48.903531] Message payload: 00000070: 00000000 00000058 00000002 00000001
+[   48.903532] Message payload: 00000080: 00000000 00000000 00000000 00000000
+[   48.903533] Message payload: 00000090: 00000000 00000000 00000001 00000001
+[   48.903534] Message payload: 000000a0: 00000000 00000000 00000000 00000000
+[   48.903535] Message payload: 000000b0: c078df4c 7f86ae23 1ff51b12 c015c9db
+[   48.903536] Message payload: 000000c0: 1ff51b12 fffffffc 00004fd0
+[   48.903537] sof-audio-pci-intel-tgl 0000:00:1f.3: widget EQIIR10.0 setup complete
+[   48.903538] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30200000
+[   48.903689] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30200000
+[   48.903691] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 36
+[   48.903692] Message payload: 00000000: 00000036 0000000c 0000000a 00000000
+[   48.903694] Message payload: 00000010: 00000000 00000300 00000071 00000000
+[   48.903694] Message payload: 00000020: 00000000
+[   48.903695] sof-audio-pci-intel-tgl 0000:00:1f.3: widget BUF10.1 setup complete
+[   48.903697] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30010000
+[   48.903836] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30010000
+[   48.903838] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 92
+[   48.903839] Message payload: 00000000: 00000033 00000005 0000000a 00000000
+[   48.903840] Message payload: 00000010: 00000010 00000024 00000000 00000002
+[   48.903841] Message payload: 00000020: 00000002 00000000 00000002 00000000
+[   48.903842] Message payload: 00000030: 00000000 00000000 00000002 00000000
+[   48.903843] Message payload: 00000040: 000a004a 00000000 000000fa b77e677e
+[   48.903844] Message payload: 00000050: 41885ff4 a8fb14af 8286bfbd
+[   48.903845] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x50010000
+[   48.904105] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x50010000
+[   48.904106] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 100
+[   48.904108] Message payload: 00000000: 00000000 00000033 00000001 00000002
+[   48.904109] Message payload: 00000010: 00000001 00000000 00000000 00000000
+[   48.904110] Message payload: 00000020: 00000000 00000000 00000000 00000000
+[   48.904111] Message payload: 00000030: 00000002 00000000 00000000 00000000
+[   48.904111] Message payload: 00000040: 00000000 00000000 00000000 00000000
+[   48.904112] Message payload: 00000050: 00000000 00000000 00000001 00000001
+[   48.904113] Message payload: 00000060: 00000001
+[   48.904114] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x50010000
+[   48.904349] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x50010000
+[   48.904351] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 100
+[   48.904352] Message payload: 00000000: 00000000 00000033 00000001 00000000
+[   48.904353] Message payload: 00000010: 00000000 00000000 00000000 00000000
+[   48.904354] Message payload: 00000020: 00000000 00000000 00000000 00000000
+[   48.904355] Message payload: 00000030: 00000002 00000000 00000000 00000000
+[   48.904356] Message payload: 00000040: 00000000 00000000 00000000 00000000
+[   48.904357] Message payload: 00000050: 00000000 00000000 000a004a 00000001
+[   48.904357] Message payload: 00000060: 000a004a
+[   48.904358] sof-audio-pci-intel-tgl 0000:00:1f.3: widget Dmic0 setup complete
+[   48.904360] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30200000
+[   48.904475] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30200000
+[   48.904476] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 36
+[   48.904477] Message payload: 00000000: 00000035 0000000c 0000000a 00000000
+[   48.904478] Message payload: 00000010: 00000000 00000300 00000071 00000000
+[   48.904479] Message payload: 00000020: 00000000
+[   48.904480] sof-audio-pci-intel-tgl 0000:00:1f.3: widget BUF10.0 setup complete
+[   48.904481] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30010000
+[   48.904707] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30010000
+[   48.904708] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 84
+[   48.904709] Message payload: 00000000: 00000032 00000001 0000000a 00000000
+[   48.904710] Message payload: 00000010: 00000010 00000024 00000000 00000000
+[   48.904711] Message payload: 00000020: 00000002 00000000 00000000 00000000
+[   48.904712] Message payload: 00000030: 00000000 00000000 00000001 00000000
+[   48.904713] Message payload: 00000040: 00000000 8b9d100c 418f6d78 e8e0a390
+[   48.904714] Message payload: 00000050: 2b85d005
+[   48.904715] sof-audio-pci-intel-tgl 0000:00:1f.3: widget PCM6C setup complete
+[   48.904717] sof-audio-pci-intel-tgl 0000:00:1f.3: setting up route BUF10.0 -> PCM6C
+[   48.904719] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30030000
+[   48.904827] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30030000
+[   48.904829] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 8
+[   48.904830] Message payload: 00000000: 00000035 00000032
+[   48.904831] sof-audio-pci-intel-tgl 0000:00:1f.3: setting up route Dmic0 -> BUF10.0
+[   48.904832] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30030000
+[   48.904940] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30030000
+[   48.904941] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 8
+[   48.904942] Message payload: 00000000: 00000033 00000035
+[   48.904943] sof-audio-pci-intel-tgl 0000:00:1f.3: setting up route BUF10.1 -> Dmic0
+[   48.904945] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30030000
+[   48.905039] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30030000
+[   48.905040] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 8
+[   48.905042] Message payload: 00000000: 00000036 00000033
+[   48.905043] sof-audio-pci-intel-tgl 0000:00:1f.3: setting up route EQIIR10.0 -> BUF10.1
+[   48.905044] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30030000
+[   48.905137] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30030000
+[   48.905139] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 8
+[   48.905140] Message payload: 00000000: 00000034 00000036
+[   48.905141] sof-audio-pci-intel-tgl 0000:00:1f.3: setting up route BUF10.2 -> EQIIR10.0
+[   48.905142] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30030000
+[   48.905236] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30030000
+[   48.905237] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 8
+[   48.905238] Message payload: 00000000: 00000037 00000034
+[   48.905239] sof-audio-pci-intel-tgl 0000:00:1f.3: setting up route DMIC0.IN -> BUF10.2
+[   48.905240] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30030000
+[   48.905336] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30030000
+[   48.905337] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 8
+[   48.905338] Message payload: 00000000: 00000038 00000037
+[   48.905341] sof-audio-pci-intel-tgl 0000:00:1f.3: tplg: complete pipeline PIPELINE.10.DMIC0.IN id 57
+[   48.905343] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30130000
+[   48.906080] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30130000
+[   48.906082] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   48.906083] Message payload: 00000000: 00000039
+[   48.906086] sof-audio-pci-intel-tgl 0000:00:1f.3: pcm6 (DMIC), dir 1: stream_tag 1
+[   48.906088] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x60010000
+[   48.906508] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x60010000
+[   48.906510] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 100
+[   48.906512] Message payload: 00000000: 00000032 00000000 00000000 00000000
+[   48.906514] Message payload: 00000010: 00000054 00000000 ffeff000 00000010
+[   48.906521] Message payload: 00000020: 00010000 00000000 00000000 00000000
+[   48.906529] Message payload: 00000030: 00000001 00000002 00000000 0000bb80
+[   48.906538] Message payload: 00000040: 00020001 00040004 00004000 00000001
+[   48.906546] Message payload: 00000050: 00000000 00000000 00000000 00000000
+[   48.906549] Message payload: 00000060: 00000000
+[   48.906550] sof-audio-pci-intel-tgl 0000:00:1f.3: pcm: stream dir 1, posn mailbox offset is 790680
+[   48.906593] sof-audio-pci-intel-tgl 0000:00:1f.3: pcm6 (DMIC), dir 1: Entry: prepare
+[   48.906620] sof-audio-pci-intel-tgl 0000:00:1f.3: pcm6 (DMIC), dir 1: Entry: trigger (cmd: 1)
+[   48.907088] sof-audio-pci-intel-tgl 0000:00:1f.3: FW Poll Status: reg[0x80]=0x2014001e successful
+[   48.907091] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x60040000
+[   48.907877] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x60040000
+[   48.907887] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   48.907896] Message payload: 00000000: 00000032
+[   53.948381] sof-audio-pci-intel-tgl 0000:00:1f.3: pcm6 (DMIC), dir 1: Entry: trigger (cmd: 0)
+[   54.925389] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x60050000
+[   54.925907] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x60050000
+[   54.925919] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.925927] Message payload: 00000000: 00000032
+[   54.926335] sof-audio-pci-intel-tgl 0000:00:1f.3: FW Poll Status: reg[0x80]=0x20140000 successful
+[   54.926356] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x60030000
+[   54.926839] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x60030000
+[   54.926851] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.926856] Message payload: 00000000: 00000032
+[   54.926961] sof-audio-pci-intel-tgl 0000:00:1f.3: pcm6 (DMIC), dir 1: Entry: hw_free
+[   54.926994] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30020000
+[   54.927436] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30020000
+[   54.927447] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.927453] Message payload: 00000000: 00000038
+[   54.927458] sof-audio-pci-intel-tgl 0000:00:1f.3: widget DMIC0.IN freed
+[   54.927466] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30210000
+[   54.927778] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30210000
+[   54.927795] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.927808] Message payload: 00000000: 00000037
+[   54.927813] sof-audio-pci-intel-tgl 0000:00:1f.3: widget BUF10.2 freed
+[   54.927821] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30020000
+[   54.928068] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30020000
+[   54.928072] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.928075] Message payload: 00000000: 00000034
+[   54.928077] sof-audio-pci-intel-tgl 0000:00:1f.3: widget EQIIR10.0 freed
+[   54.928081] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30210000
+[   54.928435] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30210000
+[   54.928445] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.928451] Message payload: 00000000: 00000036
+[   54.928457] sof-audio-pci-intel-tgl 0000:00:1f.3: widget BUF10.1 freed
+[   54.928464] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30020000
+[   54.928705] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30020000
+[   54.928716] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.928720] Message payload: 00000000: 00000033
+[   54.928725] sof-audio-pci-intel-tgl 0000:00:1f.3: widget Dmic0 freed
+[   54.928732] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30210000
+[   54.928928] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30210000
+[   54.928931] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.928934] Message payload: 00000000: 00000035
+[   54.928936] sof-audio-pci-intel-tgl 0000:00:1f.3: widget BUF10.0 freed
+[   54.928940] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30020000
+[   54.929139] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30020000
+[   54.929142] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.929145] Message payload: 00000000: 00000032
+[   54.929148] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx: 0x30110000
+[   54.929971] sof-audio-pci-intel-tgl 0000:00:1f.3: ipc tx succeeded: 0x30110000
+[   54.929980] sof-audio-pci-intel-tgl 0000:00:1f.3: Size of payload following the header: 4
+[   54.929985] Message payload: 00000000: 00000039
+[   54.929990] sof-audio-pci-intel-tgl 0000:00:1f.3: widget PIPELINE.10.DMIC0.IN freed
+[   54.929993] sof-audio-pci-intel-tgl 0000:00:1f.3: widget PCM6C freed
+[   54.930300] sof-audio-pci-intel-tgl 0000:00:1f.3: 

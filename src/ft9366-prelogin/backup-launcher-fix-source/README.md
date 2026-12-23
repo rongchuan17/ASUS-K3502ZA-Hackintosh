@@ -1,0 +1,43 @@
+# FT9366 开机登录助手（2026-11-21）
+
+在 macOS 已启动、尚未登录账户的 LoginWindow 界面，使用现有 FT9366 录入指纹触发普通账户密码登录。原有「ASUS指纹解锁」用户登录项继续处理登录后的锁屏。
+
+## 部署状态
+
+已安装到本机，用户明确授权将账户密码另存一份到系统钥匙串，配置助手已用 OpenDirectory 校验当前密码并成功保存。两枚已有指纹已序列化为 root 专用副本。用户已开启「ASUS指纹登录」的辅助功能权限；独立 launchd 用户任务和 root 系统任务均读回 `accessibility=yes`。实际开机登录尚待重启测试，不能据此认定已经通过。
+
+当前 FileVault 为关闭状态。本实现工作在 macOS 的登录界面，不处理 FileVault 的系统启动前解密，也不提供 Apple 原生 Touch ID、Apple Pay 或 Secure Enclave 功能。
+
+## 组件
+
+- `/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-service`：root 服务，显式访问 `/Library/Keychains/System.keychain` 的单一 generic-password 条目，服务名 `org.local.asus.ft9366-prelogin`、账户 `a123456`。钥匙串默认访问控制信任条目创建程序；后台服务禁止交互式钥匙串授权。
+- `/Library/LaunchDaemons/org.local.asus.ft9366-prelogin-service.plist`：系统启动时运行凭据服务。
+- `/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app`：配置窗口和 LoginWindow 图形会话助手。
+- `/Library/LaunchAgents/org.local.asus.ft9366-prelogin-agent.plist`：`LimitLoadToSessionType=LoginWindow`，登录界面启动，账户登录后退出。
+- `/Library/Application Support/ASUSFingerprintLogin/config.plist`：固定目标账户的非敏感配置，root:wheel 0644。
+- `/Library/Application Support/ASUSFingerprintLogin/fingers`：root:wheel 0700，模板文件 0600，仅 root 凭据服务读取。不会在用户修改录入后自动同步；再次配置并验证账户密码才更新副本。
+- `/var/run/org.local.asus.ft9366-prelogin.sock`：目标账户所有、0600；服务器检查对端 UID，客户端检查服务器 UID 为 root。
+
+配置请求仅接受当前控制台内已登录的目标账户，并先验证该账户密码。模板快照校验所有者、权限、文件类型及格式。验证请求仅接受 root 且控制台确实位于 loginwindow；指纹匹配成功后，再次核对登录状态才返回密码。用户登录或图形助手断开连接会取消采集并释放 USB。服务在用户会话内保持空闲，继续让原锁屏程序和 sudo 使用传感器。
+
+图形助手识别目标账户以及 loginwindow 的安全密码框，通过 AX 属性直接设置该密码框，再提交 Return。密码不会进入全局键盘事件流；账户或密码框无法确认时放弃本次尝试。密码不进入 shell 参数、日志、工程文件或状态输出；原始缓冲区使用后擦除，Cocoa 和 Security 框架仍可能有短暂的内存副本。未改动 `system.login.console`、PAM、EFI 和现有用户锁屏助手。
+
+## 使用与验证
+
+1. 保存工作后重启，停在 macOS 登录界面。
+2. 若显示账户列表，首次测试先点选 `123456` 账户，再用已录入的食指触摸并松开。
+3. 观察能否直接进入桌面；不成功时可以照常输入账户密码登录，保留本次日志再排查。
+
+当前账户的普通命令行宿主可能导致 TCC 将辅助功能权限归因到终端或 Codex；因此直接执行 `--check` 出现 `accessibility=no` 并不代表应用未获授权。本次已通过独立 launchd 任务分别验证 UID 501 和 UID 0 的真实应用身份均有授权，检查任务随后移除。
+
+日志：`/var/log/asus-ft9366-prelogin-service.log`、`/var/log/asus-ft9366-prelogin-agent.log`，root 所有、0600，只记录服务、匹配、权限及提交结果，不记录密码、模板或图像。
+
+## 构建、配置和回退
+
+在此目录执行 `python3 build.py`。需要 Xcode Command Line Tools，使用系统 Cocoa、Security、OpenDirectory、SystemConfiguration 和 IOKit，无新增第三方运行时依赖。安装脚本 `install.py` 只允许首次安装，遇到已有组件会退出，避免覆盖已配置凭据。已安装应用双击后进入原生配置流程；优先经钥匙串正常授权读取原锁屏条目，无法读取时使用安全输入框。
+
+如需移除此方案，用管理员权限执行此目录的 `rollback.py`。它只停止新增服务、移除新增组件及系统钥匙串内对应的单个条目，保留原用户锁屏程序、用户钥匙串密码、指纹录入和正常密码登录。
+
+本次验证通过：编译（含 `-Werror`）、代码签名、通信帧与超长/截断拒绝、原始缓冲区擦除、正常模板读取、可写文件/目录拒绝、文件/目录符号链接拒绝、截断模板拒绝、真实服务的已登录用户请求凭据拒绝、异常报文后服务存活及用户/root 辅助功能权限。签名和安装文件哈希见 `deployment.json`。
+
+参考：[Apple DTS：LoginWindow LaunchAgent 的 root 图形会话](https://developer.apple.com/forums/thread/696859)、[Apple：Daemons and Agents](https://developer.apple.com/library/archive/technotes/tn2083/_index.html)、[Apple：登录钥匙串](https://support.apple.com/en-euro/guide/keychain-access/kyca2429/mac)。

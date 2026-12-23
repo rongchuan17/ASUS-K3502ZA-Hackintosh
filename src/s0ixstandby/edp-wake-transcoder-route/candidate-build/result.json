@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "B2119D28-CF32-30FF-B1A5-7150009FC7AD",
+  "sha256": "8cec7b3317b4e76336410b2082003c0696950a6bc5bea132d36627fc32dffb66",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-transcoder-route/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-transcoder-route/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "638d031bf6175ce736ca4251164a25af34a2fbec39fdbeacee707290e32d7f43",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

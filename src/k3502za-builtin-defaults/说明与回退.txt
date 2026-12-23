@@ -1,0 +1,66 @@
+ASUS K3502ZA：启动参数精简与驱动内置默认值（2026-11-22）
+
+本轮包含连续两步：
+1. 从内置 EFI 移除 5 个历史诊断参数：debug=0x100、keepsyms=1、swd_panic=1、rtc=2、-s0ixdbg。
+   62 项 / 1004 字节 -> 57 项 / 954 字节。
+2. 将当前日用配置的 31 项 NootedGreen 参数及 4 项 S0ix 参数写入本机专用驱动。
+   57 项 / 954 字节 -> 22 项 / 338 字节。
+
+目标分区：内置 disk0s10，GPT UUID 9C84351A-3C37-40DE-897C-8AA97861A58B。
+挂载位置：/private/tmp/k3502za-bootargs-efi（卸载后需重新核对设备身份再挂载）。
+
+新增并启用的驱动：
+- NootedGreenK3502ZABuiltInDefaults.kext
+- S0ixStandbyK3502ZABuiltInDefaults.kext
+原来的两个驱动文件夹保留，仅改变 Kernel/Add 对应 BundlePath；不同时注入新旧同标识驱动。
+本轮没有更改系统驱动、辅助进程、ACPI、USB 映射或 OpenCore 隐藏菜单配置，也未写入 NVRAM、未重启。
+
+为什么没有直接删除所有带 ngreen 的参数：
+显卡代码中它们仍然控制 OLED 背光、eDP 链路训练、DPLL/PHY/传输恢复、plane hold、HDA 唤醒等。
+-ngreenfbdpms 用于关闭旧的“只改背光”捷径，恢复原生 framebuffer 电源路径。
+-ngreenasusdiag 同时是 BCS legacy copy 修复的前置条件，-ngreenxefix 也启用缓冲、提交与稳定性修复，不能当纯日志删除。
+所以把现有值内置，而不是关掉这些路径。默认值位于两个源目录下的 K3502ZADefaults.hpp。
+旧 S3/EC deep sleep 功能未被默认启用。
+
+显卡数值默认值：DMC=adlp、scheduler=4、V142 submitBlit=3、EU=80、L3=6。
+这保留的是原参数输入；不能把 scheduler=4 直接当作最终硬件实际调度器编号，原生 -disablegfxfirmware 仍可能影响最终选择。
+显式数值 boot-args 仍可用于覆盖上述默认值进行排查。
+S0ix 默认值：EC wake=true、EC GPE=0x6e、power-button wake=true、power-button sleep=true。
+S0ix 的按键处理函数未修改：松开时 500–1999 ms 睡眠，>=2000 ms 请求关机。
+这些为 K3502ZA 专用构建，移植至其他机型前必须重新审计。
+
+仍保留的 22 项见 boot-args.after.txt，其中 14 项是当前无线 AWDL 路径的开关，未重新编译无线驱动。
+-allow3d、-disablegfxfirmware、amfi_get_out_of_my_way=1 等可能由系统或其他组件读取，不由上述两个自定义驱动替代。
+触控板、CPU 拓扑、音频及蓝牙相关参数也继续沿用。
+
+源码与构建证据：
+- graphics/source：与原安装显卡 SHA256 e4557708… / UUID 26E5771D-B717-3602-9DB0-B550FE424D90 对应的 40 文件清单匹配后复制。
+- graphics/source.diff：显式开关改为本机常量、五个数值默认值和只读识别标记；原算法保留。
+- graphics/candidate-build：构建日志、编译前后源码清单、签名和新 UUID。
+- s0ix/source.diff：四项默认值与识别标记；源自实际安装的 ButtonActions 0.5.5 构建。
+- policy-equivalence.cpp / .txt：抽取原代码函数，比较“原源码 + 原参数”与“新源码 + 无参数”的面板/背光/XeFix/拓扑/DMC/blit/EC/电源键唤醒选择，并检查数值覆盖。
+- validation.json：签名、参数清单、UUID、校验结果。
+- deployment.json、efi-manifest.before.json、efi-manifest.after.json：实际写入与全文件读回核验。
+
+校验边界：
+两个 kext 通过编译与严格 ad-hoc 签名验证。配置结构仅改变 boot-args 和两个已启用 BundlePath。
+现有 ocvalidate 是 1.0.7，而本机 OpenCore 是 REL-109-2026-10-22；前后均只有相同的四条 HideVerbose schema 报告，不能宣称匹配版本校验全部通过。
+此次离线策略比较不等于实机睡眠通过。必须重启加载候选后验证启动、显示、亮度、触控板、声音、一次合盖/开盖唤醒和电源键操作。
+原配置 NVRAM/Delete 已含 boot-args，正常通过此 EFI 启动即可应用新参数，不需要整库重置 NVRAM。
+
+重启后的识别：
+- ioreg 根节点 k3502za-ngreen-defaults = K3502ZA-20261122-builtin-v1。
+- S0ixStandby 服务 K3502ZA Built-in defaults = K3502ZA-20261122-builtin-v1。
+- 新显卡 UUID 见 validation.json，新 S0ix UUID 同见该文件。
+- sysctl -n kern.bootargs 应不再包含 migrated-arguments.json 中的 35 项。
+
+回退：
+原始完整 EFI 备份在 ../bootargs-cleanup-20261122/EFI.before；其中 config 是精简前的 62 项版本。
+本目录 config.before.plist 是仅清理五项诊断后的 57 项版本，使用原显卡与原 S0ix 驱动。
+EFI 内还保存 OC/config.plist.bak-before-builtin-defaults-20261122，等于上述 57 项版本。
+若新构建启动/睡眠异常，从可用 EFI 启动后挂载目标分区，将此备份恢复为 OC/config.plist 即恢复原驱动与全部所需参数。
+若分区仍挂载于既定位置且 EFI 未被其他任务改动，可执行本目录 deploy.py --rollback；脚本会核对分区身份和散列，拒绝覆盖后续改动。
+回退后可保留新增驱动目录，因为原配置不启用它们。不要仅恢复参数而继续启用新驱动来冒充精确回退。
+
+验收更新（2026-11-22，Asia/Shanghai）：
+用户针对上一轮要求核验的显示、亮度、声音、合盖及电源键睡眠唤醒回复“均正常”。本次内置默认值版本按用户实机反馈验收通过，标记为已验证日用基线。该结论来自用户反馈，不表示本轮另行采集了运行 UUID 或硬件 SLP_S0 驻留数据。保留原驱动、配置与回退材料，不再修改 EFI。

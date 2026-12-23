@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>org.local.asus.ft9366-prelogin-check-root</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录</string>
+		<string>--check</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/private/tmp/ft9366-prelogin-check-root.err</string>
+	<key>StandardOutPath</key>
+	<string>/private/tmp/ft9366-prelogin-check-root.log</string>
+</dict>
+</plist>

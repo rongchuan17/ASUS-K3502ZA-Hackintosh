@@ -1,0 +1,47 @@
+Bluetooth:
+
+      Bluetooth Controller:
+          Address: 84:7B:57:C7:E2:B8
+          State: On
+          Chipset: THIRD_PARTY_DONGLE
+          Discoverable: Off
+          Firmware Version: v12490 c12490
+          Supported services: 0x392039 < HFP AVRCP A2DP HID Braille LEA AACP GATT SerialPort >
+          Transport: USB
+          Vendor ID: 0x004C (Apple)
+      Not Connected:
+          HP WS1plus 5.0:
+              Address: 3A:7E:4D:0A:20:22
+              Minor Type: Headset
+          嘿咻:
+              Address: 42:E6:C8:17:CE:D5
+              Vendor ID: 0x004C
+              Product ID: 0x201B
+              Firmware Version: 3A283
+              Minor Type: Headphones
+              Serial Number: KN4X2F7R96
+              Serial Number (Left): GX7DVJTZ0C6K000B2Z
+              Serial Number (Right): GX7DTYX20C6J000B31
+          容川的iPhone:
+              Address: 34:B1:EB:AB:41:C4
+              Vendor ID: 0x004C
+              Product ID: 0x7505
+              Firmware Version: 18.5.0
+              Minor Type: Mobile Phone
+              RSSI: -62
+          川的AirP:
+              Address: 40:0B:76:D9:96:69
+              Vendor ID: 0x004C
+              Product ID: 0x201B
+              Firmware Version: 7A304
+              Minor Type: Headphones
+              Serial Number: MFWN26GX9R
+              Serial Number (Left): GX8H950452D0000B2Z
+              Serial Number (Right): GX8H93043B60000B31
+          板板:
+              Address: 64:B0:A6:E5:1D:DC
+              Vendor ID: 0x004C
+              Product ID: 0x0265
+              Firmware Version: 3.1.8
+              Minor Type: Magic Trackpad
+

@@ -1,0 +1,105 @@
+=== 0. Boot & Installed File Verification ===
+19:37  up 3 mins, 2 users, load averages: 15.42 16.90 7.91
+FA31A06D-FBD1-4C49-8BF5-6132F23C4109
+105eaad5c6a173ef65bd0f2e99bea5827bbec0f4582b7058d04275bfc427120c  /Library/GPUBundles/V9AV1/libv9hdr10sync.dylib
+50dbcbcb3da0663d48b0362d2ec054ff26ff156f158ad87ee0007a1a5c461713  /Library/GPUBundles/V9AV1/libv9av1_autoload.dylib
+codesign OK
+
+=== 1. Kernel IORegistry & Sysctl Health ===
+  |   "PerformanceStatisticsAccum" = {"orphanedReusableVidMemoryHitRate"=0,"texturePageOutBytes"=0,"swapCompleteVideoWaitTime"=0,"orphanedReusableSysMemoryHitRate"=0,"dataBufferCount"=0,"oolTexturePageInBytes"=0,"textureCount"=837,"iosurfaceTextureCreationCount"=0,"surfaceReadLockIdleWaitTime"=0,"freeDataBufferWaitTime"=0,"orphanedReusableSysMemoryBytes"=24576,"ioSurfaceReadOutBytes"=0,"agprefTextureCreationCount"=0,"orphanedReusableSysMemoryCount"=2,"finishAll2DWaitTime"=0,"orphanedNonReusableSysMemoryCount"=0,"ioSurfacePageOutBytes"=0,"surfaceBufferReadOutBytes"=0,"surfaceTextureCreationCount"=0,"textureReadOutBytes"=0,"gartMapInBytesPerSample"=0,"swapBytesPerSample"=0,"dataBytesPerSample"=0,"surfaceCount"=15,"clientGLWaitTime"=0,"surfaceCopyInWaitTime"=0,"clientSharedAllocatedBytes"=876544,"surfaceCopyOutWaitTime"=0,"gartMapOutBytesPerSample"=0,"ioSurfacePageInBytes"=0,"gartCacheBytes"=134217728,"volatileSurfaceCount"=0,"vramEvictionWaitTime"=0,"oolTextureCreationBytes"=0,"freeToAllocGPUAddressWaitTime"=0,"oolTextureCreationCount"=0,"orphanedReusableVidMemoryCount"=0,"orphanedReusableVidMemoryBytes"=0,"context2DCount"=3,"inUseSysMemoryBytes"=532277504,"bufferSwapCount"=0,"orphanedNonReusableVidMemoryBytes"=0,"contextGLCount"=0,"finish2DWaitTime"=0,"gartSizeBytes"=7516192768,"recoveryCount"=0,"stdTexturePageInBytes"=0,"agprefTextureCreationBytes"=0,"gartUsedBytes"=532302080,"surfaceWriteLockIdleWaitTime"=0,"surfaceBufferPageInBytes"=0,"finishGLWaitTime"=0,"iosurfaceTextureCreationBytes"=0,"finishCLWaitTime"=0,"finishVideoWaitTime"=0,"contextCLCount"=0,"freeSurfaceBackingWaitTime"=0,"swapCompleteGLWaitTime"=0,"orphanedNonReusableSysMemoryBytes"=0,"inUseVidMemoryBytes"=0,"agpTextureCreationBytes"=0,"stdTextureCreationBytes"=0,"agpTextureCreationCount"=0,"stdTextureCreationCount"=0,"surfaceSetShapeIdleWaitTime"=0,"gartFreeBytes"=6983890688,"textureVolunteerUnloadBytes"=0,"bufferFlipCount"=0,"hardwareSubmitWaitTime"=0,"swapComplete2DWaitTime"=0,"surfaceBufferPageOutBytes"=0,"surfaceBufferTextureCreationCount"=0,"hardwareWaitTime"=0,"contextVideoCount"=0,"freeSurfaceSwapBufferWaitTime"=0,"orphanedNonReusableVidMemoryCount"=0}
+  |   "IOClass" = "IntelAccelerator"
+  |   "PerformanceStatistics" = {"orphanedReusableVidMemoryHitRate"=0,"texturePageOutBytes"=0,"Device Unit 5 Utilization %"=0,"swapCompleteVideoWaitTime"=0,"orphanedReusableSysMemoryHitRate"=0,"dataBufferCount"=0,"oolTexturePageInBytes"=36777984,"textureCount"=837,"Device Utilization % at cur p-state"=0,"iosurfaceTextureCreationCount"=6073,"freeDataBufferWaitTime"=0,"surfaceReadLockIdleWaitTime"=0,"orphanedReusableSysMemoryBytes"=24576,"ioSurfaceReadOutBytes"=186761216,"agprefTextureCreationCount"=12,"orphanedReusableSysMemoryCount"=2,"finishAll2DWaitTime"=0,"orphanedNonReusableSysMemoryCount"=0,"ioSurfacePageOutBytes"=0,"surfaceBufferReadOutBytes"=0,"surfaceTextureCreationCount"=0,"textureReadOutBytes"=0,"gartMapInBytesPerSample"=0,"swapBytesPerSample"=0,"dataBytesPerSample"=0,"surfaceCount"=15,"Device Unit 0 Utilization %"=0,"clientGLWaitTime"=0,"clientSharedAllocatedBytes"=876544,"surfaceCopyInWaitTime"=0,"gartMapOutBytesPerSample"=0,"ioSurfacePageInBytes"=581632,"surfaceCopyOutWaitTime"=0,"gartCacheBytes"=134217728,"volatileSurfaceCount"=0,"vramEvictionWaitTime"=0,"oolTextureCreationBytes"=29622272,"freeToAllocGPUAddressWaitTime"=0,"oolTextureCreationCount"=468,"Device Unit 1 Utilization %"=0,"orphanedReusableVidMemoryCount"=0,"orphanedReusableVidMemoryBytes"=0,"context2DCount"=3,"inUseSysMemoryBytes"=532277504,"bufferSwapCount"=0,"orphanedNonReusableVidMemoryBytes"=0,"contextGLCount"=0,"finish2DWaitTime"=0,"Device Unit 2 Utilization %"=0,"gartSizeBytes"=7516192768,"recoveryCount"=0,"stdTexturePageInBytes"=0,"agprefTextureCreationBytes"=1437696,"gartUsedBytes"=532302080,"surfaceWriteLockIdleWaitTime"=0,"surfaceBufferPageInBytes"=0,"finishGLWaitTime"=0,"iosurfaceTextureCreationBytes"=18446744071674941440,"finishCLWaitTime"=0,"finishVideoWaitTime"=0,"contextCLCount"=0,"Device Unit 3 Utilization %"=0,"freeSurfaceBackingWaitTime"=0,"swapCompleteGLWaitTime"=0,"orphanedNonReusableSysMemoryBytes"=0,"inUseVidMemoryBytes"=0,"agpTextureCreationBytes"=2051424256,"stdTextureCreationBytes"=0,"agpTextureCreationCount"=4868,"stdTextureCreationCount"=0,"surfaceSetShapeIdleWaitTime"=0,"gartFreeBytes"=6983890688,"textureVolunteerUnloadBytes"=0,"Device Unit 4 Utilization %"=0,"bufferFlipCount"=0,"hardwareSubmitWaitTime"=0,"surfaceBufferPageOutBytes"=0,"Device Utilization %"=0,"hardwareWaitTime"=85740108,"surfaceBufferTextureCreationCount"=0,"contextVideoCount"=0,"freeSurfaceSwapBufferWaitTime"=0,"swapComplete2DWaitTime"=0,"orphanedNonReusableVidMemoryCount"=0}
+debug.xepm.rec_801_seen: 0
+debug.xepm.csb_sem_fix_abort: 0
+debug.xepm.hwp_syncs: 2
+
+=== 2. IGAccelDevice get_hw_caps (buf[8] must be 0x9a498086) ===
+svc=0x1b03
+dev(GVA)=0x7f88fdf04990 dconn=0x1c0b
+  0x12fd5 IOConnect(dconn, sel=0xb): kr=0x0 sz=124 buf[8]=0x9a498086
+sh=0x600001a08790
+  type=0x100: ctx=0x7f88fea05770 conn=0x3f03 sb_rc=0 sbPtr=0x10c15c000 sbSz=131072 dbc=16
+  0x1310b IOConnect(vmain, sel=0x100): kr=0x0 out4=0x1
+  type=0x101: ctx=0x7f88fea058b0 conn=0x2b03 sb_rc=0 sbPtr=0x10c17c000 sbSz=131072 dbc=16
+  type=0x102: ctx=0x7f88fea059f0 conn=0x3e03 sb_rc=0 sbPtr=0x10c19c000 sbSz=131072 dbc=16
+
+=== 3. Strict Hardware Video Decode (HEVC & H.264) + 4K 10-bit Aerial Lockscreen .mov ===
+Metal device: Intel(R) TGL Unknown
+  [HEVC-strict 1280x720 ] HW=YES id=org.local.k3502za.videoencoder.hevc.vdenc enc=6/6 dec=6/6 kf=2 Y=55.25(min 53.60)dB UV=57.33(min 55.14)dB 29.28 ms/f
+  strict decoder HW=YES status=0
+STRICT_HW_ROUNDTRIP=PASS
+Metal device: Intel(R) TGL Unknown
+  [H264-strict 1280x720 ] HW=YES id=org.local.k3502za.videoencoder.h264.vdenc enc=6/6 dec=6/6 kf=2 Y=48.12(min 42.61)dB UV=42.69(min 38.45)dB 31.47 ms/f
+  strict decoder HW=YES status=0
+STRICT_HW_ROUNDTRIP=PASS
+
+=== Testing H.264 (avc1) ===
+  Encoded 12 frames (encHW=NO)
+  [HW-default] usingHW=YES frames=12/12 errs=0(last=0) size=1280x720 avgY=110.2
+  [SW-default] usingHW=NO frames=12/12 errs=0(last=0) size=1280x720 avgY=110.2
+  [HW-BGRA   ] usingHW=YES frames=12/12 errs=0(last=0) size=1280x720 avgY=117.8
+  [COMPARE] HW vs SW first-frame Y-plane PSNR: IDENTICAL (999.00 dB
+  [RESULT] H.264 (avc1) HW-default=PASS HW-BGRA=PASS
+
+=== Testing HEVC  (hvc1) ===
+  Encoded 12 frames (encHW=YES)
+  [HW-default] usingHW=YES frames=12/12 errs=0(last=0) size=1280x720 avgY=110.6
+  [SW-default] usingHW=NO frames=12/12 errs=0(last=0) size=1280x720 avgY=110.6
+  [HW-BGRA   ] usingHW=YES frames=12/12 errs=0(last=0) size=1280x720 avgY=117.9
+  [COMPARE] HW vs SW first-frame Y-plane PSNR: IDENTICAL (999.00 dB
+  [RESULT] HEVC  (hvc1) HW-default=PASS HW-BGRA=PASS
+File: /System/Library/Desktop Pictures/.wallpapers/Tahoe Day/Tahoe Day.mov (video tracks=1)
+Track: codec=hvc1 dims=3840x2160 fps=240.00
+Extensions: BitsPerComponent=10 FullRange=0 ColorPrimaries=ITU_R_709_2 Transfer=ITU_R_709_2 Matrix=ITU_R_709_2 Depth=24
+hvcC: profile_space=0 tier=1 profile_idc=2 level_idc=183 (L6.1) chroma_fmt=0 bit_depth=9/10
+  Mode 0: Session OK usingHW=YES decID=(null)
+    frame 0 decode err=-12902
+    decoded=0/5
+  Mode 1: Session OK usingHW=YES decID=(null)
+    frame 0 decode err=-12902
+    decoded=0/5
+  Mode 2: Session OK usingHW=YES decID=(null)
+    frame 0 decode err=-12902
+    decoded=0/5
+
+=== 4. Live loginwindow Loaded GPU/V9AV1 Dylibs ===
+loginwindow PID=221
+/Library/GPUBundles/AppleIntelTGLGraphicsMTLDriver.bundle/Contents/MacOS/AppleIntelTGLGraphicsMTLDriver
+/Library/GPUBundles/AppleIntelTGLGraphicsMTLDriver.bundle/Contents/MacOS/libxedrv.dylib
+/Library/GPUBundles/V9AV1/libv9av1_autoload.dylib
+/Library/GPUBundles/V9AV1/libv9hdr10sync.dylib
+
+=== 5. Natural-Load Userland Verification (NO DYLD_INSERT_LIBRARIES) ===
+clock_renderbox_live: lib=(none) has_v410=0 cg_w=0 cg_sk=0 rb_w=0 rb_sk=0
+xproc_renderbox_l10r: bad=0/30 full_black=0/30
+producer_stats: has_v410=0 rb_w=0 rb_sk=0
+Device: Intel(R) TGL Unknown | has_v49_sym=1
+Mode A (CGIOSurfaceContext fresh 2560x1024 'BGRA'): bad=0/30 full_black=0/30 avg_flush=20.92ms
+Mode B (CGIOSurfaceContext recycled alternating): bad=0/30
+Mode C (Metal waitUntilScheduled handoff): bad=0/30 full_black=0/30
+Mode D (Real CAMetalLayer presentDrawable* 18f): premature=0/18 presentScheduled_fired=18/18 total=147.7ms
+Mode E (Direct CAMetalDrawable -present): premature=0/15
+Mode F (Real encodeWaitForEvent deadlock check): commit+CALayer=0.40ms (must be <50ms)
+STATS: calayer(inst=1 w=0 sk=1 to=0) v49(cg_w=60 cg_sk=1 sched_u=30 sched_sk=1 pres_def=18 pres_dir=15 pres_inst=1 dr_inst=1)
+ALL_V49_LIVE_CHECKS_PASS
+
+=== 6. Post-Boot Unified Log Check (v9hdr10sync loginwindow + GVA errors) ===
+Timestamp                       (process)[PID]    
+2026-12-20 19:34:29.730044+0800  localhost WindowServer[216]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.9[WindowServer]: hooks installed (sys=1 wakeOff=445 rend=0x0 ce=0x119f7126c re=0x119f6715e rev=0x0 cb=0x119f99b67 caw=0x7ff821982ecf pres=0)
+2026-12-20 19:34:44.477807+0800  localhost iconservicesagent[535]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.10[iconservicesagent] renderbox_sync via=commit waits=1 sid=0x5
+2026-12-20 19:34:44.896583+0800  localhost avconferenced[634]: (AppleGVA) GVA error: getFunctionAvailability: 216, error (5) in GetDriverParameter
+2026-12-20 19:34:52.771312+0800  localhost PhotosReliveWidget[705]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.10[PhotosReliveWidget] cgiosurf_sync via=commitAndWaitUntilSubmitted waits=1 sid=0x15
+2026-12-20 19:35:04.757497+0800  localhost Terminal[493]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.10[Terminal] cgiosurf_sync via=commitAndWaitUntilSubmitted waits=1 sid=0x34
+2026-12-20 19:35:06.898632+0800  localhost com.apple.WebKit.GPU[815]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.10[com.apple.WebKit.GPU] cgiosurf_sync via=commitAndWaitUntilSubmitted waits=1 sid=0x40
+2026-12-20 19:37:19.690969+0800  localhost test_renderbox_clock_live[1097]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.10[test_renderbox_clock_live] renderbox_sync via=commit waits=1 sid=0xa
+2026-12-20 19:37:20.876142+0800  localhost test_xproc_renderbox_live[1100]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.10[test_xproc_renderbox_live] renderbox_sync via=commit waits=1 sid=0xa
+2026-12-20 19:37:22.201005+0800  localhost test_xproc_v49_live[1103]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.10[test_xproc_v49_live] cgiosurf_sync via=commitAndWaitUntilSubmitted waits=1 sid=0xa
+2026-12-20 19:37:22.614590+0800  localhost test_xproc_v49_live[1103]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.9[test_xproc_v49_live] sched_upgrade waits=1 sid=0x48
+2026-12-20 19:37:22.784058+0800  localhost test_xproc_v49_live[1103]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.9[test_xproc_v49_live] present_deferred count=1
+2026-12-20 19:37:22.933486+0800  localhost test_xproc_v49_live[1103]: (libv9hdr10sync.dylib) [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.9[test_xproc_v49_live] drawable_present_sync via=CAMetalDrawable.present waits=1 sid=0xc
+
+=== 7. Post-Test GPU Health ===
+  |   "PerformanceStatisticsAccum" = {"orphanedReusableVidMemoryHitRate"=0,"texturePageOutBytes"=0,"swapCompleteVideoWaitTime"=0,"orphanedReusableSysMemoryHitRate"=0,"dataBufferCount"=0,"oolTexturePageInBytes"=0,"textureCount"=824,"iosurfaceTextureCreationCount"=0,"surfaceReadLockIdleWaitTime"=0,"freeDataBufferWaitTime"=0,"orphanedReusableSysMemoryBytes"=34914304,"ioSurfaceReadOutBytes"=0,"agprefTextureCreationCount"=0,"orphanedReusableSysMemoryCount"=9,"finishAll2DWaitTime"=0,"orphanedNonReusableSysMemoryCount"=0,"ioSurfacePageOutBytes"=0,"surfaceBufferReadOutBytes"=0,"surfaceTextureCreationCount"=0,"textureReadOutBytes"=0,"gartMapInBytesPerSample"=0,"swapBytesPerSample"=0,"dataBytesPerSample"=0,"surfaceCount"=15,"clientGLWaitTime"=0,"surfaceCopyInWaitTime"=0,"clientSharedAllocatedBytes"=876544,"surfaceCopyOutWaitTime"=0,"gartMapOutBytesPerSample"=0,"ioSurfacePageInBytes"=0,"gartCacheBytes"=134217728,"volatileSurfaceCount"=0,"vramEvictionWaitTime"=0,"oolTextureCreationBytes"=0,"freeToAllocGPUAddressWaitTime"=0,"oolTextureCreationCount"=0,"orphanedReusableVidMemoryCount"=0,"orphanedReusableVidMemoryBytes"=0,"context2DCount"=3,"inUseSysMemoryBytes"=483109120,"bufferSwapCount"=0,"orphanedNonReusableVidMemoryBytes"=0,"contextGLCount"=0,"finish2DWaitTime"=0,"gartSizeBytes"=7516192768,"recoveryCount"=0,"stdTexturePageInBytes"=0,"agprefTextureCreationBytes"=0,"gartUsedBytes"=518023424,"surfaceWriteLockIdleWaitTime"=0,"surfaceBufferPageInBytes"=0,"finishGLWaitTime"=0,"iosurfaceTextureCreationBytes"=0,"finishCLWaitTime"=0,"finishVideoWaitTime"=0,"contextCLCount"=0,"freeSurfaceBackingWaitTime"=0,"swapCompleteGLWaitTime"=0,"orphanedNonReusableSysMemoryBytes"=0,"inUseVidMemoryBytes"=0,"agpTextureCreationBytes"=0,"stdTextureCreationBytes"=0,"agpTextureCreationCount"=0,"stdTextureCreationCount"=0,"surfaceSetShapeIdleWaitTime"=0,"gartFreeBytes"=6998169344,"textureVolunteerUnloadBytes"=0,"bufferFlipCount"=0,"hardwareSubmitWaitTime"=0,"swapComplete2DWaitTime"=0,"surfaceBufferPageOutBytes"=0,"surfaceBufferTextureCreationCount"=0,"hardwareWaitTime"=0,"contextVideoCount"=0,"freeSurfaceSwapBufferWaitTime"=0,"orphanedNonReusableVidMemoryCount"=0}
+  |   "PerformanceStatistics" = {"orphanedReusableVidMemoryHitRate"=0,"texturePageOutBytes"=0,"Device Unit 5 Utilization %"=0,"swapCompleteVideoWaitTime"=0,"orphanedReusableSysMemoryHitRate"=0,"dataBufferCount"=0,"oolTexturePageInBytes"=0,"textureCount"=824,"Device Utilization % at cur p-state"=0,"iosurfaceTextureCreationCount"=1536,"freeDataBufferWaitTime"=0,"surfaceReadLockIdleWaitTime"=0,"orphanedReusableSysMemoryBytes"=34914304,"ioSurfaceReadOutBytes"=267980800,"agprefTextureCreationCount"=477,"orphanedReusableSysMemoryCount"=9,"finishAll2DWaitTime"=0,"orphanedNonReusableSysMemoryCount"=0,"ioSurfacePageOutBytes"=0,"surfaceBufferReadOutBytes"=0,"surfaceTextureCreationCount"=0,"textureReadOutBytes"=0,"gartMapInBytesPerSample"=0,"swapBytesPerSample"=0,"dataBytesPerSample"=0,"surfaceCount"=15,"Device Unit 0 Utilization %"=0,"clientGLWaitTime"=60450341,"clientSharedAllocatedBytes"=876544,"surfaceCopyInWaitTime"=0,"gartMapOutBytesPerSample"=0,"ioSurfacePageInBytes"=0,"surfaceCopyOutWaitTime"=0,"gartCacheBytes"=134217728,"volatileSurfaceCount"=0,"vramEvictionWaitTime"=0,"oolTextureCreationBytes"=0,"freeToAllocGPUAddressWaitTime"=0,"oolTextureCreationCount"=0,"Device Unit 1 Utilization %"=0,"orphanedReusableVidMemoryCount"=0,"orphanedReusableVidMemoryBytes"=0,"context2DCount"=3,"inUseSysMemoryBytes"=483109120,"bufferSwapCount"=0,"orphanedNonReusableVidMemoryBytes"=0,"contextGLCount"=0,"finish2DWaitTime"=0,"Device Unit 2 Utilization %"=0,"gartSizeBytes"=7516192768,"recoveryCount"=0,"stdTexturePageInBytes"=0,"agprefTextureCreationBytes"=173211648,"gartUsedBytes"=518023424,"surfaceWriteLockIdleWaitTime"=0,"surfaceBufferPageInBytes"=0,"finishGLWaitTime"=0,"iosurfaceTextureCreationBytes"=18446744071982989312,"finishCLWaitTime"=0,"finishVideoWaitTime"=0,"contextCLCount"=0,"Device Unit 3 Utilization %"=0,"freeSurfaceBackingWaitTime"=0,"swapCompleteGLWaitTime"=0,"orphanedNonReusableSysMemoryBytes"=0,"inUseVidMemoryBytes"=0,"agpTextureCreationBytes"=169123840,"stdTextureCreationBytes"=0,"agpTextureCreationCount"=360,"stdTextureCreationCount"=0,"surfaceSetShapeIdleWaitTime"=0,"gartFreeBytes"=6998169344,"textureVolunteerUnloadBytes"=0,"Device Unit 4 Utilization %"=0,"bufferFlipCount"=0,"hardwareSubmitWaitTime"=0,"surfaceBufferPageOutBytes"=0,"Device Utilization %"=0,"hardwareWaitTime"=107873131,"surfaceBufferTextureCreationCount"=0,"contextVideoCount"=0,"freeSurfaceSwapBufferWaitTime"=0,"swapComplete2DWaitTime"=0,"orphanedNonReusableVidMemoryCount"=0}
+debug.xepm.rec_801_seen: 0
+debug.xepm.csb_sem_fix_abort: 0

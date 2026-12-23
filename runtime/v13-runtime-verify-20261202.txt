@@ -1,0 +1,39 @@
+ASUS-K3502ZA-20261202-v13 Runtime Verification Snapshot
+Captured: 2026-12-02T22:55:00+08:00 (Asia/Shanghai)
+Base: ASUS-K3502ZA-20261202-v12 (zero kernel/EFI changes; zero autoload/MTLDriver changes)
+
+boot-args (unchanged, 19 items / 251 bytes):
+  ctrsmt=full -allow3d -disablegfxfirmware alcid=28 -tgldmic -btleadv ps2kbdonly=1 -s0ixacnortc gfxrst=1 ngreenV130=1 -ngreenpm -disablegfxpreemption -ngreenasyncidle keepsyms=1 -ngreengva -ngreenasuspanel -btleadvnodupfilter -itlwmwpa3 -ngreenasusd13tc
+
+IntelAccelerator:
+  recoveryCount = 0 (delta = 0 across full VP9/AV1/H.264 decode + H.264 VDEnc encode acceptance suite; 0 new .gpuRestart)
+
+Zero-env VideoToolbox hardware decode capability (vt_sys_check):
+  metal_device=Intel(R) TGL Unknown
+  VTIsHardwareDecodeSupported: avc1=1 hvc1=1 av01=1 vp09=1
+
+Zero-env VideoToolbox bit-exact SHA-256 verification (verify_system_vp9.sh):
+  - VP9 1080p 8-bit MP4 (vp9-1080p-8bit.mp4):            using_hw=yes fmt=420v 30/30   (mismatch=0), ~3.13 ms/f (~320 fps)
+  - VP9 4K 8-bit WebM (sintel-4k-vp9-partial 3840x1636): using_hw=yes fmt=420v 172/172 (mismatch=0), ~5.74 ms/f (~174 fps)
+  - VP9 10-bit Profile 2 WebM (bear-320x240-vp9_profile2): using_hw=yes fmt=x420 82/82 (mismatch=0), ~0.64 ms/f
+  - VP9 10-bit Profile 2 WebM (NO vpcC / NO BPC MSE sim):  using_hw=yes fmt=x420 82/82 (mismatch=0), auto-switched 8->10bit
+  - AV1 1080p 8-bit regression (av1-1080p-8bit.mp4):     using_hw=yes fmt=420v 60/60   (mismatch=0)
+  - AV1 4K 10-bit regression (av1-4k-10bit.mp4):         using_hw=yes fmt=x420 15/15   (mismatch=0)
+  - H.264 1080p 8-bit native Apple decode regression:    using_hw=yes fmt=420v 60/60   (mismatch=0)
+
+Zero-env end-to-end AVFoundation VP9 hardware decode (avfoundation_vp9_test):
+  - AVAssetReaderTrackOutput on vp9-1080p-8bit.mp4: 30/30 frames status=2 (Completed)
+  - Confirmed via IXDEC_LOG=1: Intel(R) Iris(R) Xe Graphics (ADL GT2) [v9 IOAccel VCS0], 2.83 ms/f decode (~353 fps), 0.67 ms/f copy
+
+Zero-env H.264 VDEnc hardware encoder regression (verify_system_h264enc):
+  - 1280x720:  UsingHW=YES id=org.local.k3502za.videoencoder.h264.vdenc enc=20/20 dec=20/20 avgPSNR=54.77 dB
+  - 1920x1080: UsingHW=YES id=org.local.k3502za.videoencoder.h264.vdenc enc=20/20 dec=20/20 avgPSNR=56.76 dB
+  - System-wide zero-env H.264 HW Encode verification: PASS
+
+Soft-disable switch verification (/tmp/v9vp9-disable):
+  - Enabled:  VTIsHardwareDecodeSupported: avc1=1 hvc1=1 av01=1 vp09=0
+  - Removed:  VTIsHardwareDecodeSupported: avc1=1 hvc1=1 av01=1 vp09=1
+
+Updated /Library/GPUBundles/V9AV1 dylibs (backups kept as .backup-before-vp9-*):
+  - libv9vulkan_av1.dylib: cc80f3eb802aff2b161ec24bf8dc936297628029cf7af57effb6674a4c3645c0
+  - libixdec_10bit.dylib:  0935fae8ef2d7d53fde602c5c535526be4275df9b662e318bfa397c595fbbde5

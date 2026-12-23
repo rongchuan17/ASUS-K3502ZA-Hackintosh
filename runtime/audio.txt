@@ -1,0 +1,13 @@
+Audio:
+
+    Devices:
+
+        Internal Microphone (TGLDmic):
+
+          Default Input Device: Yes
+          Input Channels: 2
+          Manufacturer: TGLDmic
+          Current SampleRate: 48000
+          Transport: Built-in
+          Input Source: Default
+

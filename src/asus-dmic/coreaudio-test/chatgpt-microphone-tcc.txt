@@ -1,0 +1,11 @@
+2026-11-14 23:25:10.212 I  ChatGPT[915:2ed4] [com.apple.TCC:access] SEND: 0/7 asynchronous to com.apple.tccd: request: msgID=915.4, function=TCCAccessRequest, service=kTCCServiceMicrophone,
+2026-11-14 23:25:10.212 Df tccd[471:306e] [com.apple.TCC:access] REQUEST: tccd_uid=501, sender_pid=915, sender_uid=501, sender_auid=501, function=TCCAccessRequest, msgID=915.4
+2026-11-14 23:25:10.213 I  tccd[471:306e] [com.apple.TCC:access] REQUEST_MSG: msgID=915.4, msg={
+	TCCD_MSG_ID="915.4"
+2026-11-14 23:25:10.213 Df tccd[471:306e] [com.apple.TCC:access] AUTHREQ_CTX: msgID=915.4, function=<private>, service=kTCCServiceMicrophone, preflight=no, query=1, client_dict=(null), daemon_dict=<private>
+2026-11-14 23:25:10.213 Df tccd[471:306e] [com.apple.TCC:access] AUTHREQ_ATTRIBUTION: msgID=915.4, attribution={requesting={TCCDProcess: identifier=com.openai.codex, pid=915, auid=501, euid=501, binary_path=/Applications/ChatGPT.app/Contents/MacOS/ChatGPT}, },
+2026-11-14 23:25:10.215 Df tccd[471:306e] [com.apple.TCC:access] AUTHREQ_SUBJECT: msgID=915.4, subject=com.openai.codex,
+2026-11-14 23:25:10.244 E  tccd[471:306e] [com.apple.TCC:access] CS_PLATFORM_BINARY set but not AppleSigned; prompt policy is Deny.
+2026-11-14 23:25:10.244 Df tccd[471:306e] [com.apple.TCC:access] Policy disallows prompt for Sub:{com.openai.codex}Resp:{TCCDProcess: identifier=com.openai.codex, pid=915, auid=501, euid=501, binary_path=/Applications/ChatGPT.app/Contents/MacOS/ChatGPT}; access to kTCCServiceMicrophone denied
+2026-11-14 23:25:10.244 Df tccd[471:306e] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=915.4, authValue=0, authReason=5, authVersion=1, desired_auth=0, error=(null),
+2026-11-14 23:25:10.245 Df tccd[471:306e] [com.apple.TCC:access] REPLY: (501) function=TCCAccessRequest, msgID=915.4

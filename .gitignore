@@ -1,0 +1,41 @@
+# macOS & OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Build artifacts & caches
+build/
+Build/
+DerivedData/
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.a
+*.dSYM/
+*.bak
+*.bak-*
+*.tmp
+*.swp
+*~
+
+# Sensitive local files & credentials
+*.key
+*.pem
+*.p12
+*.env
+.env*
+*.sqlite3
+*.sqlite3-*
+redaction_targets.json
+
+# Large binary archives
+*.zip
+*.tar.gz
+*.dmg
+*.iso
+*.bin

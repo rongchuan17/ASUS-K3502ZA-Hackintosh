@@ -1,0 +1,14 @@
+# biometric data: raw fingerprint frames, pcaps, datasets - never publish
+captures/
+
+# FocalTech's proprietary driver and anything derived from its code
+blob/
+re/fedora-blob.disasm.txt
+re/focaltech-symbols.txt
+re/focaltech-log-strings.txt
+
+# third-party (leopalladium/focaltech-ft9366-arch-shim), linked from README
+shim/
+
+# driver lives in its own repo (libfprint fork, branch ft9366)
+libfprint/

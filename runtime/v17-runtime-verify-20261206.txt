@@ -1,0 +1,26 @@
+=== v17 Runtime Verification (2026-12-06T23:05+08:00) ===
+ProductName:		macOS
+ProductVersion:		26.7.1
+BuildVersion:		25G241
+=== boot-args ===
+kern.bootargs: ctrsmt=full -allow3d -disablegfxfirmware alcid=28 -tgldmic -btleadv ps2kbdonly=1 -s0ixacnortc gfxrst=1 ngreenV130=1 -ngreenpm -disablegfxpreemption -ngreenasyncidle keepsyms=1 -ngreengva -ngreenasuspanel -btleadvnodupfilter -itlwmwpa3 -ngreenasusd13tc itlwm_lqmint=15 
+=== K3502ZAPS2Guard v1.1.0 sysctls ===
+debug.k3502za_ps2_hooked: 1
+debug.k3502za_ps2_status: 1
+debug.k3502za_ps2_enabled: 1
+debug.k3502za_ps2_wake_verify_ready: 1
+debug.k3502za_ps2_wake_count: 1
+debug.k3502za_ps2_wake_verifies: 2
+debug.k3502za_ps2_wake_cmd_fixes: 0
+debug.k3502za_ps2_wake_recoveries: 1
+debug.k3502za_ps2_wake_retries: 0
+debug.k3502za_ps2_last_cmdbyte: 101
+debug.k3502za_ps2_last_wake_ack: 1
+debug.k3502za_ps2_stuck_releases: 0
+debug.k3502za_ps2_last_scancode: -1
+debug.k3502za_ps2_hw_repeats: 0
+=== ioreg marker ===
+k3502za-ps2guard = active-v1.1.0
+=== Binary UUID & SHA-256 ===
+UUID: 274429FF-5A71-3533-826A-81B6192A6BCE (x86_64) /Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/01-当前已验证基线/EFI/OC/Kexts/K3502ZAPS2Guard.kext/Contents/MacOS/K3502ZAPS2Guard
+1264425614487b859cb1876335f449db82a58c665551b4dd8c01759cce4c77bf  /Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/01-当前已验证基线/EFI/OC/Kexts/K3502ZAPS2Guard.kext/Contents/MacOS/K3502ZAPS2Guard

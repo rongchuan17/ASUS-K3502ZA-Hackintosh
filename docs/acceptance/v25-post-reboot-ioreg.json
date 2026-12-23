@@ -1,0 +1,46 @@
+{
+  "all_passed": true,
+  "boot_session_uuid": "36EF249F-0E01-425F-9E5C-1DFBB110576A",
+  "boot_time": "2026-12-17T10:51:04",
+  "gpu_restarts_since_boot": [],
+  "kext_uuid_loaded": true,
+  "q_noise_keys": [],
+  "shutdown_csc_keys": [
+    "asus-console-output-black"
+  ],
+  "telemetry": {
+    "xe-bcs5-confirmed": 0,
+    "xe-bcs5-count": 0,
+    "xe-bcs5-expired": 0,
+    "xe-bcs5-stable": 0,
+    "xe-csb-sem-fix-bcs": 0,
+    "xe-ctx1-init-calls": 34,
+    "xe-ctx1-init-elapsed-ns": 111779975,
+    "xe-ctx1-init-flush-ns": 111582913,
+    "xe-ctx1-init-invalid": 0,
+    "xe-ctx1-init-repairs": 0,
+    "xe-ctx1-slot-calls": 29,
+    "xe-ctx1-slot-invalid": 0,
+    "xe-ctx1-slot-repairs": 2,
+    "xe-ctx2-changed": 0,
+    "xe-ctx2-different": 0,
+    "xe-ctx2-guard": 32,
+    "xe-ctx2-header": 0,
+    "xe-ctx2-target": 2,
+    "xe-ctx2-unmapped": 0,
+    "xe-fw-grace-hits": 45012,
+    "xe-fw-grace-misses": 6298,
+    "xe-perf-rb-submits-bcs": 31667,
+    "xe-perf-rb-submits-ccs": 108,
+    "xe-perf-rb-submits-rcs": 32313,
+    "xe-rec-resets": 0,
+    "xe-stranded-wakes": 0,
+    "xe-wake-timeout-count": 0
+  },
+  "ui_timeout_build": [
+    "ui-timeout-v9bf3"
+  ],
+  "wake_source_build": [
+    "v25-v9bf3-bcs5-ctx2"
+  ]
+}

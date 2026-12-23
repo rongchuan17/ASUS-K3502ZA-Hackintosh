@@ -1,0 +1,247 @@
+{
+  "current": {
+    "label": "v26_live_current",
+    "duration_s": 5.1,
+    "sysctl_end": {
+      "gt_adaptive": 1,
+      "gt_min_mhz": 450,
+      "gt_cur_floor_mhz": 450,
+      "gt_busy_pct": 2,
+      "fw_grace_ms": 10,
+      "fw_grace_hits": 12264,
+      "fw_grace_misses": 3279,
+      "fw_grace_releases": 2618,
+      "async_defers": 15825,
+      "rcs_single_el_blocks": 11349,
+      "bcs_idlw": 0,
+      "epp": 48
+    },
+    "power_w": {
+      "pkg_w": 3.9,
+      "ia_cpu_w": 3.12,
+      "gt_gpu_w": 0.12
+    },
+    "gt_floor_mhz_samples": {
+      "min": 450,
+      "median": 450.0,
+      "max": 450,
+      "pct_at_1500": 0.0,
+      "raw": [
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450
+      ]
+    },
+    "gt_busy_pct_samples": {
+      "min": 1,
+      "median": 2.0,
+      "max": 4,
+      "raw": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4,
+        4
+      ]
+    },
+    "temp_c": {
+      "min": 52,
+      "median": 57.0,
+      "max": 62
+    },
+    "submits": {
+      "rcs": 91,
+      "bcs": 59,
+      "ccs": 0,
+      "rcs_per_s": 17.9,
+      "bcs_per_s": 11.6,
+      "bcs_share_pct": 39.3
+    },
+    "fw_grace": {
+      "grace_ms": 10,
+      "hits": 73,
+      "misses": 43,
+      "releases": 35,
+      "miss_rate_pct": 37.1,
+      "misses_per_s": 8.4
+    },
+    "resets_delta": 0,
+    "present_120hz": null
+  },
+  "present_120hz": {
+    "label": "v26_live_present_120hz",
+    "duration_s": 4.51,
+    "sysctl_end": {
+      "gt_adaptive": 1,
+      "gt_min_mhz": 450,
+      "gt_cur_floor_mhz": 450,
+      "gt_busy_pct": 4,
+      "fw_grace_ms": 10,
+      "fw_grace_hits": 13436,
+      "fw_grace_misses": 3305,
+      "fw_grace_releases": 2638,
+      "async_defers": 17152,
+      "rcs_single_el_blocks": 12476,
+      "bcs_idlw": 0,
+      "epp": 48
+    },
+    "power_w": {
+      "pkg_w": 17.47,
+      "ia_cpu_w": 12.53,
+      "gt_gpu_w": 4.01
+    },
+    "gt_floor_mhz_samples": {
+      "min": 450,
+      "median": 1050,
+      "max": 1500,
+      "pct_at_1500": 13.3,
+      "raw": [
+        450,
+        450,
+        1500,
+        1500,
+        1050,
+        450,
+        1050,
+        1050,
+        1050,
+        1050,
+        1050,
+        1050,
+        1050,
+        1050,
+        1050
+      ]
+    },
+    "gt_busy_pct_samples": {
+      "min": 1,
+      "median": 4,
+      "max": 67,
+      "raw": [
+        1,
+        2,
+        67,
+        10,
+        4,
+        9,
+        6,
+        4,
+        4,
+        6,
+        4,
+        4,
+        7,
+        4,
+        4
+      ]
+    },
+    "temp_c": {
+      "min": 61,
+      "median": 64,
+      "max": 71
+    },
+    "submits": {
+      "rcs": 1134,
+      "bcs": 106,
+      "ccs": 0,
+      "rcs_per_s": 251.4,
+      "bcs_per_s": 23.5,
+      "bcs_share_pct": 8.5
+    },
+    "fw_grace": {
+      "grace_ms": 10,
+      "hits": 1169,
+      "misses": 23,
+      "releases": 18,
+      "miss_rate_pct": 1.9,
+      "misses_per_s": 5.1
+    },
+    "resets_delta": 0,
+    "present_120hz": {
+      "interval": {
+        "n": 419,
+        "median": 8.3323,
+        "p95": 8.4051,
+        "p99": 8.4255,
+        "maximum": 16.7807
+      },
+      "fps": 119.717,
+      "threshold": 12.0,
+      "longCount": 1,
+      "longPct": 0.239,
+      "over1_5": 1,
+      "over25": 0,
+      "over33": 0,
+      "gpu": {
+        "n": 420,
+        "median": 0.0042,
+        "p95": 0.0094,
+        "p99": 0.0096,
+        "maximum": 0.0146
+      },
+      "acquire": {
+        "n": 420,
+        "median": 0.0528,
+        "p95": 0.1005,
+        "p99": 0.1195,
+        "maximum": 0.155
+      },
+      "tickToStart": {
+        "n": 420,
+        "median": 0.037,
+        "p95": 0.0702,
+        "p99": 0.1012,
+        "maximum": 0.1164
+      },
+      "commitToComplete": {
+        "n": 420,
+        "median": 0.2353,
+        "p95": 0.3493,
+        "p99": 0.4552,
+        "maximum": 2.8308
+      },
+      "completionToShow": {
+        "n": 420,
+        "median": 19.1956,
+        "p95": 20.2538,
+        "p99": 20.3952,
+        "maximum": 20.4611
+      },
+      "tickToShow": {
+        "n": 420,
+        "median": 19.7233,
+        "p95": 20.6813,
+        "p99": 20.7537,
+        "maximum": 20.8154
+      }
+    }
+  }
+}

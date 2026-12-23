@@ -1,0 +1,53 @@
+--- baseline/S0ixStandby.cpp
++++ candidate/S0ixStandby.cpp
+@@ -49,6 +49,7 @@
+ #include <kern/clock.h>
+ #include <pexpert/pexpert.h>
+ #include <architecture/i386/pio.h>
++#include "K3502ZADefaults.hpp"
+ #include <stdarg.h>
+ #include <libkern/libkern.h>
+ 
+@@ -296,6 +297,7 @@
+ 		LOG("disabled by -s0ixoff");
+ 		return false;
+ 	}
++	setProperty("K3502ZA Built-in defaults", K3502ZAS0ixDefaults::Profile);
+ 	gDebug = bootArg("-s0ixdbg");
+ 	pmcDump = bootArg("-s0ixpmcdump");
+ 	d3Unbound = bootArg("-s0ixd3");
+@@ -310,8 +312,8 @@
+ 	wifiPM = bootArg("-s0ixwifipm");
+ 	refclkWA = bootArg("-s0ixrefclk");
+ 	acNoRtc = bootArg("-s0ixacnortc");
+-	ecWake = bootArg("-s0ixecwake");
+-	powerButtonWake = bootArg("-s0ixpwrbtnwake");
++	ecWake = K3502ZAS0ixDefaults::EcWake;
++	powerButtonWake = K3502ZAS0ixDefaults::PowerButtonWake;
+ 	uint32_t fn = 0;
+ 	if (PE_parse_boot_argn("s0ixfn", &fn, sizeof(fn)))
+ 		fnAllow = fn;
+@@ -455,7 +457,7 @@
+ 	}
+ 
+ 	registerService();
+-	if (bootArg("-s0ixpwrbtnsleep"))
++	if (K3502ZAS0ixDefaults::PowerButtonSleep)
+ 		startButtonSleep();
+ 	LOG("started on %s (Intel 0x%x, Microsoft 0x%x, AMD 0x%x, dsm %s)",
+ 	    lps0->getName(), dsmMask[kIntel], dsmMask[kMicrosoft], dsmMask[kAMD],
+@@ -1274,10 +1276,11 @@
+ // or at all). An integer is a GPE0 bit; a package means a GPE block device.
+ void S0ixStandby::findEcGpe()
+ {
+-	uint32_t forced = 0;
+-	if (PE_parse_boot_argn("s0ixecgpe", &forced, sizeof(forced)) && forced < 0x100) {
++	uint32_t forced = K3502ZAS0ixDefaults::EcGpe;
++	const bool overridden = PE_parse_boot_argn("s0ixecgpe", &forced, sizeof(forced));
++	if (forced < 0x100) {
+ 		ecGpe = forced;
+-		ecGpeFrom = "s0ixecgpe";
++		ecGpeFrom = overridden ? "s0ixecgpe" : K3502ZAS0ixDefaults::Profile;
+ 		return;
+ 	}
+ 	OSString *hid = OSString::withCString("PNP0C09");

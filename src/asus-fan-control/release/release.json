@@ -1,0 +1,56 @@
+{
+  "name": "ASUS-K3502ZA-FanControl-v1",
+  "status": "built-not-installed-not-hardware-validated",
+  "target_partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "target_bus": "USB",
+  "baseline_config_sha256": "211eb65eb1d2ce33d96b840ed65f76b74674626b34741ef16736ed622dd223e7",
+  "candidate_config_sha256": "3c09df02df79e24f3be44040f9fb906026615a85ef8143d41726fed93b60dd44",
+  "kernel_add_entry": {
+    "Arch": "x86_64",
+    "BundlePath": "AsusK35FanControl.kext",
+    "Comment": "K3502ZA factory thermal preset lease; passive on boot",
+    "Enabled": true,
+    "ExecutablePath": "Contents/MacOS/AsusK35FanControl",
+    "MaxKernel": "25.99.99",
+    "MinKernel": "25.0.0",
+    "PlistPath": "Contents/Info.plist"
+  },
+  "structural_config_changes": [
+    "Kernel.Add append AsusK35FanControl.kext"
+  ],
+  "new_bundle_manifest": {
+    "Contents/Info.plist": "e650270bf2bd0c590f3633334966cd6b43a275eb41a33ba10c590f45246f4e2d",
+    "Contents/MacOS/AsusK35FanControl": "d6847a80dc63a8cec24d4b7f5804e14a762ae5b94effcea01366188d211ee7ce",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+  },
+  "payload_manifest": {
+    "OC/Kexts/AsusK35FanControl.kext/Contents/Info.plist": "e650270bf2bd0c590f3633334966cd6b43a275eb41a33ba10c590f45246f4e2d",
+    "OC/Kexts/AsusK35FanControl.kext/Contents/MacOS/AsusK35FanControl": "d6847a80dc63a8cec24d4b7f5804e14a762ae5b94effcea01366188d211ee7ce",
+    "OC/Kexts/AsusK35FanControl.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+    "OC/config.plist": "3c09df02df79e24f3be44040f9fb906026615a85ef8143d41726fed93b60dd44"
+  },
+  "efi_before_file_count": 302,
+  "physical_efi_unchanged": true,
+  "preflight": {
+    "ATKD_service_path_exists": 1,
+    "dsdt_length": 539567,
+    "dsdt_matches_candidate": true,
+    "dsdt_sha256": "df92e4deee266115e97b23df218a38738a9fe505b4dac68c559704e20e32ca3b",
+    "EC0_service_path_exists": 1,
+    "evaluated_aml": false,
+    "PS2K_service_path_exists": 1
+  },
+  "ocvalidate_1_0_7": {
+    "baseline": {
+      "exit": 1,
+      "output": "\nNOTE: This version of ocvalidate is only compatible with OpenCore version 1.0.7!\n\nOCS: Missing key ClearTaskSwitchBit, context <Quirks>!\nOCS: Missing key FixupAppleEfiImages, context <Quirks>!\nOCS: Missing key DisableIoMapperMapping, context <Quirks>!\nOCS: Missing key InstanceIdentifier, context <Boot>!\nOCS: Missing key ConsoleFont, context <Output>!\nOCS: Missing key GopBurstMode, context <Output>!\nOCS: Missing key InitialMode, context <Output>!\nOCS: Missing key PciIo, context <ProtocolOverrides>!\nOCS: Missing key ResizeUsePciRbIo, context <Quirks>!\nOCS: Missing key ShimRetainProtocol, context <Quirks>!\nOCS: Missing key Unload, context <UEFI>!\nSerialisation returns 11 errors!\n\nUEFI->Output->InitialMode is illegal (Can only be Auto, Text, or Graphics)!\nCheckUefi returns 1 error!\n\nCompleted validating <CONFIG> in 2 ms. Found 12 issues requiring attention.\n"
+    },
+    "candidate": {
+      "exit": 1,
+      "output": "\nNOTE: This version of ocvalidate is only compatible with OpenCore version 1.0.7!\n\nOCS: Missing key ClearTaskSwitchBit, context <Quirks>!\nOCS: Missing key FixupAppleEfiImages, context <Quirks>!\nOCS: Missing key DisableIoMapperMapping, context <Quirks>!\nOCS: Missing key InstanceIdentifier, context <Boot>!\nOCS: Missing key ConsoleFont, context <Output>!\nOCS: Missing key GopBurstMode, context <Output>!\nOCS: Missing key InitialMode, context <Output>!\nOCS: Missing key PciIo, context <ProtocolOverrides>!\nOCS: Missing key ResizeUsePciRbIo, context <Quirks>!\nOCS: Missing key ShimRetainProtocol, context <Quirks>!\nOCS: Missing key Unload, context <UEFI>!\nSerialisation returns 11 errors!\n\nUEFI->Output->InitialMode is illegal (Can only be Auto, Text, or Graphics)!\nCheckUefi returns 1 error!\n\nCompleted validating <CONFIG> in 2 ms. Found 12 issues requiring attention.\n"
+    },
+    "same_existing_findings": true,
+    "same_non_timing_findings": true
+  },
+  "qualification": "Policy/fault tests and signatures passed. Runtime and fan response not tested."
+}

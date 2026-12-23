@@ -1,0 +1,9 @@
+{
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "device": "disk2s4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "4f8fdc69017ce7aeb7a1660b18d04d7d4d3187c99ac5126ca7619db5ac6186d1",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-hda-wake-isolation-20261114",
+  "backup_sha256": "27a1b9f77fb16f9a11b8927400357c7611043af542a8430f778b5740f8ca8152",
+  "change": "Kernel/Add/SimpleHDA.kext/Enabled=false"
+}

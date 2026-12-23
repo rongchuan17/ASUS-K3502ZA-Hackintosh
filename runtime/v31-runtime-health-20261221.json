@@ -1,0 +1,90 @@
+{
+  "baseline_id": "ASUS-K3502ZA-20261221-v31",
+  "captured_at": "2026-12-21T10:00:00+08:00",
+  "boot_session_uuid": "997F8F89-CE11-4B9D-B6AD-5E1E90B93B42",
+  "boot_time": "2026-12-21T02:53:49+08:00",
+  "uptime": "7h 06m",
+  "os": "macOS 26.7.1 (25G241, x86_64)",
+  "s0ix_sleep_wake_cycles": [
+    {
+      "sleep": "2026-12-21 03:10:57 +0800",
+      "wake": "2026-12-21 03:14:49 +0800",
+      "duration_s": 232,
+      "type": "Deep Idle (Software Sleep)"
+    },
+    {
+      "sleep": "2026-12-21 03:15:34 +0800",
+      "wake": "2026-12-21 09:59:11 +0800",
+      "duration_s": 24217,
+      "type": "Deep Idle (Clamshell Sleep)"
+    }
+  ],
+  "kernel": {
+    "kext": "NootedGreenK3502ZAV30AuditFix.kext",
+    "uuid": "09333150-8145-3B09-9E08-B4FE75D192DE",
+    "sha256": "e7422ca644432c2f8350c0594b898a7b4edfbce7c808c05a05a01a4eddd9dfb7",
+    "config_plist_sha256": "a4b8b88a7e9bb892897f9c7638756f43a993eca0ace7d68418fbacb4c1dd707b",
+    "total_ioreg_props": 384,
+    "xe_prop_count": 340,
+    "pub_slots_status": "all K1-K7 keys visible, zero truncation (322/384 cap)"
+  },
+  "ioreg_telemetry_7h": {
+    "recoveryCount": 0,
+    "inUseSysMemoryBytes": 469385152,
+    "gartUsedBytes": 469385152,
+    "orphanedReusableSysMemoryBytes": 0,
+    "orphanedReusableSysMemoryCount": 0,
+    "xe-rec-801-seen": 0,
+    "xe-rec-801-recover-ok": 0,
+    "xe-rec-801-recover-fail": 0,
+    "xe-stop-gdrst-issued": 0,
+    "xe-stop-gdrst-timeouts": 0,
+    "xe-elsp-invalid-reads": 0,
+    "xe-ccs-idle-wait-timeouts": 1,
+    "xe-fw-grace-unconfirmed-wakes": 0,
+    "xe-fw-grace-unconfirmed-rechecks": 0,
+    "xe-rec-sib-hws-skips": 0,
+    "xe-rec-l3mocs-pass-seq": 0,
+    "xe-rec-l3mocs-snap-rejected": 0,
+    "xe-rec-l3mocs-unreadable": 0,
+    "xe-fw-grace-hits": 120375,
+    "xe-fw-grace-misses": 47443,
+    "xe-wake-timeout-count": 0,
+    "xe-gt-busy-pct": 19,
+    "xe-perf-rb-submits-rcs": 175580,
+    "xe-perf-rb-submits-bcs": 33082,
+    "xe-perf-rb-submits-ccs": 3353,
+    "xe-perf-rb-submits-vcs0": 1741
+  },
+  "live_userland_hashes_verified": {
+    "libv9hdr10sync.dylib": "ca08fdb5b04c53e2018d9362f4d8b34a782a1e3db9b1a7c1f4a39a6f0474d958",
+    "libv9av1_autoload.dylib": "36ea10c9961fb0bdec91b23444a22728313a0cdd4ea37c8007d57084cf63eee2",
+    "libv9mtlinitfix.dylib": "301bcfb2e00ce3f1d2578949786a5319872022dbbf7b94d77929f5b73155550a",
+    "AppleIntelTGLGraphicsMTLDriver.bundle_digest": "d19f5fcbc3c202336ff20a9c66c1c24d8cc50856e470ee18e24ce007771fb1e8",
+    "libCLVMIGCPlugin.dylib": "f3fd6d1ac5654a526d8193a369abec0ba5bb1c15d9004021f93e8e81e6979a01",
+    "libv9h264enc.dylib": "c48c7f6ab8337c6f16911eb830a36296289219d4eebfa68cababf4f8ea9f1e8a",
+    "libv9hevcenc.dylib": "7463d2ccf1ced41a48c62e368a930fa37bf07f0bea9173522f407652d723a186",
+    "libixdec_10bit.dylib": "29116404d7dd6921c9cb6e5387517f299f9acd0e359e594be07874610f3f47cc"
+  },
+  "post_reboot_live_suite": {
+    "abi_probe": "PASS (all_8_loaded=1, autoload_ver=6, xe_cfix_state=1)",
+    "h4_controls_64cmds": "PASS (total_callback_timeouts=0/64)",
+    "renderbox_xproc_l10r": "PASS (bad=0/30 full_black=0/30)",
+    "v49_modes_af": "ALL_V49_LIVE_CHECKS_PASS",
+    "calayer_autoload_50": "LIVE_XPROC_CALAYER_ALL_PASS (total_torn=0, timeouts=0)",
+    "mtl_v445_live_gpu": "ALL_V444_LIVE_GPU_TESTS_PASS",
+    "metal_smoke_rh0_rh1": "PASS (depth_installed=1 guard_failed=0)",
+    "test_mtl_rcs_ccs_sync": "PASS (failedCases=0/20)",
+    "test_audit_fixes": "pixels PASS (0/30, 0/20); dSplit=0 expected via RTLD_DEFAULT vs RTLD_LOCAL autoload",
+    "opencl_a2_live_v2": "PASS (8/8, 1048576 floats, maxErr=0.00e+00)",
+    "videotoolbox": "PASS (H264_VDENC hw=1, HEVC_VDENC hw=1, AV1/H264/HEVC_HW_DECODE_SUPPORTED=1)"
+  },
+  "diagnostics_since_boot": {
+    "gpu_restarts": 0,
+    "kernel_panics": 0,
+    "windowserver_cpu_diags": 0,
+    "note": "Earlier Kernel_2026-12-21-015611.gpuRestart (sig=803) occurred pre-reboot on V29GvaFix+v4.10; com.apple.WebKit.WebContent_2026-12-21-025617.cpu_resource.diag was pure webpage CSS :has()/var() recalc on restored tab PID 922 (resolved after Safari restart)."
+  },
+  "usb_synced": false,
+  "usb_note": "External emergency USB (UUID 44850DE5-5A93-43B2-AAC9-C455AF6047E4) was not attached during promotion; still at v28 (V27Perf1, ShowPicker=True, Timeout=0)."
+}

@@ -1,0 +1,49 @@
+{
+  "verified_at": "2026-12-11T16:47:54.444900",
+  "boot_session_uuid": "32B3DBB2-13C2-4A8E-A170-E947B25554BE",
+  "expected_uuid": "62376E09-7D7F-34DF-AB3D-880C00749CD6",
+  "loaded_uuid": "62376E09-7D7F-34DF-AB3D-880C00749CD6",
+  "uuid_match": true,
+  "asus_bcs_wake_source_build": "v9am-defensive-csstate-gdrst-bootfw-diag",
+  "build_match": true,
+  "ioreg_props": {
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-ccs-switch-wait-timeouts": 0,
+    "xe-bcs-switch-wait-timeouts": 0,
+    "xe-bcs-idle-wait-timeouts": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fw-underflow": 0,
+    "xe-rowchk-post": 18446744073709535488,
+    "xe-v9q-bcs-psmi": 18446744071562072208,
+    "xe-v9p-gwcg": 65536,
+    "xe-v9p-psmi": 4240,
+    "xe-v9af-ccs-psmi": 4240,
+    "xe-rec-resets": 0,
+    "xe-rcs-el1-seen": 0,
+    "xe-high-pri-credits": 16,
+    "xe-async-ccs-on": 1,
+    "xe-csb-sem-fix-on": 1
+  },
+  "rowchk_ack_bit31": true,
+  "bcs_psmi_ack_bit31": true,
+  "observed_period_log_count": 0,
+  "observed_period_sample": [],
+  "boot_wa_logs": [],
+  "new_diagnostic_reports_since_apply": [
+    [
+      "2026-12-11T16:45:01.383082",
+      "shutdown_stall_2026-12-11-164501_123456deMacBook-Pro.shutdownStall"
+    ]
+  ],
+  "kextstat_line": "Executing: /usr/bin/kmutil showloaded --list-only --bundle-identifier com.StezzaPilot.NootedGreen\nNo variant specified, falling back to release\n   74    0 0xffffff8006573000 0x182000   0x182000   com.StezzaPilot.NootedGreen (1.0.0) 62376E09-7D7F-34DF-AB3D-880C00749CD6 <56 19 9 7 6 3 2 1>",
+  "metal_smoke_3s_4q": "n=6696 dur=3.00s med_dt=0.424ms g3_13=9 g13_24=3 g24p=0 max=21.40ms\nfirst_20_gaps>=13ms: 21.4 19.9 20.3",
+  "post_smoke_xepm": {
+    "rcs_single_el": 1,
+    "high_pri_credits": 16,
+    "rcs_el1_seen": 0,
+    "csb_sem_fix_n": 0,
+    "async_ccs": 1,
+    "async_ccs_defers": 4823,
+    "async_hw_waits": 0
+  }
+}

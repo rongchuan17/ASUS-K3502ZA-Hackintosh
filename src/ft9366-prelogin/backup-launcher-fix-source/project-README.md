@@ -1,0 +1,59 @@
+# K3502ZA FocalTech FT9366 (`2808:a658`) — macOS 原生指纹移植
+
+将 ASUS VivoBook K3502ZA 内置的 **FocalTech FT9366（经 Realtek RTS5811 桥接，USB `2808:a658`）** 完整移植到 macOS（零第三方依赖，无需 Homebrew/libusb/kext/重启）。
+
+核心协议与局部指纹匹配算法改编自开源项目 [`ilyamiro/ft9366-fingerprint`](https://github.com/ilyamiro/ft9366-fingerprint)（LGPL-2.1-or-later），USB 传输层使用 macOS 原生 `IOKit/usb/IOUSBLib.h`，并针对本机实机增加了 `@80b8 → @80b0` 四区 FDT 基线自动校准。
+
+## 能力边界
+
+- ✅ 本机 USB 枚举、采图、本地多指录入与真/假手指识别（已实机验证：真手指 `score=43, ratio=0.76` 通过，异指 `ratio=0.36` 拒识）。
+- ✅ 终端 **`sudo` 原生 PAM 指纹验证**（`/usr/local/lib/pam/pam_ft9366.so` → `/etc/pam.d/sudo_local`，不存任何密码，按任意键/超时/SSH/失配无缝回退密码）。
+- ✅ 菜单栏 **锁屏自定义指纹解锁助手**（`~/Applications/ASUS指纹解锁.app`，仅在锁屏时唤醒传感器，密码经用户确认后加密存于系统登录钥匙串，通过辅助功能键入解锁）。
+- ❌ 不等同于苹果 Secure Enclave 原生 Touch ID（不支持 Apple Pay、系统钥匙串原生生物弹窗、FileVault 预启动解锁）。
+
+## 构建
+
+```bash
+cd "/Users/a123456/Documents/k3502z 背光/macos-fingerprint"
+python3 build.py
+```
+
+## 安装
+
+```bash
+cd "/Users/a123456/Documents/k3502z 背光/macos-fingerprint"
+sudo ./install.sh --enable-sudo
+```
+
+## 常用命令
+
+```bash
+ft9366ctl probe                 # 探测传感器与 FDT 自动校准基线
+ft9366ctl enroll right-index    # 录入指纹（12 次触摸，权限 0600 存 ~/.local/share/asus-ft9366/fingers/）
+ft9366ctl enroll left-index     # 可录入多根手指
+ft9366ctl verify                # 验证任意已录入指纹
+ft9366ctl list                  # 列出已录入指纹
+ft9366ctl delete right-index    # 删除指定指纹
+```
+
+## 锁屏解锁配置（可选）
+
+1. 在菜单栏打开 **ASUS 指纹解锁** 图标 → 点击 **「设置锁屏解锁密码（存入钥匙串）…」** 输入当前 macOS 登录密码；
+2. 在 **系统设置 → 隐私与安全性 → 辅助功能** 中添加并开启 `/Users/a123456/Applications/ASUS指纹解锁.app`；
+3. 按 `⌃⌘Q` 锁屏后，把已录入的手指平贴在指纹传感器上即可自动输入密码解锁（解锁后传感器自动关闭休眠）。
+
+## 卸载
+
+```bash
+sudo ./uninstall.sh             # 卸载组件并移除 sudo_local（保留已录指纹模板）
+sudo ./uninstall.sh --purge-data # 同时删除本地指纹模板
+```
+
+
+## 2026-11-21 开机登录候选
+
+新增独立的 `prelogin/` 工程，主构建脚本现一并构建 root 凭据服务与「ASUS指纹登录.app」。用户已明确授权将账户密码额外保存到系统钥匙串；本机已安装并完成密码校验、两枚指纹的 root 专用快照和辅助功能授权。真正的重启登录测试仍待进行，不代表实测通过。现有用户锁屏应用继续保留。
+
+开机助手仅在 macOS 的 LoginWindow 图形会话内工作，登录后退出。系统服务只对位于该界面的 root 指纹验证请求返回匹配后的凭据，图形助手只操作已确认账户的安全密码框。未更改 EFI、PAM 或系统登录认证机制；不处理 FileVault 启动前解密，也不提供 Apple 原生 Touch ID 功能。
+
+配置、测试步骤、权限边界、日志及回退方式详见 [prelogin/README.md](prelogin/README.md)。本机部署与独立用户/root 授权读回记录位于 `/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121/`。

@@ -1,0 +1,47 @@
+ASUS-K3502ZA-20261203-v14 Runtime Verification Snapshot
+Captured: 2026-12-03T12:45:00+08:00 (Asia/Shanghai)
+Base: ASUS-K3502ZA-20261202-v13 (zero config.plist / boot-args / userspace changes; 2 kext upgrades deployed to internal EFI disk0s10 & USB /Volumes/OC)
+
+Boot confirmation (internal EFI disk0s10, GPT UUID 9C84351A-3C37-40DE-897C-8AA97861A58B):
+  kern.boottime: Thu Dec  3 12:39:36 2026
+  kern.bootargs (unchanged, 19 items / 251 bytes):
+    ctrsmt=full -allow3d -disablegfxfirmware alcid=28 -tgldmic -btleadv ps2kbdonly=1 -s0ixacnortc gfxrst=1 ngreenV130=1 -ngreenpm -disablegfxpreemption -ngreenasyncidle keepsyms=1 -ngreengva -ngreenasuspanel -btleadvnodupfilter -itlwmwpa3 -ngreenasusd13tc
+
+Loaded custom kexts (kmutil showloaded):
+  - org.local.asus.K3502ZALVPass (1.0.2):       01D9B3ED-6DAC-3483-B79B-8BB77F26F5BB
+  - org.forbiddenitlwm.BTLEAdvFixup (0.9.9):    5F6159B2-A0CE-3CFE-BE27-922379FB5F31 [NEW v14]
+  - com.StezzaPilot.NootedGreen (1.0.0):        80C386D0-EB80-3B3B-BEDF-A467302CEB1F
+  - org.local.SafariFullscreenFixup (1.0.0):    B969AF04-C2A8-3FAE-8010-8DED4B295DAA
+  - com.labrouss.S0ixStandby (0.5.10):          07DA1ABA-0CF9-3129-8708-D69DCD3EC75E
+  - org.local.asus.K35FanControl (1.2.0):       773B7B90-C4CA-35D7-ACBF-07BF749AEEE7 (instances=1)
+  - org.local.asus.K3502ZABacklight (1.1.1):    759A1162-11A4-30F6-828E-F7132EBFB4E7 (instances=1)
+  - org.coolstar.VoodooGPIO (1.1):              D0C7965D-2ABC-30C0-ABBD-7662B6172F3F
+  - org.forbiddenitlwm.ForbiddenItlwm (0.7.0):  94250D58-F401-3B6B-BB7B-75A6F0F7540E [NEW v14]
+  - com.labrouss.TGLDmic (0.5.1):               2956557D-FE9F-33B4-BCC5-ABC380B7EA1C
+
+BTLEAdvFixup IRK/RPA bridge live telemetry (ioreg root):
+  BTLEAdvIrkBridgeEnabled = 1
+  BTLEAdvPatchedPages = 9, BTLEAdvPatchedPagesFull = 0
+  BTLEAdvVerifyHook = 1, BTLEAdvVerifyLookup = 1, BTLEAdvVerifyLookupMatch = 1, BTLEAdvVerifyRescueFailures = 0
+  BTLEAdvIrkCount = 3, BTLEAdvIrkAdds = 3, BTLEAdvIrkVscRewrites = 3, BTLEAdvIrkVscPending = 0, BTLEAdvIrkVscExpired = 0
+  BTLEAdvRpaResolved = 1, BTLEAdvRpaCacheHits = 581, BTLEAdvFilterRpaAdds = 1
+
+ForbiddenItlwm Tahoe WCL directed-scan & AWDL live telemetry (AirportItlwm):
+  ItlwmScanStats = "req=32 ok=32 badarg=0 notready=0 busy=0/0/0/0 nochan=0 bgfail=0 stateerr=0 done=34 skipped=0 completed=31 timeout=1 beacons=655"
+  ItlwmAWDLBuildCheck = "verified"
+  ItlwmAWDLDefaults = "on: the tested set needs no Wi-Fi flags"
+  ITLAWDLDataStats = "calls 1339; rx seen 151 added 151; tx seen 222 added 219; no path 0; not a peer manager 0"
+
+IntelAccelerator:
+  recoveryCount = 0
+
+Functional acceptance:
+  - Apple Instant Hotspot (menu bar one-click BLE wake + directed scan + 5GHz association): PASS (both USB and internal EFI reboot)
+  - Bidirectional AirDrop (iPhone <-> Mac on normal router Wi-Fi): PASS
+  - Sleep / Wake recovery + post-wake bidirectional AirDrop: PASS
+  - Emergency soft-disable flag for BTLEAdvFixup IRK/RPA bridge: -btleadvnoirkrpa
+
+Updated EFI kexts (SHA-256):
+  - EFI/OC/Kexts/BTLEAdvFixup.kext/Contents/MacOS/BTLEAdvFixup:     8c2c509b0520ce93e2416ee3c2fbaf2bf5e46af4eb436aa894bad33dcc66af5e
+  - EFI/OC/Kexts/ForbiddenItlwm.kext/Contents/MacOS/ForbiddenItlwm: a601ad2623046ffa40f2fd7533f5e69cb07d776d582a9d7b20f1dee771480039
+  - EFI/OC/config.plist:                                            2b6fc1ecfe5f1f7198f6c8057f25d72fea6c2a006b4d9b88aa04269816242359 (unchanged)

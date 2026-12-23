@@ -1,0 +1,1 @@
+-vi2c-force-polling ctrsmt=full -allow3d -disablegfxfirmware amfi_get_out_of_my_way=1 alcid=28 -tgldmic -btleadv -itlawdlcoexprobe -itlawdliface -itlawdlnativeup -itlawdlcoexrx -itlawdlcoextx -itlawdlcoexmulti -itlawdlcoexdata -itlawdlmitx -itlawdlelicit -itlawdlcaps -itlawdlsvcmerge -itlawdlawsync -itlawdlcoexbatx -itlawdlcoexpeerpause

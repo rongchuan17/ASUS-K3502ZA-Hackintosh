@@ -1,0 +1,79 @@
+=== 2026-11-30 v9 封版实机运行态核验 ===
+2026-11-30T23:37:41+08:00
+ProductName:		macOS
+ProductVersion:		26.7.1
+BuildVersion:		25G241
+--- kern.bootargs ---
+ctrsmt=full -allow3d -disablegfxfirmware alcid=28 -tgldmic -btleadv ps2kbdonly=1 -s0ixacnortc gfxrst=1 ngreenV130=1 -ngreenpm -disablegfxpreemption -ngreenasyncidle keepsyms=1 -ngreengva -ngreenasuspanel -btleadvnodupfilter -itlwmwpa3 -ngreenasusd13tc 
+--- debug.xepm ---
+debug.xepm.async_idle: 1
+debug.xepm.async_media: 1
+debug.xepm.single_el: 1
+debug.xepm.submit_diag: 0
+debug.xepm.async_defers: 102514
+debug.xepm.async_media_defers: 15
+debug.xepm.async_hw_waits: 0
+debug.xepm.single_el_blocks: 31102
+debug.xepm.hwp: 1
+debug.xepm.epp: 0
+debug.xepm.eet_off: 1
+debug.xepm.cst: 1
+debug.xepm.d3: 0
+debug.xepm.route: 1
+debug.xepm.pl1_w: 0
+debug.xepm.pl1_set: 0
+--- IntelAccelerator recoveryCount ---
+"textureCount"=1642
+"surfaceCount"=15
+"recoveryCount"=0
+"textureCount"=1642
+"surfaceCount"=15
+"recoveryCount"=0
+--- Native OpenGL 4.1 codesign ---
+--prepared:/Library/GPUBundles/AppleIntelTGLGraphicsGLDriver.bundle/Contents/MacOS/libigdmd.dylib
+--validated:/Library/GPUBundles/AppleIntelTGLGraphicsGLDriver.bundle/Contents/MacOS/libigdmd.dylib
+/Library/GPUBundles/AppleIntelTGLGraphicsGLDriver.bundle: valid on disk
+/Library/GPUBundles/AppleIntelTGLGraphicsGLDriver.bundle: satisfies its Designated Requirement
+--- Native OpenGL 4.1 verify ---
+[INFO] offscreen renderer=Intel HD Graphics TGL OpenGL Engine (GT2 LP) id=0x1024501 accelerated=1 GL=4.1 INTEL-16.0.32 GLSL=4.10
+[PASS] fbo_quad=4096/4096 gl_error=0
+[PASS] sampler2DRect_midpoint=128,128,64,255 gl_error=0
+[PASS] iosurface_zero_copy=4096/4096 gl_error=0
+[PASS] stress_1080p_gl_plus_metal=120/120 avg_ms=5.85 worst_ms=20.19 under_16ms=119 under_33ms=120 gl_error=0
+[INFO] caopengllayer renderer=Intel HD Graphics TGL OpenGL Engine (GT2 LP) GL=4.1 INTEL-16.0.32 fbo=1 vp=256x256
+[PASS] caopengllayer_window=4/4 drew=1 gl_error=0
+OVERALL=PASS
+--- GPU Guard v4.1 status ---
+launchctl status (local.asus.k3502za-antigravity-gpu-guard): exit=0
+  path = /Users/a123456/Library/LaunchAgents/local.asus.k3502za-antigravity-gpu-guard.plist
+  state = running
+  stdout path = /Users/a123456/Library/Logs/k3502za-antigravity-gpu-guard.log
+  stderr path = /Users/a123456/Library/Logs/k3502za-antigravity-gpu-guard.log
+  pid = 1030
+  last exit code = (never exited)
+  state = active
+  state = active
+Recent log lines:
+  [2026-11-30 23:27:38.615] [agy-gpu-guard-v4] started v4 (pid=828, uptime=46s, startupMaxAge=90s, bootGrace=180s, targets=com.google.Chrome,com.google.antigravity,com.microsoft.edgemac, switches=--disable-skia-graphite --disable-gpu-rasterization --disable-zero-copy --disable-gpu-memory-buffer-compositor-resources --force-prefers-reduced-motion).
+  [2026-11-30 23:27:38.630] [agy-gpu-guard-v4] [StartupScan][com.google.antigravity] intercepting pid=501 (age=25.32s, uptime=46s, bootGrace=1) missing v4 switches; restarting cleanly...
+  [2026-11-30 23:27:41.283] [agy-gpu-guard-v4] [com.google.antigravity] pid=501 still alive after 2.5s SIGTERM; sending SIGKILL.
+  [2026-11-30 23:27:41.771] [agy-gpu-guard-v4] [com.google.antigravity] relaunched /Applications/Antigravity.app (attempt 1) with args: --disable-skia-graphite --disable-gpu-rasterization --disable-zero-copy --disable-gpu-memory-buffer-compositor-resources --force-prefers-reduced-motion (open exit=0)
+  [2026-11-30 23:27:43.360] [agy-gpu-guard-v4] [NSWorkspaceDidLaunch][com.google.antigravity] pid=855 already has all v4 GPU mitigation switches; nothing to do.
+  [2026-11-30 23:27:44.796] [agy-gpu-guard-v4] [StartupScanDelayed][com.google.antigravity] pid=855 already has all v4 GPU mitigation switches; nothing to do.
+  [2026-11-30 23:28:54.553] [agy-gpu-guard-v4.1] started v4.1 auto-detect (pid=1030, uptime=122s, startupMaxAge=90s, bootGrace=180s, switches=--disable-skia-graphite --disable-gpu-rasterization --disable-zero-copy --disable-gpu-memory-buffer-compositor-resources --force-prefers-reduced-motion).
+  [2026-11-30 23:28:54.568] [agy-gpu-guard-v4.1] [StartupScan][electron:com.google.antigravity] pid=855 already has all v4.1 GPU mitigation switches; nothing to do.
+  [2026-11-30 23:28:57.589] [agy-gpu-guard-v4.1] [StartupScanDelayed][electron:com.google.antigravity] pid=855 already has all v4.1 GPU mitigation switches; nothing to do.
+  [2026-11-30 23:35:40.970] [agy-gpu-guard-v4.1] [NSWorkspaceDidLaunch][electron:com.termius.mac] intercepting pid=1180 (age=2.07s, uptime=528s, bootGrace=0) missing v4.1 switches; restarting cleanly...
+  [2026-11-30 23:35:41.963] [agy-gpu-guard-v4.1] [electron:com.termius.mac] relaunched /Applications/Termius.app (attempt 1) with args: --disable-skia-graphite --disable-gpu-rasterization --disable-zero-copy --disable-gpu-memory-buffer-compositor-resources --force-prefers-reduced-motion (open exit=0)
+  [2026-11-30 23:35:42.854] [agy-gpu-guard-v4.1] [NSWorkspaceDidLaunch][electron:com.termius.mac] pid=1200 already has all v4.1 GPU mitigation switches; nothing to do.
+--- GPU Guard v4.1 auto-detect apps ---
+[GUARD:electron] Antigravity.app (com.google.antigravity)
+[GUARD:electron] balenaEtcher.app (io.balena.etcher)
+[GUARD:chromium] ChatGPT.app (com.openai.codex)
+[GUARD:electron] Claude.app (com.anthropic.claudefordesktop)
+[GUARD:electron] DeepSeek Harness.app (com.deepseek.dsh)
+[GUARD:chromium] Microsoft Edge.app (com.microsoft.edgemac)
+[GUARD:electron] OpenCode.app (ai.opencode.desktop)
+[GUARD:chromium] Quark.app (com.quark.desktop)
+[GUARD:electron] Termius.app (com.termius.mac)
+Total auto-detected guarded apps in /Applications: 9

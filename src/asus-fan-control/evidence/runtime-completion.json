@@ -1,0 +1,26 @@
+{
+  "verified_at": "2026-11-02T14:46:02.070992+08:00",
+  "factory_preset_control_verified": true,
+  "audible_or_airflow_increase_confirmed_by_user": "明显增强",
+  "independent_timer_verified": true,
+  "independent_timer_seconds": 30.744559015,
+  "final_mode": 0,
+  "final_lease_active": false,
+  "final_recovery_required": false,
+  "rpm_available": false,
+  "apps": {
+    "增强散热5分钟.app": {
+      "strict_signature_verified": true,
+      "script_sha256": "02b414dd8aedd02cb9b6646f4ed5507c5ddd714cea400ef41a760b2dc18c6f2e"
+    },
+    "恢复原档位.app": {
+      "strict_signature_verified": true,
+      "script_sha256": "2d0b37fe3d713cedc96d3a80d3ff4c26c84e122f1ba2c03118c32e5cd5ef416d"
+    },
+    "查看散热状态.app": {
+      "strict_signature_verified": true,
+      "script_sha256": "2d563f2ea6c135283669ce01ace4acbc7851210584f1716e948eb6a695495983"
+    }
+  },
+  "efi_changed_in_this_runtime_turn": false
+}

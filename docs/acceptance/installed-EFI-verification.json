@@ -1,0 +1,20 @@
+{
+  "action": "apply",
+  "time": "2026-12-11T16:43:53.458667+08:00",
+  "partition_uuid": "9C84351A-3C37-40DE-897C-8AA97861A58B",
+  "before_sha256": "0c42dac0592a0959b805cd37e87e1e98fc129b5527cded659b479dadbab09391",
+  "after_sha256": "3fa9520029fadbca8be589ec9ca122c161f6d4a523a28f971d163fe4eae72719",
+  "active_graphics": "NootedGreenK3502ZACsbFwV9am.kext",
+  "binary_sha256": "0f78b8ff4f020495c25526c0f91b0c6562ac286d12d3bcd3e2f39f37042ad72f",
+  "module_uuid": "62376E09-7D7F-34DF-AB3D-880C00749CD6",
+  "boot_args_changed": false,
+  "enabled_kexts": 36,
+  "rollback_v9af_on_efi": true,
+  "rollback_v9ai_on_efi": true,
+  "rollback_v9ak_on_efi": true,
+  "rollback_v9al_on_efi": true,
+  "rollback_plist_on_efi": "config.rollback-v9al-before-defensive-v9am-20261211.plist",
+  "reboot_required": true,
+  "reboot_triggered": false,
+  "user_libraries_changed": false
+}

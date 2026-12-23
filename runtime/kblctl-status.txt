@@ -1,0 +1,2 @@
+RawStatus = 0x00340183
+Level     = 3 (high)

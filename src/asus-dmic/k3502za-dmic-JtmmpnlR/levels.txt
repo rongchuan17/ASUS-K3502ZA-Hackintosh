@@ -1,0 +1,2 @@
+Channel 1: 288000 frames, RMS -11.8 dBFS
+Channel 2: 288000 frames, RMS -11.4 dBFS

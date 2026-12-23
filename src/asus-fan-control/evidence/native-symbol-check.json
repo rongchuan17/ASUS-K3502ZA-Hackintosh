@@ -1,0 +1,25 @@
+{
+  "undefined_count": 312,
+  "files": [
+    "/System/Library/Kernels/kernel",
+    "/System/Library/Extensions/IOACPIFamily.kext/Contents/MacOS/IOACPIFamily"
+  ],
+  "errors": [
+    {
+      "path": "/System/Library/Extensions/IOACPIFamily.kext/Contents/MacOS/IOACPIFamily",
+      "error": "/Library/Developer/CommandLineTools/usr/bin/nm: error: /System/Library/Extensions/IOACPIFamily.kext/Contents/MacOS/IOACPIFamily: No such file or directory\n"
+    }
+  ],
+  "missing_from_native_exports": [
+    "__ZN20IOACPIPlatformDevice9metaClassE"
+  ],
+  "resolved_by_declared_IOACPIFamily_dependency": {
+    "bundle": "com.apple.iokit.IOACPIFamily",
+    "symbol": "__ZN20IOACPIPlatformDevice9metaClassE",
+    "n_type": 15,
+    "n_sect": 7,
+    "defined_external": true,
+    "value": "0xffffff800249f050"
+  },
+  "all_required_native_symbols_accounted_for": true
+}

@@ -1,0 +1,16 @@
+{
+  "backup": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/k3502za-system-hotkeys-20261121/backup-20261121-141624/local.asus.f1-mute.plist",
+  "helper": "/Library/PrivilegedHelperTools/local.asus.f1-mute",
+  "helper_sha256": "2fbdd742e39c1eefb18a06b195078795dfddd10c7827f2fca86bb59a2ba80c24",
+  "launch_daemon": "/Library/LaunchDaemons/local.asus.f1-mute.plist",
+  "retired_user_agent": "/Users/a123456/Library/LaunchAgents/local.asus.f1-mute.plist",
+  "live_mapping_check": "Keyboard services: 2; F1-F5 mappings valid: yes",
+  "keys": {
+    "F1": "mute",
+    "F2": "volume down",
+    "F3": "volume up",
+    "F4": "display brightness down",
+    "F5": "display brightness up"
+  },
+  "login_screen_test": "pending user restart or logout"
+}

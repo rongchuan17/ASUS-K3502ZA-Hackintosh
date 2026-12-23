@@ -1,0 +1,13 @@
+{
+  "boot-args": 0,
+  "cpu": 0,
+  "boot-time": 0,
+  "loaded-kexts": 0,
+  "display": 0,
+  "audio": 0,
+  "usb": 0,
+  "bluetooth": 0,
+  "hardware": 0,
+  "efi-partition": 0,
+  "nvram-bootargs": 0
+}

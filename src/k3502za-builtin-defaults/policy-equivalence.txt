@@ -1,0 +1,1 @@
+PASS: old boot arguments and new empty-argument defaults select the same graphics/topology/DMC/blit/EC/power-wake policy; explicit numeric overrides still work.

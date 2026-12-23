@@ -1,0 +1,41 @@
+{
+  "installed_at": "2026-11-21T15:46:46.179167+08:00",
+  "account": "a123456",
+  "uid": 501,
+  "version": "1.0.1-launcher",
+  "files": {
+    "/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-service": "ee67fae62ed820fefaea391980202da96b6c2e706fb35f44819a805d31fb4312",
+    "/Library/LaunchDaemons/org.local.asus.ft9366-prelogin-service.plist": "682d8f05c6a83ebf26516ef5ddf44e665482b089420bdede3fd3e12d5f9a8dce",
+    "/Library/LaunchAgents/org.local.asus.ft9366-prelogin-agent.plist": "512295129d1c7f8a0f36f68f3eb7edb921060fdd49b1b9a5c821bcd9c6255ff0",
+    "/Library/Application Support/ASUSFingerprintLogin/config.plist": "0dea9e99f4371f6c7e69f9c8a373e17ca7ec1e995d481622a948acdd70528bc5",
+    "/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录": "4b919e9912ae03925d696b2464818d2099beceacef4f6ea1f628af2fc7146379",
+    "/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-launcher": "43606db6bd5351681e282c928cb0a3288f9fb9eafbc82b45f33bec3c4df508ee"
+  },
+  "previous_components_present": false,
+  "credentials_configured": true,
+  "accessibility_verified": true,
+  "prelogin_test": "1.0.0 failed: no response; WindowServer unavailable before AppKit; 1.0.1 retest pending",
+  "unchanged": [
+    "EFI",
+    "system.login.console",
+    "original user lock-screen helper",
+    "PAM sudo configuration"
+  ],
+  "protected_fingers": 2,
+  "accessibility_checks": {
+    "user_uid_501": true,
+    "root_uid_0": true
+  },
+  "integration_checks": [
+    "signed-in user credential request denied",
+    "oversized request rejected; service remained available",
+    "1.0.1 launcher exits without graphics on active-user session; unchanged root GUI identity remains AX-authorized and broker configured"
+  ],
+  "verified_at": "2026-11-21T15:51:02.601854+08:00",
+  "launcher_fix_at": "2026-11-21T16:03:24.218126+08:00",
+  "startup_fix": "Wait for console loginwindow and CGSession readiness before exec of unchanged trusted GUI agent.",
+  "launcher_fix_checks": {
+    "launcher": "prelogin launcher 1.0.1 started; uid=0\nprelogin launcher exiting: user session active",
+    "permission": "accessibility=yes uid=0 daemon=yes account=a123456 credential=yes protected_fingers=2 loginwindow=no"
+  }
+}

@@ -1,0 +1,616 @@
+[
+  {
+    "time": "2026-11-02T14:36:41.232313+08:00",
+    "monotonic": 0.208366042,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 58,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "no-lease",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 548890488602,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:43.263921+08:00",
+    "monotonic": 2.23991964,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 58,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "no-lease",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 550937981945,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:45.281617+08:00",
+    "monotonic": 4.2577201,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 57,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "no-lease",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 552953768821,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:45.481174+08:00",
+    "monotonic": 4.457173564,
+    "command": [
+      "boost",
+      "30"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 57,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 30,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 553149724208,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:47.497013+08:00",
+    "monotonic": 6.473013118,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 58,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 28,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 555173607368,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:49.513251+08:00",
+    "monotonic": 8.489248325,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 58,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 26,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 557186314997,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:51.555903+08:00",
+    "monotonic": 10.531995751,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 58,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 24,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 559222416827,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:53.574288+08:00",
+    "monotonic": 12.550280705,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 60,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 22,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 561251524618,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:55.608363+08:00",
+    "monotonic": 14.584355953,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 57,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 20,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 563283278486,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:57.627297+08:00",
+    "monotonic": 16.603374226,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 59,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 18,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 565300236469,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:36:59.659836+08:00",
+    "monotonic": 18.635828708,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 57,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 16,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 567330098929,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:01.699991+08:00",
+    "monotonic": 20.675993406,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 61,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 14,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 569366966674,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:03.741305+08:00",
+    "monotonic": 22.717301031,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 58,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 12,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 571413244161,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:05.769602+08:00",
+    "monotonic": 24.745593578,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 57,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 10,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 573439316398,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:07.797831+08:00",
+    "monotonic": 26.773823955,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 58,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 8,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 575469427455,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:09.831959+08:00",
+    "monotonic": 28.808048146,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 57,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 6,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 577502647225,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:11.860999+08:00",
+    "monotonic": 30.836991369,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 58,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 4,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 579532702251,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:13.897159+08:00",
+    "monotonic": 32.873164304,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 2,
+      "ECReportedCPUTemperatureC": 59,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": true,
+      "OriginalMode": 0,
+      "ProfileValid": true,
+      "RawProfileStatus": 196610,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 2,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 581564082710,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:16.013211+08:00",
+    "monotonic": 34.989208721,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 57,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 583687968975,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:18.037698+08:00",
+    "monotonic": 37.013694635,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 60,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 585711981331,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:20.084348+08:00",
+    "monotonic": 39.060440053,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 61,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 587749958704,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:22.132697+08:00",
+    "monotonic": 41.108892094,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 73,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 589794844321,
+      "Stopping": false
+    }
+  },
+  {
+    "time": "2026-11-02T14:37:22.165932+08:00",
+    "monotonic": 41.141945377,
+    "command": [
+      "status"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "state": {
+      "Build": "k35fan-v1-factory-lease",
+      "CPUFanRPM": 14,
+      "CurrentMode": 0,
+      "ECReportedCPUTemperatureC": 73,
+      "FirmwareMatched": true,
+      "LastACPIResult": 0,
+      "LastResult": "ok",
+      "LeaseActive": false,
+      "ProfileValid": true,
+      "RawProfileStatus": 196608,
+      "RecoveryRequired": false,
+      "RemainingAwakeSeconds": 0,
+      "RestoreRetries": 0,
+      "SampleAwakeNanoseconds": 589837877143,
+      "Stopping": false
+    }
+  }
+]

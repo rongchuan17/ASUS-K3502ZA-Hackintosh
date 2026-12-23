@@ -1,0 +1,12 @@
+{
+  "case_directory": "/Users/a123456/Documents/ChatGPT/服务器/work/asus-fan-control-20261102/cases/fan-20261102-a3a7d492",
+  "finished_at": "2026-11-02T14:37:22.167484+08:00",
+  "hardware_write_started": true,
+  "original_mode": 0,
+  "sample_count": 23,
+  "factory_profile_and_restore_passed": true,
+  "failure": null,
+  "rpm_telemetry_validated": false,
+  "fan_sound_observation": "pending user observation",
+  "note": "Preset readback does not independently prove physical fan speed or CPU power changes."
+}

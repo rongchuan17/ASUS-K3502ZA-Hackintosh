@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>org.local.asus.k3502za-backlight-helper</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/bin/kbl_helper</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>/tmp/kbl_helper.log</string>
+	<key>StandardErrorPath</key>
+	<string>/tmp/kbl_helper.log</string>
+</dict>
+</plist>

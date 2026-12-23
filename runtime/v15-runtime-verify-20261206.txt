@@ -1,0 +1,70 @@
+ASUS-K3502ZA-20261206-v15 Runtime Verification Snapshot
+Captured: 2026-12-06T16:05:45+08:00 (Asia/Shanghai)
+Base: ASUS-K3502ZA-20261203-v14 (incorporating 6 verified upgrades on 2026-12-03..2026-12-06)
+
+1. Boot & EFI State (internal EFI disk0s10, GPT UUID 9C84351A-3C37-40DE-897C-8AA97861A58B):
+  kern.boottime: Sun Dec  6 12:07:06 2026
+  Current live kern.bootargs (19 items / 251 bytes):
+    ctrsmt=full -allow3d -disablegfxfirmware alcid=28 -tgldmic -btleadv ps2kbdonly=1 -s0ixacnortc gfxrst=1 ngreenV130=1 -ngreenpm -disablegfxpreemption -ngreenasyncidle keepsyms=1 -ngreengva -ngreenasuspanel -btleadvnodupfilter -itlwmwpa3 -ngreenasusd13tc
+  Staged internal EFI config.plist (written 2026-12-06T13:13:48+08:00, takes effect next reboot, 20 items / 267 bytes):
+    ctrsmt=full -allow3d -disablegfxfirmware alcid=28 -tgldmic -btleadv ps2kbdonly=1 -s0ixacnortc gfxrst=1 ngreenV130=1 -ngreenpm -disablegfxpreemption -ngreenasyncidle keepsyms=1 -ngreengva -ngreenasuspanel -btleadvnodupfilter -itlwmwpa3 -ngreenasusd13tc itlwm_lqmint=15
+  Polished archive config.plist (PollAppleHotKeys=True, 3 Kernel->Patch, v9p present, v9j/v9k removed):
+    SHA-256: 18c57057c612f39e19309938516a8c183d54532ac4178956ad9b434c742f92bf
+  EFI total files in SHA256SUMS.txt: 180 (enabled kexts: 36, missing: 0)
+  Emergency USB (/Volumes/OC, GPT UUID 44850DE5-5A93-43B2-AAC9-C455AF6047E4):
+    - itlwm_lqmint=15 already synced (usb-lqmint-receipt.json, SHA-256 acead3b162e38e4d2c162fa18be19934fc302e1c30f13f4172fa08bde9d494d9)
+    - Use 07-增量诊断/20261206-1712-EFI归档补齐与精简/apply_efi_polish.py sync-usb when plugged in.
+
+2. Loaded Custom Kexts & Live Kernel Telemetry (kmutil showloaded / sysctl / ioreg):
+  - org.local.asus.K3502ZALVPass (1.0.2):       01D9B3ED-6DAC-3483-B79B-8BB77F26F5BB
+  - org.forbiddenitlwm.BTLEAdvFixup (0.9.9):    5F6159B2-A0CE-3CFE-BE27-922379FB5F31
+  - org.local.asus.K3502ZAPS2Guard (1.0.1):     0823DB68-2817-327C-B37A-FC7E71FD9FDE [NEW v15]
+  - com.StezzaPilot.NootedGreen (1.0.0 v9p):    3A1B6803-549A-359B-810D-CEED18A821F7 (debug.xepm.async_idle=1 async_media=1 single_el=1 bcs_idle=1)
+  - org.local.SafariFullscreenFixup (1.0.0):    B969AF04-C2A8-3FAE-8010-8DED4B295DAA
+  - com.labrouss.S0ixStandby (0.5.10):          07DA1ABA-0CF9-3129-8708-D69DCD3EC75E
+  - org.local.asus.K35FanControl (1.2.0):       773B7B90-C4CA-35D7-ACBF-07BF749AEEE7
+  - org.local.asus.K3502ZABacklight (1.1.1):    759A1162-11A4-30F6-828E-F7132EBFB4E7
+  - org.coolstar.VoodooGPIO (1.1):              D0C7965D-2ABC-30C0-ABBD-7662B6172F3F
+  - org.forbiddenitlwm.ForbiddenItlwm (0.7.0):  94250D58-F401-3B6B-BB7B-75A6F0F7540E
+  - com.labrouss.TGLDmic (0.5.1):               2956557D-FE9F-33B4-BCC5-ABC380B7EA1C
+
+  PS2Guard live sysctl & ioreg:
+    k3502za-ps2guard = "active-v1.0.1"
+    debug.k3502za_ps2_hooked = 1
+    debug.k3502za_ps2_status = 1
+    debug.k3502za_ps2_enabled = 1
+    debug.k3502za_ps2_hw_repeats = 16
+    debug.k3502za_ps2_stuck_releases = 0
+    debug.k3502za_ps2_last_scancode = -1
+    debug.k3502za_ps2_wake_count = 2
+
+  IntelAccelerator:
+    PerformanceStatisticsAccum.recoveryCount = 0
+
+3. Zero-Env VideoToolbox 4-Decode + Dual HW Encode Verification (verify_system_hevcenc):
+  Metal device: Intel(R) TGL Unknown
+  HW Decode support: avc1=1 hvc1=1 av01=1 vp09=1
+  HW Encoder list: h264.vdenc=1 hevc.vdenc=1
+  - [H264 1280x720 ] HW=YES id=org.local.k3502za.videoencoder.h264.vdenc enc=20/20 dec=20/20 kf=2 Y=55.72(min 42.03)dB UV=45.28(min 38.72)dB 16.78 ms/f
+  - [HEVC 1280x720 ] HW=YES id=org.local.k3502za.videoencoder.hevc.vdenc enc=30/30 dec=30/30 kf=2 Y=60.90(min 57.24)dB UV=59.70(min 58.54)dB 11.38 ms/f
+  - [HEVC 1920x1080] HW=YES id=org.local.k3502za.videoencoder.hevc.vdenc enc=30/30 dec=30/30 kf=2 Y=63.72(min 58.40)dB UV=62.43(min 61.57)dB 19.34 ms/f
+  - [HEVC 3840x2160] HW=YES id=org.local.k3502za.videoencoder.hevc.vdenc enc=15/15 dec=15/15 kf=2 Y=64.55(min 60.70)dB UV=63.40(min 62.96)dB 66.81 ms/f
+  - [HEVC VUI P3 FullRange] cp=P3_D65 tf=IEC_sRGB mx=ITU_R_709_2 full=1 -> PASS
+  - [AVAssetWriter->Reader] codec=hvc1 size=39985B readback=30/30 frames color=ITU_R_709_2/ITU_R_709_2/ITU_R_709_2 (BT.709 OK)
+  Verdict: PASS
+
+4. Updated Userspace Components & Active LaunchAgents (SHA-256):
+  - /Library/GPUBundles/V9AV1/libv9av1_autoload.dylib (v5):          7c4d609d878d68bdcaf49cc3664d25ceb2ab5a6d4a6fc3180387295c1ae51928
+  - /Library/GPUBundles/V9AV1/libv9hevcenc.dylib (v3):               26bd1036cdca7d8ed19412fd6cbf0bfd7e20fac120f4eb05fb787e7c2a692032
+  - ~/Library/Application Support/K3502ZA-AntigravityGPUGuard/antigravity-gpu-guard (v4.2, PID 628):
+      5c326192b8f0fb6fd135c8d70f5335c29b2f6f091505b1f94858bef643842d4e
+  - ~/Library/Application Support/K3502ZA-AntigravityGPUGuard/exclude.txt (com.microsoft.edgemac, com.openai.codex):
+      fe0a0414e51bb00549696601170506bef1390d33615b1153d5de6b29cd19ecb6
+  - ~/Library/Application Support/K3502ZA-BatteryBTSleepGuard/k3502za-bt-sleep-guard (v1.0.0, PID 1465):
+      0cc62395b29db512c994248d70ecf7cc674957893c75c41bf7d237a358896eda
+  - ~/Library/LaunchAgents/local.asus.k3502za-bt-sleep-guard.plist:
+      1f5205a18f2dd2ae9f65e95a6647251b84a751c5446e1534a856aa3371286ab6
+  - ~/Applications/ASUS指纹解锁.app/Contents/MacOS/ASUS指纹解锁 (v1.1.6, PID 2042):
+      f421bbdf4d6d93e36b41daebf9585ff351b1818bbad1f49c743286bd46d58aaa
+  - ~/Applications/ASUS键盘背光.app/Contents/MacOS/ASUS键盘背光 (v1.2.1, PID 667):
+      9fa042518f931e620ff548d4a1b27901954c625afb6be499c59bdb2faaad50ba

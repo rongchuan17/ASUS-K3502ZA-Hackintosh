@@ -1,0 +1,111 @@
+{
+  "migrated_arguments": {
+    "graphics": [
+      "-ngreenasusdiag",
+      "-ngreenasuspanel",
+      "-ngreentglwithgfx",
+      "ngreen-dmc=adlp",
+      "-ngreenv189",
+      "-ngreenkeepefi",
+      "-ngreenxefix",
+      "-ngreenfixbootmode",
+      "ngreenSched=4",
+      "ngreenV142=3",
+      "ngreen-eu=80",
+      "ngreen-l3=6",
+      "-ngreennoblr",
+      "-ngreenasusauxbl",
+      "-ngreenasusnvramfix",
+      "-ngreenasuscursorarb",
+      "-ngreenasuslinearcursor",
+      "-ngreenasusd13tc",
+      "-ngreenasusbcslegacy",
+      "-ngreenasusfbtdivguard",
+      "-ngreenfbdpms",
+      "-ngreenasusedpwake",
+      "-ngreenasusedphbr3",
+      "-ngreenasusedphbr2restore",
+      "-ngreenasusedprateselect",
+      "-ngreenasusedpdpll",
+      "-ngreenasusedpphy",
+      "-ngreenasusedptransport",
+      "-ngreenasusedpplanehold",
+      "-ngreenhdawake",
+      "-ngreenfbintrguard"
+    ],
+    "s0ix": [
+      "-s0ixecwake",
+      "s0ixecgpe=0x6e",
+      "-s0ixpwrbtnwake",
+      "-s0ixpwrbtnsleep"
+    ]
+  },
+  "before_count": 57,
+  "after_count": 22,
+  "after_bytes": 338,
+  "new_bundles": {
+    "graphics": "NootedGreenK3502ZABuiltInDefaults.kext",
+    "s0ix": "S0ixStandbyK3502ZABuiltInDefaults.kext"
+  },
+  "baseline_bundles": {
+    "graphics": "NootedGreenEDPWakePlaneHoldHDAWakeBootIRQBCS2803V2CursorDefault.kext",
+    "s0ix": "S0ixStandbyButtonActions.kext"
+  },
+  "baseline_graphics_sha256": "e455770827936480bc1b00b521303215aba58a8f8ab82733014677c2bd9df148",
+  "graphics_build": {
+    "mode": "candidate",
+    "module_uuid": "7E7EC997-D9C6-314A-8CFB-C2125473F802",
+    "sha256": "3341ebf08063c37f641d4841b2a8cf24eb16a828242cc5342398718e1609fe39",
+    "kext": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/k3502za-builtin-defaults-20261122/graphics/candidate-build/NootedGreen.kext",
+    "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/k3502za-builtin-defaults-20261122/graphics/source",
+    "source_files": 41,
+    "source_manifest_unchanged": true,
+    "source_manifest_sha256": "a725e5d436ac47ab463f59a87d78b1e25572ede0e15c7b9e4d5cea782757d424",
+    "source_manifests": [
+      "source-manifest-before.json",
+      "source-manifest-compiled.json",
+      "source-manifest-after.json"
+    ],
+    "installed": false,
+    "power_actions": []
+  },
+  "s0ix_uuid": "UUID: F0C7414A-0515-3418-9A1E-D0FCE26555C3 (x86_64) work/k3502za-builtin-defaults-20261122/staged-kexts/S0ixStandbyK3502ZABuiltInDefaults.kext/Contents/MacOS/S0ixStandby",
+  "policy_test": "PASS: old boot arguments and new empty-argument defaults select the same graphics/topology/DMC/blit/EC/power-wake policy; explicit numeric overrides still work.",
+  "s0ix_button_handlers": "byte-identical; 500ms sleep and 2000ms shutdown retained",
+  "signatures": "both verified strict ad-hoc",
+  "ocvalidate": "1.0.7: unchanged 4 prior HideVerbose complaints; current OpenCore is development 1.0.9",
+  "retained_boot_args": [
+    "-vi2c-force-polling",
+    "ctrsmt=full",
+    "-allow3d",
+    "-disablegfxfirmware",
+    "amfi_get_out_of_my_way=1",
+    "alcid=28",
+    "-tgldmic",
+    "-btleadv",
+    "-itlawdlcoexprobe",
+    "-itlawdliface",
+    "-itlawdlnativeup",
+    "-itlawdlcoexrx",
+    "-itlawdlcoextx",
+    "-itlawdlcoexmulti",
+    "-itlawdlcoexdata",
+    "-itlawdlmitx",
+    "-itlawdlelicit",
+    "-itlawdlcaps",
+    "-itlawdlsvcmerge",
+    "-itlawdlawsync",
+    "-itlawdlcoexbatx",
+    "-itlawdlcoexpeerpause"
+  ],
+  "runtime_boot_sleep_test": "passed — user reported 均正常 on 2026-11-22",
+  "user_acceptance": {
+    "date": "2026-11-22",
+    "timezone": "Asia/Shanghai",
+    "user_report": "均正常",
+    "result": "passed",
+    "scope": "User confirms normal display, brightness, audio, lid and power-button sleep/wake following requested reboot validation.",
+    "evidence_type": "user-reported; no additional instrumented capture",
+    "baseline_status": "validated daily-use EFI with built-in graphics and S0ix defaults"
+  }
+}

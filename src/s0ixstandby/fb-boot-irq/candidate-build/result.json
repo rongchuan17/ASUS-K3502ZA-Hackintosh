@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "3AF4C756-4307-3469-BD13-ADB3450DD753",
+  "sha256": "945854b71107481ecb1d7f37a4e443fe48ccfe92c11a7eff642ca4638143700e",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/fb-boot-irq/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/fb-boot-irq/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "aef602c3b6664b0650b9e6308da12daac9ff9906aeb52a44887843d0b5c67ed0",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

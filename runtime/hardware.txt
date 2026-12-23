@@ -1,0 +1,20 @@
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MacBook Pro
+      Model Identifier: MacBookPro16,2
+      Processor Name: 12th Gen Intel(R) Core(TM) i5-12500H
+      Processor Speed: 3.1 GHz
+      Number of Processors: 1
+      Total Number of Cores: 4
+      L2 Cache (per Core): 1.3 MB
+      L3 Cache: 18 MB
+      Hyper-Threading Technology: Enabled
+      Memory: 40 GB
+      System Firmware Version: 2094.80.5.0.0
+      OS Loader Version: 583~5931
+      Serial Number (system): YOUR_SYSTEM_SERIAL_HERE_SYSTEM_SERIAL_HERE
+      Hardware UUID: 00000000-0000-0000-0000-000000000000
+      Provisioning UDID: 00000000-0000000000000000
+

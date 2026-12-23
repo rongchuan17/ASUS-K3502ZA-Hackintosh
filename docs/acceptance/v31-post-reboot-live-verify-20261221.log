@@ -1,0 +1,181 @@
+=== 0_ABI_probe_live_installed (rc=0) ===
+PASS ABI_PROBE dev=Intel(R) TGL Unknown autoload_ver=6 xe_cfix_state=1 all_8_loaded=1
+=== 1_H4_controls_live_v0 (rc=0) ===
+process controls rb_off=0 cg_off=0 sched_off=0
+variant=0
+mode=0 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.050 scheduled_ms=0.000 callback_ms=0.001 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.011 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.009 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.005 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.020 scheduled_ms=0.404 callback_ms=0.012 rb=0 cg=0 upgrade=1 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.007 scheduled_ms=0.064 callback_ms=0.006 rb=0 cg=0 upgrade=1 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.004 scheduled_ms=0.073 callback_ms=0.005 rb=0 cg=0 upgrade=1 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.003 scheduled_ms=0.052 callback_ms=0.009 rb=0 cg=0 upgrade=1 status=4
+mode=2 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.362 scheduled_ms=0.000 callback_ms=0.010 rb=1 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.060 scheduled_ms=0.000 callback_ms=0.006 rb=1 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.070 scheduled_ms=0.000 callback_ms=0.009 rb=1 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.062 scheduled_ms=0.000 callback_ms=0.006 rb=1 cg=0 upgrade=0 status=4
+mode=3 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.334 scheduled_ms=0.000 callback_ms=0.008 rb=0 cg=1 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.053 scheduled_ms=0.000 callback_ms=0.006 rb=0 cg=1 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.051 scheduled_ms=0.000 callback_ms=0.006 rb=0 cg=1 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.053 scheduled_ms=0.000 callback_ms=0.007 rb=0 cg=1 upgrade=0 status=4
+=== 1_H4_controls_live_v1 (rc=0) ===
+process controls rb_off=0 cg_off=0 sched_off=0
+variant=1
+mode=0 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.060 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.008 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.005 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.005 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.020 scheduled_ms=0.261 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.009 scheduled_ms=0.025 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.006 scheduled_ms=0.026 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.005 scheduled_ms=0.023 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=2 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.017 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.005 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.003 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.004 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=3 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.016 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.004 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.003 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.004 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+=== 1_H4_controls_live_v2 (rc=0) ===
+process controls rb_off=0 cg_off=0 sched_off=0
+variant=2
+mode=0 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.372 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.022 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.018 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.012 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.043 scheduled_ms=0.419 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.016 scheduled_ms=0.101 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.011 scheduled_ms=0.093 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.020 scheduled_ms=4.838 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=2 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.042 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.012 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.009 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.008 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=3 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.023 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.017 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.011 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.009 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+=== 1_H4_controls_live_v3 (rc=0) ===
+process controls rb_off=0 cg_off=0 sched_off=0
+variant=3
+mode=0 budget=25 timeout=0 callback_ended_before_release=0 commit_ms=0.040 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.008 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.005 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=0 budget=80 timeout=0 callback_ended_before_release=0 commit_ms=0.003 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=0 upgrade=0 status=4
+mode=1 budget=25 timeout=0 callback_ended_before_release=1 commit_ms=0.019 scheduled_ms=0.370 callback_ms=0.000 rb=0 cg=0 upgrade=1 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.008 scheduled_ms=0.061 callback_ms=0.000 rb=0 cg=0 upgrade=1 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.003 scheduled_ms=0.048 callback_ms=0.000 rb=0 cg=0 upgrade=1 status=4
+mode=1 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.003 scheduled_ms=0.048 callback_ms=0.000 rb=0 cg=0 upgrade=1 status=4
+mode=2 budget=25 timeout=0 callback_ended_before_release=1 commit_ms=0.337 scheduled_ms=0.000 callback_ms=0.000 rb=1 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.172 scheduled_ms=0.000 callback_ms=0.000 rb=1 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.061 scheduled_ms=0.000 callback_ms=0.000 rb=1 cg=0 upgrade=0 status=4
+mode=2 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.057 scheduled_ms=0.000 callback_ms=0.000 rb=1 cg=0 upgrade=0 status=4
+mode=3 budget=25 timeout=0 callback_ended_before_release=1 commit_ms=0.377 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=1 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.065 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=1 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.071 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=1 upgrade=0 status=4
+mode=3 budget=80 timeout=0 callback_ended_before_release=1 commit_ms=0.064 scheduled_ms=0.000 callback_ms=0.000 rb=0 cg=1 upgrade=0 status=4
+H4_LIVE_SUMMARY total_callback_timeouts=0/64
+=== 2_RenderBox_xproc_live (rc=0) ===
+xproc_renderbox_l10r: bad=0/30 full_black=0/30
+producer_stats: has_v410=0 rb_w=0 rb_sk=0
+=== 3_v49_Modes_AG_live (rc=0) ===
+Device: Intel(R) TGL Unknown | has_v49_sym=1
+Mode A (CGIOSurfaceContext fresh 2560x1024 'BGRA'): bad=0/30 full_black=0/30 avg_flush=5.17ms
+Mode B (CGIOSurfaceContext recycled alternating): bad=0/30
+Mode C (Metal waitUntilScheduled handoff): bad=0/30 full_black=0/30
+Mode D (Real CAMetalLayer presentDrawable* 18f): premature=0/18 presentScheduled_fired=18/18 total=148.3ms
+Mode E (Direct CAMetalDrawable -present): premature=0/15
+Mode F (Real encodeWaitForEvent deadlock check): commit+CALayer=0.61ms (must be <50ms)
+STATS: calayer(inst=1 w=0 sk=1 to=0) v49(cg_w=60 cg_sk=1 sched_u=30 sched_sk=1 pres_def=18 pres_dir=15 pres_inst=1 dr_inst=1)
+ALL_V49_LIVE_CHECKS_PASS
+=== 4a_MTL_v445_live_gpu (rc=0) ===
+[INFO] v9mtlinitfix loaded from: /Library/GPUBundles/V9AV1/libv9mtlinitfix.dylib
+[T1] Pure-RCS 120x IOSurface+encodeSignalEvent: dDrains=0 badCpuPx=0
+[T2] Cross-Q MTLSharedEvent HeavyRender->Compute (25 iters): fail=0/25 dDrains=50 (consumer=25 depTailCCS=25)
+[T3] Pipelined 50x Pure-CCS burst after RCS: bad=0 dDrains=0 (expect == 0)
+ALL_V444_LIVE_GPU_TESTS_PASS
+=== 4b_metal_smoke_rh0 (rc=0) ===
+METAL_SMOKE_PASS dev=Intel(R) TGL Unknown depth_installed=1 guard_failed=0 layouts=1 states=1 drains=16 odd33x19=ok
+=== 4c_metal_smoke_rh1 (rc=0) ===
+METAL_SMOKE_PASS dev=Intel(R) TGL Unknown depth_installed=1 guard_failed=0 layouts=1 states=1 drains=16 odd33x19=ok
+=== 4d_test_mtl_rcs_ccs_sync (rc=0) ===
+Overhead_PureRender_50                 50 iters in 9.5 ms
+Overhead_PureCompute_50                50 iters in 5.3 ms
+01_A1_Priv_RenderClear->CompWrite      fail= 0/20  maxBad=0       (9.2 ms)
+02_A2_Managed_RenderClear->CompWrite   fail= 0/20  maxBad=0       (20.4 ms)
+03_A3_Priv_RenderDraw->CompWrite       fail= 0/20  maxBad=0       (23.9 ms)
+04_B1_Priv_RenderDraw->CompRead        fail= 0/20  maxBad=0       (22.1 ms)
+05_B1s_Priv_RenderDraw->CompSample     fail= 0/20  maxBad=0       (19.9 ms)
+06_B2_Managed_RenderDraw->CompRead     fail= 0/20  maxBad=0       (18.8 ms)
+07_C1_HeavyComp->RenderRead            fail= 0/10  maxBad=0       (51.5 ms)
+08_C2_HeavyComp->BlitCopy              fail= 0/10  maxBad=0       (60.2 ms)
+09_D1_BlitUpload->CompRead             fail= 0/20  maxBad=0       (18.9 ms)
+10_D2_MSAA4xResolve->CompRead          fail= 0/20  maxBad=0       (19.0 ms)
+11_E1_SplitCB_RenderDraw->CompRead     fail= 0/20  maxBad=0       (21.7 ms)
+12_E2_SplitCB_HeavyComp->RenderRead    fail= 0/10  maxBad=0       (51.3 ms)
+13_G1_RGBA16F_RenderClear->CompWrite   fail= 0/20  maxBad=0       (16.0 ms)
+14_PB_1280x720_IOSurf_Clear->CompFill  fail= 0/20  maxBad=0       (127.2 ms)
+15_X1_CrossQ_MTLEvent_Render->Comp     fail= 0/12  maxBad=0       (106.2 ms)
+16_X2_CrossQ_MTLEvent_Comp->Render     fail= 0/10  maxBad=0       (69.4 ms)
+17_Unretained_MSAA4x_Warmup            fail= 0/10  maxBad=0       (20.6 ms)
+18_SignalOnly_FreshCB_AfterRender      fail= 0/12  maxBad=0       (83.9 ms)
+19_PresentDrawable_HookCheck         PASS (3/3 hooked=1)
+20_SplitCB_ZeroBCS_Check               fail= 0/30  maxBad=0       (141.9 ms, dBcs=0 dSplit=0 dThr=0) PASS
+
+SUMMARY: failedCases=0/20
+=== 4e_test_audit_fixes (rc=1) ===
+[P0-3] Unretained managed_writes lifetime + LRU + dealloc: PASS (rcBefore=1 rcTracked=2 whileTracked=0 afterDrain=1 afterAbandon=2 afterLRU=2 final=272/272)
+[P0-3b] Multi-threaded unretained stress (4T x 80 CBs, dup+overflow+LRU): PASS (dealloc=960/960)
+[P1-1] Non-IOSurface Managed SameCB Render->Compute: PASS (iosurface==NULL:1 fail=0/30 maxBad=0)
+[P1-2a] SplitCB Render+encodeSignalEvent -> Compute: FAIL (fail=0/30 maxBad=0 dSplit=0)
+[P1-2b] SplitCB waitEvent+HeavyCompute -> Render: PASS (fail=0/20 maxBad=0)
+[P1-2c] SplitCB Compute+encodeSignalEvent -> Render: FAIL (fail=0/20 maxBad=0 dSplit=0)
+[P1-2d] Out-of-order waitEvent+Compute->Render before signaler (no deadlock): PASS (elapsed=2ms)
+[P1-4] CrossQ YUV '420v' Compute->Render: PASS (fail=0/20 maxBad=0)
+[P1-4] CrossQ YUV '420f' Compute->Render: PASS (fail=0/20 maxBad=0)
+[P1-4] CrossQ YUV 'x420' Compute->Render: PASS (fail=0/20 maxBad=0)
+[P1-4] CrossQ YUV 'xf20' Compute->Render: PASS (fail=0/20 maxBad=0)
+[P1-4] CrossQ YUV '2vuy' Compute->Render: PASS (fail=0/20 maxBad=0)
+[P1-4] CrossQ setVertexTexture:atIndex: Compute->VertexTex: PASS (fail=0/20 maxBad=0)
+[P1-4] CrossQ setVertexTextures:withRange: Compute->VertexTex: PASS (fail=0/20 maxBad=0)
+
+AUDIT_SUMMARY failedCases=2
+=== 4f_calayer_autoload_50 (rc=0) ===
+Mode 0 (BGRA sRGB-View Render+SignalEv+CATx): torn= 0/40 (full_stale= 0 partial= 0) avg_tx=4.84ms
+Mode 1 (RGBA ComputeWrite + CATx):            torn= 0/20 (full_stale= 0 partial= 0)
+Mode 2 (RGhA Blit + setContentsChanged+CATx): torn= 0/20 (full_stale= 0 partial= 0)
+Mode 3 (BGRA Implicit setContents):           torn= 0/20 (full_stale= 0 partial= 0)
+DeadlockTest (unsignaled encodeWaitForEvent): elapsed=0.01ms skips_delta=1 timeouts=0
+CALAYER_STATS: sym=1 installed=1 waits=100 skips=1 timeouts=0 total_torn=0
+LIVE_XPROC_CALAYER_ALL_PASS
+=== 5_OpenCL_A2_live_v2 (rc=0) ===
+DEVICE: TGL Graphics | OpenCL 1.2  | drv=1.2(Jun 18 2020 22:18:01) | CU=80 | freq=1000MHz | gmem=1536MB | lmem=64KB
+PASS [1_basic_alu_fma]: N=16384 err=0 bad=0
+PASS [2_serial_coherency_20x]: N=65536 steps=20 err=0 bad=0
+PASS [3_compile_and_link]: N=4096 err=0 bad=0
+PASS [4_div32_div64_addc]: N=65536 err=0 bad32=0 bad64=0
+PASS [5_slm_reduce_barrier]: groups=64 lsz=256 err=0 bad=0
+PASS [6_image2d_blur]: 128x128 err=0 bad=0
+PASS [7_atomics_math_bif]: N=32768 count=32768 over2=16213 maxId=32767 err=0 bad=0
+PASS [8_compute_stress_50x_full]: N=262144 floats=1048576 iters=50 elapsed=0.025s h0=0.123042 exp0=0.123042 maxErr=0.00e+00 err=0 bad=0
+LIVE SUMMARY: 8/8 PASS (0 FAIL)
+=== 6_VideoToolbox_H264_HEVC_live (rc=0) ===
+PASS VT_H264 frames=4 hw=0
+PASS VT_HEVC frames=4 hw=1
+=== 7_ioreg_xe_counters (rc=0) ===
+  ACC: "xe-rec-801-recover-fail" = 0
+  ACC: "xe-rec-801-recover-ok" = 0
+  ACC: "xe-rec-801-post-cb-latency-us" = 0
+  ACC: "PerformanceStatisticsAccum" = {"orphanedReusableVidMemoryHitRate"=0,"texturePageOutBytes"=0,"swapCompleteVideoWaitTime"=0,"orphanedReusableSysMemoryHitRate"=0,"dataBufferCount"=0,"oolTexturePageInBytes"=0,"textureCount"=1701,"iosurfaceTextureCreationCount"=0,"surfaceReadLockIdleWaitTime"=0,"freeDataBufferWaitTime"=0,"orphanedReusableSysMemoryBytes"=9375744,"ioSurfaceReadOutBytes"=0,"agprefTextureCreationCount"=0,"orphanedReusableSysMemoryCount"=44,"finishAll2DWaitTime"=0,"orphanedNonReusableSysMemoryCount"=0,"ioSurfacePageOutBytes"=0,"surfaceBufferReadOutBytes"=0,"surfaceTextureCreationCount"=0,"textureReadOutBytes"=0,"gartMapInBytesPerSample"=0,"swapBytesPerSample"=0,"dataBytesPerSample"=0,"surfaceCount"=15,"clientGLWaitTime"=0,"surfaceCopyInWaitTime"=0,"clientSharedAllocatedBytes"=1286144,"surfaceCopyOutWaitTime"=0,"gartMapOutBytesPerSample"=0,"ioSurfacePageInBytes"=0,"gartCacheBytes"=134217728,"volatileSurfaceCount"=0,"vramEvictionWaitTime"=0,"oolTextureCreationBytes"=0,"freeToAllocGPUAddressWaitTime"=0,"oolTextureCreationCount"=0,"orphanedReusableVidMemoryCount"=0,"orphanedReusableVidMemoryBytes"=0,"context2DCount"=3,"inUseSysMemoryBytes"=673799552,"bufferSwapCount"=0,"orphanedNonReusableVidMemoryBytes"=0,"contextGLCount"=0,"finish2DWaitTime"=0,"gartSizeBytes"=7516192768,"recoveryCount"=0,"stdTexturePageInBytes"=0,"agprefTextureCreationBytes"=0,"gartUsedBytes"=683175296,"surfaceWriteLockIdleWaitTime"=0,"surfaceBufferPageInBytes"=0,"finishGLWaitTime"=0,"iosurfaceTextureCreationBytes"=0,"finishCLWaitTime"=0,"finishVideoWaitTime"=0,"contextCLCount"=0,"freeSurfaceBackingWaitTime"=0,"swapCompleteGLWaitTime"=0,"orphanedNonReusableSysMemoryBytes"=0,"inUseVidMemoryBytes"=0,"agpTextureCreationBytes"=0,"stdTextureCreationBytes"=0,"agpTextureCreationCount"=0,"stdTextureCreationCount"=0,"surfaceSetShapeIdleWaitTime"=0,"gartFreeBytes"=6833017472,"textureVolunteerUnloadBytes"=0,"bufferFlipCount"=0,"hardwareSubmitWaitTime"=0,"swapComplete2DWaitTime"=0,"surfaceBufferPageOutBytes"=0,"surfaceBufferTextureCreationCount"=0,"hardwareWaitTime"=0,"contextVideoCount"=0,"freeSurfaceSwapBufferWaitTime"=0,"orphanedNonReusableVidMemoryCount"=0}
+  ACC: "xe-rec-801-post-work-ok" = 0
+  ACC: "xe-rec-801-post-cb-ok" = 0
+  ACC: "xe-gpu-reset-diag-count" = 0
+  ACC: "xe-rec-801-blocked-only" = 0
+  ACC: "xe-rec-801-seen" = 0
+  ACC: "PerformanceStatistics" = {"orphanedReusableVidMemoryHitRate"=0,"texturePageOutBytes"=0,"Device Unit 5 Utilization %"=0,"swapCompleteVideoWaitTime"=0,"orphanedReusableSysMemoryHitRate"=0,"dataBufferCount"=0,"oolTexturePageInBytes"=524288,"textureCount"=1701,"Device Utilization % at cur p-state"=0,"iosurfaceTextureCreationCount"=234,"freeDataBufferWaitTime"=0,"surfaceReadLockIdleWaitTime"=0,"orphanedReusableSysMemoryBytes"=9375744,"ioSurfaceReadOutBytes"=0,"agprefTextureCreationCount"=32,"orphanedReusableSysMemoryCount"=44,"finishAll2DWaitTime"=0,"orphanedNonReusableSysMemoryCount"=0,"ioSurfacePageOutBytes"=0,"surfaceBufferReadOutBytes"=0,"surfaceTextureCreationCount"=0,"textureReadOutBytes"=0,"gartMapInBytesPerSample"=0,"swapBytesPerSample"=0,"dataBytesPerSample"=0,"surfaceCount"=15,"Device Unit 0 Utilization %"=0,"clientGLWaitTime"=482745,"clientSharedAllocatedBytes"=1286144,"surfaceCopyInWaitTime"=0,"gartMapOutBytesPerSample"=0,"ioSurfacePageInBytes"=0,"surfaceCopyOutWaitTime"=0,"gartCacheBytes"=134217728,"volatileSurfaceCount"=0,"vramEvictionWaitTime"=0,"oolTextureCreationBytes"=524288,"freeToAllocGPUAddressWaitTime"=0,"oolTextureCreationCount"=2,"Device Unit 1 Utilization %"=0,"orphanedReusableVidMemoryCount"=0,"orphanedReusableVidMemoryBytes"=0,"context2DCount"=3,"inUseSysMemoryBytes"=673799552,"bufferSwapCount"=0,"orphanedNonReusableVidMemoryBytes"=0,"contextGLCount"=0,"finish2DWaitTime"=0,"Device Unit 2 Utilization %"=0,"gartSizeBytes"=7516192768,"recoveryCount"=0,"stdTexturePageInBytes"=0,"agprefTextureCreationBytes"=12838672,"gartUsedBytes"=683175296,"surfaceWriteLockIdleWaitTime"=0,"surfaceBufferPageInBytes"=0,"finishGLWaitTime"=0,"iosurfaceTextureCreationBytes"=270270464,"finishCLWaitTime"=0,"finishVideoWaitTime"=0,"contextCLCount"=0,"Device Unit 3 Utilization %"=0,"freeSurfaceBackingWaitTime"=0,"swapCompleteGLWaitTime"=0,"orphanedNonReusableSysMemoryBytes"=0,"inUseVidMemoryBytes"=0,"agpTextureCreationBytes"=17481728,"stdTextureCreationBytes"=0,"agpTextureCreationCount"=80,"stdTextureCreationCount"=0,"surfaceSetShapeIdleWaitTime"=0,"gartFreeBytes"=6833017472,"textureVolunteerUnloadBytes"=0,"Device Unit 4 Utilization %"=0,"bufferFlipCount"=0,"hardwareSubmitWaitTime"=0,"surfaceBufferPageOutBytes"=0,"Device Utilization %"=0,"hardwareWaitTime"=58239426,"surfaceBufferTextureCreationCount"=0,"contextVideoCount"=0,"freeSurfaceSwapBufferWaitTime"=0,"swapComplete2DWaitTime"=0,"orphanedNonReusableVidMemoryCount"=0}
+  ACC: "xe-rec-801-full-seen" = 0
+  ACC: "xe-rec-801-post-resubmit-ok" = 0
+  ACC: "xe-rec-801-post-cb-pending" = 0
+POST_INSTALL_LIVE_VERIFY_ALL_PASSED

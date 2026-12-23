@@ -1,0 +1,44 @@
+{
+  "/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-service": {
+    "sha256": "765acbf70b99d9bcb7f73cff42c5ce42cd3b2e63e05291ed84d9f3e6ed30d3f0",
+    "matches_receipt": true,
+    "uid": 0,
+    "gid": 0,
+    "mode": "0o755"
+  },
+  "/Library/LaunchDaemons/org.local.asus.ft9366-prelogin-service.plist": {
+    "sha256": "682d8f05c6a83ebf26516ef5ddf44e665482b089420bdede3fd3e12d5f9a8dce",
+    "matches_receipt": true,
+    "uid": 0,
+    "gid": 0,
+    "mode": "0o644"
+  },
+  "/Library/LaunchAgents/org.local.asus.ft9366-prelogin-agent.plist": {
+    "sha256": "eb080372dd274c2ab3c3db8f600b74763d64c2594392efddebfc042ce7dff0b9",
+    "matches_receipt": true,
+    "uid": 0,
+    "gid": 0,
+    "mode": "0o644"
+  },
+  "/Library/Application Support/ASUSFingerprintLogin/config.plist": {
+    "sha256": "0dea9e99f4371f6c7e69f9c8a373e17ca7ec1e995d481622a948acdd70528bc5",
+    "matches_receipt": true,
+    "uid": 0,
+    "gid": 0,
+    "mode": "0o644"
+  },
+  "/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录": {
+    "sha256": "b48619e73a6b212bd9f2306052073e50dd9c25f4605b5fbe949a8a828167b18c",
+    "matches_receipt": true,
+    "uid": 0,
+    "gid": 0,
+    "mode": "0o755"
+  },
+  "/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-launcher": {
+    "sha256": "080200cebb8c7862509fed8a8bf26e7a74976e3b2bf459113baf1c74d8e8e326",
+    "matches_receipt": true,
+    "uid": 0,
+    "gid": 0,
+    "mode": "0o755"
+  }
+}

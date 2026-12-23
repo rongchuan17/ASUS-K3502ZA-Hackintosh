@@ -1,0 +1,17 @@
+{
+  "release_id": "ASUS-K3502ZA-20261211-v22",
+  "kernel": "v9am",
+  "kernel_uuid": "62376E09-7D7F-34DF-AB3D-880C00749CD6",
+  "kernel_sha256": "0f78b8ff4f020495c25526c0f91b0c6562ac286d12d3bcd3e2f39f37042ad72f",
+  "v9mtlinitfix_version": "4.8-hotpath-cache",
+  "v9mtlinitfix_before": "a1820c2941b9621ddaf43a6ace2e8e4f5cd6c29b0d5b6c6e4c73eadc803591c5",
+  "v9mtlinitfix_after": "bbdfffeb3b9e4b573de891f178e8d99894c11b8f51af7cc192ff7bf3a3d8b7f1",
+  "v9hdr10sync_version": "4.5-hotpath-cache",
+  "v9hdr10sync_before": "f8a3de647166cfd9925c7a712891e515cf7f9e272157c578224784a230c723bb",
+  "v9hdr10sync_after": "457159cae88eba1b8d0506f93b1070cc19ee0a429fe3f103c2da6820539c8df6",
+  "libxedrv_version": "v21-hotpath-cache",
+  "libxedrv_before": "9a56b0557c92fdd3689e0aabdaee9139a74e175d18a34c8455b485fb2ca9a17c",
+  "libxedrv_after": "440c49870cdac94fcf0accd407b43a3a487b28967a933041359dc3073556b130",
+  "k3502za_epp_daemon_sha256": "2720d9f62c2603ce04a1505fbcedea2be4f05b96c3a71202e0c6cb93bcc5d960",
+  "k3502za_refresh_agent_sha256": "f1b4583186cf60494c695435a4f9a0935d845ba2de1899ad8608795eaa8cb348"
+}

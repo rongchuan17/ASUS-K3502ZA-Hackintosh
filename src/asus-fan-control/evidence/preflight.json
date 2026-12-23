@@ -1,0 +1,9 @@
+{
+  "ATKD_service_path_exists" : 1,
+  "dsdt_length" : 539567,
+  "dsdt_matches_candidate" : true,
+  "dsdt_sha256" : "df92e4deee266115e97b23df218a38738a9fe505b4dac68c559704e20e32ca3b",
+  "EC0_service_path_exists" : 1,
+  "evaluated_aml" : false,
+  "PS2K_service_path_exists" : 1
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "7092477A-4443-3170-8357-A2172BFB5C24",
+  "sha256": "e5cf007c3346f7877bd703754fd95bc9256edde56f3f3513c75b1defcbb83a65",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/hda-wake-timeout/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/hda-wake-timeout/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "80ad3e134df09ee1304083903be3ba9038d7be6223facdac1b577067d299e039",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

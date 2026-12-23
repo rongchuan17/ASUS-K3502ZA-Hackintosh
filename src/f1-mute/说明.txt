@@ -1,0 +1,4 @@
+F1 → 系统静音切换，使用内置 hidutil。
+登录启动项：/Users/a123456/Library/LaunchAgents/local.asus.f1-mute.plist
+升级前没有 UserKeyMapping。
+回退：先 launchctl bootout gui/501 /Users/a123456/Library/LaunchAgents/local.asus.f1-mute.plist，再移除该 plist，并执行 hidutil property --set '{"UserKeyMapping":[]}'。若后来添加了其他键盘映射，回退时应只移除 F1 这一项。

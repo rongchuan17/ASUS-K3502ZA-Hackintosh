@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "failure": null,
+  "original_mode": 0,
+  "automatic_restore_observed_seconds_after_command_exit": 30.744559015,
+  "only_cached_reads_between_boost_exit_and_restoration": true,
+  "sample_count": 33,
+  "hardware_write_started": true
+}

@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-11T18:55:43.113397+08:00",
+  "boot_session_uuid": "8BAE589C-AA25-423F-A77D-5930B5109B4E",
+  "prev_boot_session_uuid": "13163BB8-1F7C-4B47-9C5E-F738A781E29F",
+  "fresh_boot": true,
+  "uptime": "18:55  up 2 mins, 1 user, load averages: 32.18 19.61 8.29",
+  "windowserver_ps": [
+    "216   0.7  0.5   02:05 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer"
+  ],
+  "windowserver_v45_oslog": [
+    "2026-12-11 18:49:11.407 Df test_hdr10_xq_syphon_v45[1368:9bec] [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.5[test_hdr10_xq_syphon_v45]: installed Syphon glFinish sync (core=1 legacy=1 ctxOff=40)",
+    "2026-12-11 18:52:48.983 Df test_hdr10_xq_syphon[1448:a776] [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.5[test_hdr10_xq_syphon]: hooks installed (sys=0 wakeOff=445 rend=0x10e7f7496 ce=0x10e7ce26c re=0x10e7c415e rev=0x10e7c2e6e cb=0x10e7f6b67 caw=0x7ff813ab2ecf)",
+    "2026-12-11 18:52:49.895 Df test_hdr10_xq_syphon[1448:a776] [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.5[test_hdr10_xq_syphon]: installed Syphon glFinish sync (core=1 legacy=1 ctxOff=40)",
+    "2026-12-11 18:52:50.545 Df test_hdr10_xq_syphon[1450:a789] [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.5[test_hdr10_xq_syphon]: installed Syphon glFinish sync (core=1 legacy=1 ctxOff=40)",
+    "2026-12-11 18:53:38.769 Df WindowServer[216:3f4] [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.5[WindowServer]: hooks installed (sys=1 wakeOff=445 rend=0x0 ce=0x12c2cf26c re=0x12c2c515e rev=0x0 cb=0x12c2f7b67 caw=0x7ff811c74ecf)"
+  ],
+  "kext_v9am": [],
+  "installed_sha256": [
+    "457159cae88eba1b8d0506f93b1070cc19ee0a429fe3f103c2da6820539c8df6  /Library/GPUBundles/V9AV1/libv9hdr10sync.dylib",
+    "bbdfffeb3b9e4b573de891f178e8d99894c11b8f51af7cc192ff7bf3a3d8b7f1  /Library/GPUBundles/V9AV1/libv9mtlinitfix.dylib"
+  ],
+  "codesign_strict": {
+    "libv9hdr10sync": true,
+    "libv9mtlinitfix": true
+  },
+  "post_boot_gpu_restarts": [],
+  "kstats_before_smoke": {
+    "xe-rec-resets": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-rec-pend-resubmits": 0,
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-ccs-switch-wait-timeouts": 0,
+    "xe-bcs-switch-wait-timeouts": 0,
+    "xe-bcs-idle-wait-timeouts": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fw-underflow": 0,
+    "xe-fw-leakdrops": 0,
+    "xe-rcs-el1-seen": 0
+  },
+  "kstats_after_smoke": {
+    "xe-rec-resets": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-rec-pend-resubmits": 0,
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-ccs-switch-wait-timeouts": 0,
+    "xe-bcs-switch-wait-timeouts": 0,
+    "xe-bcs-idle-wait-timeouts": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fw-underflow": 0,
+    "xe-fw-leakdrops": 0,
+    "xe-rcs-el1-seen": 0
+  },
+  "kstats_all_zero": true,
+  "smoke": {
+    "test_hdr10_xq_syphon": {
+      "rc": 0,
+      "tail": " | SUMMARY: failedCases=0"
+    },
+    "test_mtl_rcs_ccs_sync": {
+      "rc": 0,
+      "tail": " | SUMMARY: failedCases=0/20"
+    },
+    "test_coreanimation": {
+      "rc": 0,
+      "tail": "CA_TIMING warmup=2 samples=22 p50_ms=3.171 p95_ms=3.874 max_ms=3.939 | COREANIMATION_SUMMARY frames=24 failed=0 mtl_handoffs=0 skips=0"
+    }
+  },
+  "smoke_all_pass": true
+}

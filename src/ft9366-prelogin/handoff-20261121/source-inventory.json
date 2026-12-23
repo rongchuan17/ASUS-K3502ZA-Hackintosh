@@ -1,0 +1,82 @@
+{
+  "ft9366_macos.c": {
+    "sha256": "cbef59699a4be5634db7824613fd0ddd8b9046b6cd9771b11cba21d7a8e118c7",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T15:40:24.200439+08:00"
+  },
+  "ft9366_macos.h": {
+    "sha256": "7e4cfab5d6cc54c482c7cdbf72ddaba8f51acafedd460b637b82f84bbcb893f3",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T15:41:30.069454+08:00"
+  },
+  "ft9366_match.c": {
+    "sha256": "b9717f370ada1427a9e94b264e5a1894c178c83aba2b69f87d38553a1a215516",
+    "matches_original_project": true,
+    "mtime": "2026-11-20T13:07:18.372015+08:00"
+  },
+  "ft9366_match.h": {
+    "sha256": "648049b313cb57d5ceecb41ad639fe1302b83538d4b4274cd22a4318dba81204",
+    "matches_original_project": true,
+    "mtime": "2026-11-20T13:07:18.371614+08:00"
+  },
+  "ft9366_pairs.h": {
+    "sha256": "e40f17da880956776893f61c57fd564931db91f435005ad370f5a5bf82e9905c",
+    "matches_original_project": true,
+    "mtime": "2026-11-20T13:07:18.372558+08:00"
+  },
+  "ft9366_script.h": {
+    "sha256": "76cc66e10977fad790b87aafec0ad42a644c0fcc6c387bff451689541edbe364",
+    "matches_original_project": true,
+    "mtime": "2026-11-20T13:07:18.372801+08:00"
+  },
+  "login_state.c": {
+    "sha256": "df64cf7d942bd2fa90ad94c9f77f050b20ccb633ba81f912cbebbd59a79d7c67",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T16:16:34.583187+08:00"
+  },
+  "login_state.h": {
+    "sha256": "832dc8eff7b8f32748cc49800d39f23046f6a4030d58eceb006b847d0bc5d642",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T16:15:08.342945+08:00"
+  },
+  "login_ui.h": {
+    "sha256": "bb32c7b82d7d4975b2a47516db438ea966f2f0646bafe948b31ad79980758524",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T17:32:27.397222+08:00"
+  },
+  "login_ui.m": {
+    "sha256": "85057d134659e36d82bc29d19d96d50a67c7ee3e7ac16d326ba50df414b8f6a9",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T17:35:06.283808+08:00"
+  },
+  "prelogin.h": {
+    "sha256": "9ff325ee832f44677b4ee7deca5df41c451838fd3ebc451cad493d1f00234f92",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T16:22:58.475576+08:00"
+  },
+  "prelogin.m": {
+    "sha256": "eb71a807920d6d1deaafbccc749632172a43486b43b0d50b7202a36108de3c7b",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T16:15:08.886764+08:00"
+  },
+  "prelogin_app.m": {
+    "sha256": "83dde81da277522a956f5eb459f1eb2826edfbad3e94d6cfc48cdcda665e5edc",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T17:33:46.398245+08:00"
+  },
+  "prelogin_launcher.c": {
+    "sha256": "8501b4f6dc85a4213f0e70d837d727fd3051178fc3eae68d84bcfc8343cf9b72",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T16:15:09.024285+08:00"
+  },
+  "prelogin_service.m": {
+    "sha256": "c32f94eb92e52a6794ec17ea4b020fd50ce1e793987bd238f93b6e4acdd16aae",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T16:16:34.847821+08:00"
+  },
+  "prelogin_tests.m": {
+    "sha256": "d3330730c4fb0538606e2e297a1238b0a78fae75f53ad3a8dcab0c7b0ebd5775",
+    "matches_original_project": true,
+    "mtime": "2026-11-21T16:16:57.008161+08:00"
+  }
+}

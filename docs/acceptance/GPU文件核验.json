@@ -1,0 +1,10 @@
+{
+  "gpu_files": 101,
+  "xe_files": 20,
+  "archived_and_live_match": true,
+  "nootedgreen_strict_signature": true,
+  "mtldriver_bundle_deep_strict_signature": true,
+  "lvpass_signature": "unsigned as captured; loaded UUID and archived binary checked separately",
+  "library_signatures": true,
+  "power_profile_binaries_strict_signature": true
+}

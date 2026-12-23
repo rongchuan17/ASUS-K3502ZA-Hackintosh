@@ -1,0 +1,15 @@
+{
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "device": "disk2s4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "2315c8a7136f304c48995008a6013b946c8429e26c65d6232acb3e824b010dc6",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-button-level-probe-20261114-032936",
+  "backup_sha256": "0aa400ed480d6fae6f4747e70bd5d301533d17333c67d55bd7a7ebfd279258ec",
+  "kext": "/Volumes/OC/EFI/OC/Kexts/S0ixStandbyButtonLevelProbe.kext",
+  "kext_file_sha256": {
+    "Contents/Info.plist": "23fcd6f0a5af97aa58e51798e34ea179540443d4319c54e0989f3762d4a7a0f4",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+    "Contents/MacOS/S0ixStandby": "9dcf78e75a7255d8cf4451d503e3342d59c92f440567a7fb0f39e980b8eb34fe"
+  },
+  "kext_uuid": "9FF90C6D-F5E4-360F-9901-3E360C7D0E1E"
+}

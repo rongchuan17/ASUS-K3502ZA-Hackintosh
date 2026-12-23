@@ -1,0 +1,43 @@
+/*
+ * ASUS K3502ZA · Safari 定向 GPU 降耗与 120Hz 样式表（240）
+ *
+ * 1. 完整保留 227-Safari单页低帧率定位-20261217/baozipt-120hz.css 全部规则
+ *    （严格限定在 body.theme-baozipt 下）。
+ * 2. 精准拦截 antigravity.google（含登录自动弹出的 /auth-success 与首页）
+ *    的 Three.js 全屏 GPGPU 粒子 WebGL 组件：
+ *      - [data-main-particles-component]（MainParticlesComponent，256x256 float32 + 65,536 粒子）
+ *      - [data-morphing-particles-component]（MorphingParticlesComponent）
+ *    组件内置 offsetWidth === 0 与 IntersectionObserver 守卫，display: none 后
+ *    不会创建 WebGL 上下文、不会启动 requestAnimationFrame，Safari 留在后台时
+ *    com.apple.WebKit.GPU 占用直接归 0%，且页面文字/按钮/跳转链接完全正常。
+ *
+ * 对其他任何网站零影响。
+ */
+
+/* --- 1. p.t-baozi.cc 120Hz 定向规则（继承自 227） --- */
+body.theme-baozipt {
+  background-attachment: scroll !important;
+  background-image: none !important;
+}
+
+body.theme-baozipt td,
+body.theme-baozipt .baozi-ai-pet__messages {
+  background-image: none !important;
+}
+
+body.theme-baozipt *,
+body.theme-baozipt *::before,
+body.theme-baozipt *::after {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* --- 2. antigravity.google 全屏 WebGL 粒子背景拦截（240 新增） --- */
+[data-main-particles-component],
+[data-main-particles-component] [data-container],
+[data-main-particles-component] canvas,
+[data-morphing-particles-component],
+[data-morphing-particles-component] [data-container],
+[data-morphing-particles-component] canvas {
+  display: none !important;
+}

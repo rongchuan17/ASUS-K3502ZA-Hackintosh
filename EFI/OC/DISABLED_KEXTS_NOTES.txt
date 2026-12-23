@@ -1,0 +1,6 @@
+The following disabled entries were stripped from the published config.plist and EFI/OC/Kexts/:
+- UTBXHCIProbe.kext
+- NootedGreenK3502ZAV9baFullFix.kext
+- NootedGreenK3502ZAV9ayFullFix.kext
+- NootedGreenK3502ZAV9awFullFix.kext
+- NootedGreenK3502ZAV9avFullFix.kext

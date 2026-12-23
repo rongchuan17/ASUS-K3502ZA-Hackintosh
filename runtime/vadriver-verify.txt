@@ -1,0 +1,26 @@
+AppleIntelTGLGraphicsVADriver sha256: 6291f574afa064ed2dd56f6787cd92bcf79750b16cc13ef6d07a49e599934dff
+/Library/GPUBundles/AppleIntelTGLGraphicsVADriver.bundle: valid on disk
+/Library/GPUBundles/AppleIntelTGLGraphicsVADriver.bundle: satisfies its Designated Requirement
+
+[1] kern.bootargs contains -ngreengva: True
+
+[2] IORegistry GVA / VA properties on Intel accelerator:
+    |   "IOGVABGRAEnc" = "Gen10"
+    |   "IOGVAHEVCDecode" = "2"
+    |   "IOGVAHEVCEncodeCapabilities" = {"VTPerProfileDetails"={"1"={"VTMaxEncodeLevel"=183}},"VTSupportedProfileArray"=(1)}
+    |   "IOGVAHEVCDecodeCapabilities" = {"VTPerProfileDetails"={"1"={"VTMaxDecodeLevel"=186},"2"={"VTMaxDecodeLevel"=186},"3"={"VTMaxDecodeLevel"=186}},"VTSupportedProfileArray"=(1,2,3)}
+    |   "IOGVACodec" = "Gen10"
+    |   "IOGVAScaler" = "Gen10"
+    |   "IOVARendererID" = 17301632
+
+[3] VideoToolbox VTIsHardwareDecodeSupported:
+    H.264 (avc1): True
+    HEVC  (hvc1): True
+    VP9   (vp09): False
+    AV1   (av01): False
+
+[4] End-to-end VideoToolbox decode test (ffmpeg=not found):
+    ffmpeg not installed; skipping ffmpeg VideoToolbox decode probe.
+
+[5] Recent NootedGreen GVA kernel logs (last 15m):
+    (No matching kernel log lines in last 15m)

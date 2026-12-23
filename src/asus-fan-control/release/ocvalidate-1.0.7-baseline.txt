@@ -1,0 +1,20 @@
+
+NOTE: This version of ocvalidate is only compatible with OpenCore version 1.0.7!
+
+OCS: Missing key ClearTaskSwitchBit, context <Quirks>!
+OCS: Missing key FixupAppleEfiImages, context <Quirks>!
+OCS: Missing key DisableIoMapperMapping, context <Quirks>!
+OCS: Missing key InstanceIdentifier, context <Boot>!
+OCS: Missing key ConsoleFont, context <Output>!
+OCS: Missing key GopBurstMode, context <Output>!
+OCS: Missing key InitialMode, context <Output>!
+OCS: Missing key PciIo, context <ProtocolOverrides>!
+OCS: Missing key ResizeUsePciRbIo, context <Quirks>!
+OCS: Missing key ShimRetainProtocol, context <Quirks>!
+OCS: Missing key Unload, context <UEFI>!
+Serialisation returns 11 errors!
+
+UEFI->Output->InitialMode is illegal (Can only be Auto, Text, or Graphics)!
+CheckUefi returns 1 error!
+
+Completed validating /Users/a123456/Documents/ChatGPT/服务器/work/asus-fan-control-20261102/release/backup/config.plist in 2 ms. Found 12 issues requiring attention.

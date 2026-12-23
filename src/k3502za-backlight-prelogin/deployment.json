@@ -1,0 +1,12 @@
+{
+  "partition_uuid": "9C84351A-3C37-40DE-897C-8AA97861A58B",
+  "config_sha256": "c03426b17fdfe51cbab7e3e99f9d6ff2d303b589264f105aa14d6e763e80b388",
+  "project": "/Users/a123456/Documents/k3502z 背光/macos-backlight",
+  "backup": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/k3502za-backlight-prelogin-20261121/backup-20261121-135447",
+  "kext_sha256": "e72f3cc4388322e3189cac949d5ccad6111c661345fd2fbfc6695f8dddfb924b",
+  "helper_sha256": "798ba6d187bfc30db3fe0117970aa881f33e1ea89f54c2a6b26e0481d2d46bb0",
+  "app_sha256": "f29248dadd788687fb50b55a60663fcc8d65e83ee5cf293252e98376f54ab297",
+  "helper_status_before": "OK kext=1 level=3 raw=0x00340183 on=1 saved=3",
+  "helper_status_after": "OK kext=1 level=3 raw=0x00340183 on=1 saved=3 keys=0",
+  "verification": "build, signatures, existing state-machine self-test, kernel notification and helper simulations, dry-run socket and power tests; login-screen hardware test pending reboot"
+}

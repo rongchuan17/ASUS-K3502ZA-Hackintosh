@@ -1,0 +1,15 @@
+reboot time                                Sun Nov 15 13:24
+reboot time                                Sun Nov 15 10:12
+shutdown time                              Sun Nov 15 00:07
+reboot time                                Sat Nov 14 23:53
+reboot time                                Sat Nov 14 23:41
+reboot time                                Sat Nov 14 23:38
+shutdown time                              Sat Nov 14 23:37
+reboot time                                Sat Nov 14 23:21
+shutdown time                              Sat Nov 14 23:21
+reboot time                                Sat Nov 14 23:14
+shutdown time                              Sat Nov 14 23:14
+reboot time                                Sat Nov 14 22:34
+shutdown time                              Sat Nov 14 22:28
+reboot time                                Sat Nov 14 22:20
+shutdown time                              Sat Nov 14 22:19

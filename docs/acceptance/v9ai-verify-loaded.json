@@ -1,0 +1,56 @@
+{
+  "time": "2026-12-11T13:15:09.741393+08:00",
+  "boot_session_uuid": "5AC7C273-9BF2-41BD-B4C4-5CC78AE5FDEE",
+  "kextstat": "Index Refs Address            Size       Wired      Name (Version) UUID <Linked Against>\n   74    0 0xffffff8006573000 0x180000   0x180000   com.StezzaPilot.NootedGreen (1.0.0) 2A4B34B7-68EC-32FD-9883-F2BE808CF3E1 <56 19 9 7 6 3 2 1>",
+  "module_uuid_verified": true,
+  "sysctl_debug_xepm": {
+    "debug.xepm.async_idle": "1",
+    "debug.xepm.async_media": "1",
+    "debug.xepm.single_el": "1",
+    "debug.xepm.submit_diag": "0",
+    "debug.xepm.bcs_idle": "1",
+    "debug.xepm.async_defers": "58854",
+    "debug.xepm.async_media_defers": "16",
+    "debug.xepm.async_hw_waits": "0",
+    "debug.xepm.single_el_blocks": "61186",
+    "debug.xepm.bcs_idlw": "0",
+    "debug.xepm.rcs_single_el": "1",
+    "debug.xepm.pri_boost": "1",
+    "debug.xepm.high_pri_credits": "16",
+    "debug.xepm.rcs_single_el_blocks": "52352",
+    "debug.xepm.rcs_el1_seen": "16914",
+    "debug.xepm.wait_pri_wins": "0",
+    "debug.xepm.csb_head_fix": "1",
+    "debug.xepm.csb_sem_fix_n": "2",
+    "debug.xepm.csb_sem_fix_bcs": "0",
+    "debug.xepm.csb_head_settled": "0",
+    "debug.xepm.csb_stale_hws": "0",
+    "debug.xepm.csb_sem_fix_abort": "0",
+    "debug.xepm.hwp": "1",
+    "debug.xepm.epp": "0",
+    "debug.xepm.eet_off": "1",
+    "debug.xepm.cst": "1",
+    "debug.xepm.d3": "0",
+    "debug.xepm.route": "1",
+    "debug.xepm.pl1_w": "0",
+    "debug.xepm.pl1_set": "0"
+  },
+  "asus_ui_timeout_v1": {
+    "next": 0,
+    "busy": 0
+  },
+  "asus_bcs_wake_source_v1": {
+    "next": 621626,
+    "frozen": 0,
+    "bcs_0x18_in_ring": 68,
+    "bcs_0x888_in_ring": 31,
+    "event_1078_in_ring": []
+  },
+  "rcs_bcs_stress": {
+    "frames": 300,
+    "total_ms": 475.8,
+    "avg_ms": 1.59,
+    "max_ms": 11.17,
+    "pixel_errors": 0
+  }
+}

@@ -1,0 +1,9 @@
+=== Live Hardware RAPL + 1C Turbo A/B Benchmark (original EPP=0) ===
+EPP    | Idle Pkg(W) | Idle IA(W) | PkgTemp   | 1C ms    | 1C Load Pkg(W)
+------------------------------------------------------------------------
+0      |     24.83 W |    20.11 W |     76 C |  595.1ms |        23.88 W
+48     |     17.80 W |    14.84 W |     69 C |  799.9ms |        25.46 W
+64     |     17.75 W |    14.72 W |     71 C |  992.6ms |        19.31 W
+128    |     17.54 W |    14.46 W |     69 C |  806.4ms |        19.44 W
+176    |     17.78 W |    14.76 W |     69 C |  796.6ms |        23.49 W
+Restored debug.xepm.epp=0

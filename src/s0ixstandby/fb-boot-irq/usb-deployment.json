@@ -1,0 +1,15 @@
+{
+  "device": "disk4s4",
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "f8f9be0f68f8c96f4bf8ef7c133f377cdc983ee6ae6ca45b322a535fc42f7b1a",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-fb-boot-irq-20261114",
+  "backup_sha256": "61f409f2591fffd3787c8c2c4473a538c8414fab791ae7743b96a3bd3570b1f6",
+  "kext": "/Volumes/OC/EFI/OC/Kexts/NootedGreenEDPWakePlaneHoldHDAWakeBootIRQ.kext",
+  "kext_uuid": "3AF4C756-4307-3469-BD13-ADB3450DD753",
+  "kext_manifest": {
+    "Contents/Info.plist": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+    "Contents/MacOS/NootedGreen": "945854b71107481ecb1d7f37a4e443fe48ccfe92c11a7eff642ca4638143700e"
+  }
+}

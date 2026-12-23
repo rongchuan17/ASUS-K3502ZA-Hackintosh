@@ -1,0 +1,14 @@
+{
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "d8dc7aa3e1bac07db56f16d3d8367cef7a7b715f08adadab9665d4c083982953",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-edp-scanout-20261113-173800",
+  "backup_sha256": "29c1bde8e3aaa863c7619c7b44771e0ae9b5639878b6cb5efd9763fcda1e192c",
+  "kext": "/Volumes/OC/EFI/OC/Kexts/NootedGreenEDPWakeScanout.kext",
+  "kext_file_sha256": {
+    "Contents/Info.plist": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+    "Contents/MacOS/NootedGreen": "a01858b4fe1a18696b15f65f7551708ec6ae3237f9e5eb56e6f43d6ea9389bed"
+  },
+  "power_actions": []
+}

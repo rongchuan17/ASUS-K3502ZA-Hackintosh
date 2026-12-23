@@ -1,0 +1,69 @@
++-o AppleHDAEngineInput@1F,3,0,1,0  <class AppleHDAEngineInput, id 0x1000006a0, registered, matched, active, busy 0 (1 ms), retain 23>
+    {
+      "IOAudioEngineGlobalUniqueIDLegacy" = "AppleHDAEngineInput:1"
+      "IOAudioEngineInputSampleOffset" = 57
+      "IOAudioEngineDeviceDescription" = {"num-internal-mics"=1,"driver digital input gain"=0,"layout-id"=7,"post-processing input gain"=25,"VP-pregain"=25}
+      "IOGeneralInterest" = "IOCommand is not serializable"
+      "IOAudioEngineState" = 0
+      "IOAudioEngineInputSampleLatency" = 16
+      "IOAudioEngineDescription" = 
+      "IOAudioEngineClientDescription" = {"kind"=0}
+      "IOAudioDeviceCanBeDefaults" = 1
+      "IOAudioEngineDisableClockBoundsCheck" = Yes
+      "IOAudioEngineNumSampleFramesPerBuffer" = 24576
+      "IOAudioEngineGlobalUniqueID" = "AppleHDAEngineInput:1F,3,0,1,0:1"
+      "IOAudioEngineClockDomain" = 7567731
+      "SimpleHDAHALAvailable" = No
+      "IOAudioEngineSampleOffset" = 0
+      "IOAudioEngineFlavor" = 1
+      "IOAudioSampleRate" = {"IOAudioSampleRateWholeNumber"=44100,"IOAudioSampleRateFraction"=0}
+      "IOAudioEngineNumActiveUserClients" = 0
+    }
+    
+
++-o AppleHDAEngineInput@1F,3,0,1,1  <class AppleHDAEngineInput, id 0x1000006ca, registered, matched, active, busy 0 (0 ms), retain 23>
+    {
+      "IOAudioEngineGlobalUniqueIDLegacy" = "AppleHDAEngineInput:2"
+      "IOAudioEngineInputSampleOffset" = 57
+      "IOAudioEngineDeviceDescription" = {"num-internal-mics"=0,"driver digital input gain"=0,"layout-id"=7,"post-processing input gain"=25,"VP-pregain"=25}
+      "IOGeneralInterest" = "IOCommand is not serializable"
+      "IOAudioEngineState" = 1
+      "IOAudioEngineInputSampleLatency" = 16
+      "IOAudioEngineDescription" = 
+      "IOAudioEngineClientDescription" = {"kind"=0}
+      "IOAudioDeviceCanBeDefaults" = 1
+      "IOAudioEngineDisableClockBoundsCheck" = Yes
+      "IOAudioEngineNumSampleFramesPerBuffer" = 24576
+      "IOAudioEngineGlobalUniqueID" = "AppleHDAEngineInput:1F,3,0,1,1:2"
+      "IOAudioEngineClockDomain" = 7567731
+      "SimpleHDAHALAvailable" = No
+      "IOAudioEngineSampleOffset" = 0
+      "IOAudioEngineFlavor" = 1
+      "IOAudioSampleRate" = {"IOAudioSampleRateWholeNumber"=44100,"IOAudioSampleRateFraction"=0}
+      "IOAudioEngineNumActiveUserClients" = 1
+    }
+    
+
++-o AppleHDAEngineOutput@1F,3,0,1,2  <class AppleHDAEngineOutput, id 0x1000006d3, registered, matched, active, busy 0 (0 ms), retain 27>
+    {
+      "IOAudioEngineGlobalUniqueID" = "AppleHDAEngineOutput:1F,3,0,1,2:0"
+      "IOAudioEngineGlobalUniqueIDLegacy" = "AppleHDAEngineOutput:0"
+      "IOAudioEngineInputSampleOffset" = 1
+      "IOGeneralInterest" = "IOCommand is not serializable"
+      "IOAudioEngineState" = 0
+      "IOAudioEngineInputSampleLatency" = 0
+      "IOAudioEngineDescription" = 
+      "IOAudioEngineClientDescription" = {"kind"=0}
+      "IOAudioDeviceCanBeDefaults" = 6
+      "IOAudioEngineDisableClockBoundsCheck" = Yes
+      "IOAudioEngineNumSampleFramesPerBuffer" = 49152
+      "SupportAudioAUUC" = 1
+      "IOAudioEngineClockDomain" = 7567731
+      "SimpleHDAHALAvailable" = No
+      "IOAudioEngineSampleOffset" = 93
+      "IOAudioEngineFlavor" = 1
+      "IOAudioEngineOutputSampleLatency" = 16
+      "IOAudioSampleRate" = {"IOAudioSampleRateWholeNumber"=44100,"IOAudioSampleRateFraction"=0}
+    }
+    
+

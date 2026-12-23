@@ -1,0 +1,64 @@
+Timestamp               Ty Process[PID:TID]
+2026-11-14 20:04:43.732 Df kernel[0:411] (AppleIntelTGLGraphicsFramebuffer) [IGFB][WARN ][BRINGUP   ][AppleIntelController.cpp : 9712 ][hwSetMode           ]         Disable panic on underrun (set variable to true) after target bringup is succcessfull
+2026-11-14 20:05:12.002 Df kernel[0:0] Darwin Kernel Version 25.6.0: Tue Aug 18 17:46:40 PDT 2026; root:xnu-12377.161.15.700.19~2/RELEASE_X86_64
+2026-11-14 20:05:16.416 Df kernel[0:7a] (watchdog) watchdog configured (source: platform configuration) to monitor userspace, SoC watchdog disabled, panic SoC watchdog disabled, halt on SoC watchdog expiration: no, userspace IOKit monitoring disabled, shutdown monitoring enabled
+2026-11-14 20:05:16.417 Df kernel[0:7a] (AppleSMC) Previous shutdown cause: 5
+2026-11-14 20:05:47.720 Df kernel[0:85c] Boot args: -v debug=0x100 keepsyms=1 -vi2c-force-polling ctrsmt=full -ngreenasusdiag -ngreenasuspanel -ngreentglwithgfx -allow3d swd_panic=1 -disablegfxfirmware ngreen-dmc=adlp -ngreenv189 -ngreenkeepefi -ngreenxefix -ngreenfixbootmode ngr
+2026-11-14 20:05:47.720 Df kernel[0:852] Boot args: -v debug=0x100 keepsyms=1 -vi2c-force-polling ctrsmt=full -ngreenasusdiag -ngreenasuspanel -ngreentglwithgfx -allow3d swd_panic=1 -disablegfxfirmware ngreen-dmc=adlp -ngreenv189 -ngreenkeepefi -ngreenxefix -ngreenfixbootmode ngr
+2026-11-14 20:05:47.721 Df kernel[0:85c] Found class: IOExtensiblePaniclog
+2026-11-14 20:05:47.721 Df kernel[0:852] Found class: IOExtensiblePaniclog
+2026-11-14 20:07:27.002 Df kernel[0:0] Darwin Kernel Version 25.6.0: Tue Aug 18 17:46:40 PDT 2026; root:xnu-12377.161.15.700.19~2/RELEASE_X86_64
+2026-11-14 20:07:31.169 Df kernel[0:3bd] (watchdog) watchdog configured (source: platform configuration) to monitor userspace, SoC watchdog disabled, panic SoC watchdog disabled, halt on SoC watchdog expiration: no, userspace IOKit monitoring disabled, shutdown monitoring enabled
+2026-11-14 20:07:31.170 Df kernel[0:3bd] (AppleSMC) Previous shutdown cause: 5
+2026-11-14 20:07:58.063 E  kernel[0:52f] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(160) deny(1) nvram-get AAPL,PanicInfo000K
+2026-11-14 20:07:58.063 E  kernel[0:52f] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(160) deny(1) nvram-get AAPL,PanicInfo000L
+2026-11-14 20:07:58.063 E  kernel[0:52f] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(160) deny(1) nvram-get aapl,panic-info
+2026-11-14 20:08:02.910 Df kernel[0:878] Found class: IOExtensiblePaniclog
+2026-11-14 20:08:02.910 Df kernel[0:865] Found class: IOExtensiblePaniclog
+2026-11-14 20:08:06.811 E  kernel[0:a30] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(160) deny(1) nvram-get AAPL,PanicInfo000K
+2026-11-14 20:08:06.811 E  kernel[0:a30] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(160) deny(1) nvram-get AAPL,PanicInfo000L
+2026-11-14 20:08:06.811 E  kernel[0:a30] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(160) deny(1) nvram-get aapl,panic-info
+2026-11-14 20:08:54.002 Df kernel[0:0] Darwin Kernel Version 25.6.0: Tue Aug 18 17:46:40 PDT 2026; root:xnu-12377.161.15.700.19~2/RELEASE_X86_64
+2026-11-14 20:08:58.354 Df kernel[0:7a] (watchdog) watchdog configured (source: platform configuration) to monitor userspace, SoC watchdog disabled, panic SoC watchdog disabled, halt on SoC watchdog expiration: no, userspace IOKit monitoring disabled, shutdown monitoring enabled
+2026-11-14 20:08:58.355 Df kernel[0:7a] (AppleSMC) Previous shutdown cause: 5
+2026-11-14 20:09:23.320 E  kernel[0:507] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(123) deny(1) nvram-get AAPL,PanicInfo000K
+2026-11-14 20:09:23.320 E  kernel[0:507] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(123) deny(1) nvram-get AAPL,PanicInfo000L
+2026-11-14 20:09:32.081 Df kernel[0:8d1] Boot args: -v debug=0x100 keepsyms=1 -vi2c-force-polling ctrsmt=full -ngreenasusdiag -ngreenasuspanel -ngreentglwithgfx -allow3d swd_panic=1 -disablegfxfirmware ngreen-dmc=adlp -ngreenv189 -ngreenkeepefi -ngreenxefix -ngreenfixbootmode ngr
+2026-11-14 20:09:32.082 Df kernel[0:8d1] Found class: IOExtensiblePaniclog
+2026-11-14 20:09:32.489 Df kernel[0:962] Boot args: -v debug=0x100 keepsyms=1 -vi2c-force-polling ctrsmt=full -ngreenasusdiag -ngreenasuspanel -ngreentglwithgfx -allow3d swd_panic=1 -disablegfxfirmware ngreen-dmc=adlp -ngreenv189 -ngreenkeepefi -ngreenxefix -ngreenfixbootmode ngr
+2026-11-14 20:09:32.489 Df kernel[0:962] Found class: IOExtensiblePaniclog
+2026-11-14 20:10:07.023 E  kernel[0:aee] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(123) deny(1) nvram-get AAPL,PanicInfo000K
+2026-11-14 20:10:07.023 E  kernel[0:aee] [com.apple.sandbox.reporting:violation] Sandbox: softwareupdated(123) deny(1) nvram-get AAPL,PanicInfo000L
+2026-11-14 20:10:18.234 Df kernel[0:408] (AppleIntelTGLGraphicsFramebuffer) [IGFB][WARN ][BRINGUP   ][AppleIntelController.cpp : 9712 ][hwSetMode           ]         Disable panic on underrun (set variable to true) after target bringup is succcessfull
+2026-11-14 20:10:18.301 Df kernel[0:408] (AppleIntelTGLGraphicsFramebuffer) [IGFB][WARN ][BRINGUP   ][AppleIntelController.cpp : 9712 ][hwSetMode           ]         Disable panic on underrun (set variable to true) after target bringup is succcessfull
+2026-11-14 20:10:18.338 Df kernel[0:408] (AppleIntelTGLGraphicsFramebuffer) [IGFB][WARN ][BRINGUP   ][AppleIntelController.cpp : 9712 ][hwSetMode           ]         Disable panic on underrun (set variable to true) after target bringup is succcessfull
+2026-11-14 20:10:19.701 Df kernel[0:408] (AppleIntelTGLGraphicsFramebuffer) [IGFB][WARN ][BRINGUP   ][AppleIntelController.cpp : 9712 ][hwSetMode           ]         Disable panic on underrun (set variable to true) after target bringup is succcessfull
+2026-11-14 20:10:28.081 Df kernel[0:408] (IOAcceleratorFamily2) GPU hang:
+2026-11-14 20:10:28.081 Df kernel[0:408] (IOAcceleratorFamily2) 
+===========================================================================
+                         Intel GPU Hang Summary
+                              version 1.2.0
+===========================================================================
+  Scheduler: Host PreemptiveMultiple channels per index
+
+  Processing hang for hardware context ID[6]
+
+-- Summary of Status for ALL Rings --
+RCS Ring is:	 - NOT enabled - idle
+CCS Ring is:	 - NOT enabled - idle
+BCS Ring is:	 - busy - in the ring	<--  Appears hung
+VCS0 Ring is:	 - NOT enabled - idle
+VCS2 Ring is:	 - NOT enabled - idle
+VECS0 Ring is:	 - NOT enabled - idle
+
+===========================================================================
+                     Hardware Ring Registers
+===========================================================================
+
+-- RCS Ring --
+  RING_HEAD   = 0x00000000  (offset = 0x00000000, wrap count = 0, wait_for_cond = 0x0)
+  RING_TAIL   = 0x00000000  (offset = 0x00000000)
+  RING_START  = 0x00000000  (offset = 0x0<…>
+2026-11-14 20:10:28.085 Df kernel[0:408] (AppleIntelTGLGraphicsFramebuffer) [IGFB][WARN ][BRINGUP   ][AppleIntelController.cpp : 9712 ][hwSetMode           ]         Disable panic on underrun (set variable to true) after target bringup is succcessfull
+2026-11-14 20:10:29.048 Df kernel[0:c31] Boot args: -v debug=0x100 keepsyms=1 -vi2c-force-polling ctrsmt=full -ngreenasusdiag -ngreenasuspanel -ngreentglwithgfx -allow3d swd_panic=1 -disablegfxfirmware ngreen-dmc=adlp -ngreenv189 -ngreenkeepefi -ngreenxefix -ngreenfixbootmode ngr
+2026-11-14 20:10:29.048 Df kernel[0:c31] Found class: IOExtensiblePaniclog

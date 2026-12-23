@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "8BA46126-EEAD-3A01-8991-8011AD4805AA",
+  "sha256": "cd56b21f7bcc644c41f77e35e8173b67b7a48dbdfd073ea3feabcd4b2ff8f2e2",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-dpll-phy-trace/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-dpll-phy-trace/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "127dd5d37edf8a6a6d02c39a808ed52acdf13128379dd0825925d98775114376",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

@@ -1,0 +1,15 @@
+{
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "device": "disk2s4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "29c1bde8e3aaa863c7619c7b44771e0ae9b5639878b6cb5efd9763fcda1e192c",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-edp-doze-recovery-20261113-170341",
+  "backup_sha256": "20506063190b98da2c3708f00a4d9190d86f0bb3fb30e8633e61f9ff64bed5e3",
+  "kext": "/Volumes/OC/EFI/OC/Kexts/NootedGreenEDPWakeDozeRecovery.kext",
+  "kext_file_sha256": {
+    "Contents/Info.plist": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+    "Contents/MacOS/NootedGreen": "8160419d94e1fdd581df9f70c302aa737be13457a66643a00f577c9beb7ad879"
+  },
+  "power_actions": []
+}

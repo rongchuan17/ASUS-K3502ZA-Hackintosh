@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-11T20:30:40+08:00",
+  "status": "INSTALLED_AND_ACTIVE",
+  "reboot_required": false,
+  "components": {
+    "epp_daemon": {
+      "binary": "/usr/local/libexec/k3502za-epp-daemon",
+      "sha256": "2720d9f62c2603ce04a1505fbcedea2be4f05b96c3a71202e0c6cb93bcc5d960",
+      "plist": "/Library/LaunchDaemons/org.local.asus.k3502za-epp-daemon.plist",
+      "log": "/var/log/k3502za-power-profile.log",
+      "live_status": "power=AC lowPowerMode=0 disabled=0 current_epp=48 target_epp=48",
+      "policy": {"eppAC": 48, "eppACLowPower": 128, "eppBattery": 128, "eppBatteryLowPower": 176}
+    },
+    "refresh_agent": {
+      "binary": "/usr/local/libexec/k3502za-refresh-agent",
+      "sha256": "f1b4583186cf60494c695435a4f9a0935d845ba2de1899ad8608795eaa8cb348",
+      "plist": "~/Library/LaunchAgents/local.asus.k3502za-refresh-agent.plist",
+      "log": "/tmp/k3502za-refresh-agent.log",
+      "live_status": "power=AC lowPowerMode=0 disabled=0 target_hz=120 current=1440x810@120.00Hz",
+      "policy": {"AC_normal": 120, "Battery_or_LPM": 60}
+    }
+  },
+  "epp_bench_ab": [
+    {"epp": 0, "mixed_pkg_w": 24.83, "mixed_ia_w": 20.11, "pkg_temp_c": 76, "burst_1c_ms": 595.1, "burst_1c_pkg_w": 23.88},
+    {"epp": 48, "mixed_pkg_w": 17.80, "mixed_ia_w": 14.84, "pkg_temp_c": 69, "burst_1c_ms": 799.9, "burst_1c_pkg_w": 25.46},
+    {"epp": 64, "mixed_pkg_w": 17.75, "mixed_ia_w": 14.72, "pkg_temp_c": 71, "burst_1c_ms": 992.6, "burst_1c_pkg_w": 19.31},
+    {"epp": 128, "mixed_pkg_w": 17.54, "mixed_ia_w": 14.46, "pkg_temp_c": 69, "burst_1c_ms": 806.4, "burst_1c_pkg_w": 19.44},
+    {"epp": 176, "mixed_pkg_w": 17.78, "mixed_ia_w": 14.76, "pkg_temp_c": 69, "burst_1c_ms": 796.6, "burst_1c_pkg_w": 23.49}
+  ],
+  "gpu_safety_counters_all_zero": true
+}

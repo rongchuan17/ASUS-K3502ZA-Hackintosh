@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "7D148340-DADF-3022-ABD6-DBFB5B36EB3B",
+  "sha256": "aca29d3f3aa24db48318dcae47263d124a2ef5b3d7394bd9f498d4de7d23ae14",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-transcoder-clock/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-transcoder-clock/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "20d91a809e494390ef0059259438888b645baf036804d66cdbefd2483d1ddeff",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

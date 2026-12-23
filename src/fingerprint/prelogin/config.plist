@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Account</key>
+	<string>a123456</string>
+	<key>FullName</key>
+	<string>123456</string>
+	<key>Home</key>
+	<string>/Users/a123456</string>
+	<key>UID</key>
+	<integer>501</integer>
+</dict>
+</plist>

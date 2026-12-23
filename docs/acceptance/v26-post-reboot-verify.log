@@ -1,0 +1,68 @@
+Boot Session UUID : 2C5945AA-61E2-4241-AE05-6A67FF52C0B0 (changed from pre-v26: True)
+Boot Time         : 2026-12-17T18:00:03
+boot-args         : 286 bytes, 21 tokens
+kmutil showloaded:
+74    0 0xffffff8006573000 0x1ae000   0x1ae000   com.StezzaPilot.NootedGreen (1.0.0) 43FFE415-C3B3-3FA5-9933-E869BB5B16A8 <56 19 9 7 6 3 2 1>
+Userland Stage 1  : v26 INSTALLED
+Kernel Stage 2    : v26 LOADED
+
+=== Core Verification Checks ===
+  [PASS] asus-ui-timeout-build: got=['ui-timeout-v9bf3'] expected=['ui-timeout-v9bf3']
+  [PASS] v24_shutdown_csc_armed: got=True expected=True
+  [PASS] current_boot_gpuRestart_reports: got=[] expected=[]
+  [PASS] boot_uuid_changed: got=True expected=True
+  [PASS] v26_kext_uuid_loaded: got=True expected=True
+  [PASS] asus-bcs-wake-source-build: got=['v26-v9bf3-bcs5-ctx2-lean'] expected=['v26-v9bf3-bcs5-ctx2-lean']
+  [PASS] xe-gt-adaptive_1: got=1 expected=1
+  [PASS] xe-gt-cur-floor-mhz_valid_v26: got=True expected=True
+  [PASS] xe-fw-grace-ms_10: got=10 expected=10
+  [PASS] v26_metal_sha: got='27c78f22b2395f115a70b484d1cc1245524752756b4dc9b4b7b9cd2079b7b913' expected='27c78f22b2395f115a70b484d1cc1245524752756b4dc9b4b7b9cd2079b7b913'
+  [PASS] v26_xedrv_sha: got='f46821b0be842a215d63b5699fd49f1775b8b048ab6a700143bda08eb287b950' expected='f46821b0be842a215d63b5699fd49f1775b8b048ab6a700143bda08eb287b950'
+  [PASS] v26_hdr_sha: got='7a406bb27d0feb26a6dfdb742007fcf54ba451879270ad01fd412bfd18af4278' expected='7a406bb27d0feb26a6dfdb742007fcf54ba451879270ad01fd412bfd18af4278'
+  [PASS] v26_bundle_digest: got='12b7fa8e890be535cf63a73f41487b90d644e6db772986510a69831233e27120' expected='12b7fa8e890be535cf63a73f41487b90d644e6db772986510a69831233e27120'
+  [PASS] xe-csb-invalid-bank-guards_zero: got=0 expected=0
+  [PASS] xe-gpu-reset-diag-count_zero: got=0 expected=0
+  [PASS] xe-rec-resets_zero: got=0 expected=0
+  [PASS] xe-wake-timeout-count_zero: got=0 expected=0
+  [PASS] xe-wake-bcs-timeout-count_zero: got=0 expected=0
+  [PASS] xe-wake-nonbcs-timeout-count_zero: got=0 expected=0
+  [PASS] xe-wake-last-timeout-seq_zero: got=0 expected=0
+  [PASS] xe-stranded-null-timeouts_zero: got=0 expected=0
+  [PASS] xe-fw-underflow_zero: got=0 expected=0
+  [PASS] xe-fw-leakdrops_zero: got=0 expected=0
+  [PASS] codesign --verify --strict --deep (bundle + metal + hdr10)
+
+=== v26 Key Runtime Telemetry ===
+  xe-rec-resets = 0
+  xe-wake-timeout-count = 0
+  xe-stranded-wakes = 0
+  xe-csb-sem-fix-bcs = 0
+  xe-bcs5-count = 0
+  xe-bcs5-stable = 0
+  xe-bcs5-expired = 0
+  xe-bcs5-confirmed = 0
+  xe-ctx1-init-calls = 23
+  xe-ctx1-init-elapsed-ns = 68079734
+  xe-ctx1-init-flush-ns = 67956003
+  xe-ctx1-init-repairs = 0
+  xe-ctx1-init-invalid = 0
+  xe-ctx1-slot-calls = 20
+  xe-ctx1-slot-elapsed-ns = 47892615
+  xe-ctx1-slot-flush-ns = 47718807
+  xe-ctx1-slot-repairs = 2
+  xe-ctx1-slot-invalid = 0
+  xe-ctx2-target = 0
+  xe-ctx2-guard = 23
+  xe-ctx2-changed = 0
+  xe-ctx2-header = 0
+  xe-ctx2-unmapped = 0
+  xe-ctx2-different = 0
+  xe-gt-cur-floor-mhz = 450
+  xe-fw-grace-ms = 10
+  xe-fw-grace-hits = 11569
+  xe-fw-grace-misses = 3021
+  xe-perf-rb-submits-rcs = 11374
+  xe-perf-rb-submits-ccs = 215
+  xe-perf-rb-submits-bcs = 6316
+  ctx1-init avg = 2960.0 us (flush avg = 2954.6 us)
+  ctx1-slot avg = 2394.6 us (flush avg = 2385.9 us)

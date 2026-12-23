@@ -1,0 +1,67 @@
+Boot Session UUID : 36EF249F-0E01-425F-9E5C-1DFBB110576A (changed from pre-reboot: True)
+Boot Time         : 2026-12-17T10:51:04
+boot-args         : 286 bytes, 21 tokens
+kmutil showloaded:
+74    0 0xffffff8006573000 0x1af000   0x1af000   com.StezzaPilot.NootedGreen (1.0.0) 4DA38511-F43B-3AA6-80CD-AAC38385F06C <56 19 9 7 6 3 2 1>
+
+=== Core Verification Checks ===
+  [PASS] boot_uuid_changed: got=True expected=True
+  [PASS] kext_uuid_loaded: got=True expected=True
+  [PASS] asus-bcs-wake-source-build: got=['v25-v9bf3-bcs5-ctx2'] expected=['v25-v9bf3-bcs5-ctx2']
+  [PASS] asus-ui-timeout-build: got=['ui-timeout-v9bf3'] expected=['ui-timeout-v9bf3']
+  [PASS] v24_shutdown_csc_armed: got=True expected=True
+  [PASS] xe-bcs5-count_present: got=True expected=True
+  [PASS] xe-ctx2-target_present: got=True expected=True
+  [PASS] denoised_no_Q_W_SLOT_GT1_props: got=[] expected=[]
+  [PASS] current_boot_gpuRestart_reports: got=[] expected=[]
+  [PASS] metal_sha: got='ce40edeb7149fd0f8ed68caf7195087727100f5a280b7b53699b8d2071d4692c' expected='ce40edeb7149fd0f8ed68caf7195087727100f5a280b7b53699b8d2071d4692c'
+  [PASS] xedrv_sha: got='b581c3d5c05b0dfe4d336092360993d1ed6ab44eb7418b151f3a3919bda7b9f1' expected='b581c3d5c05b0dfe4d336092360993d1ed6ab44eb7418b151f3a3919bda7b9f1'
+  [PASS] hdr_sha: got='3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83' expected='3697ec4761196fa1e4b7942763bf1878b4c34036e52352bea353490c11b92c83'
+  [PASS] bundle_digest: got='c5ee8f25b274fe178a3e8ace07f6b0a5a0e4f656650a93cf3485df62351841ab' expected='c5ee8f25b274fe178a3e8ace07f6b0a5a0e4f656650a93cf3485df62351841ab'
+  [PASS] xe-csb-invalid-bank-guards_zero: got=0 expected=0
+  [PASS] xe-gpu-reset-diag-count_zero: got=0 expected=0
+  [PASS] xe-rec-resets_zero: got=0 expected=0
+  [PASS] xe-wake-timeout-count_zero: got=0 expected=0
+  [PASS] xe-wake-bcs-timeout-count_zero: got=0 expected=0
+  [PASS] xe-wake-nonbcs-timeout-count_zero: got=0 expected=0
+  [PASS] xe-wake-last-timeout-seq_zero: got=0 expected=0
+  [PASS] xe-stranded-null-timeouts_zero: got=0 expected=0
+  [PASS] xe-fw-underflow_zero: got=0 expected=0
+  [PASS] xe-fw-leakdrops_zero: got=0 expected=0
+  [PASS] codesign --verify --strict --deep (bundle & libv9mtlinitfix)
+
+=== Key Runtime Telemetry ===
+  xe-rec-resets = 0
+  xe-wake-timeout-count = 0
+  xe-stranded-wakes = 0
+  xe-csb-sem-fix-bcs = 0
+  xe-bcs5-count = 0
+  xe-bcs5-stable = 0
+  xe-bcs5-expired = 0
+  xe-bcs5-confirmed = 0
+  xe-ctx1-init-calls = 34
+  xe-ctx1-init-elapsed-ns = 111779975
+  xe-ctx1-init-flush-ns = 111582913
+  xe-ctx1-init-repairs = 0
+  xe-ctx1-init-invalid = 0
+  xe-ctx1-slot-calls = 29
+  xe-ctx1-slot-repairs = 2
+  xe-ctx1-slot-invalid = 0
+  xe-ctx2-target = 2
+  xe-ctx2-guard = 32
+  xe-ctx2-changed = 0
+  xe-ctx2-header = 0
+  xe-ctx2-unmapped = 0
+  xe-ctx2-different = 0
+  xe-fw-grace-hits = 45012
+  xe-fw-grace-misses = 6298
+  xe-perf-rb-submits-rcs = 32313
+  xe-perf-rb-submits-ccs = 108
+  xe-perf-rb-submits-bcs = 31667
+  ctx1-init avg = 3287.6 us (flush avg = 3281.9 us)
+
+=== Live System Metal+Xe Smoke (zero overrides) ===
+  rc=0 stdout=LIVE_SYSTEM_SMOKE_PASS dev=Intel(R) TGL Unknown metal_loaded=1 xe_loaded=1 xe_abi=1 depth_installed=1 guard_failed=0 layouts=1 states=1 drains=16 stderr=
+
+=== Unified Log Version Sightings (last 10m): 1 ===
+  2026-12-17 10:51:10.847 Df WindowServer[216:3df] (libxedrv.dylib) xedrv21: v27m-v25 carregada em WindowServer[216]: entries=1 pd=1 rhm=1 mipfix=1 layout=1 textBounds=1 lab=0

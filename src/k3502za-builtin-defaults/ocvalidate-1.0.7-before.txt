@@ -1,0 +1,10 @@
+
+NOTE: This version of ocvalidate is only compatible with OpenCore version 1.0.7!
+
+OCS: No schema for HideVerbose at 5 index, context <Drivers>!
+OCS: No schema for HideVerbose at 5 index, context <Drivers>!
+OCS: No schema for HideVerbose at 5 index, context <Drivers>!
+OCS: No schema for HideVerbose at 5 index, context <Drivers>!
+Serialisation returns 4 errors!
+
+Completed validating work/k3502za-builtin-defaults-20261122/config.before.plist in 2 ms. Found 4 issues requiring attention.

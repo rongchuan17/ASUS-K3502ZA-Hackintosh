@@ -1,0 +1,66 @@
+{
+  "task_id": "239-TGL-OpenCL编译器插件与执行修复-20261218",
+  "date": "2026-12-18",
+  "machine": "ASUS VivoBook K3502ZA (i5-12500H 4P+8E BIOS HT Off, Iris Xe 80 EU, 40 GB DDR4-3200, macOS 26.7.1 / 25G241)",
+  "installed_artifact": {
+    "path": "/Library/GPUBundles/XeOpenCL/libCLVMIGCPlugin.dylib",
+    "size_bytes": 43632,
+    "installed_sha256": "60afaccee042a9f46fedf041e9ac3d550f716acaaeee99e84f988271b1792547",
+    "build_presign_sha256": "d7fa21fb17e41ea16ff235615491458c98240ba5d006b7cd795e624a2cb6b377",
+    "codesign_identifier": "com.k3502za.xeopencl.libCLVMIGCPlugin",
+    "owner_mode": "0:0 / 0755",
+    "gpu_bundle_is_path_trusted": 0
+  },
+  "offline_verification": {
+    "o2_suite": "9/9 PASS (0 FAIL)",
+    "asan_ubsan_suite": "9/9 PASS (0 FAIL, 0 ASan errors, 0 UBSan warnings)",
+    "iga_version": "0.15.17 (GEN12P1 0xc0001)",
+    "iga_decode_errors": 0,
+    "broken_addc_remaining": 0
+  },
+  "live_gpu_verification": {
+    "suite_post_cvms_flush": "8/8 PASS (0 FAIL)",
+    "cl_probe_post_cvms_flush": "k_add/k_chain/k_mul64/k_fadd 256/256 PASS",
+    "serial_coherency_20x_bad": 0,
+    "div32_div64_addc_bad": 0
+  },
+  "geekbench7_opencl_before": {
+    "pdf": "/Users/a123456/Documents/1.pdf",
+    "url": "https://browser.geekbench.com/v7/gpu/518260",
+    "score": 1,
+    "all_11_workloads": "0 / - (Compile Server Error -11, missing /Library/GPUBundles/XeOpenCL/libCLVMIGCPlugin.dylib)"
+  },
+  "geekbench7_opencl_after_cli_clean_bg": {
+    "log": "tests/geekbench_opencl_diag.log",
+    "url": "https://browser.geekbench.com/v7/gpu/518437",
+    "score": 6781,
+    "duration_sec": 395,
+    "gpu_resets_delta": 0,
+    "wake_timeouts_delta": 0
+  },
+  "geekbench7_opencl_after_gui_saved_pdf": {
+    "pdf": "/Users/a123456/Documents/5711.pdf",
+    "url": "https://browser.geekbench.com/v7/gpu/518601",
+    "score": 5711,
+    "geomean_check": 5711.21,
+    "note": "Run after reboot with Safari background WebKit.GPU/WebContent active (~79% GT busy, 93C EC CPU temp)",
+    "sub_scores": {
+      "Background Blur": { "score": 5283, "metric": "13.6 images/sec" },
+      "Face Tracking": { "score": 6055, "metric": "7.51 images/sec" },
+      "Super Resolution": { "score": 11380, "metric": "21.0 Kimages/sec" },
+      "Horizon Detection": { "score": 6209, "metric": "239.4 Mpixels/sec" },
+      "Photo Filter": { "score": 6241, "metric": "102.4 pixels/sec" },
+      "Video Filter": { "score": 6877, "metric": "1.86 Gpixels/sec" },
+      "RAW": { "score": 5520, "metric": "223.1 Mpixels/sec" },
+      "Feature Matching": { "score": 3748, "metric": "7.07 Mpixels/sec" },
+      "Path Tracer": { "score": 5665, "metric": "10.1 Mpixels/sec" },
+      "Particle Physics": { "score": 6207, "metric": "1112.8 FPS" },
+      "Fluid Simulation": { "score": 2988, "metric": "44.0 FPS" }
+    },
+    "telemetry_post_run": {
+      "xe_rec_resets": 0,
+      "xe_gpu_reset_diag_count": 0,
+      "xe_wake_timeout_count": 0
+    }
+  }
+}

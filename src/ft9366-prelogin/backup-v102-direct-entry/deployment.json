@@ -1,0 +1,61 @@
+{
+  "installed_at": "2026-11-21T15:46:46.179167+08:00",
+  "account": "a123456",
+  "uid": 501,
+  "version": "1.0.2",
+  "files": {
+    "/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-service": "765acbf70b99d9bcb7f73cff42c5ce42cd3b2e63e05291ed84d9f3e6ed30d3f0",
+    "/Library/LaunchDaemons/org.local.asus.ft9366-prelogin-service.plist": "682d8f05c6a83ebf26516ef5ddf44e665482b089420bdede3fd3e12d5f9a8dce",
+    "/Library/LaunchAgents/org.local.asus.ft9366-prelogin-agent.plist": "512295129d1c7f8a0f36f68f3eb7edb921060fdd49b1b9a5c821bcd9c6255ff0",
+    "/Library/Application Support/ASUSFingerprintLogin/config.plist": "0dea9e99f4371f6c7e69f9c8a373e17ca7ec1e995d481622a948acdd70528bc5",
+    "/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录": "460a1e63cdf3ff253c785994a45930ee65b1c65f869f78e400eb7b003b79fe61",
+    "/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-launcher": "080200cebb8c7862509fed8a8bf26e7a74976e3b2bf459113baf1c74d8e8e326"
+  },
+  "previous_components_present": false,
+  "credentials_configured": true,
+  "accessibility_verified": true,
+  "prelogin_test": "1.0.0/1.0.1 failed; 1.0.2 root AX and v2 credential readability passed; actual logged-out fingerprint login pending",
+  "unchanged": [
+    "EFI",
+    "system.login.console",
+    "original user lock-screen helper",
+    "PAM sudo configuration"
+  ],
+  "protected_fingers": 2,
+  "accessibility_checks": {
+    "user_uid_501": true,
+    "root_uid_0": true
+  },
+  "integration_checks": [
+    "signed-in user credential request denied",
+    "oversized request rejected; service remained available",
+    "1.0.1 launcher exits without graphics on active-user session; unchanged root GUI identity remains AX-authorized and broker configured"
+  ],
+  "verified_at": "2026-11-21T15:51:02.601854+08:00",
+  "launcher_fix_at": "2026-11-21T16:03:24.218126+08:00",
+  "startup_fix": "Wait for console loginwindow and CGSession readiness before exec of unchanged trusted GUI agent.",
+  "launcher_fix_checks": {
+    "launcher": "prelogin launcher 1.0.1 started; uid=0\nprelogin launcher exiting: user session active",
+    "permission": "accessibility=yes uid=0 daemon=yes account=a123456 credential=yes protected_fingers=2 loginwindow=no"
+  },
+  "updated_at": "2026-11-21T16:19:22.198625+08:00",
+  "credential_readability_verified": true,
+  "unified_login_state": "No named console user is accepted only with root-owned /dev/console and a live root system loginwindow; normal users, root login and missing state rejected.",
+  "v102_checks": {
+    "launcher": "prelogin launcher 1.0.2 started; uid=0\nprelogin launcher exiting: user session active",
+    "agent": "loginwindow agent 1.0.2 started without AppKit initialization; accessibility=yes prelogin=no\nuser session active; prelogin agent exiting",
+    "status": "accessibility=yes uid=0 daemon=yes account=a123456 credential=yes protected_fingers=2 loginwindow=no readable=yes keychain_status=0"
+  },
+  "credential_service": "org.local.asus.ft9366-prelogin.v2",
+  "legacy_credential": "Original v1 encrypted item retained for rollback; unused by new service.",
+  "final_verified_at": "2026-11-21T16:33:18.785827+08:00",
+  "accessibility_refresh": "User explicitly authorized temporary off/on. Toggle alone retained stale code requirement; scoped Apple tccutil reset and re-adding installed app restored root trust.",
+  "regression_checks": [
+    "observed NULL console user / UID -1 with root console and root loginwindow accepted",
+    "normal user, root login, missing console, missing root loginwindow and contradictory user state rejected",
+    "root launcher and headless worker exited correctly with signed-in user",
+    "signed-in user credential request denied",
+    "root AX=yes and v2 keychain readable=yes; two protected fingerprints",
+    "compiled with Werror and code signatures verified"
+  ]
+}

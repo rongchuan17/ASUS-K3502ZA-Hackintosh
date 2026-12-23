@@ -1,0 +1,2 @@
+prelogin launcher 1.0.1 started; uid=0
+prelogin launcher exiting: user session active

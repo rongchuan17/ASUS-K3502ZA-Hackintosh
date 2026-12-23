@@ -1,0 +1,20 @@
+AC Power:
+ lidwake              1
+ lowpowermode         0
+ standbydelayhigh     86400
+ proximitywake        0
+ standby              0
+ standbydelaylow      10800
+ ttyskeepawake        1
+ hibernatemode        0
+ powernap             0
+ gpuswitch            2
+ hibernatefile        /var/vm/sleepimage
+ highstandbythreshold 50
+ displaysleep         10
+ womp                 0
+ networkoversleep     0
+ sleep                1
+ tcpkeepalive         0
+ halfdim              1
+ disksleep            10

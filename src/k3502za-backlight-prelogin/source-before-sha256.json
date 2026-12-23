@@ -1,0 +1,9 @@
+{
+  "build.py": "d5aa182639b7fdcf69cabbfd5a9b314328c371dbe61fd1a50817d1cfd5a55c8e",
+  "README.md": "112591f6227e0fde036bc514a119b39ca35a790bd855945adae5e46d3cd104e0",
+  "src/K3502ZABacklight.cpp": "8bd37468e8835659b0393be18c5d4b44fc1cbd3cacdee40168b1ef575e48590a",
+  "src/kbl_helper.m": "21b3ac6a2305e1965a93937c5649d69808fb9544867fbe825350da06979e78b1",
+  "src/kbl_app.m": "5190c89b61c0b22c9e85ef0b797e48d857276ef6c05196fb3f950d33b677d298",
+  "src/kbl_hotkey_events.h": null,
+  "src/kbl_hotkey_state.h": null
+}

@@ -1,0 +1,93 @@
+{
+  "captured_at": "2026-11-21T19:51:50.202451+08:00",
+  "read_only": true,
+  "commands": {
+    "os-version.txt": {
+      "argv": [
+        "/usr/bin/sw_vers"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    },
+    "architecture.txt": {
+      "argv": [
+        "/usr/bin/uname",
+        "-m"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    },
+    "boot-time.txt": {
+      "argv": [
+        "/usr/sbin/sysctl",
+        "kern.boottime"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    },
+    "filevault.txt": {
+      "argv": [
+        "/usr/bin/fdesetup",
+        "status"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    },
+    "service-launchctl.txt": {
+      "argv": [
+        "/bin/launchctl",
+        "print",
+        "system/org.local.asus.ft9366-prelogin-service"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    },
+    "system.login.console.plist": {
+      "argv": [
+        "/usr/bin/security",
+        "authorizationdb",
+        "read",
+        "system.login.console"
+      ],
+      "returncode": 0,
+      "stderr": "YES (0)\n"
+    },
+    "app-designated-requirement.txt": {
+      "argv": [
+        "/usr/bin/codesign",
+        "-d",
+        "-r",
+        "-",
+        "/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app"
+      ],
+      "returncode": 0,
+      "stderr": "Executable=/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录\n"
+    }
+  },
+  "protected_enrollment": {
+    "directory_uid": 0,
+    "directory_mode": "0o700",
+    "files": [
+      {
+        "name": "00.fttpl",
+        "uid": 0,
+        "mode": "0o600"
+      },
+      {
+        "name": "01.fttpl",
+        "uid": 0,
+        "mode": "0o600"
+      }
+    ],
+    "contents_copied": false,
+    "contents_hashed": false
+  },
+  "broker_status": {
+    "account": "a123456",
+    "credential": "yes",
+    "protected_fingers": "2",
+    "loginwindow": "no",
+    "readable": "yes",
+    "keychain_status": "0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "baseline_id": "ASUS-K3502ZA-20261211-v23",
+  "verified_at": "2026-12-11T21:40:00+08:00",
+  "boot_time": "Fri Dec 11 21:36:10 2026",
+  "previous_shutdown_clean": {
+    "shutdown_0_log_flush_sec": 0.67,
+    "shutdown_0_log_remaining_user_clients": 0,
+    "shutdown_0_log_flushed_ts": "2026-12-11 21:35:51",
+    "launchd_userspace_teardown_ms": 4014,
+    "launchd_reached_reboot_bye": true,
+    "epp_daemon_v1_1_clean_sigterm": true
+  },
+  "usb_custom_map": {
+    "kext": "UTBK3502ZAMap.kext",
+    "disabled_legacy_kext": "UTBXHCIProbe.kext",
+    "controller": "AppleUSBXHCISPT (8086:51ed)",
+    "ports_count": 8,
+    "ports": [
+      "HS01@14100000",
+      "HS02@14200000",
+      "HS03@14300000",
+      "HS04@14400000",
+      "HS07@14500000",
+      "HS08@14600000",
+      "HS10@14700000",
+      "SS01@14800000"
+    ],
+    "internal_devices_active": [
+      "USB2.0 HD UVC WebCam@14200000 (UsbConnector=255)",
+      "FocalTech Fingerprint Device@14600000 (UsbConnector=255)",
+      "Bluetooth USB Host Controller@14700000 (UsbConnector=255)"
+    ],
+    "pmset_kernel_assertions": "No kernel assertions."
+  },
+  "userspace_daemons": {
+    "ft9366_unlock_app_version": "1.1.7",
+    "ft9366_unlock_app_sha256": "c463276ee4c10d121bd1c53e5afc4d7f6ac1f4c0804bb36dfd6b4c9c8936bd3d",
+    "edp_boot_capture_plist_present": false,
+    "k3502za_epp_daemon_version": "1.1.0",
+    "k3502za_epp_daemon_sha256": "84013c9f917e6b9c96cfbbaf24f823c1d17da221fa3c4fa9d73248556c92b5c4",
+    "k3502za_epp_status": "power=AC lowPowerMode=0 disabled=0 current_epp=48 target_epp=48",
+    "k3502za_refresh_agent_version": "1.1.0",
+    "k3502za_refresh_agent_sha256": "97765dbc07da0b569d732bde4ee5ef43bf422e20bd18880715e24a6f113e59b6",
+    "k3502za_refresh_status": "power=AC lowPowerMode=0 disabled=0 target_hz=120 current=1440x810@120.00Hz",
+    "live_launchd_sigterm_roundtrip_ms": 19.1
+  }
+}

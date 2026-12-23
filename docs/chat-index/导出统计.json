@@ -1,0 +1,19 @@
+{
+  "platforms": {
+    "Codex": 34,
+    "OpenCode": 16,
+    "Claude": 1,
+    "Antigravity": 3,
+    "ChatGPT": 1
+  },
+  "conversations": 55,
+  "records": 16404,
+  "visible_messages": 7691,
+  "app_missing_turns_pagination_complete": true,
+  "limits": [
+    "ChatGPT旧 ASUS 工程云端完整聊天未在可访问列表出现；已保存其本地项目镜像、文稿工程、历史交接和可访问网络附属聊天。",
+    "Codex应用补充的17个旧会话按页导出所有可访问用户与助手消息，不含工具输出；本地17个会话另含工具记录。",
+    "Antigravity导出原生 transcript_full 可见文字及工具记录，移除内部 thinking 字段；保留原始来源路径。",
+    "没有复制应用账号认证数据库、钥匙串和指纹模板；原文件未移动或删除。"
+  ]
+}

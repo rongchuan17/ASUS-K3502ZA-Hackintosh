@@ -1,0 +1,16 @@
+{
+  "added": [
+    "OC/Kexts/AsusK35FanControl.kext/Contents/Info.plist",
+    "OC/Kexts/AsusK35FanControl.kext/Contents/MacOS/AsusK35FanControl",
+    "OC/Kexts/AsusK35FanControl.kext/Contents/_CodeSignature/CodeResources"
+  ],
+  "removed": [],
+  "modified": [
+    "OC/config.plist"
+  ],
+  "kernel_entry_count": 1,
+  "kernel_entry_enabled": true,
+  "runtime_driver_present": false,
+  "backup_config_sha256": "211eb65eb1d2ce33d96b840ed65f76b74674626b34741ef16736ed622dd223e7",
+  "reboot_performed": false
+}

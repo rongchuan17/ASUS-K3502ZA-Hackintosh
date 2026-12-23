@@ -1,0 +1,11 @@
+{
+  "fileset_entry_count": 204,
+  "provider": {
+    "bundle": "com.apple.iokit.IOACPIFamily",
+    "symbol": "__ZN20IOACPIPlatformDevice9metaClassE",
+    "n_type": 15,
+    "n_sect": 7,
+    "defined_external": true,
+    "value": "0xffffff800249f050"
+  }
+}

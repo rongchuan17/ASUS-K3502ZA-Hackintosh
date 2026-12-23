@@ -1,0 +1,41 @@
+{
+  "graphics": [
+    "-ngreenasusdiag",
+    "-ngreenasuspanel",
+    "-ngreentglwithgfx",
+    "ngreen-dmc=adlp",
+    "-ngreenv189",
+    "-ngreenkeepefi",
+    "-ngreenxefix",
+    "-ngreenfixbootmode",
+    "ngreenSched=4",
+    "ngreenV142=3",
+    "ngreen-eu=80",
+    "ngreen-l3=6",
+    "-ngreennoblr",
+    "-ngreenasusauxbl",
+    "-ngreenasusnvramfix",
+    "-ngreenasuscursorarb",
+    "-ngreenasuslinearcursor",
+    "-ngreenasusd13tc",
+    "-ngreenasusbcslegacy",
+    "-ngreenasusfbtdivguard",
+    "-ngreenfbdpms",
+    "-ngreenasusedpwake",
+    "-ngreenasusedphbr3",
+    "-ngreenasusedphbr2restore",
+    "-ngreenasusedprateselect",
+    "-ngreenasusedpdpll",
+    "-ngreenasusedpphy",
+    "-ngreenasusedptransport",
+    "-ngreenasusedpplanehold",
+    "-ngreenhdawake",
+    "-ngreenfbintrguard"
+  ],
+  "s0ix": [
+    "-s0ixecwake",
+    "s0ixecgpe=0x6e",
+    "-s0ixpwrbtnwake",
+    "-s0ixpwrbtnsleep"
+  ]
+}

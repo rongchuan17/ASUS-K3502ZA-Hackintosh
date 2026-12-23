@@ -1,0 +1,87 @@
+{
+  "fault_digest": "d5cde0e324f73585500c00c4f0a76fd0cc92e15f681fabfd356694197f39bb0a",
+  "ui_before": {
+    "valid": 15,
+    "count": 64,
+    "cached": 121813,
+    "submitted": 121814,
+    "returned": 121813
+  },
+  "write_stamp_tail": 21464,
+  "submit_before_tail": 21484,
+  "submit_after_tail": 21488,
+  "scheduler_pushed_tail": 21488,
+  "final_group": {
+    "seq": 4467073,
+    "context": 6,
+    "image_head": 21280,
+    "image_tail": 21488,
+    "mmio_head": 21316,
+    "mmio_tail": 21488,
+    "csb_values": [
+      1,
+      24
+    ],
+    "native_return": 4467091
+  },
+  "milliseconds_after_last_bcs_csb": 5001.193375,
+  "fault_window_previous_groups": {
+    "groups": 105,
+    "context6_matching_tail": 104,
+    "head_behind": 51,
+    "head_advanced_but_behind": 49,
+    "head_advanced_36_and_behind": 28,
+    "csb_1_then_24": 62
+  },
+  "controls": [
+    {
+      "capture": "20261211-002937-772645-resume-observed",
+      "sha256": "d22a03d5be27c429910dff1faddb5f367d43d2fdaa7d3415c15bae962b24b2fb",
+      "unique_groups": 106
+    },
+    {
+      "capture": "20261211-002942-783265-after-resume",
+      "sha256": "e67e982a33c7fbfddf671478c535f6542a82799ef268b92fec3f08f5bc623db4",
+      "unique_groups": 85
+    },
+    {
+      "capture": "20261211-002954-441809-after-resume",
+      "sha256": "df2424f7d5f3e63b8a6a48635022b44be5022653ea60a02aff706e566451d0af",
+      "unique_groups": 8
+    },
+    {
+      "capture": "20261211-003023-760322-after-resume",
+      "sha256": "eb850be38566977eb5da385b0d3a0ad749e06ecf3afa3def9703045007cc72d3",
+      "unique_groups": 72
+    },
+    {
+      "capture": "20261211-005309-053348-resume-observed",
+      "sha256": "ce7a1b8bc03a1f1e12bf7a6669b099cdbad6c64cacc53823bbac9ccc18d3d019",
+      "unique_groups": 105
+    },
+    {
+      "capture": "20261211-005315-737106-after-resume",
+      "sha256": "4582b506069d3854757c97437759c0a7adee457807588bc5b49b4bd643aa26b0",
+      "unique_groups": 69
+    },
+    {
+      "capture": "20261211-005324-682527-after-resume",
+      "sha256": "91ac1ee8a3715f1ba59fdd6f2c916a9bff4a88238028aa796d22d62c4bafd12d",
+      "unique_groups": 68
+    },
+    {
+      "capture": "20261211-005354-238043-after-resume",
+      "sha256": "badb9dd1f1bc8b5bf38f57e9ac06d76155fcf7d37721cac5e427985474d2b094",
+      "unique_groups": 23
+    }
+  ],
+  "control_boot": "kern.bootsessionuuid: 3CB26BCB-B7A9-40B9-829B-F92B37842A17",
+  "control_totals": {
+    "groups": 536,
+    "context6_matching_tail": 278,
+    "head_behind": 175,
+    "head_advanced_but_behind": 174,
+    "head_advanced_36_and_behind": 36,
+    "csb_1_then_24": 258
+  }
+}

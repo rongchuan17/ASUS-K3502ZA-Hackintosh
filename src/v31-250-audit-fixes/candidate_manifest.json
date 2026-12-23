@@ -1,0 +1,56 @@
+[
+  {
+    "name": "NootedGreenK3502ZAV30AuditFix.kext/Contents/MacOS/NootedGreen",
+    "size": 1211024,
+    "sha256": "e7422ca644432c2f8350c0594b898a7b4edfbce7c808c05a05a01a4eddd9dfb7",
+    "uuid": "09333150-8145-3B09-9E08-B4FE75D192DE"
+  },
+  {
+    "name": "libv9hdr10sync.dylib",
+    "size": 94128,
+    "sha256": "ca08fdb5b04c53e2018d9362f4d8b34a782a1e3db9b1a7c1f4a39a6f0474d958",
+    "uuid": "BAEDF19B-CD3E-3A29-B6D0-D99A27069265"
+  },
+  {
+    "name": "libv9av1_autoload.dylib",
+    "size": 36304,
+    "sha256": "36ea10c9961fb0bdec91b23444a22728313a0cdd4ea37c8007d57084cf63eee2",
+    "uuid": "6FCB3F93-6739-3960-8E8C-2CDDFAAC672D"
+  },
+  {
+    "name": "libv9mtlinitfix.dylib",
+    "size": 114464,
+    "sha256": "95179a1e21c804f3a335bf1f6ba964b946f7753993bcd5f044ad99f81da1e4d7",
+    "uuid": "569A082E-BA61-3F0F-9A2B-A1BC9EFA618D"
+  },
+  {
+    "name": "libxedrv.dylib",
+    "size": 102256,
+    "sha256": "656e98674671554144d21dfa505babd92782d7d35d8cd93926e0331d577d79ac",
+    "uuid": "2E547C71-A7F5-331F-9DA6-84DC29B93137"
+  },
+  {
+    "name": "libCLVMIGCPlugin.dylib",
+    "size": 43888,
+    "sha256": "7565c4e6c82793592ea5640134539bb8b8307eac5667d73078cdd4033aef449c",
+    "uuid": "63DD31B8-2270-35B5-978D-451D331998DF"
+  },
+  {
+    "name": "libv9h264enc.dylib",
+    "size": 132608,
+    "sha256": "c48c7f6ab8337c6f16911eb830a36296289219d4eebfa68cababf4f8ea9f1e8a",
+    "uuid": "E7F9E1DC-4EF8-3169-A775-70B3A7D36BEC"
+  },
+  {
+    "name": "libv9hevcenc.dylib",
+    "size": 140848,
+    "sha256": "7463d2ccf1ced41a48c62e368a930fa37bf07f0bea9173522f407652d723a186",
+    "uuid": "1500977E-3E9C-31E4-AD84-2863BBF4A838"
+  },
+  {
+    "name": "libixdec_10bit.dylib",
+    "size": 69216,
+    "sha256": "8f76469eac24aa18e2d8ccf7b3dd40319e1dcd2f2cb18a49a6bfac3635a91e4c",
+    "uuid": "AE4CC4C9-034B-3E0C-AD26-EBF3D5E61C3D"
+  }
+]

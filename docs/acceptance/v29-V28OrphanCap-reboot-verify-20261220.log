@@ -1,0 +1,40 @@
+=== ASUS K3502ZA Post-Reboot Live Verification (2026-12-20 01:05–01:10 CST) ===
+
+1. Loaded Kernel & Userspace Identity:
+   - kextstat: com.StezzaPilot.NootedGreen (1.0.0) UUID 1C743F40-A11E-3683-AF32-4DDAD315F47C
+   - libv9mtlinitfix.dylib: /Library/GPUBundles/V9AV1/libv9mtlinitfix.dylib SHA-256 0ab347994900a16cb0101c495feac73b5465c48e1183f3b88060fdc51423931f (v4.44)
+   - IORegistry root:
+       "asus-orphan-cap-state" = "applied origMax=10737418240 origTo=4800 capMax=0 capTo=120 ret=1"
+       "asus-bcs-wake-source-build" = "v26-v9bf3-bcs5-ctx2-lean"
+       "asus-wfs-fast-state" = "fast-idle[1] ch=8 stamp=3 ms=2 fwAck=0x42 ctl=0x7000 head=0x58 tail=0x58 rm=0x0"
+
+2. v28 Health & Power Sysctls:
+   - debug.xepm.gt_adaptive: 1
+   - debug.xepm.gt_min_mhz: 450
+   - debug.xepm.gt_cur_floor_mhz: 450
+   - debug.xepm.gt_busy_pct: 0
+   - debug.xepm.hwp_auto: 1
+   - debug.xepm.epp: 48
+   - debug.xepm.rec_801_seen: 0
+   - debug.xepm.async_hw_waits: 0
+
+3. Live 75s Orphan Pool Sweep Verification (64 x 8 MiB = 512 MiB MTLPurgeableStateVolatile GPU buffers):
+   Device: Intel(R) TGL Unknown
+   [baseline    ] orph=0.1 MiB (cnt=2)   inUse=315.4 MiB (underflow=0)  gart=315.5 MiB  rec=0
+   [gpu-active  ] orph=1.2 MiB (cnt=18)  inUse=839.3 MiB (underflow=0)  gart=840.5 MiB  rec=0
+   [t=0s-post   ] orph=513.2 MiB (cnt=82) inUse=327.3 MiB (underflow=0) gart=840.5 MiB  rec=0
+   [t=15s       ] orph=517.1 MiB (cnt=95) inUse=346.2 MiB (underflow=0) gart=863.3 MiB  rec=0
+   [t=20s       ] orph=529.1 MiB (cnt=144) inUse=underflow (transient pre-sweep GART unwire) gart=353.5 MiB rec=0
+   [t=55s       ] orph=556.9 MiB (cnt=158) inUse=underflow (transient pre-sweep GART unwire) gart=278.3 MiB rec=0
+   [t=60s       ] orph=0.1 MiB (cnt=2)   inUse=277.0 MiB (underflow=0)  gart=277.1 MiB  rec=0
+   [t=65s       ] orph=0.5 MiB (cnt=14)  inUse=363.1 MiB (underflow=0)  gart=363.6 MiB  rec=0
+   [t=75s       ] orph=21.0 MiB (cnt=48) inUse=335.3 MiB (underflow=0)  gart=356.3 MiB  rec=0
+   Result: 556.9 MiB (158 entries) swept to 0.1 MiB (2 entries) on the 60s native Apple prune tick;
+           inUseSysMemoryBytes immediately restored to 277.0 MiB (= gart 277.1 - orph 0.1); recoveryCount=0.
+
+4. Joint v4.44 + V28OrphanCap GPU Regression:
+   - test_v444_live_gpu: ALL_V444_LIVE_GPU_TESTS_PASS ([T1] dDrains=0 badCpuPx=0; [T2] fail=0/25; [T3] bad=0 dDrains=0)
+   - test_mtl_rcs_ccs_sync: SUMMARY failedCases=0/20 (20_SplitCB_ZeroBCS_Check dBcs=0)
+   - test_audit_fixes: all pixel correctness checks 0/30 and 0/20 failures (dSplit=0 on P1-2a/c due to RTLD_LOCAL dlsym)
+   - metal_smoke (RESOLVE_HEAP=0): METAL_SMOKE_PASS dev=Intel(R) TGL Unknown depth_installed=1 guard_failed=0 drains=16 odd33x19=ok
+   - metal_smoke (RESOLVE_HEAP=1): METAL_SMOKE_PASS dev=Intel(R) TGL Unknown depth_installed=1 guard_failed=0 drains=16 odd33x19=ok

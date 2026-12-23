@@ -1,0 +1,13 @@
+{
+  "device": "disk2s4",
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "action": "install",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "d294022158286bfaa8150482e284ef03e594dff291ecef2f1f2c9e5bd3f741eb",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-usb-native-wake-20261115",
+  "backup_sha256": "a6a3251962a92088ca4588177929bb180bc80fab808f30c29e5f55fe56af01f2",
+  "disabled": [
+    "SSDT-USB-Reset.aml",
+    "UTBDefault.kext"
+  ]
+}

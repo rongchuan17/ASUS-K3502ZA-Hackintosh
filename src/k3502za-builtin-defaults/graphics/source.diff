@@ -1,0 +1,482 @@
+--- baseline/ASUSFbtDivideInstall.hpp
++++ candidate/ASUSFbtDivideInstall.hpp
+@@ -21,7 +21,7 @@
+ 
+ namespace ASUSFbtDivideRuntime {
+ static void install(mach_vm_address_t address,size_t size,bool production){
+-    if(!asusPanelEnabled() || !checkKernelArgument("-ngreenasusfbtdivguard"))return;
++    if(!asusPanelEnabled() || !K3502ZADefaults::FramebufferTimingDivideGuard)return;
+     static bool attempted=false;if(attempted)return;attempted=true;
+     auto *target=reinterpret_cast<uint8_t *>(address);const char *state="rejected";
+     if(production || !ASUSFbtDivide::preflight(target,size))errorCode=1;
+--- baseline/kern_green.hpp
++++ candidate/kern_green.hpp
+@@ -2,6 +2,7 @@
+ //  details.
+ 
+ #pragma once
++#include "K3502ZADefaults.hpp"
+ //#include "kern_netdbg.hpp"
+ #include <Headers/kern_patcher.hpp>
+ #include <Headers/kern_iokit.hpp>
+--- baseline/DYLDPatches.cpp
++++ candidate/DYLDPatches.cpp
+@@ -368,7 +368,7 @@
+ 			//   This unblocks the WS 234 ms timeout while still avoiding the Metal crash.
+ 			// Default: V187 (full-stub, safe but never signals — Apple flash freezes).
+ 			static bool loggedV189Decision = false;
+-			const bool wantV189 = checkKernelArgument("-ngreenv189");
++			const bool wantV189 = K3502ZADefaults::V189;
+ 			if (!loggedV189Decision) {
+ 				loggedV189Decision = true;
+ 				SYSLOG("DYLD", "V189: -ngreenv189 detected=%d", wantV189);
+--- baseline/ASUSClockDiag.hpp
++++ candidate/ASUSClockDiag.hpp
+@@ -21,7 +21,7 @@
+ static ASUSClockFrame *gASUSClockFrames = nullptr;
+ 
+ static bool asusClockDiagEnabled() {
+-    return asusPanelEnabled() && checkKernelArgument("-ngreenasusdiag");
++    return asusPanelEnabled() && K3502ZADefaults::AsusDiag;
+ }
+ 
+ static void asusClockPush(ASUSClockFrame &frame, void *fb, void *path,
+--- baseline/ASUSUiTimeoutInstall.hpp
++++ candidate/ASUSUiTimeoutInstall.hpp
+@@ -1,7 +1,7 @@
+ 
+ namespace ASUSUiTimeoutDiag {
+ static void install(KernelPatcher &patcher,size_t index,mach_vm_address_t address,size_t size) {
+-    if (!asusPanelEnabled() || !checkKernelArgument("-ngreenasusdiag") ||
++    if (!asusPanelEnabled() || !K3502ZADefaults::AsusDiag ||
+         !checkKernelArgument("-ngreenasusuitrace") || !gAsusBcsNofaultCopy) return;
+     static const uint8_t guardTimeout[] = {0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x83,0xec,0x18,0x41,0x89,0xf5,0x49,0x89,0xfe,0x48};
+     auto fTimeout=patcher.solveSymbol(index,"__ZN19IGAccelEventMachine12eventTimeoutEi",address,size); patcher.clearError();
+--- baseline/kern_green.cpp
++++ candidate/kern_green.cpp
+@@ -274,7 +274,9 @@
+ 
+ void NGreen::init() {
+     callback = this;
+-	if (checkKernelArgument("-ngreenhdawake")) {
++    if (auto *root = IORegistryEntry::getRegistryRoot())
++        root->setProperty("k3502za-ngreen-defaults", K3502ZADefaults::Profile);
++	if (K3502ZADefaults::HdaWake) {
+ 		const auto error = lilu.onKextLoad(&kextHDAController);
+ 		publishHDACommandTimeout(error == LiluAPI::Error::NoError ?
+ 			"waiting-for-controller" : "callback-registration-failed");
+@@ -501,7 +503,7 @@
+ static bool wrapPoolInit(void *that, void *accel, void *channel, void *task, int count, int bufSize, uint32_t a,
+ 						 uint32_t b, uint32_t c, uint32_t reserve) {
+ 	static int fixArg = -1, nlog = 0;
+-	if (fixArg < 0) fixArg = (checkKernelArgument("-ngreenxefix") && !checkKernelArgument("-ngreennopoolfix")) ? 1 : 0;
++	if (fixArg < 0) fixArg = (K3502ZADefaults::XeFix && !checkKernelArgument("-ngreennopoolfix")) ? 1 : 0;
+ 	int novo = bufSize;
+ 	// 20/10: 256 buffers x 128 KB = 32 MB por pool (um por processo) esgotava a área de endereços dos buffers de comando:
+ 	// hang com o batch continuando numa página "scratch" (0xc01dbead) em 40c2a000. Só os pools pequenos (o do blit3d do
+@@ -526,7 +528,7 @@
+ static mach_vm_address_t orgPoolGetPtr = 0;
+ static void *wrapPoolGetPtr(void *that, uint32_t ndw) {
+ 	static int fixArg = -1, nlog = 0;
+-	if (fixArg < 0) fixArg = (checkKernelArgument("-ngreenxefix") && !checkKernelArgument("-ngreennopoolfix")) ? 1 : 0;
++	if (fixArg < 0) fixArg = (K3502ZADefaults::XeFix && !checkKernelArgument("-ngreennopoolfix")) ? 1 : 0;
+ 	if (fixArg == 1 && ndw >= 0x400) {
+ 		auto *p = static_cast<uint8_t *>(that);
+ 		int16_t idx = *reinterpret_cast<int16_t *>(p + 0x1842);
+@@ -729,7 +731,7 @@
+ 		}
+ 
+ 		// xe/blitscratch2: lock/unlock do IOAccelSysMemory (ver wrapLockCpu)
+-		if (checkKernelArgument("-ngreenxefix") && !checkKernelArgument("-ngreennoblitscratch")) {
++		if (K3502ZADefaults::XeFix && !checkKernelArgument("-ngreennoblitscratch")) {
+ 			RouteRequestPlus lockRequest[] = {
+ 				{"__ZN16IOAccelSysMemory16lockForCPUAccessEP4taskj", wrapLockCpu, orgLockCpu},
+ 				{"__ZN16IOAccelSysMemory18unlockForCPUAccessEP4task", wrapUnlockCpu, orgUnlockCpu},
+@@ -739,7 +741,7 @@
+ 			IOLog("XeNG BLITSCRATCH2: lock/unlockForCPUAccess %s\n", gXeLockRouted ? "hooked" : "NAO encontrados");
+ 		}
+ 
+-		if (checkKernelArgument("-ngreenxefix") && !checkKernelArgument("-ngreenorphanreuse")) {
++		if (K3502ZADefaults::XeFix && !checkKernelArgument("-ngreenorphanreuse")) {
+ 			RouteRequestPlus orphanRequest[] = {
+ 				{"__ZN25IOAccelOrphanedMemoryPool9getMemoryEP14IOAccelShared2P16IOAccelResource2yPv", wrapOrphanGet, orgOrphanGet},
+ 			};
+@@ -768,7 +770,7 @@
+ 			{"__ZN18IOAccelDisplayPipe19completeTransactionEP30IOAccelDisplayPipeTransaction2", wrapDpComplete, orgDpComplete},
+ 			{"__ZN18IOAccelDisplayPipe23transaction_queue_gatedEP30IOAccelDisplayPipeTransaction2", wrapDpQueue, orgDpQueue},
+ 		};
+-		if (checkKernelArgument("-ngreenxefix")) {
++		if (K3502ZADefaults::XeFix) {
+ 			bool ok = RouteRequestPlus::routeAll(patcher, index, dpRequest, address, size);
+ 			if (!ok) patcher.clearError();
+ 			IOLog("XeNG FLIP diag IOAF2 hooks: %s\n", ok ? "OK" : "FALHOU");
+--- baseline/kern_gen11.cpp
++++ candidate/kern_gen11.cpp
+@@ -61,7 +61,7 @@
+ 
+ // Explicit opt-in. No assumed pixel clock, lane count, or EDID is installed.
+ static bool asusPanelEnabled() {
+-	return checkKernelArgument("-ngreenasuspanel");
++	return K3502ZADefaults::AsusPanel;
+ }
+ 
+ static constexpr size_t AsusEdpModesetReturnOffset = 0x7502d;
+@@ -327,7 +327,7 @@
+                  *reinterpret_cast<uint32_t *>(p+0x64),value);
+ }
+ static void asusBcsPublish() {
+-    if (!asusPanelEnabled() || !checkKernelArgument("-ngreenasusdiag") ||
++    if (!asusPanelEnabled() || !K3502ZADefaults::AsusDiag ||
+         __atomic_load_n(&gAsusBcsReady,__ATOMIC_ACQUIRE)) return;
+     auto *root=IORegistryEntry::getRegistryRoot();
+     if (!root) return;
+@@ -359,8 +359,8 @@
+ 
+ // Explicit opt-in; no donor TCON or HDR color changes.
+ static bool asusAuxBacklightEnabled() {
+-    return asusPanelEnabled() && checkKernelArgument("-ngreentglwithgfx") &&
+-        checkKernelArgument("-ngreenasusauxbl");
++    return asusPanelEnabled() && K3502ZADefaults::TglWithGraphics &&
++        K3502ZADefaults::AsusAuxBacklight;
+ }
+ static mach_vm_address_t gAsusGetPortByDDI = 0, gAsusWriteAUX = 0;
+ 
+@@ -1221,10 +1221,10 @@
+ 
+ // ─── xe/topo4/5 (24/10): topologia escolhida por boot-arg, sem ler fusíveis ──────────────────────────────────────
+ // topo/topo2/topo3 liam os fusíveis no boot e todos travaram o boot (23/10), mesmo calculando 96 EU aqui. Agora o
+-// layout só muda com ngreen-eu=80 (ou 64/48) e, opcional, ngreen-l3=N. Sem os args: 12 SS × 8 EU, L3 8, como antes.
++// K3502ZA defaults: 80 EU / L3 6, matching the working boot arguments; explicit numeric args may override.
+ // Dados de 80 EU (Linux, issue #3): i5-1340P = 5 DSS × 16 EU (máscara 0x1f, DSS0 presente) -> 10 SS × 8 EU.
+ // O steering MCR continua no DSS0 (presente nos chips de 80 EU vistos). ioreg: xe-topo = eu<<8 | l3 (no acelerador).
+-static uint32_t gTopoSs = 12, gTopoL3 = 8;
++static uint32_t gTopoSs = K3502ZADefaults::ExecutionUnits / 8, gTopoL3 = K3502ZADefaults::L3Banks;
+ static bool gTopoParsed = false;
+ static void xeTopoArgs() {
+ 	if (gTopoParsed) return;
+@@ -1336,11 +1336,11 @@
+ void Gen11::init() {
+ 	callback = this;
+ 
+-	if (checkKernelArgument("-ngreentglfb") || checkKernelArgument("-ngreentglwithgfx")) {
++	if (checkKernelArgument("-ngreentglfb") || K3502ZADefaults::TglWithGraphics) {
+ 		SYSLOG("ngreen", "Gen11::init: FB tier → TGL (ICL FB skipped)");
+ 		lilu.onKextLoadForce(&kextG11FBT);
+ 		lilu.onKextLoadForce(&kextG11FBTA);
+-		if (checkKernelArgument("-ngreentglwithgfx")) {
++		if (K3502ZADefaults::TglWithGraphics) {
+ 			SYSLOG("ngreen", "Gen11::init: HW tier → TGL (ICL HW skipped)");
+ 			lilu.onKextLoadForce(&kextG11HWT);
+ 			lilu.onKextLoadForce(&kextG11HWTA);
+@@ -1485,8 +1485,8 @@
+ 	// (INSTDONE=0xfffffffe, bit-0 stuck) causing an infinite hangcheck→reset→retry loop
+ 	// that kills WindowServer within 120 s. Default to mode 1 (return 0 = success, no-op)
+ 	// so the compositor initialises without hanging. Real TGL hardware still uses mode 3.
+-	// Override with -ngreenV142orig or ngreenV142=3 to restore original blit submission.
+-	return 1;
++	// K3502ZA defaults to the already-tested original blit mode 3; explicit overrides remain supported.
++	return K3502ZADefaults::SubmitBlitMode;
+ }
+ 
+ static bool isV142Diag2DBypassEnabled() {
+@@ -2911,7 +2911,7 @@
+     AsusCursorLinearContextV10 linear {};
+     uint32_t *linearOwned = nullptr;
+     bool linearClaimed = false;
+-    if (gAsusCursorLinearArmedV10 && checkKernelArgument("-ngreenasuslinearcursor") &&
++    if (gAsusCursorLinearArmedV10 && K3502ZADefaults::LinearCursor &&
+         entryActive==1 && info && controller && framebuffer && width && height && width<=256 && height<=256) {
+         linear.controller=controller;linear.framebuffer=framebuffer;
+         linear.width=width;linear.height=height;
+@@ -3214,9 +3214,9 @@
+ 		bool isprod=false;
+ 		auto prod=patcher.solveSymbol(index, "__ZN24AppleIntelBaseController5startEP9IOService", address, size);
+ 		if (!prod) isprod=true;
+-		if (checkKernelArgument("-ngreenfbintrguard"))
++		if (K3502ZADefaults::FramebufferInterruptGuard)
+ 			installAsusProcessInterrupt(patcher, index, address, size);
+-		const bool edpWakeRequested = asusPanelEnabled() && checkKernelArgument("-ngreenasusedpwake");
++		const bool edpWakeRequested = asusPanelEnabled() && K3502ZADefaults::EdpWake;
+ 		constexpr size_t modesetCallOffset = 0x75028;
+ 		static constexpr uint8_t f10[] = {0xe8, 0xaf, 0xe2, 0xff, 0xff, 0x84, 0xc0, 0x74, 0x5b};
+ 		const auto *modesetImage = reinterpret_cast<const uint8_t *>(address);
+@@ -3366,7 +3366,7 @@
+ 		gTglFbRoutesDone++;
+         // D13TC2: exact-image, all-site preflight. Existing S2 entry routes and
+         // ASUS cursor/brightness/timing/audio behavior are otherwise retained.
+-        if(asusPanelEnabled() && checkKernelArgument("-ngreenasusd13tc")) {
++        if(asusPanelEnabled() && K3502ZADefaults::Display13Transcoder) {
+             auto *root=IORegistryEntry::getRegistryRoot();
+             const char *outcome="variant-rejected";
+             auto *image=reinterpret_cast<uint8_t *>(address);
+@@ -3478,7 +3478,7 @@
+         // ASUS-SLEEP v1: legacy TGL hwSaveNVRAM calls IODTPlatformExpert's
+         // reserved slot on Tahoe 25G241. Return Unsupported at that call site;
+         // keep the caller's error handling and the OSData/OSString releases.
+-        if (asusPanelEnabled() && checkKernelArgument("-ngreenasusnvramfix")) {
++        if (asusPanelEnabled() && K3502ZADefaults::AsusNvramFix) {
+             const char *symbol = "__ZN24AppleIntelBaseController11hwSaveNVRAMEv";
+             auto target = patcher.solveSymbol(index, symbol, address, size);
+             static const uint8_t find[] = {
+@@ -3590,7 +3590,7 @@
+             patcher.clearError();
+             if (valid && RouteRequestPlus::routeAll(patcher, index, route, address, size)) {
+                 SYSLOG("ngreen", "ASUS-CURSOR-MEMORY v9: read-only capture armed, backing layout=%u", gAsusCursorBackingLayoutV9 ? 1 : 0);
+-                if (checkKernelArgument("-ngreenasuslinearcursor") && gAsusCursorBackingLayoutV9 &&
++                if (K3502ZADefaults::LinearCursor && gAsusCursorBackingLayoutV9 &&
+                     !checkKernelArgument("-ngreenasuscursorpad") && !checkKernelArgument("-ngreenasusswcursor") &&
+                     !checkKernelArgument("-ngreenasuscursor256")) {
+                     const char *stateSymbol="__ZN24AppleIntelBaseController16hwSetCursorStateEP21AppleIntelFramebufferiibb";
+@@ -3616,7 +3616,7 @@
+ 
+         // ASUS-CURSOR-ARB v6: ADL-P Wa_22012358565, ARB_SLOTS=1.
+         // Keep the native cursor mode, image conversion, size, base and update ordering.
+-        if (asusPanelEnabled() && checkKernelArgument("-ngreenasuscursorarb")) {
++        if (asusPanelEnabled() && K3502ZADefaults::CursorArbitration) {
+             const char *symbol = "__ZN24AppleIntelBaseController18updateCursorParamsEP21AppleIntelFramebufferP21AppleIntelDisplayPath";
+             auto target = patcher.solveSymbol(index, symbol, address, size);
+             static const uint8_t prefix[] = {0x55, 0x48, 0x89, 0xe5, 0x41, 0x57, 0x41, 0x56};
+@@ -3654,7 +3654,7 @@
+ 			gXeAuxBlWr = patcher.solveSymbol(index, "__ZN14AppleIntelPort8writeAUXEjPvj", address, size);
+ 			patcher.clearError();
+ 		}
+-		if (checkKernelArgument("-ngreenfixbootmode")) {
++		if (K3502ZADefaults::FixBootMode) {
+ 			SolveRequestPlus crtcSolve[] = {
+ 				{"__ZN24AppleIntelBaseController35hwCRTCToIODetailedTimingInformationEP21AppleIntelFramebufferP29IODetailedTimingInformationV2", gHwCrtcToTimingAddr},
+ 			};
+@@ -3669,7 +3669,7 @@
+ 		}
+ 		gOrgGcdm = this->ogetCurrentDisplayMode; gOrgGpi = this->ogetPixelInformation; gOrgVdm = this->ovalidateDisplayMode;
+ 		SYSLOG("ngreen", "TGL FB routes applied (fixbootmode: getCurrentDisplayMode org=0x%llx, arg=%d)",
+-			   (unsigned long long)this->ogetCurrentDisplayMode, (int)checkKernelArgument("-ngreenfixbootmode"));
++			   (unsigned long long)this->ogetCurrentDisplayMode, (int)K3502ZADefaults::FixBootMode);
+ 		
+ 		if (isprod) {
+ 			RouteRequestPlus requests[] = {
+@@ -3889,7 +3889,7 @@
+ 		static const uint8_t f_tcon_banksia[] = {0x3d, 0x12, 0x14, 0xc4, 0x41};
+ 		static const uint8_t r_tcon_banksia[] = {0x3d, 0x14, 0x1e, 0xc4, 0xc1};
+ 		// Do not assume the donor's DPCD capability-byte pattern matches SDC416E.
+-		const bool enableTcon = checkKernelArgument("-ngreentglwithgfx") && !asusPanelEnabled();
++		const bool enableTcon = K3502ZADefaults::TglWithGraphics && !asusPanelEnabled();
+ 
+ 		if (isprod){
+ 			LookupPatchPlus const patchesp[] = {// tgl production kext
+@@ -4063,8 +4063,8 @@
+ 				memcmp(modesetImage + AsusEdpSetupLaneFallbackReturn - sizeof(setupLaneFallback),
+ 				       setupLaneFallback, sizeof(setupLaneFallback)) == 0 &&
+ 				memcmp(modesetImage + 0x75d13, trainEdp, sizeof(trainEdp)) == 0 &&
+-				checkKernelArgument("-ngreenasusedphbr3");
+-			if (gAsusEdpRateSupported && checkKernelArgument("-ngreenasusedphbr2restore") &&
++				K3502ZADefaults::EdpHbr3Gate;
++			if (gAsusEdpRateSupported && K3502ZADefaults::EdpHbr2Restore &&
+ 			    memcmp(modesetImage + 0x74d87, mapColor, sizeof(mapColor)) == 0) {
+ 				RouteRequestPlus route[] = {
+ 					{"__ZN24AppleIntelBaseController38mapIOBitsPerColorToEncoderBitsPerColorEjPj",
+@@ -4073,7 +4073,7 @@
+ 				if (!RouteRequestPlus::routeAll(patcher, index, route, address, size))
+ 					patcher.clearError();
+ 			}
+-			const bool dpllRequested = checkKernelArgument("-ngreenasusedpdpll");
++			const bool dpllRequested = K3502ZADefaults::EdpDpll;
+ 			if (dpllRequested && gAsusEdpRateSupported && this->oraWriteRegister32 && size >= 0xf3538) {
+ 				constexpr uint8_t write[] = {0xff, 0x90, 0x30, 0x01, 0x00, 0x00};
+ 				constexpr uint8_t oldCfg0[] = {0x00, 0x40, 0x16, 0, 0, 0, 0, 0};
+@@ -4083,9 +4083,9 @@
+ 					memcmp(modesetImage + 0xf3518, oldCfg0, sizeof(oldCfg0)) == 0 &&
+ 					memcmp(modesetImage + 0xf3530, oldCfg1, sizeof(oldCfg1)) == 0;
+ 			}
+-			const bool phyLevelsRequested = checkKernelArgument("-ngreenasusedpphy");
++			const bool phyLevelsRequested = K3502ZADefaults::EdpPhy;
+ 			gAsusEdpPhyLevelsSupported = phyLevelsRequested && gAsusEdpDpllSupported;
+-			const bool transportRequested = checkKernelArgument("-ngreenasusedptransport");
++			const bool transportRequested = K3502ZADefaults::EdpTransport;
+ 			constexpr uint8_t enableBuffer[] = {0xe8, 0x10, 0x04, 0xfa, 0xff};
+ 			constexpr uint8_t writePattern[] = {0xff, 0x90, 0x30, 0x01, 0, 0};
+ 			gAsusEdpTransportSupported = transportRequested && gAsusEdpPhyLevelsSupported &&
+@@ -4094,7 +4094,7 @@
+ 				       enableBuffer, sizeof(enableBuffer)) == 0 &&
+ 				memcmp(modesetImage + AsusEdpPatternWriteReturn - sizeof(writePattern),
+ 				       writePattern, sizeof(writePattern)) == 0;
+-			const bool rateSelectRequested = checkKernelArgument("-ngreenasusedprateselect");
++			const bool rateSelectRequested = K3502ZADefaults::EdpRateSelect;
+ 			if (gAsusEdpRateSupported && rateSelectRequested && this->orgICLReadAUX)
+ 				gAsusEdpRateReadOriginal = this->orgICLReadAUX;
+ 			constexpr uint8_t readCr[] = {0xe8, 0xa1, 0x19, 0, 0};
+@@ -4188,7 +4188,7 @@
+ 				root->setProperty("asus-edp-scanout-trace", this->osetDisplayMode ? "armed" : "unavailable");
+ 				root->setProperty("asus-edp-plane-format", gAsusEdpPlaneLayoutVerified ? "armed" : "unavailable");
+ 				if (gAsusEdpPlaneLayoutVerified && this->oraWriteRegister32 &&
+-				    checkKernelArgument("-ngreenasusedpplanehold") && !gAsusWakePlaneLock) {
++				    K3502ZADefaults::EdpPlaneHold && !gAsusWakePlaneLock) {
+ 					gAsusWakePlaneLock = IOSimpleLockAlloc();
+ 					if (gAsusWakePlaneLock)
+ 						gAsusWakePlaneTimer = thread_call_allocate(asusWakePlaneTimeout, nullptr);
+@@ -4217,7 +4217,7 @@
+ 					if (transportRequested)
+ 						root->setProperty("asus-edp-transport", gAsusEdpTransportSupported ? "armed" : "unavailable");
+ 				}
+-				if (checkKernelArgument("-ngreenasusedphbr3"))
++				if (K3502ZADefaults::EdpHbr3Gate)
+ 					root->setProperty("asus-edp-hbr3", gAsusEdpRateSupported ? "armed" : "unavailable");
+ 			}
+ 		}
+@@ -4479,7 +4479,7 @@
+ 		PANIC_COND(!RouteRequestPlus::routeAll(patcher, index, requests, address, size), "ngreen","Failed to route symbols");
+ 		SYSLOG("ngreen", "V165: HW accelerator symbols routed OK");
+ 
+-		if (checkKernelArgument("-ngreenxefix")) {  // xe/flipdiag: só contadores, sem mudar comportamento
++		if (K3502ZADefaults::XeFix) {  // xe/flipdiag: só contadores, sem mudar comportamento
+ 			RouteRequestPlus flipDiag[] = {
+ 				{"__ZN18IGAccelDisplayPipe17submitTransactionEP30IOAccelDisplayPipeTransaction2", xeDpSubmit, gOrgDpSubmit},
+ 				{"__ZN18IGAccelDisplayPipe21isTransactionCompleteEP30IOAccelDisplayPipeTransaction2", xeDpIsComplete, gOrgDpIsComplete},
+@@ -4515,7 +4515,7 @@
+             ASUSUiTimeoutDiag::install(patcher,index,address,size);
+             auto *batchRoot=IORegistryEntry::getRegistryRoot();
+             if (batchRoot) batchRoot->setProperty("asus-bcs-batch-copy",gAsusBcsNofaultCopy!=0);
+-            if (asusPanelEnabled() && checkKernelArgument("-ngreenasusdiag") && checkKernelArgument("-ngreenasusbcslegacy")) {
++            if (asusPanelEnabled() && K3502ZADefaults::AsusDiag && K3502ZADefaults::BcsLegacyCopy) {
+                 auto fast=patcher.solveSymbol(index,"__Z15blt2d_fast_copyP23IGHardwareBlit2DContextP15blit3d_params_tRK8IGVectorI11rect_pair_t25IGIOMallocAllocatorPolicyEP9_WA_TABLE",address,size);
+                 if (!fast) patcher.clearError();
+                 auto legacy=patcher.solveSymbol(index,"__Z17blt2d_source_copyP23IGHardwareBlit2DContextP15blit3d_params_tRK8IGVectorI11rect_pair_t25IGIOMallocAllocatorPolicyEP9_WA_TABLE",address,size);
+@@ -6680,7 +6680,7 @@
+ //    -> manter o pedido de energia (bit 31) sempre ligado.
+ static bool xeFixEnabled() {
+ 	static int v = -1;
+-	if (v < 0) v = checkKernelArgument("-ngreenxefix") ? 1 : 0;
++	if (v < 0) v = K3502ZADefaults::XeFix ? 1 : 0;
+ 	return v == 1;
+ }
+ // 20/10 (XE-NODPMS): a tela não acordava depois do repouso. Diagnóstico com XeShim (~/xe/tools/xe-sleep-diag.sh):
+@@ -6851,7 +6851,7 @@
+ 		uint32_t r = (uint32_t)(reg & 0xFFFFF);
+ 		if (r == 0xC8254 || r == 0xC8258) {
+ 			static int blr = -1, blmax = 0;
+-			if (blr < 0) { blr = checkKernelArgument("-ngreennoblr") ? 0 : 1; PE_parse_boot_argn("ngreenblmax", &blmax, sizeof(blmax)); }
++			if (blr < 0) { blr = K3502ZADefaults::NoPwmBacklightRestore ? 0 : 1; PE_parse_boot_argn("ngreenblmax", &blmax, sizeof(blmax)); }
+ 			if (!gBlHwFreq && NGreen::callback) gBlHwFreq = NGreen::callback->readReg32(0xC8254);
+ 			if (r == 0xC8254) {
+ 				gBlFreqWrites++;
+@@ -7380,7 +7380,7 @@
+ 		// stolen (glitch embaixo), e o slot 0 (GGTT[0..3999]) pisava no LRCA do contexto em GGTT 0x18000.
+ 		// Sem o desvio, o plano lê a superfície que o driver da Apple aponta (GGTT já mapeada por ele).
+ 		static int v99Arg = -1;  // sem guard variable no kernel: calcula uma vez na mão
+-		if (v99Arg < 0) v99Arg = (checkKernelArgument("-ngreenv99g") || !checkKernelArgument("-ngreenxefix")) ? 1 : 0;
++		if (v99Arg < 0) v99Arg = (checkKernelArgument("-ngreenv99g") || !K3502ZADefaults::XeFix) ? 1 : 0;
+ 		const bool v99On = v99Arg == 1;
+ 		if (!v99On && param_2 >= 0x10000000u) {
+ 			static int v99OffCount = 0;
+@@ -7570,7 +7570,7 @@
+ 
+ 		// cameliav=2 (CamelliaTcon2) requires GFX kext present — gate on -ngreentglwithgfx.
+ 		if (!asusPanelEnabled()) {
+-			pinfo[1].cameliav = checkKernelArgument("-ngreentglwithgfx") ? 2 : 0;
++			pinfo[1].cameliav = K3502ZADefaults::TglWithGraphics ? 2 : 0;
+ 		} else {
+ 			SYSLOG("ngreen", "ASUS-PANEL: preserving native TCON selector=%u", static_cast<unsigned int>(pinfo[1].cameliav));
+ 		}
+@@ -7632,6 +7632,7 @@
+ 	//                       + combo PHY signal levels (PHY_A eDP)
+ 	//   "icl"             → passthrough original ICL DMC load + ICL combo PHY signal levels
+ 	char dmcArg[16] = {};
++	strlcpy(dmcArg, K3502ZADefaults::Dmc, sizeof(dmcArg));
+ 	PE_parse_boot_argn("ngreen-dmc", dmcArg, sizeof(dmcArg));
+ 
+ 	if (dmcArg[0] == 't' || dmcArg[0] == 'T') {
+@@ -7807,7 +7808,7 @@
+ 		// On a different panel they replace the firmware-trained native mode (here 3840x2400, 4 lanes
+ 		// HBR3) and the panel goes black; Apple's FB then keeps them for the online boot display.
+ 		// -ngreenkeepefi: keep what UEFI/GOP programmed when transcoder A is already running.
+-		const bool keepEfiTiming = checkKernelArgument("-ngreenkeepefi") &&
++		const bool keepEfiTiming = K3502ZADefaults::KeepEfi &&
+ 			(NGreen::callback->readReg32(0x70008) & 0x80000000u);
+ 		if (keepEfiTiming) {
+ 			SYSLOG("ngreen", "keepefi: TRANS_DDI_FUNC_CTL_A=0x%x HTOTAL=0x%x VTOTAL=0x%x PP_CONTROL=0x%x kept",
+@@ -8451,7 +8452,7 @@
+ 	// V52: Default depends on platform — real TGL uses GuC (3), RPL uses Host (5).
+ 	auto *service = static_cast<IOService *>(that);
+ 	{
+-		int schedType = NGreen::callback->isRealTGL ? 3 : 5;
++		int schedType = K3502ZADefaults::Scheduler;
+ 		
+ 		// 1. Check boot-arg first (highest priority)
+ 		int bootArgSched = 0;
+@@ -9991,7 +9992,7 @@
+ {
+ 	asusSleepTraceS2(50, that, state);
+ 	static int on = -1;
+-	if (on < 0) on = (xeFixEnabled() && !checkKernelArgument("-ngreenfbdpms")) ? 1 : 0;
++	if (on < 0) on = (xeFixEnabled() && !K3502ZADefaults::NativeFramebufferDpms) ? 1 : 0;
+ 	auto *fb = static_cast<uint8_t *>(that);
+ 	if (on && fb && NGreen::callback && *reinterpret_cast<uint32_t *>(fb + 0x1dc) == 0) {
+ 		uint32_t cur = *reinterpret_cast<uint32_t *>(fb + 0x4284);
+@@ -10409,7 +10410,7 @@
+ 	// RCS preso no PIPE_CONTROL depois do 3DPRIMITIVE -> gpuRestart em cascata. Refaz o passo 2 pelo wrapper
+ 	// (que exige lock/unlock do IOAF2 resolvidos, V181). -ngreennoblitscratch volta ao comportamento antigo.
+ 	static int blitScratch = -1;
+-	if (blitScratch < 0) blitScratch = (checkKernelArgument("-ngreenxefix") && !checkKernelArgument("-ngreennoblitscratch")) ? 1 : 0;
++	if (blitScratch < 0) blitScratch = (K3502ZADefaults::XeFix && !checkKernelArgument("-ngreennoblitscratch")) ? 1 : 0;
+ 	if (blitScratch == 1 && callback->oIGMappedBuffergetMemory) {
+ 		// 19/10 (BLITSCRATCH2): o wrapper V181 abortava (resolução de lock/unlock comentada em kern_green). Agora
+ 		// chama o original com lockForCPUAccess redirecionado para a CPU VA do IGSharedMappedBuffer (ver wrapLockCpu).
+@@ -11367,7 +11368,7 @@
+ 	// estado do blit3d gravado 0x18 bytes fora do lugar (corrigido pelo XE-POOLALIGN); bloquear o blit sem executar
+ 	// deixa o stamp reservado pendurado (índice 9) e o WindowServer espera para sempre.
+ 	static int v193Arg = -1;
+-	if (v193Arg < 0) v193Arg = (checkKernelArgument("-ngreenv193") || !checkKernelArgument("-ngreenxefix")) ? 1 : 0;
++	if (v193Arg < 0) v193Arg = (checkKernelArgument("-ngreenv193") || !K3502ZADefaults::XeFix) ? 1 : 0;
+ 	if (v193Arg == 1 && !NGreen::callback->isRealTGL && param_1) {
+ 		auto *blit193 = reinterpret_cast<uint8_t *>(param_1);
+ 		const uint32_t routeSel193 = (blit193[0xA2] >> 3U) & 0x3U;
+@@ -13161,7 +13162,7 @@
+ 	uint32_t err    = NGreen::callback->readReg32(ERROR_GEN6);
+ 	// 19/10: o pânico "spinlock timeout, owner=current_thread" parou dentro deste SYSLOG; com xefix ele não é mais emitido
+ 	static int v74Quiet = -1;
+-	if (v74Quiet < 0) v74Quiet = checkKernelArgument("-ngreenxefix") ? 1 : 0;
++	if (v74Quiet < 0) v74Quiet = K3502ZADefaults::XeFix ? 1 : 0;
+ 	if (!v74Quiet && (v71Count <= 3 || (err != 0 && v71Count <= 50) ||
+ 	    ((emrRcs != 0xFFFFFFFF || emrBcs != 0xFFFFFFFF) && v71Count <= 50))) {
+ 		SYSLOG("ngreen", "V74Ep[%d]: EMR_RCS=0x%x EMR_BCS=0x%x ERR=0x%x (V74 EMR mask removed)",
+@@ -13663,7 +13664,7 @@
+ 	fwCallCount++;
+ 	
+ 	static int hcQuiet = -1;  // 19/10: dezenas de SYSLOG aqui; o forcewake pode estar em interrupção
+-	if (hcQuiet < 0) hcQuiet = checkKernelArgument("-ngreenxefix") ? 1 : 0;
++	if (hcQuiet < 0) hcQuiet = K3502ZADefaults::XeFix ? 1 : 0;
+ 	if (!hcQuiet && !hangcheckDumped && fwCallCount == 15) {
+ 		hangcheckDumped = true;
+ 		SYSLOG("ngreen", "=== HANGCHECK: GPU state dump (fwCall=%d) ===", fwCallCount);
+@@ -14022,7 +14023,7 @@
+ 	static int fwRelease = -1;
+ 	if (fwRelease < 0) fwRelease = checkKernelArgument("-ngreenfwhold") ? 0 : 1;  // 19/10: segurar sempre quebrou o boot
+ 	static int fwRefArg = -1;
+-	if (fwRefArg < 0) fwRefArg = (checkKernelArgument("-ngreenxefix") && !checkKernelArgument("-ngreennofwref")) ? 1 : 0;
++	if (fwRefArg < 0) fwRefArg = (K3502ZADefaults::XeFix && !checkKernelArgument("-ngreennofwref")) ? 1 : 0;
+ 	// xe/rc6fw (22/10): fwLock/fwRef moved to file scope (gFwLock/gFwRef) so the idle watchdog shares them
+ 	auto &fwLock = gFwLock;
+ 	auto &fwRef = gFwRef;
+@@ -14721,10 +14722,10 @@
+ 		gFbModeBootProg++;
+ 		if (gFbModeBootProg <= 6)
+ 			SYSLOG("ngreen", "FBMODE bootprog #%u: calls=%u ret=0x%x depth=%d arg=%d", gFbModeBootProg, gFbModeCalls, ret,
+-				   depth ? *depth : -1, (int)checkKernelArgument("-ngreenfixbootmode"));
+-	}
+-	if (checkKernelArgument("-ngreenfixbootmode")) gFbModeArgSeen = 1;
+-	if (ret == 0 && displayMode && *displayMode == (int)0xfffffffb && checkKernelArgument("-ngreenfixbootmode") &&
++				   depth ? *depth : -1, (int)K3502ZADefaults::FixBootMode);
++	}
++	if (K3502ZADefaults::FixBootMode) gFbModeArgSeen = 1;
++	if (ret == 0 && displayMode && *displayMode == (int)0xfffffffb && K3502ZADefaults::FixBootMode &&
+ 	    (!asusPanelEnabled() || asusHasUsableBootMode(that))) {
+ 		static bool logged = false;
+ 		if (!logged) {
+@@ -14785,7 +14786,7 @@
+ 	static uint32_t gpiBoot = 0;
+ 	if (param_1 == 0xfffffffbu) {
+ 		gpiBoot++;
+-		const bool fix = checkKernelArgument("-ngreenfixbootmode") &&
++		const bool fix = K3502ZADefaults::FixBootMode &&
+ 		    (!asusPanelEnabled() || asusHasUsableBootMode(that));
+ 		unsigned long r0 = 0;
+ 		if (fix) {

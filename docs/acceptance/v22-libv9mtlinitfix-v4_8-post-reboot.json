@@ -1,0 +1,31 @@
+{
+  "verified_at": "2026-12-11T17:40:26.691794",
+  "boot_session_uuid": "13163BB8-1F7C-4B47-9C5E-F738A781E29F",
+  "kernel_v9am_uuid": "62376E09-7D7F-34DF-AB3D-880C00749CD6",
+  "kernel_uuid_match": true,
+  "libv9mtlinitfix_sha256": "bbdfffeb3b9e4b573de891f178e8d99894c11b8f51af7cc192ff7bf3a3d8b7f1",
+  "libv9mtlinitfix_match": true,
+  "libv9mtlinitfix_strict_codesign": true,
+  "ioreg_safety": {
+    "xe-rec-resets": 0,
+    "xe-rcs-el1-seen": 0,
+    "xe-csb-sem-fix-n": 0,
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-ccs-switch-wait-timeouts": 0,
+    "xe-bcs-switch-wait-timeouts": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fw-underflow": 0,
+    "xe-fw-leakdrops": 0,
+    "xe-fw-count": 0,
+    "xe-high-pri-credits": 16,
+    "xe-async-ccs-on": 1
+  },
+  "ec_temp_c": 79,
+  "fan_rpm": 4536,
+  "fan_mode": 0,
+  "live_hotpath_smoke_10k": [
+    "ENC(10000): wall=305.87ms (30.59us/op) user=289.07ms sys=88.86ms",
+    "TEX(2500): wall=46.22ms (18.49us/op) user=13.29ms sys=25.02ms"
+  ],
+  "new_diagnostic_reports_since_1735": []
+}

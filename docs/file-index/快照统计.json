@@ -1,0 +1,396 @@
+{
+  "files": 62627,
+  "bytes": 12022295600,
+  "clones": 62201,
+  "copies": 426,
+  "symlinks": 22,
+  "elapsed_seconds": 348,
+  "exceptions": 0,
+  "source_roots": [
+    {
+      "source": "/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题",
+      "archive": "04-原始工程快照/01-睡眠主工程"
+    },
+    {
+      "source": "/Users/a123456/Documents/ChatGPT/服务器",
+      "archive": "04-原始工程快照/02-ChatGPT服务器工程"
+    },
+    {
+      "source": "/Users/a123456/Documents/Codex",
+      "archive": "04-原始工程快照/03-Codex历史文件"
+    },
+    {
+      "source": "/Users/a123456/Documents/ForbiddenItlwm",
+      "archive": "04-原始工程快照/04-ForbiddenItlwm当前源码"
+    },
+    {
+      "source": "/Users/a123456/Documents/ForbiddenItlwm-backup-0.5.4-beta.2-20261120",
+      "archive": "04-原始工程快照/05-ForbiddenItlwm旧版备份"
+    },
+    {
+      "source": "/Users/a123456/Documents/ForbiddenItlwm-0.6.0-beta.2-Tahoe",
+      "archive": "04-原始工程快照/06-ForbiddenItlwm发布版"
+    },
+    {
+      "source": "/Users/a123456/Documents/k3502z 背光",
+      "archive": "04-原始工程快照/07-背光与指纹工程"
+    },
+    {
+      "source": "/Users/a123456/.codex/.chatgpt-projects/g-p-6aca5e7ac40c8191ae0ab9282e13a2da",
+      "archive": "04-原始工程快照/08-ChatGPT项目本地镜像"
+    },
+    {
+      "source": "/Users/a123456/Documents/终端保存的输出1.txt",
+      "archive": "04-原始工程快照/09-文稿散落文件/终端保存的输出1.txt"
+    },
+    {
+      "source": "/Users/a123456/Documents/终端保存的输出3.txt",
+      "archive": "04-原始工程快照/09-文稿散落文件/终端保存的输出3.txt"
+    },
+    {
+      "source": "/Users/a123456/Documents/终端保存的输出2.txt",
+      "archive": "04-原始工程快照/09-文稿散落文件/终端保存的输出2.txt"
+    },
+    {
+      "source": "/Users/a123456/Documents/终端保存的输出4.txt",
+      "archive": "04-原始工程快照/09-文稿散落文件/终端保存的输出4.txt"
+    },
+    {
+      "source": "/Users/a123456/Documents/ForbiddenItlwm-热点排查与修复记录-20261120.md",
+      "archive": "04-原始工程快照/09-文稿散落文件/ForbiddenItlwm-热点排查与修复记录-20261120.md"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-compare-v7",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-compare-v7"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-touchpad-v1.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-touchpad-v1.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-snapshot-v8.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-snapshot-v8.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ForbiddenItlwm.kext",
+      "archive": "04-原始工程快照/10-下载资料/ForbiddenItlwm.kext"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-sleep-panic-v1",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-sleep-panic-v1"
+    },
+    {
+      "source": "/Users/a123456/Downloads/collect-asus-bluetooth.sh",
+      "archive": "04-原始工程快照/10-下载资料/collect-asus-bluetooth.sh"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-IrisXe-v2.3.1.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-IrisXe-v2.3.1.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-touchpad-input-v2.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-touchpad-input-v2.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-assist-test",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-assist-test"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-arb-v6",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-arb-v6"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-mode-check-v2.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-mode-check-v2.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-Linux-Display-20261028-161046-4a2b10.tar",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-Linux-Display-20261028-161046-4a2b10.tar"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS",
+      "archive": "04-原始工程快照/10-下载资料/ASUS"
+    },
+    {
+      "source": "/Users/a123456/Downloads/asus-ec-trace-20261105-051204Z---awake.7z",
+      "archive": "04-原始工程快照/10-下载资料/asus-ec-trace-20261105-051204Z---awake.7z"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-v1",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-v1"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-aux-backlight-v2",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-aux-backlight-v2"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-BCS-20261030-154456",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-BCS-20261030-154456"
+    },
+    {
+      "source": "/Users/a123456/Downloads/BTLEAdvFixup.kext",
+      "archive": "04-原始工程快照/10-下载资料/BTLEAdvFixup.kext"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-ALC294-audio-test",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-ALC294-audio-test"
+    },
+    {
+      "source": "/Users/a123456/Downloads/asus-pci-dstate.sh",
+      "archive": "04-原始工程快照/10-下载资料/asus-pci-dstate.sh"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/k3502z_wifi",
+      "archive": "04-原始工程快照/10-下载资料/k3502z_wifi"
+    },
+    {
+      "source": "/Users/a123456/Downloads/collect-asus-power.sh",
+      "archive": "04-原始工程快照/10-下载资料/collect-asus-power.sh"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ec-sleep-observe-20261104-173414Z",
+      "archive": "04-原始工程快照/10-下载资料/ec-sleep-observe-20261104-173414Z"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-diag-v4.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-diag-v4.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/collect-asus-touchpad-current.sh",
+      "archive": "04-原始工程快照/10-下载资料/collect-asus-touchpad-current.sh"
+    },
+    {
+      "source": "/Users/a123456/Downloads/config-K3502ZA-STAGE-A-GPU-SPOOF-ONLY.plist",
+      "archive": "04-原始工程快照/10-下载资料/config-K3502ZA-STAGE-A-GPU-SPOOF-ONLY.plist"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-mode-check",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-mode-check"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-BCS-20261030-135734",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-BCS-20261030-135734"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-arb-v6.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-arb-v6.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/collect-asus-audio.sh",
+      "archive": "04-原始工程快照/10-下载资料/collect-asus-audio.sh"
+    },
+    {
+      "source": "/Users/a123456/Downloads/Hackintosh-XPS13Plus-IrisXe-Tahoe-main.zip",
+      "archive": "04-原始工程快照/10-下载资料/Hackintosh-XPS13Plus-IrisXe-Tahoe-main.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-BCS-20261030-155724.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-BCS-20261030-155724.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-mode-check-v2.1",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-mode-check-v2.1"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-diag-v3.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-diag-v3.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/asus-ec-trace-20261105-055340Z---deep-sleep.zip",
+      "archive": "04-原始工程快照/10-下载资料/asus-ec-trace-20261105-055340Z---deep-sleep.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-pad-v5.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-pad-v5.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-LinuxSleep-20261028-023939Z",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-LinuxSleep-20261028-023939Z"
+    },
+    {
+      "source": "/Users/a123456/Downloads/export-asus-gpu-text.sh",
+      "archive": "04-原始工程快照/10-下载资料/export-asus-gpu-text.sh"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-touchpad-input-v2",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-touchpad-input-v2"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-clock-diag",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-clock-diag"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-assist-test.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-assist-test.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ec-sleep-observe-20261104-173414Z.zip",
+      "archive": "04-原始工程快照/10-下载资料/ec-sleep-observe-20261104-173414Z.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-IrisXe-v2.3.1",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-IrisXe-v2.3.1"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-touchpad-v1",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-touchpad-v1"
+    },
+    {
+      "source": "/Users/a123456/Downloads/EFI_Asus_VivoBook_16X_OpenCore.zip",
+      "archive": "04-原始工程快照/10-下载资料/EFI_Asus_VivoBook_16X_OpenCore.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/collect-asus-power-v2.sh",
+      "archive": "04-原始工程快照/10-下载资料/collect-asus-power-v2.sh"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-mode-check-v2.1.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-mode-check-v2.1.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/asus-nonvs-deep-test.sh",
+      "archive": "04-原始工程快照/10-下载资料/asus-nonvs-deep-test.sh"
+    },
+    {
+      "source": "/Users/a123456/Downloads/asus-ec-trace-20261106-121437Z---deep-sleep.tar",
+      "archive": "04-原始工程快照/10-下载资料/asus-ec-trace-20261106-121437Z---deep-sleep.tar"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-v2",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-v2"
+    },
+    {
+      "source": "/Users/a123456/Downloads/asus-ec-qualify-20261105-045240Z.tar",
+      "archive": "04-原始工程快照/10-下载资料/asus-ec-qualify-20261105-045240Z.tar"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-v1.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-v1.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-BCS-20261030-155724",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-BCS-20261030-155724"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-sleep-panic-v1.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-sleep-panic-v1.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-v2.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-v2.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-aux-backlight-v1",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-aux-backlight-v1"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-panel",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-panel"
+    },
+    {
+      "source": "/Users/a123456/Downloads/K3502ZAAS.312",
+      "archive": "04-原始工程快照/10-下载资料/K3502ZAAS.312"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-pad-v5",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-pad-v5"
+    },
+    {
+      "source": "/Users/a123456/Downloads/asus-ec-trace-20261105-055340Z---deep-sleep",
+      "archive": "04-原始工程快照/10-下载资料/asus-ec-trace-20261105-055340Z---deep-sleep"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-aux-backlight-v1.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-aux-backlight-v1.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-snapshot-v8",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-snapshot-v8"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-compare-v7.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-compare-v7.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-Bluetooth-Tahoe-2.5.2",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-Bluetooth-Tahoe-2.5.2"
+    },
+    {
+      "source": "/Users/a123456/Downloads/Hackintosh-XPS13Plus-IrisXe-Tahoe-main",
+      "archive": "04-原始工程快照/10-下载资料/Hackintosh-XPS13Plus-IrisXe-Tahoe-main"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-ALC294-audio-test.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-ALC294-audio-test.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-BCS-20261030-154456.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-BCS-20261030-154456.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-mode-check.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-mode-check.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-merged-v2.3",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-merged-v2.3"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-DPCD-7TdHiT.tar",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-DPCD-7TdHiT.tar"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-aux-backlight-v2.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-aux-backlight-v2.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/EFI_Asus_VivoBook_16X_OpenCore",
+      "archive": "04-原始工程快照/10-下载资料/EFI_Asus_VivoBook_16X_OpenCore"
+    },
+    {
+      "source": "/Users/a123456/Downloads/EFI_Asus_VivoBook_16X_OpenCore (1).zip",
+      "archive": "04-原始工程快照/10-下载资料/EFI_Asus_VivoBook_16X_OpenCore (1).zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/K3502ZA-IrisXe-EFI%E9%85%8D%E7%BD%AE%E5%8F%8A%E5%9B%9E%E9%80%80",
+      "archive": "04-原始工程快照/10-下载资料/K3502ZA-IrisXe-EFI%E9%85%8D%E7%BD%AE%E5%8F%8A%E5%9B%9E%E9%80%80"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-timing-v2.2",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-timing-v2.2"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-Bluetooth-Tahoe-2.5.2.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-Bluetooth-Tahoe-2.5.2.zip"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-VBT-1pRdiM.tar",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-VBT-1pRdiM.tar"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-diag-v4",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-diag-v4"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-diag-v3",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-diag-v3"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-K3502ZA-cursor-mode-check-v2",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-K3502ZA-cursor-mode-check-v2"
+    },
+    {
+      "source": "/Users/a123456/Downloads/ASUS-BCS-20261030-135734.zip",
+      "archive": "04-原始工程快照/10-下载资料/ASUS-BCS-20261030-135734.zip"
+    },
+    {
+      "source": "/Users/a123456/Desktop/K3502ZA-Tahoe-安装EFI",
+      "archive": "04-原始工程快照/11-桌面资料/K3502ZA-Tahoe-安装EFI"
+    }
+  ],
+  "captured_local": "2026-11-22T01:16:55.328915+08:00"
+}

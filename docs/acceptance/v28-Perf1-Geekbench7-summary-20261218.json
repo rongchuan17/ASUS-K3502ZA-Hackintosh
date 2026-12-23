@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-12-18T19:10:00+08:00",
+  "kernel": "NootedGreenK3502ZAV27Perf1.kext (UUID E2515820-2818-3D28-A781-BC732B53CA27)",
+  "fan_mode": "CurrentMode=2 (Performance, ~5920 RPM observed post-run)",
+  "gpu_resets_after_all_3_benchmarks": 0,
+  "wake_timeouts_after_all_3_benchmarks": 0,
+  "cpu": {
+    "pdf": "240-Safari-WebKitGPU降耗优化-20261218/1218-1MacBookPro16,2 - Geekbench.pdf",
+    "url": "https://browser.geekbench.com/v7/cpu/1123781",
+    "single_core_before": 1554,
+    "single_core_after": 1919,
+    "single_core_delta_pct": "+23.5%",
+    "multi_core_before": 5290,
+    "multi_core_after": 7108,
+    "multi_core_delta_pct": "+34.4%",
+    "mc_highlights": {
+      "Ray Tracer": {"before": 9442, "after": 13345, "delta": "+41.3%"},
+      "Asset Compression": {"before": 7827, "after": 12284, "delta": "+56.9%"},
+      "Clang": {"before": 6535, "after": 10551, "delta": "+61.5%"},
+      "Text Processing": {"before": 4416, "after": 8878, "delta": "+101.0%"},
+      "Photo Library": {"before": 6320, "after": 7317, "delta": "+15.8%"},
+      "File Compression": {"before": 4470, "after": 5790, "delta": "+29.5%"},
+      "HDR": {"before": 2766, "after": 3948, "delta": "+42.7%"},
+      "Photo Editor": {"before": 3678, "after": 2537, "delta": "-31.0% (outlier, Flex Mode single-channel / OpenMP straggler)"}
+    }
+  },
+  "metal": {
+    "pdf": "240-Safari-WebKitGPU降耗优化-20261218/1218-2MacBookPro16,2 - Geekbench.pdf",
+    "url": "https://browser.geekbench.com/v7/gpu/518901",
+    "before": 7809,
+    "after": 7183,
+    "delta_pct": "-8.0%",
+    "root_cause_notes": [
+      "Cold CCS0 burst starts at 450 MHz for ~230ms until Apple's handleChangeFrequencyInterrupt fires (proven in mem_gpu_audit win 0: 373.8 GFLOPS at 450 MHz when idle floor is 450 MHz after Safari CSS fix).",
+      "Ran right after full 12-core CPU benchmark heat soak + higher CPU burst power during GPU host prep."
+    ]
+  },
+  "opencl": {
+    "pdf": "240-Safari-WebKitGPU降耗优化-20261218/1218-3MacBookPro16,2 - Geekbench.pdf",
+    "url": "https://browser.geekbench.com/v7/gpu/518915",
+    "before_gui": 5711,
+    "after_gui": 6000,
+    "delta_pct": "+5.1%",
+    "highlights": {
+      "Background Blur": {"before": 5283, "after": 7030, "delta": "+33.1%"},
+      "Fluid Simulation": {"before": 2988, "after": 3642, "delta": "+21.9%"},
+      "Horizon Detection": {"before": 6209, "after": 6454, "delta": "+3.9%"},
+      "Video Filter": {"before": 6877, "after": 7058, "delta": "+2.6%"},
+      "Particle Physics": {"before": 6207, "after": 6394, "delta": "+3.0%"}
+    }
+  }
+}

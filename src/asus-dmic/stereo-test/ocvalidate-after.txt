@@ -1,0 +1,22 @@
+
+NOTE: This version of ocvalidate is only compatible with OpenCore version 1.0.7!
+
+OCS: Missing key ClearTaskSwitchBit, context <Quirks>!
+OCS: Missing key FixupAppleEfiImages, context <Quirks>!
+OCS: Missing key Arch, context <Patch>!
+OCS: Missing key Arch, context <Patch>!
+OCS: Missing key DisableIoMapperMapping, context <Quirks>!
+OCS: Missing key InstanceIdentifier, context <Boot>!
+OCS: Missing key ConsoleFont, context <Output>!
+OCS: Missing key GopBurstMode, context <Output>!
+OCS: Missing key InitialMode, context <Output>!
+OCS: Missing key PciIo, context <ProtocolOverrides>!
+OCS: Missing key ResizeUsePciRbIo, context <Quirks>!
+OCS: Missing key ShimRetainProtocol, context <Quirks>!
+OCS: Missing key Unload, context <UEFI>!
+Serialisation returns 13 errors!
+
+UEFI->Output->InitialMode is illegal (Can only be Auto, Text, or Graphics)!
+CheckUefi returns 1 error!
+
+Completed validating candidate-config.plist in 5 ms. Found 14 issues requiring attention.

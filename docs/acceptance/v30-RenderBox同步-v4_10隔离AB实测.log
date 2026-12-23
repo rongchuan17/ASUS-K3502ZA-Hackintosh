@@ -1,0 +1,30 @@
+=== 1. Real LUI2BigTimeViewController (Liquid Glass Clock RenderBox 'l10r') A/B ===
+-- Baseline (live v4.9):
+clock_renderbox_live: lib=(none) has_v410=0 cg_w=0 cg_sk=0 rb_w=0 rb_sk=0
+-- Candidate (isolated v4.10):
+clock_renderbox_live: lib=/Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/246-恢复GVA硬解与锁屏时钟RenderBox同步-20261220/userland/build/libv9hdr10sync.dylib has_v410=1 cg_w=0 cg_sk=0 rb_w=42 rb_sk=0
+-- Candidate with V9RENDERBOX_SYNC_DISABLE=1 kill-switch:
+clock_renderbox_live: lib=/Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/246-恢复GVA硬解与锁屏时钟RenderBox同步-20261220/userland/build/libv9hdr10sync.dylib has_v410=1 cg_w=0 cg_sk=0 rb_w=0 rb_sk=0
+
+=== 2. Live Dual-Process RenderBox 'l10r' Cross-Process Race A/B ===
+-- Baseline (live v4.9):
+xproc_renderbox_l10r: bad=28/30 full_black=28/30
+producer_stats: has_v410=0 rb_w=0 rb_sk=0
+-- Candidate (isolated v4.10 --expect-clean):
+xproc_renderbox_l10r: bad=0/30 full_black=0/30
+producer_stats: has_v410=1 rb_w=30 rb_sk=0
+
+=== 3. Full v4.9 Regression Suite (Modes A-G) under isolated v4.10 ===
+Device: Intel(R) TGL Unknown | has_v49_sym=1
+Mode A (CGIOSurfaceContext fresh 2560x1024 'BGRA'): bad=0/30 full_black=0/30 avg_flush=3.26ms
+Mode B (CGIOSurfaceContext recycled alternating): bad=0/30
+Mode C (Metal waitUntilScheduled handoff): bad=0/30 full_black=0/30
+Mode D (Real CAMetalLayer presentDrawable* 18f): premature=0/18 presentScheduled_fired=18/18 total=147.5ms
+Mode E (Direct CAMetalDrawable -present): premature=0/15
+Mode F (Real encodeWaitForEvent deadlock check): commit+CALayer=0.23ms (must be <50ms)
+STATS: calayer(inst=1 w=0 sk=1 to=0) v49(cg_w=60 cg_sk=1 sched_u=30 sched_sk=1 pres_def=18 pres_dir=15 pres_inst=1 dr_inst=1)
+ALL_V49_LIVE_CHECKS_PASS
+
+=== 4. GPU Health Telemetry ===
+debug.xepm.rec_801_seen: 0
+debug.xepm.csb_sem_fix_abort: 0

@@ -1,0 +1,8 @@
+{
+  "NootedGreenK3502ZABuiltInDefaults.kext/Contents/Info.plist": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2",
+  "NootedGreenK3502ZABuiltInDefaults.kext/Contents/MacOS/NootedGreen": "3341ebf08063c37f641d4841b2a8cf24eb16a828242cc5342398718e1609fe39",
+  "NootedGreenK3502ZABuiltInDefaults.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "S0ixStandbyK3502ZABuiltInDefaults.kext/Contents/Info.plist": "8cd2ca80ab24a064732ee3d8106d9e318de7a4aa9a0ed8d5108f7c7c217f9a3f",
+  "S0ixStandbyK3502ZABuiltInDefaults.kext/Contents/MacOS/S0ixStandby": "959ffb9615aee6d2a2d34f5fb8316f1bd3fcb27354d10ba19d5e4020df6350ce",
+  "S0ixStandbyK3502ZABuiltInDefaults.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+}

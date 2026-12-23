@@ -1,0 +1,16 @@
+debug.xepm.async_idle: 1
+debug.xepm.async_media: 1
+debug.xepm.single_el: 1
+debug.xepm.submit_diag: 0
+debug.xepm.async_defers: 230132
+debug.xepm.async_media_defers: 163
+debug.xepm.async_hw_waits: 0
+debug.xepm.single_el_blocks: 49119
+debug.xepm.hwp: 1
+debug.xepm.epp: 0
+debug.xepm.eet_off: 1
+debug.xepm.cst: 1
+debug.xepm.d3: 0
+debug.xepm.route: 1
+debug.xepm.pl1_w: 0
+debug.xepm.pl1_set: 0

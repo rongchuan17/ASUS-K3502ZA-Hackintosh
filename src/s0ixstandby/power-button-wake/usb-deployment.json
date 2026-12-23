@@ -1,0 +1,23 @@
+{
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "device": "disk2s4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "ca225cab4c7aacf82285188f99424cee23dce84c4f3436f5e201f13840a8a75c",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-power-button-wake-20261114-002125",
+  "backup_sha256": "6ab9ef74122bd5520822e5681783785d9fd0fdb0f61cb3fb632e736c72a1e133",
+  "kext": "/Volumes/OC/EFI/OC/Kexts/S0ixStandby054.kext",
+  "kext_file_sha256": {
+    "Contents/Info.plist": "23fcd6f0a5af97aa58e51798e34ea179540443d4319c54e0989f3762d4a7a0f4",
+    "Contents/MacOS/S0ixStandby": "e9a7ab269839834fed599fe40e6b1c5b099de15890d8f85c7d4485d5bd14abc5",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+  },
+  "prior_kext": "/Volumes/OC/EFI/OC/Kexts/S0ixStandby.kext",
+  "prior_kext_file_sha256": {
+    "Contents/Info.plist": "9212c93398d512b36e401e7867d57af465c115a76161dee8145f24bb7a975277",
+    "Contents/MacOS/S0ixStandby": "f17005211d3944898eb50d6b900723fc25b3b8974cae792d7c52740cc11b5a47"
+  },
+  "boot_args_added": [
+    "-s0ixecwake",
+    "s0ixecgpe=0x6e"
+  ]
+}

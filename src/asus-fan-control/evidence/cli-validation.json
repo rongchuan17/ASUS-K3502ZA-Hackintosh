@@ -1,0 +1,71 @@
+[
+  {
+    "args": [
+      "status"
+    ],
+    "exit": 4,
+    "expected": 4,
+    "matched": true,
+    "stderr": "AsusK35FanControl is not loaded or did not match this firmware.\n"
+  },
+  {
+    "args": [
+      "boost",
+      "0"
+    ],
+    "exit": 2,
+    "expected": 2,
+    "matched": true,
+    "stderr": ""
+  },
+  {
+    "args": [
+      "boost",
+      "601"
+    ],
+    "exit": 2,
+    "expected": 2,
+    "matched": true,
+    "stderr": ""
+  },
+  {
+    "args": [
+      "boost",
+      "-1"
+    ],
+    "exit": 2,
+    "expected": 2,
+    "matched": true,
+    "stderr": ""
+  },
+  {
+    "args": [
+      "boost",
+      "1x"
+    ],
+    "exit": 2,
+    "expected": 2,
+    "matched": true,
+    "stderr": ""
+  },
+  {
+    "args": [
+      "watch",
+      "1"
+    ],
+    "exit": 2,
+    "expected": 2,
+    "matched": true,
+    "stderr": ""
+  },
+  {
+    "args": [
+      "restore",
+      "extra"
+    ],
+    "exit": 2,
+    "expected": 2,
+    "matched": true,
+    "stderr": ""
+  }
+]

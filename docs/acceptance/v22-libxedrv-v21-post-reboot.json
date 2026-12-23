@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-12-11T19:16:36.394744+08:00",
+  "boot_session_uuid": "2FF4508A-392B-45BE-831C-FAD71102A800",
+  "prev_boot_session_uuid": "8BAE589C-AA25-423F-A77D-5930B5109B4E",
+  "fresh_boot": true,
+  "uptime": "19:16  up 2 mins, 1 user, load averages: 22.68 10.24 4.11",
+  "xedrv_tmp_logs_before_smoke": [
+    "/private/tmp/xedrv-WindowServer.log"
+  ],
+  "xedrv_tmp_logs_after_smoke": [
+    "/private/tmp/xedrv-WindowServer.log"
+  ],
+  "windowserver_xedrv_log": [
+    "1796987703 ASUS-GVA v3: layer detachment disabled disable=1 force=0; normal Metal compositing retained",
+    "1796987703 v21-hotpath carregada em WindowServer[216]: entries=1 pd=1 rhm=1 layout=1 textBounds=1 lab=0"
+  ],
+  "windowserver_v9hdr10sync_oslog": [
+    "2026-12-11 19:15:03.462 Df WindowServer[216:3f2] [org.local.asus.v9hdr10sync:sync] v9hdr10sync v4.5[WindowServer]: hooks installed (sys=1 wakeOff=445 rend=0x0 ce=0x1217bc26c re=0x1217b215e rev=0x0 cb=0x1217e4b67 caw=0x7ff8170e9ecf)"
+  ],
+  "procs": [
+    "216   1.1  0.4   0:20.54   01:32 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon",
+    "579   0.0  0.2   0:01.39   01:08 /Users/a123456/Applications/IPMenuBar.app/Contents/MacOS/IPMenuBar"
+  ],
+  "ipmenubar_interval": "60",
+  "ec_temp_c": 79,
+  "fan_rpm": 3464,
+  "installed_shas": [
+    "440c49870cdac94fcf0accd407b43a3a487b28967a933041359dc3073556b130  /Library/GPUBundles/AppleIntelTGLGraphicsMTLDriver.bundle/Contents/MacOS/libxedrv.dylib",
+    "bbdfffeb3b9e4b573de891f178e8d99894c11b8f51af7cc192ff7bf3a3d8b7f1  /Library/GPUBundles/V9AV1/libv9mtlinitfix.dylib",
+    "457159cae88eba1b8d0506f93b1070cc19ee0a429fe3f103c2da6820539c8df6  /Library/GPUBundles/V9AV1/libv9hdr10sync.dylib"
+  ],
+  "codesign": {
+    "bundle_deep_strict": true,
+    "libv9mtlinitfix": true,
+    "libv9hdr10sync": true
+  },
+  "smoke": {
+    "bench_xedrv_metal": {
+      "rc": 0,
+      "tail": "1_real_newTex_priv_optNO         iters=4000   wall=  53.17 ms ( 13.29 us/op)  user= 14.80 ms  sys= 30.02 ms | 2_real_newTex_iosurf_BGRA        iters=4000   wall=  26.37 ms (  6.59 us/op)  user= 12.20 ms  sys= 14.14 ms | 3_real_newRenderPipeline         iters=400    wall=   5.59 ms ( 13.97 us/op)  user=  3.78 ms  sys=  0.83 ms"
+    },
+    "test_hdr10_xq_syphon": {
+      "rc": 0,
+      "tail": "S1_Syphon_LazyLoad_HookCheck          PASS (coreInV9=1 [/Library/GPUBundles/V9AV1/libv9hdr10sync.dylib], legInV9=1 [/Library/GPUBundles/V9AV1/libv9hdr10sync.dylib]) |  | SUMMARY: failedCases=0"
+    },
+    "test_mtl_rcs_ccs_sync": {
+      "rc": 0,
+      "tail": "20_SplitCB_ZeroBCS_Check               fail= 0/30  maxBad=0       (143.4 ms, dBcs=0 dSplit=0 dThr=0) PASS |  | SUMMARY: failedCases=0/20"
+    },
+    "test_presentation_style": {
+      "rc": 0,
+      "tail": "pixels=4096/4096 | NATIVE_DEFERRED_HDR frames=20 PASS | PRESENTATION_STYLE_SUMMARY failed=0"
+    },
+    "test_coreanimation": {
+      "rc": 0,
+      "tail": "CA_FRAME frame=23 background_pixel=ffff0000 PASS | CA_TIMING warmup=2 samples=22 p50_ms=2.924 p95_ms=3.592 max_ms=4.088 | COREANIMATION_SUMMARY frames=24 failed=0 mtl_handoffs=0 skips=0"
+    }
+  },
+  "smoke_all_pass": true,
+  "new_gpu_restarts": [],
+  "kstats": {
+    "xe-rec-resets": 0,
+    "xe-gpu-reset-diag-count": 0,
+    "xe-rec-pend-resubmits": 0,
+    "xe-boot-fw-ack-timeouts": 0,
+    "xe-ccs-switch-wait-timeouts": 0,
+    "xe-bcs-switch-wait-timeouts": 0,
+    "xe-bcs-idle-wait-timeouts": 0,
+    "xe-fwack-timeouts": 0,
+    "xe-fw-underflow": 0,
+    "xe-fw-leakdrops": 0,
+    "xe-rcs-el1-seen": 0
+  },
+  "kstats_all_zero": true
+}

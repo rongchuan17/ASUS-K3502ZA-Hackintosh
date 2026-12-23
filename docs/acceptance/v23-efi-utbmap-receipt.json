@@ -1,0 +1,11 @@
+{
+  "device": "disk0s10",
+  "partition_uuid": "9C84351A-3C37-40DE-897C-8AA97861A58B",
+  "action": "install-efi",
+  "before_config_sha256": "3fa9520029fadbca8be589ec9ca122c161f6d4a523a28f971d163fe4eae72719",
+  "after_config_sha256": "fa2442cfcfed6aaff615309899247f433e7fb21936c75477f10393cf01bbe5c1",
+  "efi_backup": "EFI/OC/config.plist.bak-20261211-before-utbmap",
+  "added_kext": "UTBK3502ZAMap.kext",
+  "disabled_kext": "UTBXHCIProbe.kext",
+  "kext_info_sha256": "97a50aea84f630a07b822ebd6734dc17c7e938f81984cc27f14fb6c2c96ee8bb"
+}

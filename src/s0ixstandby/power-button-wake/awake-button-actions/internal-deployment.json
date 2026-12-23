@@ -1,0 +1,22 @@
+{
+  "partition_uuid": "9C84351A-3C37-40DE-897C-8AA97861A58B",
+  "config_sha256": "c03426b17fdfe51cbab7e3e99f9d6ff2d303b589264f105aa14d6e763e80b388",
+  "backup": "/private/tmp/k3502za-internal-efi/EFI/OC/config.plist.bak-before-button-actions-20261121-020826",
+  "backup_sha256": "d6238a1f61cdd6d29d3154b198e0cb00be59bdacd4ef360ba48bfad6c4b291e2",
+  "kext": "S0ixStandbyButtonActions.kext",
+  "kext_files": {
+    "Contents/Info.plist": "8cd2ca80ab24a064732ee3d8106d9e318de7a4aa9a0ed8d5108f7c7c217f9a3f",
+    "Contents/MacOS/S0ixStandby": "a1c94a5a94fc80000de1ccba617d3c8b350657330d323348a3ce10f0901498ca",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+  },
+  "system_helper": "/Library/PrivilegedHelperTools/com.k3502za.power-button",
+  "system_helper_sha256": "67d708b63b83b1b26073cdb501535159369015a58764e630d4968d72d035449b",
+  "launch_daemon": "/Library/LaunchDaemons/com.k3502za.power-button.plist",
+  "launch_daemon_sha256": "5bcedafecec14d60cfd045a2efb52b456f90d22d8b25b7d9cceb354c72f204ad",
+  "threshold_ms": {
+    "sleep": 500,
+    "shutdown": 2000
+  },
+  "trigger": "button release",
+  "verification": "build, duration and notification simulations, signatures, ocvalidate, running system helper; physical gestures pending reboot"
+}

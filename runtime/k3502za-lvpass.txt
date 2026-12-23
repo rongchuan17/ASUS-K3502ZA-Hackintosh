@@ -1,0 +1,4 @@
+debug.k3502za_lv_hooked: 3
+debug.k3502za_lv_allows: 138
+debug.k3502za_lv_mmap_allows: 806
+debug.k3502za_gva_scaler_stripped: 3

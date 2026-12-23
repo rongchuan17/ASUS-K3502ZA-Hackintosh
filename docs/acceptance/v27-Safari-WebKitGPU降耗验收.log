@@ -1,0 +1,14 @@
+document 未命名
+LIVE CHECK (https://antigravity.google/auth-success?app=antigravity open in Safari, 5s load + 3s window):
+  gt_busy_pct      : 0% -> 1%
+  gt_cur_floor_mhz : 450 -> 450 MHz
+  rcs_single_el_blk: +169 in 3s
+  single_el_blocks : +311 in 3s
+  PS:  1896   0.4 209992 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+  PS:  1899   0.0  94900 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+  PS:  1904   0.0  50156 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+  PS:  1914   0.4 164652 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+  PS:  1916   0.0  78876 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+  PS:  1919   0.0  56100 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+  ANGLE/signal_drain/deny log matches: 1
+    2026-12-18 17:34:11.441 Df com.apple.WebKit.GPU[1904:b504] [com.apple.coreaudio:AMCP] System_Input_Processing_Notification_Handler.mm:456   System_Input_Processing_Notification_Handler::is_vi_available(): Voice isolation DSP is available for client with bundle id com.apple.WebKit.GPU (AVFoundation is available, application is not in client deny list, application is not FaceTime variant)

@@ -1,0 +1,16 @@
+{
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "device": "disk2s4",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "6ab9ef74122bd5520822e5681783785d9fd0fdb0f61cb3fb632e736c72a1e133",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-edp-live-surface-20261113-204031",
+  "backup_sha256": "b2d70b3330f0bd820836f9cc1683a65bb31aafe8bc2c974171ad12484923ca8c",
+  "kext": "/Volumes/OC/EFI/OC/Kexts/NootedGreenEDPWakeLiveSurface.kext",
+  "kext_file_sha256": {
+    "Contents/Info.plist": "58e1dcc90e34756f183f95e76a34d83574b0b5355fa560c2f23e87b43129e6f2",
+    "Contents/MacOS/NootedGreen": "5c19a635ab95bd89d31a0cf26f55fd8346d25d24e7e6a803dcbbb419f7f26a24",
+    "Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+  },
+  "kext_uuid": "1196CD96-E970-3DB1-88AB-694A10EDD1A9",
+  "power_actions": []
+}

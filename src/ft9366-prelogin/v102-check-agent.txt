@@ -1,0 +1,2 @@
+loginwindow agent 1.0.2 started without AppKit initialization; accessibility=yes prelogin=no
+user session active; prelogin agent exiting

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UVCFamilyConfiguration</key>
+	<dict>
+		<key>UVCDevices</key>
+		<array>
+			<dict>
+				<key>UVCDeviceProductID</key>
+				<integer>21603</integer>
+				<key>UVCDeviceVendorID</key>
+				<integer>5075</integer>
+				<key>UVCInterfaces</key>
+				<array>
+					<dict>
+						<key>CameraAssistantConfiguration</key>
+						<dict>
+							<key>UVCCameraHideFormats</key>
+							<array>
+								<dict>
+									<key>UVCStreamFormatGUID</key>
+									<string>47504A4D-0000-0010-8000-00AA00389B71</string>
+								</dict>
+							</array>
+						</dict>
+						<key>UVCInterfaceNumber</key>
+						<integer>1</integer>
+					</dict>
+				</array>
+			</dict>
+		</array>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,19 @@
+{
+  "added_undefined_symbols": [],
+  "removed_undefined_symbols": [],
+  "forbidden_hits": {
+    "asusWillShutdown": false,
+    "asusShutdownFilterWrite": false,
+    "ASUS-WILLSHUTDOWN-BLANK": false,
+    "armed-v9g": false
+  },
+  "required_hits": {
+    "armed-v2-csc-hold": true,
+    "ASUS-CONSOLE-BLACK: latched": true,
+    "ASUS-CONSOLE-BLACK: held": true,
+    "asus-console-output-black": true,
+    "asus-console-native-fill": true,
+    "asus-console-shutdown-marker": true
+  },
+  "passed": true
+}

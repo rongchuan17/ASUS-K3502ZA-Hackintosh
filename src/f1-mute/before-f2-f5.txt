@@ -1,0 +1,6 @@
+(
+        {
+        HIDKeyboardModifierMappingDst = 51539607778;
+        HIDKeyboardModifierMappingSrc = 30064771130;
+    }
+)

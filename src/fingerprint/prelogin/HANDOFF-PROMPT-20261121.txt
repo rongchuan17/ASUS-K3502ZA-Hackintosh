@@ -1,0 +1,58 @@
+请接手 ASUS K3502ZA 的 FT9366 开机指纹登录排查。先读交接与现场，再继续修复。当前功能仍失败，不要把之前的“检查通过／待实测”当作完成。
+
+主交接文档：
+/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/reference/FT9366指纹登录-详细交接记录-20261121.md
+
+最新只读现场：
+/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121/handoff-20261121
+
+部署回执和工作工程：
+/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121/deployment.json
+/Users/a123456/Documents/ASUS-K3502ZA-睡眠问题/work/ft9366-prelogin-20261121
+
+原源码工程（工作副本已同步到其 prelogin 子目录）：
+/Users/a123456/Documents/k3502z 背光/macos-fingerprint
+
+当前目标：macOS 已启动、尚未登录时，使用已录入 FT9366 指纹进入 a123456（UID 501，显示名123456）的桌面。FileVault 当前关闭。原有锁屏应用和 sudo 指纹保留。不要改 EFI、睡眠、USB 映射、背光或音量按键。
+
+当前实际安装 1.0.4-ui-host，没有 1.0.5。用户要求交接时已停止继续试改。前一轮讨论的局部焦点、登录按钮和更详细控件诊断尚未写入、编译或部署。
+
+先牢记已证实的阶段：
+1. 真正 LoginWindow 会话中，客户端 accessibility=yes、prelogin=yes。
+2. 服务已实际读到 FT9366 触摸并 matched=yes，且凭据成功传给客户端。
+3. 系统钥匙串当前 service 为 org.local.asus.ft9366-prelogin.v2，account=a123456，状态 readable=yes、keychain_status=0。不要为 UI 失败重装或重编译部署凭据服务；改变服务身份可能重新触发钥匙串创建程序 ACL 问题。
+4. 失败在界面提交。最新 1.0.4 日志找到 root loginwindow 1 个节点、SecurityAgent 15 个节点，trusted_hosts=2；全局焦点查询为 focused_pid=0、focus_status=-25204，最后 fingerprint login submission=no。
+5. SecurityAgent PID 曾为423和442，不能写死。children_status=0/windows_status=0 是成功状态码，不是节点数。focused_uid=0 来自失败后的零初始化，不能证明焦点归root。
+
+重点读 src/login_ui.m。当前有两层未充分区分的拒绝：
+  secureCount != 1 || textCount > 1 || (pid != rootPID && !submit) || (!named && !username)
+以及 focusIs 只接受全局 AXFocusedUIElement 成功且指向相同安全控件。
+日志没有给出15个节点的角色、子角色、标识符、账户标记和按钮识别结果，所以尚不能断言全局焦点失败是本轮第一个或唯一拒绝原因。
+
+最有效的下一步：
+- 补齐匹配后的可信认证窗口元数据诊断和每道 gate 的明确拒绝原因。只记角色、子角色、AXIdentifier、动作、布尔结果和错误码；不要读取／记录密码框或可编辑文本框的 AXValue，不要打印成功 socket 响应，它含真实密码。
+- 根据实际数据决定是否需要从具体认证应用／窗口读取局部焦点，并验证同一PID、同一安全字段、自身焦点与前台／窗口状态。不能把全局焦点失败改成直接放行。
+- 确保目标账户、用户名字段、安全密码框和登录动作属于同一窗口／表单。识别真实登录按钮或语义标识符，不能把其他“允许／解锁／继续”认证动作泛化为系统登录。
+- 若还在账户列表，应先确认该状态。当前自动选账户分支仅作用于 root loginwindow PID，可能漏掉 SecurityAgent 承载的账户选择界面。用户没有明确回答是否已出现密码框。
+- 保留 Apple 签名、系统包路径和 UID 校验；保留普通密码登录。若公开 AX 接口无法可靠完成，先取得证据再评估系统支持的其他方案，不要广播保存的密码或直接改认证链。
+
+正式入口必须继续为：
+/Library/Application Support/ASUSFingerprintLogin/ASUS指纹登录.app/Contents/MacOS/ASUS指纹登录 --prelogin
+LaunchAgent 为 /Library/LaunchAgents/org.local.asus.ft9366-prelogin-agent.plist，LimitLoadToSessionType=LoginWindow。
+不要重新加中间 launcher：历史 TCC 证据已证明 exec 后责任身份仍可能归到 launcher，导致应用授权失效。
+
+原服务必须尽量保留：
+/Library/PrivilegedHelperTools/org.local.asus.ft9366-prelogin-service
+SHA256=765acbf70b99d9bcb7f73cff42c5ce42cd3b2e63e05291ed84d9f3e6ed30d3f0
+当前客户端 SHA256=b48619e73a6b212bd9f2306052073e50dd9c25f4605b5fbe949a8a828167b18c
+其余哈希请从 installed-manifest.json 和部署回执读取并复核实际文件。
+
+权限和凭据边界：原会话用户已明确允许将当前账户密码额外加密保存在系统钥匙串，以及临时关闭再开启“ASUS指纹登录”的既有 Accessibility 权限以刷新版本签名。该许可不扩展到其他应用／权限。原生管理员和钥匙串验证由用户在系统窗口完成，不要让用户把密码发到聊天，不要在参数、文件、日志或工具输出中暴露密码，不要导出钥匙串或指纹模板。
+
+构建与验证：工作工程 build.py 会编译多个目标，但不自动安装。仅修 UI 时只更新客户端，保留服务和 v2 加密条目。原工程顶层 build.py 还会构建 CLI/PAM/锁屏应用，不要顺手部署这些。历史 install.py/update-*.py 有旧版本／哈希保护，不可盲目重跑或篡改回执绕过。应用为 ad-hoc 签名，更新后可能需要按应用刷新 TCC 并重新添加当前安装路径，勿直接修改 TCC 数据库。某些签名／HID检查在工具沙箱内会假失败，使用合适的系统上下文验证。
+
+当前系统 macOS26.7.1（25G241）、x86_64。两个已录入食指模板的 root 副本位于 /Library/Application Support/ASUSFingerprintLogin/fingers，0700/0600；不要复制内容。专用日志在 /var/log/asus-ft9366-prelogin-agent.log 和 /var/log/asus-ft9366-prelogin-service.log，仅root可读；最新快照已保存在交接目录中，先读快照可避免再次要求管理员验证。
+
+已有 root 桌面检查只证明启动身份、权限和元数据可读；不证明 LoginWindow 控件或真正登录成功。准备好具体候选并验证后，再请用户保存工作退出登录测试，无需默认要求重启，也不要替用户退出尚未保存工作的会话。只有用户实际通过正确指纹进入桌面、错误指纹不放行、手动密码和原锁屏功能仍可用，才能称为修复。
+
+交接文档包含版本演变、精确日志、源文件职责、保护边界和回退限制。请先建立可核查诊断，再做最小变更，持续推进；不要重复已排除的启动器、空控制台用户、旧钥匙串 ACL 和泛化 TCC 排查，也不要在同样无新增证据的候选上反复让用户重启。

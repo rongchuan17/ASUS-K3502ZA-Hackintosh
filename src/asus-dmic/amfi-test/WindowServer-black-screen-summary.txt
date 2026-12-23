@@ -1,0 +1,31 @@
+WindowServer-2026-11-14-233938.ips: SIGABRT
+WindowServer-2026-11-14-233941.ips: SIGABRT
+WindowServer-2026-11-14-233952.ips: SIGABRT
+WindowServer-2026-11-14-234002.ips: SIGABRT
+WindowServer-2026-11-14-234013.ips: SIGABRT
+WindowServer-2026-11-14-234243.000.ips: SIGABRT
+WindowServer-2026-11-14-234243.ips: SIGABRT
+WindowServer-2026-11-14-234247.ips: SIGABRT
+WindowServer-2026-11-14-234257.ips: SIGABRT
+WindowServer-2026-11-14-234308.ips: SIGABRT
+WindowServer-2026-11-14-234318.ips: SIGABRT
+WindowServer-2026-11-14-234329.ips: SIGABRT
+WindowServer-2026-11-14-234341.ips: SIGABRT
+WindowServer-2026-11-14-234352.ips: SIGABRT
+WindowServer-2026-11-14-234402.ips: SIGABRT
+WindowServer-2026-11-14-234413.ips: SIGABRT
+WindowServer-2026-11-14-234423.ips: SIGABRT
+
+17 report(s) with stack:
+libsystem_kernel.dylib: __pthread_kill
+libsystem_pthread.dylib: pthread_kill
+libsystem_c.dylib: abort
+libsystem_c.dylib: __assert_rtn
+CoreDisplay: CoreDisplay_CreateDisplayForCGXDisplayDevice
+CoreDisplay: UpdateCGXDisplayDevice
+CoreDisplay: AddCGXDisplayDeviceToDeviceList
+CoreDisplay: CGXDisplayDriverInitialize
+SkyLight: WS::Displays::CoreDisplayManager::initialize()
+SkyLight: WSInitialize
+SkyLight: SLXServer
+WindowServer: None

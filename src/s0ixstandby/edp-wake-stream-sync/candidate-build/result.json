@@ -1,0 +1,17 @@
+{
+  "mode": "candidate",
+  "module_uuid": "402FF37E-D1F4-3874-9764-B9776793C20E",
+  "sha256": "c5a41cd80b5e1de7933a89370d9e855a28eff15d22e3fbe7eac0d8826f3f9bd2",
+  "kext": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-stream-sync/candidate-build/NootedGreen.kext",
+  "source_directory": "/Users/a123456/Documents/ASUS-K3502ZA-\u7761\u7720\u95ee\u9898/work/s0ixstandby-20261112/edp-wake-stream-sync/source",
+  "source_files": 40,
+  "source_manifest_unchanged": true,
+  "source_manifest_sha256": "e54216832dd5b8ae63a8af0ed42f9d730f41b29fd79f19f3d812f1737742371e",
+  "source_manifests": [
+    "source-manifest-before.json",
+    "source-manifest-compiled.json",
+    "source-manifest-after.json"
+  ],
+  "installed": false,
+  "power_actions": []
+}

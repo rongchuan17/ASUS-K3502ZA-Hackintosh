@@ -1,0 +1,17 @@
+{
+  "action": "apply",
+  "time": "2026-12-13T15:39:48.516041+08:00",
+  "partition_uuid": "9C84351A-3C37-40DE-897C-8AA97861A58B",
+  "before_sha256": "308cc31755ac46914810ed373844a60d64f441cf426df299ac8b81156a02add8",
+  "after_sha256": "c155a72531904868d26c398ed876ec6dc9da47bb1ab702ce77cbe002a08adfe2",
+  "active_graphics": "NootedGreenK3502ZAV9amShutdownFixV2.kext",
+  "binary_sha256": "09ec3e77ff299141e2e83e3ee3d6590d2b6d26579191d9215b57b378066ac343",
+  "module_uuid": "64083A1D-4690-39B6-A229-8BD567CDE209",
+  "boot_args_changed": false,
+  "enabled_kexts": 36,
+  "rollback_v9am_on_efi": true,
+  "rollback_plist_on_efi": "config.rollback-v23-v9am-before-shutdownfix-20261213.plist",
+  "reboot_required": true,
+  "reboot_triggered": false,
+  "user_libraries_changed": false
+}

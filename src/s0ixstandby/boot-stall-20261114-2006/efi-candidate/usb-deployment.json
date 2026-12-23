@@ -1,0 +1,11 @@
+{
+  "device": "disk2s4",
+  "partition_uuid": "44850DE5-5A93-43B2-AAC9-C455AF6047E4",
+  "action": "install",
+  "config": "/Volumes/OC/EFI/OC/config.plist",
+  "config_sha256": "61f409f2591fffd3787c8c2c4473a538c8414fab791ae7743b96a3bd3570b1f6",
+  "backup": "/Volumes/OC/EFI/OC/config.plist.bak-before-lid-prw-20261114",
+  "backup_sha256": "18322127615a2470e543f7fc5c94f45f84471da6658c6c6f2ddccbaaab974ca0",
+  "table": "/Volumes/OC/EFI/OC/ACPI/SSDT-LID-PRW.aml",
+  "table_sha256": "4bf7a9d5a2330dc3dcaba200234aa94e907d3a1da2b2b6a96dc17c8b778aa9a9"
+}

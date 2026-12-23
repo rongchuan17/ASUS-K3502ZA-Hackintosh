@@ -1,0 +1,1 @@
+accessibility=yes uid=0 daemon=yes account=a123456 credential=yes protected_fingers=2 loginwindow=no readable=yes keychain_status=0
