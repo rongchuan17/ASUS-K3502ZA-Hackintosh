@@ -9,14 +9,14 @@
 
 | 状态 | 基线 / 补丁标识 | 说明 |
 |---|---|---|
-| **已封版日用基线** | `ASUS-K3502ZA-20261223-v32` | 适用 macOS 26.7.1（25G241）；`EFI/` 与 `tools/ota-restore-v5/` 对齐此基线。包含 `NootedGreenK3502ZAV32AuditFix.kext`、用户态 8 项修复（`hdr10sync v4.11` / `autoload v6.2` / `mtlinitfix v4.45` / `libxedrv v30-audit` / `XeOpenCL` / `h264/hevcenc` / `ixdec_10bit`）、`UTBK3502ZAMap.kext`、自适应 EPP/刷新率双守护、ASUS 指纹解锁 1.1.7、S0ix 深睡支持与 OTA 恢复脚本 v5.0（122 项校验）。 |
-| **已封版历史基线** | `ASUS-K3502ZA-20261221-v31`（已晋升至 v32，源补丁见 `252`–`255`） | 2026-12-21 ~ 12-22 完成的进一步深度审计与修复及重启验收记录（见 `docs/post-v31/` 与 `src/v32-255-audit-fixes/`）；待长稳与 S0ix 浸泡后晋升正式基线。 |
+| **已封版日用基线** | `ASUS-K3502ZA-20261224-v33` | 适用 macOS 26.7.1（25G241）；`EFI/` 已更新为 **`NootedGreenK3502ZAV32PreemptWaFix2.kext`**（`1.32.4`，UUID `773173F1-C8D6-37EA-B5FC-F884096C1090`，含 `259` `V32WaitFix`、`260` `TimeCriticalDelayTillVBL` 32 位下溢死锁修复 + 全通道只读 `IDX-TIMEOUT` 日志、`261`–`262` RCS 抢占策略一致性与 `LookupPatchPlus` 模板/覆写修复），活跃内置引导分区迁至 `/dev/disk0s1`，用户态更新至 `libv9av1_autoload.dylib v6.5` / `libv9mtlinitfix.dylib v4.48`（其余 7 项维持 v32）；开机 30 分钟 **0 `.gpuRestart` / 0 `.spin` / 0 `.panic`**（待续观察 S0ix 睡醒与长时浸泡）。 |
+| **已封版历史基线** | `ASUS-K3502ZA-20261223-v32` / `20261221-v31` | `v32`（`V32AuditFix`）及 `v31`（`V30AuditFix`）说明、机器清单、校验清单与运行态记录仍完整归档保留。 |
 
 ## 目录结构
 
 ```text
 .
-├── EFI/                        # v32 精简启用版 OpenCore EFI（34 个顶层 kext bundle / 36 项启用条目，config.plist 已脱敏）
+├── EFI/                        # v33 精简启用版 OpenCore EFI（34 个顶层 kext bundle / 36 项启用条目，config.plist 已脱敏）
 │   └── OC/
 │       ├── ACPI/               # 13 张 ACPI 补丁表
 │       ├── Drivers/            # 4 个 UEFI 驱动
@@ -56,15 +56,16 @@
     ├── v31-250-audit-fixes/    # 250 三次审计修复源码与补丁
     ├── v31-252-fixes/          # 252 独立审计修复源码
     ├── v31-253-kpifix/         # 253 内核 KPI 符号修复源码
-    └── v32-255-audit-fixes/    # 255（V32AuditFix）修复与验证脚本
+    ├── v32-255-audit-fixes/    # 255（V32AuditFix）修复与验证脚本
+    └── v33-262-preempt-vbl-fixes/ # 259–262（VBL 下溢守卫、全通道超时诊断、RCS 抢占策略修复）源码补丁与单测
 ```
 
 ## 快速入口
 
-- **基线说明与恢复**：[docs/baseline/v32-基线说明.md](docs/baseline/v32-基线说明.md)
+- **基线说明与恢复**：[docs/baseline/v33-基线说明.md](docs/baseline/v33-基线说明.md)（历史：[v32](docs/baseline/v32-基线说明.md)）
 - **完整总入口**：[docs/baseline/00-从这里开始.md](docs/baseline/00-从这里开始.md)
 - **探索时间线**：[docs/timeline/完整时间线.md](docs/timeline/完整时间线.md)
-- **最新 V32AuditFix 验收**：[docs/post-v31/255-v31KpiFix三次审计全面修复与部署-20261222/重启后验收记录.md](docs/post-v31/255-v31KpiFix三次审计全面修复与部署-20261222/重启后验收记录.md)
+- **最新 v33 / V32PreemptWaFix2 核验**：[docs/maintenance/20261224-2100-v33基线封版与V32PreemptWaFix2实机核验.md](docs/maintenance/20261224-2100-v33基线封版与V32PreemptWaFix2实机核验.md)
 - **OTA 复原脚本**：`tools/ota-restore-v5/k3502za_ota_restore.sh`（先 `--dry-run` 只读预检，再 `sudo ... --apply`）
 
 ## 隐私与排除说明

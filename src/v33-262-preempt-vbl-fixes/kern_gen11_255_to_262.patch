@@ -1,0 +1,271 @@
+--- /Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/255-v31KpiFix三次审计全面修复与部署-20261222/kernel/source/kern_gen11.cpp	2026-12-22 12:34:12
++++ /Users/a123456/Documents/ASUS-K3502ZA-完整基线与记录-20261122/262-抢占补丁模板与重置覆写修复-20261224/kernel/source/kern_gen11.cpp	2026-12-24 20:27:04
+@@ -10,6 +10,7 @@
+ #include "ASUSPanelPolicy.hpp"
+ #include "ASUSRcsPriSched.hpp"
+ #include "ASUSCsbSemWaitFix.hpp"
++#include "ASUSPreemptPolicy.hpp"
+ #include <Headers/kern_api.hpp>
+ #include "kern_genx.hpp"
+ #include "kern_green.hpp"
+@@ -335,6 +336,7 @@
+ #include "ASUSCrossWait.hpp"
+ #include "ASUSTaskLink.hpp"
+ #include "ASUSUiTimeoutDiag.hpp"
++#include "ASUSVblDelayGuard.hpp"
+ #include "ASUSCcsSiblingTailFix.hpp"
+ #include "ASUSPostResetL3MocsRestore.hpp"
+ static ASUSPostResetL3MocsRestore::State gRecL3MocsState{};
+@@ -2015,6 +2017,23 @@
+ static void *volatile gTopoAcc = nullptr;
+ static volatile uint32_t gRc2Pre = 0xFFFFFFFFU, gRc2Post = 0x7FFFFFFFU, gRc2N = 0;   // xe/rowchk: 0xe4f4 before/after (last start)
+ static volatile uint32_t gV9pPsmi = 0, gV9pRc4 = 0, gV9pGwCg = 0, gV9p20ec = 0, gV9pSm = 0, gV9p2580 = 0, gV9pN = 0; // v9p: Gen12/ADL-P RCS WA readbacks
++static volatile uint32_t gV9p20e0 = 0xFFFFFFFFU, gV9p20e4 = 0xFFFFFFFFU, gV9pMcr = 0xFFFFFFFFU;
++static volatile uint32_t gPreemptObjOff = 0, gPreemptGpgpuCmd = 0, gPreemptFfDop = 0, gPreemptPatchOk = 0;
++static ASUSPreemptPolicy::Decision getPreemptDecision() {
++	ASUSPreemptPolicy::Flags fl{};
++	fl.xeFix = xeFixEnabled();
++	fl.rcsWa = !checkKernelArgument("-ngreennorcswa");
++	fl.explicitFfDop = checkKernelArgument("-ngreenffdop");
++	fl.explicitObjPOff = checkKernelArgument("-ngreenobjpoff");
++	fl.explicitKeepObjP = checkKernelArgument("-ngreenkeepobjp");
++	fl.explicitGpgpuCmd = checkKernelArgument("-ngreengpgpucmd");
++	fl.explicitNoGpgpuCmd = checkKernelArgument("-ngreennogpgpucmd");
++	const auto dec = ASUSPreemptPolicy::evaluate(fl);
++	__atomic_store_n(&gPreemptFfDop, dec.ffDop ? 1u : 0u, __ATOMIC_RELAXED);
++	__atomic_store_n(&gPreemptObjOff, dec.objOff ? 1u : 0u, __ATOMIC_RELAXED);
++	__atomic_store_n(&gPreemptGpgpuCmd, dec.gpgpuCmd ? 1u : 0u, __ATOMIC_RELAXED);
++	return dec;
++}
+ static volatile uint32_t gV9qBcsPsmi = 0; // v9q: BCS_RING_PSMI_CTL (0x22050) readback (bit 31 = FORCEWAKE_BLITTER ack)
+ static volatile uint32_t gV9afCcsPsmi = 0; // v9af: CCS0_RING_PSMI_CTL (0x1a050) readback
+ static uint32_t gBootFwAckTimeouts = 0;    // v9am: boot/wake dedicated ForceWake (bit 5) ACK timeouts
+@@ -2066,6 +2085,13 @@
+ 		svc->setProperty("xe-v9p-20ec", gV9p20ec, 32);
+ 		svc->setProperty("xe-v9p-sm", gV9pSm, 32);
+ 		svc->setProperty("xe-v9p-2580", gV9p2580, 32);
++		svc->setProperty("xe-v9p-20e0", gV9p20e0, 32);
++		svc->setProperty("xe-v9p-20e4", gV9p20e4, 32);
++		svc->setProperty("xe-v9p-mcr", gV9pMcr, 32);
++		svc->setProperty("xe-preempt-ffdop", __atomic_load_n(&gPreemptFfDop, __ATOMIC_RELAXED), 32);
++		svc->setProperty("xe-preempt-objoff", __atomic_load_n(&gPreemptObjOff, __ATOMIC_RELAXED), 32);
++		svc->setProperty("xe-preempt-gpgpucmd", __atomic_load_n(&gPreemptGpgpuCmd, __ATOMIC_RELAXED), 32);
++		svc->setProperty("xe-preempt-patch-ok", __atomic_load_n(&gPreemptPatchOk, __ATOMIC_RELAXED), 32);
+ 		svc->setProperty("xe-v9p-n", gV9pN, 32);
+ 		svc->setProperty("xe-v9q-bcs-psmi", gV9qBcsPsmi, 32);
+ 		svc->setProperty("xe-v9af-ccs-psmi", gV9afCcsPsmi, 32);
+@@ -3504,8 +3530,9 @@
+ 					if (wi) restoreBits |= (1ULL << hb);
+ 				}
+ 				if (restoreBits) {
+-					const auto *bindCounts = reinterpret_cast<const volatile uint32_t *>(cs + ASUSRcsPriSched::kSchedBindCountBase);
+-					ASUSRcsPriSched::atomicRestoreBoundBits(waitMaskPtr, restoreBits, bindCounts);
++					// V32-P0-1 fix: cs is CommandStreamer*, NOT IGScheduler*; reconcile waitMask (+0x3c0)
++					// against CommandStreamer wait-item slots (+0x1400 + b*0x20), never cs+0x4c0.
++					ASUSRcsPriSched::atomicRestoreWaitBits(waitMaskPtr, restoreBits, cs);
+ 				}
+ 				if (*el0Slot != nullptr) {
+ 					__atomic_fetch_add(&gXeSingleElBlocks, 1, __ATOMIC_RELAXED);
+@@ -4959,6 +4986,7 @@
+ 		if (!prod) isprod=true;
+ 		if (K3502ZADefaults::FramebufferInterruptGuard)
+ 			installAsusProcessInterrupt(patcher, index, address, size);
++		ASUSVblDelayGuard::install(patcher, activeKext, index, address, size);
+ 		const bool edpWakeRequested = asusPanelEnabled() && K3502ZADefaults::EdpWake;
+ 		constexpr size_t modesetCallOffset = 0x75028;
+ 		static constexpr uint8_t f10[] = {0xe8, 0xaf, 0xe2, 0xff, 0xff, 0x84, 0xc0, 0x74, 0x5b};
+@@ -6958,22 +6986,24 @@
+ 				// Window at 0x25166 (16.0.32): "mov edx,[rax+0x20ec]; mov edx,0x10001; mov [rax+0x20ec],edx" becomes
+ 				// "mov edx,<20ec>; mov [rax+0x20ec],edx; mov edx,<2580 bits>; nop" (the discarded MMIO read goes away).
+ 				{
+-					bool ffdop = checkKernelArgument("-ngreenffdop");
+-					bool objoff = checkKernelArgument("-ngreenobjpoff");
+-					if (ffdop || objoff) {
+-						uint8_t v20ec = (ffdop ? 0x02 : 0x00) | (objoff ? 0x00 : 0x01);
+-						uint8_t m20ec = 0x01 | (ffdop ? 0x02 : 0x00);
+-						uint8_t v2580 = objoff ? 0x00 : 0x01;
+-						static const uint8_t f_preempt[] = {0x8b, 0x90, 0xec, 0x20, 0x00, 0x00, 0xba, 0x01, 0x00, 0x01, 0x00,
+-						                                    0x89, 0x90, 0xec, 0x20, 0x00, 0x00};
+-						uint8_t r_preempt[] = {0xba, v20ec, 0x00, m20ec, 0x00, 0x89, 0x90, 0xec, 0x20, 0x00, 0x00,
+-						                       0xba, v2580, 0x00, 0x01, 0x00, 0x90};
+-						static_assert(sizeof(r_preempt) == sizeof(f_preempt), "preempt patch size");
+-						LookupPatchPlus const patchPreempt[] = {{activeKext, f_preempt, r_preempt, arrsize(f_preempt), 1}};
++					const auto pdec = getPreemptDecision();
++					if (pdec.shouldPatchStart) {
++						uint8_t r_preempt[17];
++						ASUSPreemptPolicy::buildStartPatch(pdec, r_preempt);
++						LookupPatchPlus const patchPreempt[] = {{
++							activeKext,
++							static_cast<const uint8_t *>(ASUSPreemptPolicy::kStartPreemptFind),
++							static_cast<const uint8_t *>(r_preempt),
++							sizeof(r_preempt),
++							1,
++							0
++						}};
+ 						bool okp = LookupPatchPlus::applyAll(patcher, patchPreempt, address, size);
+ 						if (!okp) patcher.clearError();
+-						IOLog("XeNG PREEMPT: 0x20ec=0x%02x%04x 0x2580|=0x1%04x (ffdop=%d objoff=%d): %s\n", m20ec, v20ec, v2580,
+-							  ffdop, objoff, okp ? "aplicado" : "NAO encontrado");
++						__atomic_store_n(&gPreemptPatchOk, okp ? 1u : 0u, __ATOMIC_RELAXED);
++						IOLog("XeNG PREEMPT: 0x20ec=0x%02x%04x 0x2580(bit0)=0x1%04x post2580=0x%08x (ffdop=%d objoff=%d gpgpucmd=%d): %s\n",
++							  pdec.startM20ec, pdec.startV20ec, pdec.startV2580Bit0, pdec.csChicken1PostWrite,
++							  pdec.ffDop, pdec.objOff, pdec.gpgpuCmd, okp ? "aplicado" : "NAO encontrado");
+ 					}
+ 				}
+ 
+@@ -10808,9 +10838,12 @@
+ 	NGreen::callback->wa_mcr_write_or(GEN10_DFR_RATIO_EN_AND_CHICKEN, DFR_DISABLE);
+ 	NGreen::callback->wa_masked_en(GEN11_COMMON_SLICE_CHICKEN3,
+ 			GEN12_DISABLE_CPS_AWARE_COLOR_PIPE);
+-	NGreen::callback->wa_masked_field_set(GEN8_CS_CHICKEN1,
+-				GEN9_PREEMPT_GPGPU_LEVEL_MASK,
+-				GEN9_PREEMPT_GPGPU_THREAD_GROUP_LEVEL);
++	{
++		const auto pdecV162 = getPreemptDecision();
++		const uint32_t m2580 = GEN9_PREEMPT_GPGPU_LEVEL_MASK | (pdecV162.objOff ? GEN9_PREEMPT_3D_OBJECT_LEVEL : 0u);
++		const uint32_t v2580 = pdecV162.gpgpuCmd ? GEN9_PREEMPT_GPGPU_COMMAND_LEVEL : GEN9_PREEMPT_GPGPU_THREAD_GROUP_LEVEL;
++		NGreen::callback->wa_masked_field_set(GEN8_CS_CHICKEN1, m2580, v2580);
++	}
+ 	uint32_t mcr = GEN8_MCR_SLICE(0) | GEN8_MCR_SUBSLICE(0);
+ 	uint32_t mcr_mask = GEN8_MCR_SLICE_MASK | GEN8_MCR_SUBSLICE_MASK;
+ 	NGreen::callback->wa_write_clr_set(GEN8_MCR_SELECTOR, mcr_mask, mcr);
+@@ -11772,14 +11805,14 @@
+ 		for (uint64_t i = 0; i < count; i++) {
+ 			uint32_t *entry = reinterpret_cast<uint32_t*>(data + i * 0x24);
+ 			uint32_t  addr  = entry[0];
+-			// v9p: Wa_1606700617 / Wa_22010271021 / Wa_14010826681 — preserve FF_DOP_CLOCK_GATE_DISABLE (bit 1) in LRC context image
+-			if (addr == 0x20ec && !checkKernelArgument("-ngreennorcswa")) {
+-				entry[1] |= FF_DOP_CLOCK_GATE_DISABLE;
+-				if (v504Verbose) SYSLOG("ngreen", "V504[%d]: v9p CS_DEBUG_MODE1 |= 0x2 -> 0x%08x", v504CallCount, entry[1]);
++			const auto pdecV504 = getPreemptDecision();
++			if (addr == 0x20ec) {
++				entry[1] = ASUSPreemptPolicy::patchV504Reg20ec(pdecV504, entry[1]);
++				if (v504Verbose) SYSLOG("ngreen", "V504[%d]: 261 CS_DEBUG_MODE1 -> 0x%08x (ffdop=%d objoff=%d)", v504CallCount, entry[1], pdecV504.ffDop, pdecV504.objOff);
+ 			}
+ 			if (addr == 0x2580) {
+-				entry[1] = checkKernelArgument("-ngreengpgpucmd") ? GEN9_PREEMPT_GPGPU_COMMAND_LEVEL : 0x00000002;
+-				if (v504Verbose) SYSLOG("ngreen", "V504[%d]: patched CS_CHICKEN1 → 0x%x", v504CallCount, entry[1]);
++				entry[1] = ASUSPreemptPolicy::patchV504Reg2580(pdecV504, entry[1]);
++				if (v504Verbose) SYSLOG("ngreen", "V504[%d]: patched CS_CHICKEN1 → 0x%x (gpgpucmd=%d objoff=%d)", v504CallCount, entry[1], pdecV504.gpgpuCmd, pdecV504.objOff);
+ 			}
+ 			// V506: The populateResetRegisterList snapshot reads RING_MODE before Apple enables
+ 			// GFX_RUN_LIST_ENABLE (bit 15), so the baked value is 0x0.  On first lite-restore
+@@ -12757,17 +12790,23 @@
+ 					if (!checkKernelArgument("-ngreennoffmode2")) {
+ 						cb->writeReg32(GEN12_FF_MODE2, FF_MODE2_TDS_TIMER_128 | FF_MODE2_GS_TIMER_224);
+ 					}
+-					// 5. Wa_1606700617 / Wa_22010271021 / Wa_14010826681: GEN9_CS_DEBUG_MODE1 0x20ec bit 1 (FF_DOP_CLOCK_GATE_DISABLE)
+-					cb->writeReg32(GEN9_CS_DEBUG_MODE1, (FF_DOP_CLOCK_GATE_DISABLE << 16) | FF_DOP_CLOCK_GATE_DISABLE);
++					// 5. Wa_1606700617 / Wa_22010271021 / Wa_14010826681 + 261 default-on objpoff/gpgpucmd (opt-out: -ngreenkeepobjp / -ngreennogpgpucmd)
++					const auto pdecStart = getPreemptDecision();
++					if (pdecStart.csDebugMode1Write != 0u) {
++						cb->writeReg32(GEN9_CS_DEBUG_MODE1, pdecStart.csDebugMode1Write);
++					}
+ 					gV9p20ec = cb->readReg32(GEN9_CS_DEBUG_MODE1);
+ 					// 6. Wa_1406941453: GEN10_SAMPLER_MODE 0xe18c bit 15 (ENABLE_SMALLPL)
+ 					cb->writeReg32(GEN10_SAMPLER_MODE, (ENABLE_SMALLPL << 16) | ENABLE_SMALLPL);
+ 					gV9pSm = cb->readReg32(GEN10_SAMPLER_MODE);
+-					// 7. Opt-in -ngreengpgpucmd: GPGPU command-level preemption in GEN8_CS_CHICKEN1 (0x2580)
+-					if (checkKernelArgument("-ngreengpgpucmd")) {
+-						cb->writeReg32(GEN8_CS_CHICKEN1, (GEN9_PREEMPT_GPGPU_LEVEL_MASK << 16) | GEN9_PREEMPT_GPGPU_COMMAND_LEVEL);
++					// 7. GEN8_CS_CHICKEN1 (0x2580): enforce command-level (0x4) and/or 3D object-level off (bit 0=0)
++					if (pdecStart.csChicken1PostWrite != 0u) {
++						cb->writeReg32(GEN8_CS_CHICKEN1, pdecStart.csChicken1PostWrite);
+ 					}
+ 					gV9p2580 = cb->readReg32(GEN8_CS_CHICKEN1);
++					gV9p20e0 = cb->readReg32(GEN7_FF_SLICE_CS_CHICKEN1);
++					gV9p20e4 = cb->readReg32(0x20e4u);
++					gV9pMcr = cb->readReg32(GEN8_MCR_SELECTOR);
+ 					// 8. Shared ADL-P GT/VDBOX/color WAs (Wa_14015795083 under FORCEWAKE_GT, Wa_14011060649 under VDBOX FW gated by 0x9140, Wa_14011059788, Wa_1409142259)
+ 					cb->writeReg32(FORCEWAKE_BLITTER_GEN9, (1u << 21) | (1u << 5));
+ 					const bool gtAcked = ASUSBootFwGuard::waitAckBit(
+@@ -12926,9 +12965,13 @@
+ 		cb->wa_mcr_write_or(GEN10_DFR_RATIO_EN_AND_CHICKEN, DFR_DISABLE);
+ 		/* Wa_1409142259:tgl,dg1,adl-p */
+ 		cb->wa_masked_en(GEN11_COMMON_SLICE_CHICKEN3, GEN12_DISABLE_CPS_AWARE_COLOR_PIPE);
+-		/* WaDisableGPGPUMidThreadPreemption:gen12 */
+-		cb->wa_masked_field_set(GEN8_CS_CHICKEN1,
+-				GEN9_PREEMPT_GPGPU_LEVEL_MASK, GEN9_PREEMPT_GPGPU_THREAD_GROUP_LEVEL);
++		/* WaDisableGPGPUMidThreadPreemption:gen12 + 262 preempt policy consistency */
++		{
++			const auto pdecStop = getPreemptDecision();
++			const uint32_t m2580 = GEN9_PREEMPT_GPGPU_LEVEL_MASK | (pdecStop.objOff ? GEN9_PREEMPT_3D_OBJECT_LEVEL : 0u);
++			const uint32_t v2580 = pdecStop.gpgpuCmd ? GEN9_PREEMPT_GPGPU_COMMAND_LEVEL : GEN9_PREEMPT_GPGPU_THREAD_GROUP_LEVEL;
++			cb->wa_masked_field_set(GEN8_CS_CHICKEN1, m2580, v2580);
++		}
+ 		/* MCR selector: slice 0, subslice 0 */
+ 		cb->wa_write_clr_set(GEN8_MCR_SELECTOR,
+ 				GEN8_MCR_SLICE_MASK | GEN8_MCR_SUBSLICE_MASK,
+@@ -13576,10 +13619,13 @@
+ 		NGreen::callback->wa_masked_en( GEN11_COMMON_SLICE_CHICKEN3,
+ 									  GEN12_DISABLE_CPS_AWARE_COLOR_PIPE);
+ 		
+-		/* WaDisableGPGPUMidThreadPreemption:gen12 */
+-		NGreen::callback->wa_masked_field_set( GEN8_CS_CHICKEN1,
+-											 GEN9_PREEMPT_GPGPU_LEVEL_MASK,
+-											 GEN9_PREEMPT_GPGPU_THREAD_GROUP_LEVEL);
++		/* WaDisableGPGPUMidThreadPreemption:gen12 + 262 preempt policy consistency */
++		{
++			const auto pdecCtx = getPreemptDecision();
++			const uint32_t m2580 = GEN9_PREEMPT_GPGPU_LEVEL_MASK | (pdecCtx.objOff ? GEN9_PREEMPT_3D_OBJECT_LEVEL : 0u);
++			const uint32_t v2580 = pdecCtx.gpgpuCmd ? GEN9_PREEMPT_GPGPU_COMMAND_LEVEL : GEN9_PREEMPT_GPGPU_THREAD_GROUP_LEVEL;
++			NGreen::callback->wa_masked_field_set(GEN8_CS_CHICKEN1, m2580, v2580);
++		}
+ 		
+ 		//* Wa_16011163337 - GS_TIMER
+ 		NGreen::callback->wa_add(
+@@ -16381,6 +16427,14 @@
+ 			pub32("xe-stranded-work-count", __atomic_load_n(&ASUSUiTimeoutDiag::strandedDiag.workQueueStrandedCount, __ATOMIC_RELAXED));
+ 			pub32("xe-stranded-wakes", __atomic_load_n(&ASUSUiTimeoutDiag::strandedDiag.satisfiedWaitWakeCount, __ATOMIC_RELAXED) +
+ 			                            __atomic_load_n(&ASUSUiTimeoutDiag::strandedDiag.unconsumedWorkWakeCount, __ATOMIC_RELAXED));
++			pub32("xe-stranded-orphan-wait-item", __atomic_load_n(&ASUSStrandedChannelDiag::gOrphanWaitItemCount, __ATOMIC_RELAXED));
++			pub32("xe-idx-timeout-logs", __atomic_load_n(&ASUSStrandedChannelDiag::gNullTimeoutLogCount, __ATOMIC_RELAXED));
++			pub32("xe-vbl-guard-armed", __atomic_load_n(&ASUSVblDelayGuard::gStats.inlinePatched, __ATOMIC_RELAXED));
++			pub32("xe-vbl-guard-wrapped", __atomic_load_n(&ASUSVblDelayGuard::gStats.wrapped, __ATOMIC_RELAXED));
++			pub32("xe-vbl-guard-calls", __atomic_load_n(&ASUSVblDelayGuard::gStats.calls, __ATOMIC_RELAXED));
++			pub32("xe-vbl-guard-bad-params", __atomic_load_n(&ASUSVblDelayGuard::gStats.badParams, __ATOMIC_RELAXED));
++			pub32("xe-vbl-guard-slow-calls", __atomic_load_n(&ASUSVblDelayGuard::gStats.slowCalls, __ATOMIC_RELAXED));
++			pub32("xe-vbl-guard-max-us", __atomic_load_n(&ASUSVblDelayGuard::gStats.maxUs, __ATOMIC_RELAXED));
+ 			pub32("xe-rec-wa-reapply-on", (uint32_t)gRecWaReapplyOn);
+ 			pub32("xe-rec-wa-reapplies", __atomic_load_n(&gRecWaReapplies, __ATOMIC_RELAXED));
+ 			pub32("xe-rec-wa-last-mask", __atomic_load_n(&gRecWaLastMask, __ATOMIC_RELAXED));
+@@ -16580,6 +16634,7 @@
+ 			pub32("xe-wa-boot-reasons", ASUSAdlpRenderWaRestore::packReasons(gBootSharedGtWaRep));
+ 			pub32("xe-wa-boot-9424-pre", gBootSharedGtWaRep.reg9424Pre);
+ 			pub32("xe-wa-boot-9424-post", gBootSharedGtWaRep.reg9424Post);
++			pub32("xe-wa-boot-7304-post", gBootSharedGtWaRep.reg7304Post);
+ 			pub32("xe-wa-boot-cg0-post", gBootSharedGtWaRep.cgPost[0]);
+ 			pub32("xe-wa-boot-cg1-post", gBootSharedGtWaRep.cgPost[1]);
+ 			pub32("xe-wa-boot-cg2-post", gBootSharedGtWaRep.cgPost[2]);
+@@ -16594,6 +16649,7 @@
+ 			pub32("xe-wa-rec-reasons", ASUSAdlpRenderWaRestore::packReasons(gRecSharedGtWaRep));
+ 			pub32("xe-wa-rec-9424-pre", gRecSharedGtWaRep.reg9424Pre);
+ 			pub32("xe-wa-rec-9424-post", gRecSharedGtWaRep.reg9424Post);
++			pub32("xe-wa-rec-7304-post", gRecSharedGtWaRep.reg7304Post);
+ 			pub32("xe-wa-rec-cg0-post", gRecSharedGtWaRep.cgPost[0]);
+ 			pub32("xe-wa-rec-cg1-post", gRecSharedGtWaRep.cgPost[1]);
+ 			pub32("xe-wa-rec-vdbox-fuse", gRecSharedGtWaRep.vdboxFuse);
+@@ -18849,12 +18905,12 @@
+ 
+ static uint32_t xeRecReapplyAdlpRenderWa(void *acc, volatile uint8_t *mmio) {
+ 	if (gRecWaReapplyOn != 1 || !acc || !mmio || !xeFixEnabled()) return 0;
+-	static int sRowChk = -1, sRcsWa = -1, sCcsPsmi = -1, sFfMode2 = -1, sGpgpuCmd = -1;
++	static int sRowChk = -1, sRcsWa = -1, sCcsPsmi = -1, sFfMode2 = -1;
+ 	if (sRowChk < 0) sRowChk = checkKernelArgument("-ngreennorowchk") ? 0 : 1;
+ 	if (sRcsWa < 0) sRcsWa = checkKernelArgument("-ngreennorcswa") ? 0 : 1;
+ 	if (sCcsPsmi < 0) sCcsPsmi = checkKernelArgument("-ngreennoccspsmi") ? 0 : 1;
+ 	if (sFfMode2 < 0) sFfMode2 = checkKernelArgument("-ngreennoffmode2") ? 0 : 1;
+-	if (sGpgpuCmd < 0) sGpgpuCmd = checkKernelArgument("-ngreengpgpucmd") ? 1 : 0;
++	const auto pdecRec = getPreemptDecision();
+ 
+ 	// Hold dedicated bit-5 ForceWake on Render, GT, and fuse-enabled VDBOX0/VDBOX2
+ 	// so applyDetailed receives real ACK status instead of assuming kFwAllAcked (0x0F).
+@@ -18890,7 +18946,7 @@
+ 	const uint32_t rcuVal = renAcked ? xeRecRd(mmio, 0x14800u) : UINT32_MAX;
+ 	const bool ccsOn = (xeRecCcsOn(acc) != 0) && (rcuVal != UINT32_MAX) && ((rcuVal & 1u) != 0);
+ 	ASUSAdlpRenderWaRestore::Config cfg{
+-		sRowChk != 0, sRcsWa != 0, sCcsPsmi != 0, sFfMode2 != 0, sGpgpuCmd != 0, ccsOn
++		sRowChk != 0, sRcsWa != 0, sCcsPsmi != 0, sFfMode2 != 0, pdecRec.gpgpuCmd, ccsOn, pdecRec.objOff
+ 	};
+ 	uint32_t m = ASUSAdlpRenderWaRestore::applyDetailed(
+ 		cfg,

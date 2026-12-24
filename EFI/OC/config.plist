@@ -887,9 +887,9 @@
 				<key>Arch</key>
 				<string>Any</string>
 				<key>BundlePath</key>
-				<string>NootedGreenK3502ZAV32AuditFix.kext</string>
+				<string>NootedGreenK3502ZAV32PreemptWaFix2.kext</string>
 				<key>Comment</key>
-				<string>NootedGreen V32AuditFix (255, macOS 26.7.1)</string>
+				<string>NootedGreen 1.32.4 V32PreemptWaFix2 (262, macOS 26.7.1)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
